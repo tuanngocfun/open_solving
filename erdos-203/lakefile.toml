@@ -1,0 +1,10 @@
+name = "erdos203"
+version = "0.1.0"
+defaultTargets = ["Square"]
+precompileModules = true
+
+[[lean_lib]]
+name = "Arithmetic"
+
+[[lean_lib]]
+name = "Square"

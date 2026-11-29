@@ -1,0 +1,67 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks}
+\title{Least multipliers on finite exponent squares\\for Erd\H{o}s problem 203}
+\author{AI-assisted working note for author review}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\noindent
+For a nonnegative integer $d$, let $M(d)$ be the least positive integer $m$
+coprime to $6$ for which $2^k3^\ell m+1$ is composite for every pair
+$0\leq k,\ell\leq d$, whenever such an $m$ exists.
+The first ten values are as follows.
+\[
+\begin{array}{c|rrrrr}
+d &0&1&2&3&4\\
+M(d)&5&19&109&439&1301\\ \midrule
+d &5&6&7&8&9\\
+M(d)&9403&23731&191629&427771&645529
+\end{array}
+\]
+For $d=10$, every admissible $m\leq10^6$ has a prime somewhere in its
+square. Consequently every solution of the unrestricted problem exceeds
+one million. Among the multipliers up to one million, nine is the largest
+square radius any multiplier passes.
+\paragraph{A boundary case.}
+For $d=1$, the four values for $m=19$ are $20,39,58,115$.
+The smaller positive integers coprime to $6$ are $1,5,7,11,13,17$.
+Each fails: one prime occurring in its square is, respectively,
+$2,11,43,23,79,103$. This illustrates both checks needed for a minimum.
+\paragraph{Proof by finite exhaustion.}
+An integer $n>1$ is composite exactly when some integer $q\geq2$
+divides $n$ and $q^2\leq n$. Take the smaller factor of a nontrivial
+factorization. For each column $(d,m)$, test this condition throughout
+the square for $m$. Then run the same square test for every positive
+$t<m$ coprime to six, stopping the test for $t$ as soon as a prime
+appears. None passes. The Lean development proves that the trial-division loop
+decides the factorization condition and that the finite ranges cover
+exactly the exponents and candidates in the statement. It then evaluates
+the resulting closed propositions by \texttt{native\_decide}, which trusts
+Lean's compiled evaluator. For the last bound the checker rejects every candidate up to and including one million.
+\paragraph{Independent reproduction.}
+The Python check instead fixes $a=2^k3^\ell$ and sieves the progression
+$am+1$. For each prime $p\leq\sqrt{a\cdot10^6+1}$ with $p\nmid a$,
+mark candidates in the class $m\equiv-a^{-1}\pmod p$, skipping
+$am+1=p$. Every mark certifies a proper divisor and every composite
+has a marking prime. Intersecting the marked sets as each new boundary
+is added yields the displayed minima and the empty set at radius ten.
+To replay, run \texttt{lake build} (Lean 4.19.0) and \texttt{python3 check.py}.
+\paragraph{Scope and sources.}
+\href{https://www.erdosproblems.com/203}{Bloom's problem statement}
+asks for one $m$ for all nonnegative exponents.
+\href{https://erdosproblemaday.com/day/203-the-quotient-lemma-lines-close-the-open-pools}{The October 14 covering-system analysis}
+excludes certain periods for finite prime coverings.
+In the \href{https://www.erdosproblems.com/forum/thread/203}{discussion thread},
+emil467q reported a shallow search between ten and one hundred billion.
+The table measures the least multiplier under a bound on the exponents;
+it makes no claim of priority or of a globally optimal lower bound.
+To see that each $M(d)$ exists, assign a distinct prime $p>3$ to each cell, require
+$m\equiv -(2^k3^\ell)^{-1}\pmod p$ there, and require $m\equiv1\pmod6$.
+The Chinese remainder theorem gives arbitrarily large positive solutions;
+take $m$ larger than every assigned prime to make all divisors proper.
+The behavior of $M(d)$ as $d$ grows remains decisive: any permanent
+bound gives finitely many possible witnesses, one of which must pass
+arbitrarily large nested squares and hence every square.
+\end{document}
