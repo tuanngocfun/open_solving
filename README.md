@@ -1,5 +1,7 @@
 # Erdős problem 203
 
-This repository contains an AI-assisted partial result on finite exponent squares for Erdős problem 203. The original existence question remains open.
+This repository contains AI-assisted partial results on Erdős problem 203. The original existence question remains open.
 
-See [the project README](erdos-203/README.md) for the Lean proof and reproduction instructions, [the paper](erdos-203/square.pdf), and [the submission draft](erdos-203/SUBMISSION.md).
+- [Finite-square results and reproduction instructions](erdos-203/README.md)
+- [Period 12,252,240 covering obstruction](erdos-203/period-12252240/README.md)
+- [Claims using r-primary product measures](erdos-203/r-primary/README.md)
