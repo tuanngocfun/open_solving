@@ -459,6 +459,18 @@ def mu3MaxCoset (mod u v : Nat) : Nat :=
         if (u * k + v * l) % mod == c then acc2 + mu3Weight k l else acc2) 0) 0
     max best s) 0
 
+def checkAllSlopes : Bool :=
+  let ok2 (m cap : Nat) : Bool :=
+    (List.range m).all fun u =>
+      (List.range m).all fun v =>
+        (u % 2 == 0 && v % 2 == 0) || (mu2MaxCoset m u v * m ≤ cap)
+  let ok3 (m cap2 : Nat) : Bool :=
+    (List.range m).all fun u =>
+      (List.range m).all fun v =>
+        (u % 3 == 0 && v % 3 == 0) || (mu3MaxCoset m u v * m * 2 ≤ cap2)
+  ok2 2 256 && ok2 4 512 && ok2 8 512 && ok2 16 512 &&
+  ok3 3 324 && ok3 9 324
+
 -- Exact verification of r-primary slope (u, v) mod r^k:
 -- Either a2 has order r^k and a3 = a2^v (with u = 1), or a3 has order r^k and a2 = a3^u (with v = 1).
 def checkSlopeExact (p e r k u v : Nat) : Bool :=
@@ -618,6 +630,9 @@ def checkHybrid19 : Bool :=
 -- Note: we also check gcdProduct = Nat.gcd (2^N - 1) (powMod 3 N (2^N - 1) - 1) if fast,
 -- or let's first check pow3ModMersenne equality? Actually let's use powMod directly if within budget,
 -- or check pow3ModMersenne! Let's emit powMod first and benchmark.
+theorem all_slopes_certificate : checkAllSlopes = true := by
+  native_decide
+
 theorem period19_certificate :
     rows.length = 322 ∧
     (rows.map Row.p).Nodup ∧
@@ -637,6 +652,7 @@ theorem gcd_exact :
   rw [h.2.2.2.2.2.2.2.2.2]
   exact (gcd_pow_sub_one_eq N h.2.2.2.2.2.2.2.2.1).symm
 
+#print axioms all_slopes_certificate
 #print axioms gcd_exact
 #print axioms period19_certificate
 end Period19

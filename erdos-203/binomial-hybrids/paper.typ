@@ -17,7 +17,9 @@
 
 #v(0.6em)
 
-*Status and Scope.* Erdős Problem \#203 asks whether there exists a positive integer $m$ coprime to $6$ such that $2^k 3^ell m + 1$ is composite for every pair of nonnegative integers $k, ell >= 0$. The general problem *remains open*. This note establishes three verified covering obstructions (Theorems 1–3), an intrinsic if-and-only-if classification of all lattice cosets admitting a Laurent-polynomial factorization (Theorem 4), and extensions of all three obstructions to all finite prime-plus-polynomial-coset hybrid covers (Corollaries 4–5), strictly extending and sharpening the period-$N_17 = "lcm"(1, dots, 17) = 12252240$ exclusion ($69743 / 70720 approx 0.986185 < 1$).
+*Status and Scope.* Erdős Problem \#203 asks whether there exists a positive integer $m$ coprime to $6$ such that $2^k 3^ell m + 1$ is composite for every pair of nonnegative integers $k, ell >= 0$. The general problem *remains open*. The main unconditional contribution of this note is that *every finite pure prime covering system for Erdős \#203 requires at least $324$ distinct primes*, with no restriction on the covering period or prime orders (Theorem 3), together with a period-free exclusion of all primes of joint order $e_p <= 10000$ (Theorem 2). The same 2D $r$-primary product-measure method also yields an independent proof of the period-$N_19 = "lcm"(1, dots, 19) = 232792560$ exclusion (Theorem 1, overlapping Filip Majchrzak's Zenodo v2.0.0 exclusion up to $11 N_19$), an intrinsic if-and-only-if classification of all lattice cosets admitting a Laurent-polynomial factorization (Theorem 4), and extensions of all three obstructions to finite prime-plus-polynomial-coset hybrid covers (Corollaries 4–5).
+
+*Review Status.* The initial $r$-primary note (commit `63cd9b1`, covering Theorems 1–3) received an independent *VERIFIED* public review at `https://erdosproblemaday.com/submission/2uz8xd` (confirming the prime pools, large-gcd factorization, and exact fractions). The later hybrid-cover extensions (Theorem 4 and Corollaries 4–5), the all-slopes Lean closure added here, and the separate pure order-cap computation at $15000$ lie outside that public review and await independent verification.
 
 = Summary of Main Results
 
@@ -28,15 +30,15 @@ For each prime $p > 3$, let $H_p = chevron.l 2, 3 chevron.r subset.eq (ZZ slash 
   inset: 6pt,
   align: (left, left, left, left),
   [*Regime*], [*Previous Method (5–7–31 slope-1)*], [*This Work ($r$-primary product)*], [*Outcome*],
-  [Period $N_17 = "lcm"(1, dots, 17)$], [$69743 / 70720 approx 0.986185$], [$93511 / 165888 approx 0.563700$], [Excluded (margin $31.6 times$ wider)],
-  [Period $N_19 = "lcm"(1, dots, 19)$], [$964246123 / 931170240 approx 1.035521$], [$71495179 / 119439360 approx 0.598590$], [*Theorem 1 & Cor. 4–5:* Excluded (incl. hybrids)],
-  [Order cap $e_p <= 10000$ (any $N$)], [Not applicable (no period bound)], [$183441121 / 203212800 approx 0.902705$], [*Theorem 2 & Cor. 4–5:* Excluded (incl. hybrids)],
   [Unrestricted (any $N$, any $e_p$)], [Not applicable], [Top $323$ + alg. $approx 0.999951 < 1$], [*Theorem 3 & Cor. 4–5:* $|cal(S)| >= 324$ unconditionally],
+  [Order cap $e_p <= 10000$ (any $N$)], [Not applicable (no period bound)], [$183441121 / 203212800 approx 0.902705$], [*Theorem 2 & Cor. 4–5:* Excluded (incl. hybrids)],
+  [Period $N_17 = "lcm"(1, dots, 17)$], [$69743 / 70720 approx 0.986185$], [$93511 / 165888 approx 0.563700$], [Excluded (margin $31.6 times$ wider)],
+  [Period $N_19 = "lcm"(1, dots, 19)$], [$964246123 / 931170240 approx 1.035521$], [$71495179 / 119439360 approx 0.598590$], [*Theorem 1 & Cor. 4–5:* Independent exclusion (incl. hybrids)],
 )
 
-- *Theorem 1 (Period $N_19 = "lcm"(1, dots, 19) = 232792560$).* For every positive $m$ coprime to $6$, there exist positive integers $k, ell$ such that $2^k 3^ell m + 1$ has no prime divisor dividing $G_19 = gcd(2^(N_19) - 1, 3^(N_19) - 1)$ (all $322$ distinct primes, largest $232792561$). Thus no pure covering system has period dividing $232792560$.
-- *Theorem 2 (Period-Free Order-Cap Exclusion).* No pure covering system of Erdős \#203—regardless of its period $N = "lcm"_(p in cal(S)) e_p$—can consist solely of primes satisfying $e_p <= 10000$ (all $1859$ such primes, largest $11321831$).
 - *Theorem 3 (Unconditional Cardinality Lower Bound).* Every pure covering system for Erdős \#203 requires at least $324$ distinct primes, with no restriction on the period $N$ or the orders $e_p$.
+- *Theorem 2 (Period-Free Order-Cap Exclusion).* No pure covering system of Erdős \#203—regardless of its period $N = "lcm"_(p in cal(S)) e_p$—can consist solely of primes satisfying $e_p <= 10000$ (all $1859$ such primes, largest $11321831$).
+- *Theorem 1 (Period $N_19 = "lcm"(1, dots, 19) = 232792560$, independent proof).* For every positive $m$ coprime to $6$, there exist positive integers $k, ell$ such that $2^k 3^ell m + 1$ has no prime divisor dividing $G_19 = gcd(2^(N_19) - 1, 3^(N_19) - 1)$ (all $322$ distinct primes, largest $232792561$). Thus no pure covering system has period dividing $232792560$. Note that Filip Majchrzak's Zenodo record v2.0.0 (11 November 2026) already claims exclusion for all common orders dividing $11 N_19 = 2560718160$ using $454$ primes, which includes every period covered by Theorem 1; we include Theorem 1 as an independent proof via an explicit product measure that introduces the construction used in Theorems 2 and 3.
 - *Theorem 4 (Intrinsic Classification of Factorizable Lattice Cosets).* In the Laurent-polynomial coset model over $QQ[X_1^(plus.minus 1), X_2^(plus.minus 1), Y_2^(plus.minus 1)]$, a finite-index lattice coset $Lambda = t + L subset.eq ZZ^2$ admits a nontrivial factorization of $2^k 3^ell m + 1$ *if and only if* either $m = c^q$ and $Lambda subset.eq q ZZ^2$ for some odd prime $q$, or $m = c^4$ and $Lambda subset.eq (2, 0) + 4 ZZ^2$.
 - *Corollary 4 (All Finite Polynomial-Coset Hybrid Covers).* Theorems 1, 2, and 3—including $|cal(S)| >= 324$—remain valid without weakening when $cal(S)$ is supplemented by *any* finite family of finite-index lattice cosets admitting a nontrivial Laurent-polynomial factorization (covering both $m > 1$ and $m = 1$).
 - *Corollary 5 (Positive Escape Density).* In every regime of Corollary 4, the surviving pairs contain a full congruence box modulo a common period $M$ (natural density $>= 1/M^2 > 0$), and therefore still escape even if the hybrid cover is further augmented by finitely many $1$-dimensional affine lattice lines and finitely many individual pairs.
@@ -58,7 +60,7 @@ If $sum_(p in cal(S)) mu(C_p) < 1$, then some $(k_0, ell_0) in (ZZ slash N ZZ)^2
 
 = Explicit Local Measures at $r = 2$, $r = 3$, and $r >= 5$
 
-By translating $(k, ell)$ independently in each $r$-primary factor via CRT, we align the hit cosets of selected heavy primes to $0$ (if a prime's hit set is empty for $m$, shift an arbitrary coset to $0$).
+In the spirit of the distortion / reweighted-measure method developed by Hough (`arXiv:1307.0874`) and Balister–Bollobás–Morris–Sahasrabudhe–Tiba (`arXiv:2211.01417`) for one-dimensional covering systems, we replace the uniform measure on the two-dimensional residue space by a distorted product measure that zeroes heavy low-order congruences while bounding the resulting inflation across all remaining congruence classes. By translating $(k, ell)$ independently in each $r$-primary factor via CRT, we align the hit cosets of selected heavy primes to $0$ (if a prime's hit set is empty for $m$, shift an arbitrary coset to $0$).
 
 *Lemma 3 (Construction of $mu_2$, $mu_3$, and $mu_r$).*
 1. *At $r = 2$ ($a_2 = 4$, avoiding $p = 5$ and $p = 17$):* We have $L_(5, 2) = {k + 3 ell equiv 0 (mod 4)}$ and $L_(17, 2) = {14 k + ell equiv 0 (mod 16)}$. Since $det mat(1, 3; 14, 1) = -41 equiv 7 (mod 16)$ is invertible mod $16$, a single translation shifts both $C_(5, 2)$ and $C_(17, 2)$ to $0$. Define $mu_2$ on $(ZZ slash 16 ZZ)^2$ by
@@ -73,7 +75,7 @@ By translating $(k, ell)$ independently in each $r$-primary factor via CRT, we a
    - *1-line deletion:* Fix one prime $q$ with $r divides e_q$ and slope $(u_0, v_0) mod r$. Shift $C_(q, r)$ to $L_(q, r)$ and take $mu_r$ uniform on $FF_r^2 without L_(q, r)$ ($r(r - 1)$ points). Then $mu_r (C_q) = 0$, $"inf"_r (p) = 1$ whenever $(u, v)$ is not parallel to $(u_0, v_0) mod r$, and $"inf"_r (p) = r/(r - 1)$ when parallel.
    - *2-line deletion:* Fix two primes $q_1, q_2$ with $r divides e_(q_i)$ and *non-parallel* slopes mod $r$. Since $det != 0 mod r$, a single translation shifts both $C_(q_1, r), C_(q_2, r)$ to lines through $0$; take $mu_r$ uniform on their complement ($(r - 1)^2$ points). Every other line meets the complement in $r - 1$ or $r - 2$ points, giving $mu_r (C_(q_1)) = mu_r (C_(q_2)) = 0$ and $"inf"_r (p) <= r / (r - 1)$ for all other $p$ with $r divides e_p$.
 
-*Proof.* All sums, vanishings on the deleted cosets, and worst-case coset weights for $mu_2$ ($256$ cells) and $mu_3$ ($81$ cells) are verified exhaustively by `checkMeasures`, `mu2MaxCoset`, and `mu3MaxCoset` in Lean 4. For $mu_2$, e.g. $(k + 3 ell mod 4)$ has marginals $(0, 1/4, 1/2, 1/4)$ so every mod-$2$ line has mass $1/2$ (inflation $1$) and every mod-$4$ line has mass $<= 1/2$ (inflation $<= 2$); similarly for $mu_3$ mod $9$ (max coset mass $3/18 = 1/6$, inflation $<= 3/2$). $square$
+*Proof.* All sums, vanishings on the deleted cosets, and worst-case coset weights for $mu_2$ ($256$ cells) and $mu_3$ ($81$ cells) are verified exhaustively by `checkMeasures`, `mu2MaxCoset`, `mu3MaxCoset`, and `checkAllSlopes` (`all_slopes_certificate` and `order_cap_and_min_primes_certificate` in `OrderCap10000.lean`). In particular, `checkAllSlopes` enumerates every primitive coefficient pair $(u, v)$ and every offset $c$ for $u k + v ell equiv c (mod m)$ across all $255$ primitive pairs modulo $2, 4, 8, 16$ for $mu_2$ (establishing exact maximum inflations $1, 2, 2, 2$, respectively) and all $80$ primitive pairs modulo $3, 9$ for $mu_3$ (establishing exact maximum inflations $3/2, 3/2$). By the uniform-lifting property of Lemma 2, these exact bounds $"inf"_2 (p) <= 2$ (for all $v_2(e_p) >= 2$) and $"inf"_3 (p) <= 3/2$ (for all $v_3(e_p) >= 1$) hold uniformly for every prime of arbitrary order, including slopes not appearing in any finite order-capped table. $square$
 
 = Safe Prime and Prime-Power Peeling
 
@@ -97,13 +99,15 @@ Since the union bound is $< 1$ on the lifted period space $(ZZ slash N ZZ)^2$ fo
 1. Only the prime-power factors $q in {4, 3, 5, 7, 11, 13, dots}$ with $alpha_r > 1$ can increase $alpha(d)$; write $m(d)$ for the product of those minimal prime powers ($4$ when $4 divides d$, $r$ when $r divides d$ for $r >= 3$) dividing $d$, so $m(d) <= d$.
 2. Because $alpha_r / r = 1/(r - 1) < 1$ for every $r >= 3$ (and $alpha_2 / 4 = 1/2 < 1$), adding any extra factor $q$ once a product exceeds $10000$ strictly decreases $alpha / m$.
 3. If $m(d)$ uses at most $5$ factors, the five largest multipliers give $alpha(d) <= 2 dot (3/2) dot (5/4) dot (7/6) dot (11/10) = 77/16$, so $alpha(d) / d <= 77 / (16 dot 10001) = 77 / 160016 approx 0.0004812$.
-4. If $m(d)$ uses at least $6$ factors, then $d >= m(d) >= 4 dot 3 dot 5 dot 7 dot 11 dot 13 = 60060$, and adding further factors $q >= 17$ only reduces $alpha / d$; thus $alpha(d) / d <= (77/16 dot 13/12) / 60060 = 1001 / (192 dot 60060) = 1 / 11520 < 77 / 160016$.
+4. If $m(d)$ uses at least $6$ distinct prime-power factors from $\{4, 3, 5, 7, 11, 13, dots\}$, the six largest ratios $alpha_q / q$ have product
+   $ 1/2 dot 1/2 dot 1/4 dot 1/6 dot 1/10 dot 1/12 = 1 / 11520 < 77 / 160016, $
+   and every further contributing prime-power factor multiplies $alpha(d) / d$ by a ratio strictly below $1$. (The true global maximum of $alpha(d)/d$ for $d > 10000$ is $1/2304$ at $d = 10920$, which leaves Theorem 3 unchanged since the $323$rd weight $1/1464$ exceeds both $1/2304$ and $77/160016$.)
 
 In the $e_p <= 10000$ table, the $323$ largest positive weights $mu(C_p)$ all exceed $77 / 160016$ (the $323$rd is $1/1464 approx 0.000683$), and their exact sum is $approx 0.999821 < 1$. Therefore, *any* set $cal(S)$ of at most $323$ primes (regardless of period or orders) satisfies $sum_(p in cal(S)) mu(C_p) <= sum_(i=1)^323 w_i < 1$, leaving an uncovered exponent pair. Hence $|cal(S)| >= 324$. $square$
 
 = Algebraic-Hybrid Covers (Theorem 4, Lemma 5, and Corollaries 4–5)
 
-A natural attempt to bypass covering obstructions is to choose $m >= 1$ (with $gcd(m, 6) = 1$) so that $2^k 3^ell m + 1$ factors polynomially along structured lattice cosets in $ZZ^2$. Let $L subset.eq ZZ^2$ be any finite-index sublattice and let $Lambda = t + L$ be a coset of $L$. By the Hermite Normal Form (HNF), $L$ has a unique $ZZ$-basis $v_1 = (a_1, 0)$, $v_2 = (a_2, b_2)$ with $a_1, b_2 > 0$ and $0 <= a_2 < a_1$ (nonrectangular when $a_2 > 0$). Choosing any base point $t = (k_0, ell_0) in Lambda inter ZZ_(>= 0)^2$, the nonnegative subcone $Lambda_+ = {(k_0 + a_1 a + a_2 b, ell_0 + b_2 b) : a, b in ZZ_(>= 0)} subset.eq Lambda inter ZZ_(>= 0)^2$ evaluates $2^k 3^ell m + 1$ to
+A natural attempt to bypass covering obstructions is to choose $m >= 1$ (with $gcd(m, 6) = 1$) so that $2^k 3^ell m + 1$ factors polynomially along structured lattice cosets in $ZZ^2$. Veljanoski (`https://github.com/veljjanoski/erdos203#setup`) explicitly identified the odd-power ($x^q + 1$) and Sophie Germain ($4x^4 + 1$) factorization shapes and noted via Capelli's theorem that they exhaust factorizations as a polynomial in $t$ when $m = t^(N_0)$. Theorem 4 below—added after commit `63cd9b1` and awaiting separate independent review—addresses the explicit coset question for fixed $m$: characterizing *if and only if* which finite-index lattice cosets $Lambda = t + L subset.eq ZZ^2$ admit a nontrivial Laurent-polynomial factorization in the exponent parametrization. Let $L subset.eq ZZ^2$ be any finite-index sublattice and let $Lambda = t + L$ be a coset of $L$. By the Hermite Normal Form (HNF), $L$ has a unique $ZZ$-basis $v_1 = (a_1, 0)$, $v_2 = (a_2, b_2)$ with $a_1, b_2 > 0$ and $0 <= a_2 < a_1$ (nonrectangular when $a_2 > 0$). Choosing any base point $t = (k_0, ell_0) in Lambda inter ZZ_(>= 0)^2$, the nonnegative subcone $Lambda_+ = {(k_0 + a_1 a + a_2 b, ell_0 + b_2 b) : a, b in ZZ_(>= 0)} subset.eq Lambda inter ZZ_(>= 0)^2$ evaluates $2^k 3^ell m + 1$ to
 $ 1 + C X_1^(a_1) X_2^(a_2) Y_2^(b_2) |_(X_1 = 2^a, X_2 = 2^b, Y_2 = 3^b), quad C = 2^(k_0) 3^(ell_0) m. $
 We say that $Lambda$ *admits a nontrivial Laurent-polynomial factorization* if there exist non-units $A, B in QQ[X_1^(plus.minus 1), X_2^(plus.minus 1), Y_2^(plus.minus 1)]$ such that $2^k 3^ell m + 1 = A(2^a, 2^b, 3^b) B(2^a, 2^b, 3^b)$ for all $(a, b) in ZZ_(>= 0)^2$ (equivalently for any other basis of $L$ via a $ZZ$-linear change of $(a, b)$, since any finite-index coset contains a translated HNF cone). Set $A_4 = (2, 0) + 4 ZZ^2 = {(k, ell) in ZZ^2 : k equiv 2 (mod 4), 4 divides ell}$ and $A_q = q ZZ^2 = {(k, ell) in ZZ^2 : q divides k, q divides ell}$ for odd primes $q >= 3$.
 
@@ -150,31 +154,42 @@ Now we verify each regime for $m > 1$:
 
 *Proof of Corollary 5.* For each $p in cal(S)$, $2^M equiv 3^M equiv 1 (mod p)$, so divisibility $p divides 2^k 3^ell m + 1$ depends only on $(k, ell) (mod M)$. For each coset $Lambda_i = t_i + L_i$, Lagrange's theorem gives $M ZZ^2 subset.eq L_i$, so membership $(k, ell) in Lambda_i$ also depends only on $(k, ell) (mod M)$. Therefore, for any escaping pair $(k_*, ell_*) in ZZ_(>0)^2$ supplied by Corollary 4, every positive pair $(k, ell) equiv (k_*, ell_*) (mod M)$ escapes $cal(S) union {2, 3}$ and every $Lambda_i$; in expanding squares ${1, dots, T}^2$, these pairs have natural density $1 / M^2 > 0$. Any finite union of $1$-dimensional affine lattice lines and individual points intersects ${1, dots, T}^2$ in $O(T)$ points, leaving lower natural density at least $1 / M^2 > 0$. $square$
 
-= Additional Computational Order-Cap Result
+= Additional Computational Order-Cap Result (Outside Reviewed Commits)
 
-The accompanying combined-screen computation reports a stronger obstruction for *pure* prime covering systems. For each $1 <= d <= 15000$, the program factors $g_d = gcd(2^d - 1, 3^d - 1)$ and collects the primes with joint order $e_p <= 15000$. It reports $2671$ such primes. On this pool, two rounds of safe peeling leave $792$ primes, and the product-measure union bound is
+A separate, subsequent pure-cover computation (conducted outside commit `63cd9b1` and outside the publicly reviewed scope) reports a stronger obstruction for *pure* prime covering systems. For each $1 <= d <= 15000$, the program factors $g_d = gcd(2^d - 1, 3^d - 1)$ and collects the primes with joint order $e_p <= 15000$. It reports $2671$ such primes. On this pool, two rounds of safe peeling leave $792$ primes, and the product-measure union bound is
 
 $ sum_(p in cal(S)) mu(C_p) <= 420026718015391 / 421071146496000 approx 0.997520 < 1. $
 
-Subject to the completeness computation and the covering and peeling arguments in this manuscript, this excludes any pure prime covering system using only primes with $e_p <= 15000$. The computation uses exact rational arithmetic for the bound and was rerun successfully. The new bound has not been checked in Lean and has not received independent mathematical review. The hybrid-cover extensions above continue to use the $10000$ cap.
+Subject to the completeness computation and the covering and peeling arguments in this manuscript, this excludes any pure prime covering system using only primes with $e_p <= 15000$. The computation uses exact rational arithmetic for the bound and was rerun successfully, but has not been formalized in Lean and has not received independent mathematical review. The hybrid-cover extensions above continue to use the $10000$ cap.
 
 The code, generated report, and exact rational output are in the accompanying combined-screen directory. The report distinguishes complete order-capped pools from bounded smooth-order pools and records the screening results for each tested pool.
 
 = Verification and Reproduction
 
-The finite numerical ingredients of Theorems 1–3 and Corollary 4 have standalone Python and Lean checks. The general covering, peeling, classification, and hybrid arguments are manuscript proofs awaiting independent review. The additional $15000$ computation above has a separate Python check and has not been formalized in Lean.
+The finite numerical ingredients of Theorems 1–3 (originally verified publicly at commit `63cd9b1` via `https://erdosproblemaday.com/submission/2uz8xd`) and Corollary 4 have standalone Python and regenerated Lean 4.19.0 certificates; the all-slopes check `checkAllSlopes` (`all_slopes_certificate`) was added after that public review to close Lemma 3 directly in Lean. The general covering, peeling, classification (Theorem 4), and hybrid arguments (Corollaries 4–5) are manuscript proofs awaiting independent review, and the additional $15000$ pure-cover computation above has a separate Python check without Lean formalization.
 
-The existing numerical certificates use standalone Python (`gmpy2` + `sympy`) checks and compiled Lean 4.19.0 certificates (`native_decide`, depending only on standard Lean axioms `[propext, Lean.ofReduceBool, Quot.sound]`):
+The numerical certificates use standalone Python (`gmpy2` + `sympy`) checks, a deterministic Lean generator (`gen_lean.py`), and compiled Lean 4.19.0 certificates (`native_decide`, depending only on standard Lean axioms `[propext, Lean.ofReduceBool, Quot.sound]`):
 - `verify_period19.py`: Factors $G_19$ completely ($322$ primes), checks $N_17$, Theorem 1 ($N_19$), and Corollary 4 alignment.
 - `verify_order_cap_and_min_primes.py`: Enumerates and certifies completeness of all $1859$ primes with $e_p <= 10000$, checks all $3$ safe peeling rounds, Theorems 2–3, and Corollary 4.
-- `Period19.lean`: Lean 4.19.0 certificate for Theorem 1 (`gcd_exact`, `period19_certificate`) and Corollary 4 (`checkHybrid19`).
-- `OrderCap10000.lean`: Lean 4.19.0 certificate for completeness ($1 <= d <= 10000$), Theorems 2–3, and Corollary 4 (`checkHybrid2`, `checkHybrid3`).
+- `gen_lean.py`: Deterministically generates `Period19.lean` and `OrderCap10000.lean` from `period19_data.json` and `order_cap_10000_data.json`.
+- `Period19.lean`: Lean 4.19.0 certificate for Theorem 1 (`gcd_exact`, `period19_certificate`), Corollary 4 (`checkHybrid19`), and `all_slopes_certificate`.
+- `OrderCap10000.lean`: Lean 4.19.0 certificate for completeness ($1 <= d <= 10000$), `checkAllSlopes` (`all_slopes_certificate`), Theorems 2–3 (`order_cap_and_min_primes_certificate`), and Corollary 4 (`checkHybrid2`, `checkHybrid3`).
 
 Run in this directory:
 ```sh
 uv run --with gmpy2 --with sympy python3 verify_period19.py
 uv run --with gmpy2 --with sympy python3 verify_order_cap_and_min_primes.py
+python3 gen_lean.py
 lean Period19.lean
 lean OrderCap10000.lean
 typst compile paper.typ paper.pdf
 ```
+
+= References
+
+1. P. Erdős, *Erdős Problem \#203*, `https://www.erdosproblems.com/203`.
+2. B. Hough, *Solution of the minimum modulus problem for covering systems*, Ann. of Math. (2) *181* (2015), 361–382 (`https://arxiv.org/abs/1307.0874`).
+3. P. Balister, B. Bollobás, R. Morris, J. Sahasrabudhe, and M. Tiba, *On the Erdős covering problem: the density of the uncovered set*, Invent. Math. *228* (2022), 377–414 (`https://arxiv.org/abs/2211.01417`).
+4. F. Majchrzak, *Covering system obstruction for Erdős Problem \#203*, Zenodo record v2.0.0 (11 November 2026), `https://doi.org/10.5281/zenodo.24140115`.
+5. Veljanoski, *erdos203* repository README, `https://github.com/veljjanoski/erdos203#setup`.
+6. Independent public referee report on the initial $r$-primary note (commit `63cd9b1`), *erdosproblemaday.com*, `https://erdosproblemaday.com/submission/2uz8xd`.

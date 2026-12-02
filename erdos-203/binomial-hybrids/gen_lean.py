@@ -133,6 +133,18 @@ def mu3MaxCoset (mod u v : Nat) : Nat :=
         if (u * k + v * l) % mod == c then acc2 + mu3Weight k l else acc2) 0) 0
     max best s) 0
 
+def checkAllSlopes : Bool :=
+  let ok2 (m cap : Nat) : Bool :=
+    (List.range m).all fun u =>
+      (List.range m).all fun v =>
+        (u % 2 == 0 && v % 2 == 0) || (mu2MaxCoset m u v * m ≤ cap)
+  let ok3 (m cap2 : Nat) : Bool :=
+    (List.range m).all fun u =>
+      (List.range m).all fun v =>
+        (u % 3 == 0 && v % 3 == 0) || (mu3MaxCoset m u v * m * 2 ≤ cap2)
+  ok2 2 256 && ok2 4 512 && ok2 8 512 && ok2 16 512 &&
+  ok3 3 324 && ok3 9 324
+
 -- Exact verification of r-primary slope (u, v) mod r^k:
 -- Either a2 has order r^k and a3 = a2^v (with u = 1), or a3 has order r^k and a2 = a3^u (with v = 1).
 def checkSlopeExact (p e r k u v : Nat) : Bool :=
@@ -404,9 +416,8 @@ def topSum3 : Nat × Nat :=
   topWeights3.foldl qAdd (0, 1)
 
 def checkTail3 : Bool :=
-  4 * 3 * 5 * 7 * 11 * 13 == 60060 &&
-  60060 > 10000 &&
-  1001 * 160016 < 77 * 192 * 60060 &&
+  2 * 2 * 4 * 6 * 10 * 12 == 11520 &&
+  160016 < 77 * 11520 &&
   topWeights3.length == {k_min - 1} &&
   topWeights3.all (fun w => w.1 * 160016 > 77 * w.2)
 
@@ -463,11 +474,15 @@ def checkHybrid3 : Bool :=
   let sumWithAlg := qAdd topSum3 (algBoundNum3, 1000000000)
   sumWithAlg.1 < sumWithAlg.2
 
+theorem all_slopes_certificate : checkAllSlopes = true := by
+  native_decide
+
 theorem order_cap_and_min_primes_certificate :
     rows.length = {len(rows)} ∧
     (rows.map Row.p).Nodup ∧
     rows.all validRow = true ∧
     checkMeasures = true ∧
+    checkAllSlopes = true ∧
     checkAllComplete = true ∧
     checkStratList strat2 = true ∧
     thm2SurvCount = {data['surviving_count']} ∧
@@ -481,6 +496,7 @@ theorem order_cap_and_min_primes_certificate :
     checkHybrid3 = true := by
   native_decide
 
+#print axioms all_slopes_certificate
 #print axioms order_cap_and_min_primes_certificate
 end OrderCap10000
 """
@@ -713,6 +729,9 @@ def checkHybrid19 : Bool :=
 -- Note: we also check gcdProduct = Nat.gcd (2^N - 1) (powMod 3 N (2^N - 1) - 1) if fast,
 -- or let's first check pow3ModMersenne equality? Actually let's use powMod directly if within budget,
 -- or check pow3ModMersenne! Let's emit powMod first and benchmark.
+theorem all_slopes_certificate : checkAllSlopes = true := by
+  native_decide
+
 theorem period19_certificate :
     rows.length = {len(rows)} ∧
     (rows.map Row.p).Nodup ∧
@@ -732,6 +751,7 @@ theorem gcd_exact :
   rw [h.2.2.2.2.2.2.2.2.2]
   exact (gcd_pow_sub_one_eq N h.2.2.2.2.2.2.2.2.1).symm
 
+#print axioms all_slopes_certificate
 #print axioms gcd_exact
 #print axioms period19_certificate
 end Period19
