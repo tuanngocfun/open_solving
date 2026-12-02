@@ -114,7 +114,7 @@ By Lemma 1 and Lemma 2, $E_A = union_(p in A) C_p$ depends only on the $\{2, 3\}
 
 Writing $a = min(1, sum_(p in A) w_p)$ and $b = min(1, sum_(p in B) w_p)$ (for the table bounds, $sum_(A) w_p < 1$ and $sum_(B) w_p < 1$ automatically), and noting that $f(x, y) = x + y - x y = 1 - (1 - x)(1 - y)$ is nondecreasing on $[0, 1]^2$, we have
 $ mu(union_(p in cal(S)) C_p) <= mu(E_A union E_B) + sum_(p in C) mu(C_p) <= a + b - a b + sum_(p in C) w_p. $
-Charging every element of $C$ with $w_p <= tau$ (both high-order primes $e_p > 10000$ and small-weight table primes) at $tau$ is strictly conservative since its contribution to $a + b - a b + sum_C w_p$ is at most $w_p <= tau$. Because there are $376 > 344$ crossing primes above $tau$ in the $e_p <= 10000$ table, the sum $P_C (k_C)$ of the $k_C$ largest crossing weights above $tau$ dominates every mixture of crossing primes and ($\le tau$) residual primes of total size $k_C$. Exhaustively checking all pairs $(k_A, k_B)$ with $0 <= k_A <= 19$ and $0 <= k_B <= 42$ (`860` allocations, certified in Lean 4.19.0 by `checkOverlap345` / `min_primes_345_certificate` in `OrderCap10000.lean`) yields:
+Charging every element of $C$ with $w_p <= tau$ (both high-order primes $e_p > 10000$ and small-weight table primes) at $tau$ is strictly conservative since its contribution to $a + b - a b + sum_C w_p$ is at most $w_p <= tau$. Because there are $376 > 344$ crossing primes above $tau$ in the $e_p <= 10000$ table, the sum $P_C (k_C)$ of the $k_C$ largest crossing weights above $tau$ dominates every mixture of crossing primes and ($\le tau$) residual primes of total size $k_C$. Lean (`checkOverlap345` / `min_primes_345_certificate` in `OrderCap10000.lean`) certifies that every one of the $20 times 43 = 860$ allocations at $K = 344$ has hybrid upper bound strictly below $1$. The Python verifier (`verify_order_cap_and_min_primes.py`) identifies the maximizing allocations and computes the bounds displayed for $K = 344$ and $345$:
 
 #table(
   columns: (auto, auto, auto, auto),
@@ -182,8 +182,8 @@ Separate pure-cover computations (conducted outside commit `63cd9b1` and outside
 
 - *Order cap $e_p <= 15000$ (plain union bound):* Factoring $g_d = gcd(2^d - 1, 3^d - 1)$ for $1 <= d <= 15000$ yields $2671$ primes. Two rounds of safe peeling leave $792$ primes, with product-measure union bound
   $ sum_(p in cal(S)) mu(C_p) <= 420026718015391 / 421071146496000 approx 0.997520 < 1. $
-- *Order cap $e_p <= 20000$ (product-measure overlap bound):* Factoring $g_d$ for $1 <= d <= 20000$ yields $3469$ primes; two rounds of safe peeling leave $950$ primes with union bound $407696227786387 / 402763705344000 approx 1.012247$. Because each Lemma 4 peeling lift acts within a single prime coordinate $r$, coordinate independence is preserved. Pairing $p = 71$ ($e_71 = 35$, weight $1/35$) with the $163$ positive-weight primes coprime to $35$ from the $479$-survivor subset of the $10000$ pool (which survive the $20000$ peeling thresholds internally, sum $12066617 / 26611200$) subtracts $12066617 / 931392000$, lowering the bound to $402478236463843 / 402763705344000 approx 0.999291 < 1$; applying the full $\{2, 3\} | \{>= 5\}$ bipartition on that same $479$-survivor subset lowers it further to $0.996453 < 1$.
-- *$41$-smooth orders up to $100000$ (product-measure overlap bound):* On the $1964$ primes with $41$-smooth $e_p <= 100000$ (union bound $8576281624411604657 / 8537331916713600000 approx 1.004562$), pairing $p = 71$ ($1/35$) with $\{13, 37, 97\}$ (weights $1/12 + 1/24 + 1/24 = 1/6$) subtracts $1/210$ to give $8535627662903444657 / 8537331916713600000 approx 0.999800 < 1$; the $\{2, 3\} | \{>= 5\}$ bipartition gives $0.988768 < 1$.
+- *Order cap $e_p <= 20000$ (product-measure overlap bound):* Factoring $g_d$ for $1 <= d <= 20000$ yields $3469$ primes; two rounds of safe peeling leave $950$ primes with union bound $407696227786387 / 402763705344000 approx 1.012247$ (so `combined_screen.py` reports `OrderCap_20000_complete` as surviving all four baseline screens). Because each Lemma 4 peeling lift acts within a single prime coordinate $r$, coordinate independence is preserved. Pairing $p = 71$ ($e_71 = 35$, weight $1/35$) with the $163$ positive-weight primes whose *orders* are coprime to $35$ from the $479$-survivor subset of the $10000$ pool (verified by `../combined-screen/verify_overlap_pools.py` to meet all $21$ peeling thresholds internally, sum $12066617 / 26611200$) subtracts $12066617 / 931392000$, lowering the bound to $402478236463843 / 402763705344000 approx 0.999291 < 1$; applying the full $\{2, 3\} | \{>= 5\}$ bipartition on that same $479$-survivor subset lowers it further to $0.996453 < 1$.
+- *$41$-smooth orders up to $100000$ (product-measure overlap bound):* On the $1964$ primes with $41$-smooth $e_p <= 100000$ (`combined_screen.py` union bound $8576281624411604657 / 8537331916713600000 approx 1.004562$, baseline `SURVIVES ALL 4`), pairing $p = 71$ ($1/35$) with $\{13, 37, 97\}$ (weights $1/12 + 1/24 + 1/24 = 1/6$) subtracts $1/210$ to give $8535627662903444657 / 8537331916713600000 approx 0.999800 < 1$; the $\{2, 3\} | \{>= 5\}$ bipartition on the $479$-survivor subset gives $0.988768 < 1$. Both pool overlap reductions are independently reproduced by `../combined-screen/verify_overlap_pools.py`.
 
 Subject to the Python `combined_screen.py` completeness sweep and the covering, peeling, and independence arguments in this manuscript, these computations exclude any pure covering system inside those pools. They use exact rational arithmetic, have not been formalized in Lean, and await independent review. The hybrid-cover extensions above continue to use the $10000$ cap.
 
@@ -197,6 +197,7 @@ The numerical certificates use standalone Python (`gmpy2` + `sympy`) checks, a d
 - `gen_lean.py`: Deterministically generates `Period19.lean` and `OrderCap10000.lean` from `period19_data.json` and `order_cap_10000_data.json`.
 - `Period19.lean`: Lean 4.19.0 certificate for Theorem 1 (`gcd_exact`, `period19_certificate`), Corollary 4 (`checkHybrid19`), and `all_slopes_certificate`.
 - `OrderCap10000.lean`: Lean 4.19.0 certificate for completeness ($1 <= d <= 10000$), `checkAllSlopes` (`all_slopes_certificate`), Theorems 2–3 (`order_cap_and_min_primes_certificate`), the $345$-prime overlap bound `checkOverlap345` (`min_primes_345_certificate`), and Corollary 4 (`checkHybrid2`, `checkHybrid3`).
+- `../combined-screen/verify_overlap_pools.py`: Standalone Python verifier for the separate $e_p <= 20000$ and $41$-smooth overlap exclusions on `combined_screen_results.json`.
 
 Run in this directory:
 ```sh
@@ -205,6 +206,7 @@ uv run --with gmpy2 --with sympy python3 verify_order_cap_and_min_primes.py
 python3 gen_lean.py
 lean Period19.lean
 lean OrderCap10000.lean
+python3 ../combined-screen/verify_overlap_pools.py
 typst compile paper.typ paper.pdf
 ```
 
