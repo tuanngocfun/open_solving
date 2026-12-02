@@ -407,6 +407,53 @@ def main() -> None:
     print(f"  Thm 3: {len(strat3)} odd primes zeroed; {len(missing_q)} primes in [5,{B_MAX}] unzeroed (<= {miss_bound_num}/10^9);")
     print(f"         tail q>{B_MAX} <= 1/20000 = 50000/10^9; top {k_used-1} + ALL alg = {float(total_with_alg):.9f} (< 1) ==> |S| >= {k_used}!")
 
+    # PRODUCT-MEASURE OVERLAP UPGRADE ({2, 3} | {>= 5} bipartition on strat3): |S| >= 345
+    wA_ov, wB_ov, wC_ov = [], [], []
+    for w, p_val, e_val in weights3:
+        if w <= tail_cap:
+            continue
+        row = by_p[p_val]
+        if not row["odd_slopes"]:
+            wA_ov.append(w)
+        elif e_val % 2 != 0 and e_val % 3 != 0:
+            wB_ov.append(w)
+        else:
+            wC_ov.append(w)
+    assert len(wA_ov) == 19 and len(wB_ov) == 42 and len(wC_ov) == 376
+
+    def pref_fracs(ws: list[Fraction]) -> list[Fraction]:
+        out = [Fraction(0)]
+        for x in ws:
+            out.append(out[-1] + x)
+        return out
+
+    pA_ov, pB_ov, pC_ov = pref_fracs(wA_ov), pref_fracs(wB_ov), pref_fracs(wC_ov)
+    assert pA_ov[-1] < 1 and pB_ov[-1] < 1
+
+    def worst_overlap(k_tot: int) -> tuple[Fraction, Fraction, tuple[int, int, int]]:
+        best_pure = Fraction(0)
+        best_alloc = (0, 0, 0)
+        for kA in range(len(wA_ov) + 1):
+            a = pA_ov[kA]
+            for kB in range(len(wB_ov) + 1):
+                kC = k_tot - kA - kB
+                if kC < 0 or kC > len(wC_ov):
+                    continue
+                val = a + pB_ov[kB] - a * pB_ov[kB] + pC_ov[kC]
+                if val > best_pure:
+                    best_pure = val
+                    best_alloc = (kA, kB, kC)
+        return best_pure, best_pure + alg_bound, best_alloc
+
+    pure344, hyb344, alloc344 = worst_overlap(344)
+    pure345, hyb345, alloc345 = worst_overlap(345)
+    assert alloc344 == (18, 25, 301) and pure344 < 1 and hyb344 < 1
+    assert alloc345 == (18, 25, 302) and pure345 > 1 and hyb345 > 1
+    print(f"\nOVERLAP UPGRADE (Product independence {{2,3}} | {{>=5}} on strat3):")
+    print(f"  Group sizes above tail_cap ({tail_cap}): |A|={len(wA_ov)}, |B|={len(wB_ov)}, |C|={len(wC_ov)}")
+    print(f"  K=344 worst {alloc344}: pure={float(pure344):.10f} (<1), hybrid={float(hyb344):.10f} (<1) ==> |S| >= 345!")
+    print(f"  K=345 worst {alloc345}: pure={float(pure345):.10f} (>1), hybrid={float(hyb345):.10f} (>1)")
+
     out_path = Path(__file__).parent / "order_cap_10000_data.json"
     out_path.write_text(
         json.dumps(

@@ -2,13 +2,14 @@
 
 This directory contains self-contained Python and Lean 4.19.0 certificates for partial covering-system obstructions on [Erdős Problem #203](https://www.erdosproblems.com/203). **The general existence question remains open.**
 
-- **Public review status:** The initial $r$-primary note (commit `63cd9b1`, covering Theorems 1–3) received an independent **VERIFIED** public AI review at [`erdosproblemaday.com/submission/2uz8xd`](https://erdosproblemaday.com/submission/2uz8xd). The classification (Theorem 4), hybrid-cover extensions (Corollaries 4–5), `checkAllSlopes` Lean check, and separate pure order-cap $15{,}000$ computation lie outside that public review.
-- The Lean 4.19.0 certificates verify the finite arithmetic (`native_decide`, including `checkAllSlopes` across all primitive slopes of $\mu_2$ and $\mu_3$) and do not formalize the infinite/general covering or peeling proofs.
+- **Public review status:** The initial $r$-primary note (commit `63cd9b1`, covering Theorems 1–2 and the $324$-prime baseline of Theorem 3) received an independent **VERIFIED** public AI review at [`erdosproblemaday.com/submission/2uz8xd`](https://erdosproblemaday.com/submission/2uz8xd). The classification (Theorem 4), hybrid-cover extensions (Corollaries 4–5), `checkAllSlopes` Lean check, product-measure overlap upgrade to $|\mathcal{S}| \ge 345$ (`min_primes_345_certificate`), and separate pure order-cap $15{,}000$ / $20{,}000$ computations lie outside that public review.
+- The Lean 4.19.0 certificates verify the finite arithmetic (`native_decide`, including `checkAllSlopes` across all primitive slopes of $\mu_2$ and $\mu_3$ and `checkOverlap345` for the 345-prime bound) and do not formalize the infinite/general covering or peeling proofs.
 
 ## Summary of Main Results
 
-1. **Unconditional minimum cardinality $|\mathcal{S}| \ge 324$ (Theorem 3, leading result):**
-   - With **no** restriction on the covering period $N$ or prime orders $e_p$, combining the exact $e_p \le 10{,}000$ weights with the analytic tail bound $\alpha(d)/d \le 77/160{,}016$ ($d > 10{,}000$, simplified in step 4 via $\frac12\cdot\frac12\cdot\frac14\cdot\frac16\cdot\frac1{10}\cdot\frac1{12} = \frac1{11520}$) shows the top $323$ weights sum to $\approx 0.999821 < 1$, so every pure prime covering system requires at least $324$ distinct primes.
+1. **Unconditional minimum cardinality $|\mathcal{S}| \ge 345$ (Theorem 3, leading result):**
+   - With **no** restriction on the covering period $N$ or prime orders $e_p$, combining the exact $e_p \le 10{,}000$ weights with the analytic tail bound $\alpha(d)/d \le 77/160{,}016$ ($d > 10{,}000$, simplified in step 4 via $\frac12\cdot\frac12\cdot\frac14\cdot\frac16\cdot\frac1{10}\cdot\frac1{12} = \frac1{11520}$) gives a $324$-prime baseline via the union bound ($\approx 0.999821 < 1$ pure, $\approx 0.999951 < 1$ hybrid).
+   - Exploiting product-measure independence across the coordinate-disjoint groups $A$ ($\operatorname{supp}(e_p) \subseteq \{2, 3\}$, `19` primes above $\tau$) and $B$ ($\gcd(e_p, 6) = 1$, `42` primes above $\tau$) against the residual group $C$ (`376` crossing primes above $\tau$, plus all $\le \tau$ primes charged at $\tau$) certifies in Lean 4.19.0 (`min_primes_345_certificate`) that every allocation of $344$ primes (worst `(18, 25, 301)`) yields `< 1` (`0.9995809864` pure, `0.9997101754` hybrid), proving $|\mathcal{S}| \ge 345$ unconditionally for both pure and hybrid covers. Whether a $345$-prime cover exists remains open.
 2. **All periods excluded up to order cap $e_p \le 10{,}000$ (Theorem 2):**
    - Complete enumeration of all $1{,}859$ primes $p > 3$ with $e_p = \mathrm{lcm}(\mathrm{ord}_p 2, \mathrm{ord}_p 3) \le 10{,}000$ (max prime $11{,}321{,}831$).
    - Three rounds of safe prime/prime-power peeling reduce to $479$ surviving primes, yielding exact union bound $183{,}441{,}121 / 203{,}212{,}800 \approx 0.902705 < 1$ for *any* period $N$.
@@ -17,18 +18,18 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
    - Prior work by Filip Majchrzak ([Zenodo v2.0.0](https://doi.org/10.5281/zenodo.24140115), 11 Nov 2026) already claims exclusion for every period dividing $11 N_{19} = 2{,}560{,}718{,}160$ ($454$ primes); Theorem 1 gives an independent proof via an explicit 2D product measure (adapting the distortion method of [Hough](https://arxiv.org/abs/1307.0874) and [Balister–Bollobás–Morris–Sahasrabudhe–Tiba](https://arxiv.org/abs/1811.03547)) that underlies Theorems 2 and 3.
 4. **Intrinsic coset classification & algebraic-hybrid extension (Theorem 4, Lemma 5, Corollaries 4–5):**
    - Crediting [Veljanoski’s README](https://github.com/veljjanoski/erdos203#setup) for identifying the odd-power ($x^q + 1$) and Sophie Germain ($4x^4 + 1$) shapes via Capelli’s theorem for polynomials in $t$ ($m = t^{N_0}$), **Theorem 4** classifies finite-index lattice cosets $\Lambda = t + L \subseteq \mathbb{Z}^2$ in the Laurent-polynomial exponent model (*if and only if* $m = c^q, \Lambda \subseteq q\mathbb{Z}^2$ for odd prime $q$, or $m = c^4, \Lambda \subseteq (2,0) + 4\mathbb{Z}^2$).
-   - **Corollary 4** extends Theorems 1–3 (`|S| >= 324` via `topSum3 + algBound ≈ 0.999951 < 1`) to all finite prime-plus-polynomial-coset hybrid covers (both $m > 1$ and $m = 1$); **Corollary 5** proves positive escape density $\ge 1/M^2 > 0$.
-5. **Separate $e_p \le 15{,}000$ pure-cover computation (outside reviewed commits):**
-   - A subsequent Python combined-screen run reports $2{,}671$ primes up to $e_p \le 15{,}000$ with $r$-primary bound `420026718015391/421071146496000 ≈ 0.997520 < 1` (pure covers only; not formalized in Lean).
+   - **Corollary 4** extends Theorems 1–3 (`|S| >= 345` via `checkOverlap345`, `0.9997101754 < 1`) to all finite prime-plus-polynomial-coset hybrid covers (both $m > 1$ and $m = 1$); **Corollary 5** proves positive escape density $\ge 1/M^2 > 0$.
+5. **Separate $e_p \le 15{,}000$ and $e_p \le 20{,}000$ pure-cover computations (outside reviewed commits):**
+   - Subsequent Python `combined_screen.py` runs report exclusions for $e_p \le 15{,}000$ (`2,671` primes, union bound `420026718015391/421071146496000 ≈ 0.997520 < 1`), $e_p \le 20{,}000$ (`3,469` primes, `402478236463843/402763705344000 ≈ 0.999291 < 1` via `71` + `163` coprime-to-35 primes from the `479`-survivor subset, and `0.996453 < 1` via $\{2, 3\} \mid \{\ge 5\}$), and $41$-smooth $e_p \le 100{,}000$ (`0.999800 < 1` via `71` + `{13,37,97}`, `0.988768 < 1` via $\{2,3\}\mid\{\ge 5\}$) (pure covers only; not formalized in Lean).
 
 ## Files
 
 - `paper.typ` / `paper.pdf` — Self-contained research note with full proofs and references.
 - `verify_period19.py` — Independent Python (`gmpy2` + `sympy`) verifier for $N_{17}$, Theorem 1 ($N_{19}$), and Corollary 4 alignment.
-- `verify_order_cap_and_min_primes.py` — Independent Python verifier for completeness ($1 \le d \le 10{,}000$), Theorems 2–3, and Corollary 4.
-- `gen_lean.py` — Deterministic generator for the Lean 4.19.0 certificates from the JSON outputs (including `checkAllSlopes`).
+- `verify_order_cap_and_min_primes.py` — Independent Python verifier for completeness ($1 \le d \le 10{,}000$), Theorems 2–3, the `345`-prime overlap check, and Corollary 4.
+- `gen_lean.py` — Deterministic generator for the Lean 4.19.0 certificates from the JSON outputs (including `checkAllSlopes` and `checkOverlap345`).
 - `Period19.lean` — Lean 4.19.0 certificate for Theorem 1 (`Period19.period19_certificate`, `Period19.gcd_exact`) and `Period19.all_slopes_certificate`.
-- `OrderCap10000.lean` — Lean 4.19.0 certificate for completeness ($1 \le d \le 10{,}000$), `OrderCap10000.all_slopes_certificate`, Theorems 2–3 (`OrderCap10000.order_cap_and_min_primes_certificate`), and Corollary 4.
+- `OrderCap10000.lean` — Lean 4.19.0 certificate for completeness ($1 \le d \le 10{,}000$), `OrderCap10000.all_slopes_certificate`, `OrderCap10000.min_primes_345_certificate`, Theorems 2–3 (`OrderCap10000.order_cap_and_min_primes_certificate`), and Corollary 4.
 - `lean-toolchain` — Pins `leanprover/lean4:v4.19.0`.
 
 ## Reproduction

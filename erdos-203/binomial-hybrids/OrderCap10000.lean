@@ -2625,7 +2625,64 @@ def checkHybrid3 : Bool :=
   let sumWithAlg := qAdd topSum3 (algBoundNum3, 1000000000)
   sumWithAlg.1 < sumWithAlg.2
 
+-- Product-measure overlap bound for |S| >= 345 (unpeeled strat3, {2,3} | {>=5} bipartition)
+def isSortedDesc (ws : List (Nat × Nat)) : Bool :=
+  match ws with
+  | [] => true
+  | [_] => true
+  | a :: b :: rest => a.1 * b.2 ≥ b.1 * a.2 && isSortedDesc (b :: rest)
+
+def sortDesc (ws : List (Nat × Nat)) : List (Nat × Nat) :=
+  (ws.toArray.qsort (fun a b => a.1 * b.2 > b.1 * a.2)).toList
+
+def prefSums (ws : List (Nat × Nat)) : Array (Nat × Nat) :=
+  ws.foldl (fun arr w => arr.push (qAdd arr.back! w)) #[(0, 1)]
+
+def weightsAboveTau3 : List (Row × (Nat × Nat)) :=
+  (rows.map (fun r => (r, fullWeight strat3 r))).filter (fun rw => rw.2.1 * 160016 > 77 * rw.2.2)
+
+def weightsA3 : List (Nat × Nat) :=
+  sortDesc ((weightsAboveTau3.filter (fun rw => rw.1.oddSlopes.isEmpty)).map Prod.snd)
+
+def weightsB3 : List (Nat × Nat) :=
+  sortDesc ((weightsAboveTau3.filter (fun rw => rw.1.e % 2 != 0 && rw.1.e % 3 != 0)).map Prod.snd)
+
+def weightsC3 : List (Nat × Nat) :=
+  sortDesc ((weightsAboveTau3.filter (fun rw => !rw.1.oddSlopes.isEmpty && (rw.1.e % 2 == 0 || rw.1.e % 3 == 0))).map Prod.snd)
+
+def checkOverlap345 : Bool :=
+  let wA := weightsA3
+  let wB := weightsB3
+  let wC := weightsC3
+  wA.length == 19 &&
+  wB.length == 42 &&
+  wC.length == 376 &&
+  wA.length + wB.length + wC.length == weightsAboveTau3.length &&
+  isSortedDesc wA && isSortedDesc wB && isSortedDesc wC &&
+  wA.all (fun w => w.1 * 160016 > 77 * w.2) &&
+  wB.all (fun w => w.1 * 160016 > 77 * w.2) &&
+  wC.all (fun w => w.1 * 160016 > 77 * w.2) &&
+  let pA := prefSums wA
+  let pB := prefSums wB
+  let pC := prefSums (wC.take 344)
+  let alg : Nat × Nat := (algBoundNum3, 1000000000)
+  let pChyb := pC.map (fun c => qAdd c alg)
+  pA.back!.1 < pA.back!.2 &&
+  pB.back!.1 < pB.back!.2 &&
+  (List.range 20).all fun kA =>
+    let a := pA[kA]!
+    let oneMinusANum := a.2 - a.1
+    (List.range 43).all fun kB =>
+      let b := pB[kB]!
+      let oneMinusBNum := b.2 - b.1
+      let kC := 344 - kA - kB
+      let c := pChyb[kC]!
+      c.1 * a.2 * b.2 < c.2 * oneMinusANum * oneMinusBNum
+
 theorem all_slopes_certificate : checkAllSlopes = true := by
+  native_decide
+
+theorem min_primes_345_certificate : checkOverlap345 = true := by
   native_decide
 
 theorem order_cap_and_min_primes_certificate :
@@ -2644,9 +2701,11 @@ theorem order_cap_and_min_primes_certificate :
     topSum3 = (41445007798808709694527962170287723651482372387943588578516277042145149767593051, 41452409649412633416545143831360348370032472815908181782708333489523459068096000) ∧
     41445007798808709694527962170287723651482372387943588578516277042145149767593051 < 41452409649412633416545143831360348370032472815908181782708333489523459068096000 ∧
     checkHybrid2 = true ∧
-    checkHybrid3 = true := by
+    checkHybrid3 = true ∧
+    checkOverlap345 = true := by
   native_decide
 
 #print axioms all_slopes_certificate
+#print axioms min_primes_345_certificate
 #print axioms order_cap_and_min_primes_certificate
 end OrderCap10000
