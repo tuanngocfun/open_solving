@@ -664,7 +664,7 @@ def render_markdown_report(summary: dict) -> str:
         "Generated from exact rational (`fractions.Fraction`) arithmetic using:",
         f"- $N_{{17}} = {N17}$",
         f"- $N_{{19}} = {N19}$",
-        f"- $M_{{\\mathrm{{Thm2}}}} = \\operatorname{{lcm}}\\{{e_p : e_p \\le 10{{,}}000\\}}$ ({summary['M_Thm2_digits']} digits, {summary['M_Thm2_bits']} bits)",
+        f"- $M_{{\\mathrm{{Thm2}}}} = \\mathrm{{lcm}}\\{{e_p : e_p \\le 10{{,}}000\\}}$ ({summary['M_Thm2_digits']} digits, {summary['M_Thm2_bits']} bits)",
         "",
         "> Note: Erdős Problem #203 remains open. A failed necessary screen excludes the listed pool and all of its subsets; surviving all four screens means only that the pool passes these necessary density checks and warrants shift-compatibility testing.",
         "",

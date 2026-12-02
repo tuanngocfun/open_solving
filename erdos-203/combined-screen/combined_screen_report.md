@@ -3,7 +3,7 @@
 Generated from exact rational (`fractions.Fraction`) arithmetic using:
 - $N_{17} = 12252240$
 - $N_{19} = 232792560$
-- $M_{\mathrm{Thm2}} = \operatorname{lcm}\{e_p : e_p \le 10{,}000\}$ (1151 digits, 3824 bits)
+- $M_{\mathrm{Thm2}} = \mathrm{lcm}\{e_p : e_p \le 10{,}000\}$ (1151 digits, 3824 bits)
 
 > Note: Erdős Problem #203 remains open. A failed necessary screen excludes the listed pool and all of its subsets; surviving all four screens means only that the pool passes these necessary density checks and warrants shift-compatibility testing.
 

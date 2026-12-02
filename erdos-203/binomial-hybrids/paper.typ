@@ -17,7 +17,7 @@
 
 #v(0.6em)
 
-*Status and Scope.* Erdős Problem \#203 asks whether there exists a positive integer $m$ coprime to $6$ such that $2^k 3^ell m + 1$ is composite for every pair of nonnegative integers $k, ell >= 0$. The general problem *remains open*. This note establishes three verified covering obstructions (Theorems 1–3), an intrinsic if-and-only-if classification of all lattice cosets admitting a Laurent-polynomial factorization (Theorem 4), and extensions of all three obstructions to all finite prime-plus-polynomial-coset hybrid covers (Corollaries 4–5), strictly extending and sharpening the period-$N_17 = "lcm"(1, dots, 17) = 12,252,240$ exclusion ($69,743 / 70,720 approx 0.986185 < 1$).
+*Status and Scope.* Erdős Problem \#203 asks whether there exists a positive integer $m$ coprime to $6$ such that $2^k 3^ell m + 1$ is composite for every pair of nonnegative integers $k, ell >= 0$. The general problem *remains open*. This note establishes three verified covering obstructions (Theorems 1–3), an intrinsic if-and-only-if classification of all lattice cosets admitting a Laurent-polynomial factorization (Theorem 4), and extensions of all three obstructions to all finite prime-plus-polynomial-coset hybrid covers (Corollaries 4–5), strictly extending and sharpening the period-$N_17 = "lcm"(1, dots, 17) = 12252240$ exclusion ($69743 / 70720 approx 0.986185 < 1$).
 
 = Summary of Main Results
 
@@ -28,14 +28,14 @@ For each prime $p > 3$, let $H_p = chevron.l 2, 3 chevron.r subset.eq (ZZ slash 
   inset: 6pt,
   align: (left, left, left, left),
   [*Regime*], [*Previous Method (5–7–31 slope-1)*], [*This Work ($r$-primary product)*], [*Outcome*],
-  [Period $N_17 = "lcm"(1, dots, 17)$], [$69,743 / 70,720 approx 0.986185$], [$93,511 / 165,888 approx 0.563700$], [Excluded (margin $31.6 times$ wider)],
-  [Period $N_19 = "lcm"(1, dots, 19)$], [$964,246,123 / 931,170,240 approx 1.035521$], [$71,495,179 / 119,439,360 approx 0.598590$], [*Theorem 1 & Cor. 4–5:* Excluded (incl. hybrids)],
-  [Order cap $e_p <= 10,000$ (any $N$)], [Not applicable (no period bound)], [$183,441,121 / 203,212,800 approx 0.902705$], [*Theorem 2 & Cor. 4–5:* Excluded (incl. hybrids)],
+  [Period $N_17 = "lcm"(1, dots, 17)$], [$69743 / 70720 approx 0.986185$], [$93511 / 165888 approx 0.563700$], [Excluded (margin $31.6 times$ wider)],
+  [Period $N_19 = "lcm"(1, dots, 19)$], [$964246123 / 931170240 approx 1.035521$], [$71495179 / 119439360 approx 0.598590$], [*Theorem 1 & Cor. 4–5:* Excluded (incl. hybrids)],
+  [Order cap $e_p <= 10000$ (any $N$)], [Not applicable (no period bound)], [$183441121 / 203212800 approx 0.902705$], [*Theorem 2 & Cor. 4–5:* Excluded (incl. hybrids)],
   [Unrestricted (any $N$, any $e_p$)], [Not applicable], [Top $323$ + alg. $approx 0.999951 < 1$], [*Theorem 3 & Cor. 4–5:* $|cal(S)| >= 324$ unconditionally],
 )
 
-- *Theorem 1 (Period $N_19 = "lcm"(1, dots, 19) = 232,792,560$).* For every positive $m$ coprime to $6$, there exist positive integers $k, ell$ such that $2^k 3^ell m + 1$ has no prime divisor dividing $G_19 = gcd(2^(N_19) - 1, 3^(N_19) - 1)$ (all $322$ distinct primes, largest $232,792,561$). Thus no pure covering system has period dividing $232,792,560$.
-- *Theorem 2 (Period-Free Order-Cap Exclusion).* No pure covering system of Erdős \#203—regardless of its period $N = "lcm"_(p in cal(S)) e_p$—can consist solely of primes satisfying $e_p <= 10,000$ (all $1,859$ such primes, largest $11,321,831$).
+- *Theorem 1 (Period $N_19 = "lcm"(1, dots, 19) = 232792560$).* For every positive $m$ coprime to $6$, there exist positive integers $k, ell$ such that $2^k 3^ell m + 1$ has no prime divisor dividing $G_19 = gcd(2^(N_19) - 1, 3^(N_19) - 1)$ (all $322$ distinct primes, largest $232792561$). Thus no pure covering system has period dividing $232792560$.
+- *Theorem 2 (Period-Free Order-Cap Exclusion).* No pure covering system of Erdős \#203—regardless of its period $N = "lcm"_(p in cal(S)) e_p$—can consist solely of primes satisfying $e_p <= 10000$ (all $1859$ such primes, largest $11321831$).
 - *Theorem 3 (Unconditional Cardinality Lower Bound).* Every pure covering system for Erdős \#203 requires at least $324$ distinct primes, with no restriction on the period $N$ or the orders $e_p$.
 - *Theorem 4 (Intrinsic Classification of Factorizable Lattice Cosets).* In the Laurent-polynomial coset model over $QQ[X_1^(plus.minus 1), X_2^(plus.minus 1), Y_2^(plus.minus 1)]$, a finite-index lattice coset $Lambda = t + L subset.eq ZZ^2$ admits a nontrivial factorization of $2^k 3^ell m + 1$ *if and only if* either $m = c^q$ and $Lambda subset.eq q ZZ^2$ for some odd prime $q$, or $m = c^4$ and $Lambda subset.eq (2, 0) + 4 ZZ^2$.
 - *Corollary 4 (All Finite Polynomial-Coset Hybrid Covers).* Theorems 1, 2, and 3—including $|cal(S)| >= 324$—remain valid without weakening when $cal(S)$ is supplemented by *any* finite family of finite-index lattice cosets admitting a nontrivial Laurent-polynomial factorization (covering both $m > 1$ and $m = 1$).
@@ -83,23 +83,23 @@ By executing peeling rounds in forward order and constructing the lifted measure
 
 = Proofs of Theorems 1, 2, and 3
 
-*Proof of Theorem 1 ($N_19 = 232,792,560$).* Complete factorization of $G_19 = gcd(2^(N_19) - 1, 3^(N_19) - 1)$ yields $322$ distinct primes (maximum prime $232,792,561$). Applying Lemma 3 with $mu_2$ (killing $5, 17$), $mu_3$ (killing $7, 19$), and 2-line deletions at $r in {5, 7, 11, 13, 17, 19}$—specifically $(11, 31)$ at $5$, $(71, 29)$ at $7$, $(23, 67)$ at $11$, $(53, 79)$ at $13$, $(409, 307)$ at $17$, and $(191, 457)$ at $19$—each pair verified non-parallel, Lemma 2 yields
-$ sum_(p divides G_19) mu(C_p) <= 71,495,179 / 119,439,360 approx 0.598590 < 1. $
-(For comparison, on $N_17 = 12,252,240$, the same measure with $r in {2,3,5,7,11,13,17}$ gives $93,511 / 165,888 approx 0.563700 < 1$, whereas the 5–7–31 slope-1 bound gives $964,246,123 / 931,170,240 approx 1.035521 > 1$ on $N_19$.) $square$
+*Proof of Theorem 1 ($N_19 = 232792560$).* Complete factorization of $G_19 = gcd(2^(N_19) - 1, 3^(N_19) - 1)$ yields $322$ distinct primes (maximum prime $232792561$). Applying Lemma 3 with $mu_2$ (killing $5, 17$), $mu_3$ (killing $7, 19$), and 2-line deletions at $r in {5, 7, 11, 13, 17, 19}$—specifically $(11, 31)$ at $5$, $(71, 29)$ at $7$, $(23, 67)$ at $11$, $(53, 79)$ at $13$, $(409, 307)$ at $17$, and $(191, 457)$ at $19$—each pair verified non-parallel, Lemma 2 yields
+$ sum_(p divides G_19) mu(C_p) <= 71495179 / 119439360 approx 0.598590 < 1. $
+(For comparison, on $N_17 = 12252240$, the same measure with $r in {2,3,5,7,11,13,17}$ gives $93511 / 165888 approx 0.563700 < 1$, whereas the 5–7–31 slope-1 bound gives $964246123 / 931170240 approx 1.035521 > 1$ on $N_19$.) $square$
 
-*Proof of Theorem 2 ($e_p <= 10,000$, arbitrary period).* Computing $g_d = gcd(2^d - 1, 3^d - 1)$ for every $1 <= d <= 10,000$ and factoring yields the complete set of all $1,859$ primes $p > 3$ with $e_p <= 10,000$ (largest prime $11,321,831$). Three rounds of safe peeling (Lemma 4) peel $370$, $5$, and $2$ prime-power constraints $(r, j)$ respectively, eliminating $1,380$ primes in total—specifically Round 1 peels $(2, 11)$, $(3, 7)$, $(7, 4)$, $(11, 3)$, $(17..47, 2)$, and all primes $r >= 53$; Round 2 peels $(2, 9)$, $(7, 3)$, $41, 43, 47$; Round 3 peels $(13, 2)$ and $37$—leaving $479$ surviving primes with $e_p$ supported on ${2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31}$. Applying Lemma 3 (1-line at $r=5$ killing $11$, 2-line at $r in {7, 11, 13, 17, 19, 23, 29, 31}$) gives
-$ sum_(p in "surv") mu(C_p) <= 183,441,121 / 203,212,800 approx 0.902705 < 1. $
-Since the union bound is $< 1$ on the lifted period space $(ZZ slash N ZZ)^2$ for *any* period $N$, no pure covering system uses only primes with $e_p <= 10,000$. $square$
+*Proof of Theorem 2 ($e_p <= 10000$, arbitrary period).* Computing $g_d = gcd(2^d - 1, 3^d - 1)$ for every $1 <= d <= 10000$ and factoring yields the complete set of all $1859$ primes $p > 3$ with $e_p <= 10000$ (largest prime $11321831$). Three rounds of safe peeling (Lemma 4) peel $370$, $5$, and $2$ prime-power constraints $(r, j)$ respectively, eliminating $1380$ primes in total—specifically Round 1 peels $(2, 11)$, $(3, 7)$, $(7, 4)$, $(11, 3)$, $(17..47, 2)$, and all primes $r >= 53$; Round 2 peels $(2, 9)$, $(7, 3)$, $41, 43, 47$; Round 3 peels $(13, 2)$ and $37$—leaving $479$ surviving primes with $e_p$ supported on ${2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31}$. Applying Lemma 3 (1-line at $r=5$ killing $11$, 2-line at $r in {7, 11, 13, 17, 19, 23, 29, 31}$) gives
+$ sum_(p in "surv") mu(C_p) <= 183441121 / 203212800 approx 0.902705 < 1. $
+Since the union bound is $< 1$ on the lifted period space $(ZZ slash N ZZ)^2$ for *any* period $N$, no pure covering system uses only primes with $e_p <= 10000$. $square$
 
-*Proof of Theorem 3 (Unconditional $|cal(S)| >= 324$).* Fix the measure $mu$ of Lemma 3 on the full set of primes with $e_p <= 10,000$ using 2-line deletions for $5 <= r <= 50$ and 1-line deletions for every prime $r > 50$ appearing in the $e_p <= 10,000$ table (no peeling). Let $alpha(d) = product_(r divides d) alpha_r(d)$ denote the worst-case total inflation factor of an integer $d$, where $alpha_2(d) = 1$ if $2 divides.not d$, $1$ if $v_2(d) = 1$, and $2$ if $4 divides d$; $alpha_3(d) = 3/2$ if $3 divides d$; and $alpha_r(d) = r / (r - 1)$ if $r divides d$ ($r >= 5$).
+*Proof of Theorem 3 (Unconditional $|cal(S)| >= 324$).* Fix the measure $mu$ of Lemma 3 on the full set of primes with $e_p <= 10000$ using 2-line deletions for $5 <= r <= 50$ and 1-line deletions for every prime $r > 50$ appearing in the $e_p <= 10000$ table (no peeling). Let $alpha(d) = product_(r divides d) alpha_r(d)$ denote the worst-case total inflation factor of an integer $d$, where $alpha_2(d) = 1$ if $2 divides.not d$, $1$ if $v_2(d) = 1$, and $2$ if $4 divides d$; $alpha_3(d) = 3/2$ if $3 divides d$; and $alpha_r(d) = r / (r - 1)$ if $r divides d$ ($r >= 5$).
 
-*Analytic Tail Bound:* For *every* integer $d > 10,000$, we claim $alpha(d) / d <= 77 / 160,016$:
+*Analytic Tail Bound:* For *every* integer $d > 10000$, we claim $alpha(d) / d <= 77 / 160016$:
 1. Only the prime-power factors $q in {4, 3, 5, 7, 11, 13, dots}$ with $alpha_r > 1$ can increase $alpha(d)$; write $m(d)$ for the product of those minimal prime powers ($4$ when $4 divides d$, $r$ when $r divides d$ for $r >= 3$) dividing $d$, so $m(d) <= d$.
-2. Because $alpha_r / r = 1/(r - 1) < 1$ for every $r >= 3$ (and $alpha_2 / 4 = 1/2 < 1$), adding any extra factor $q$ once a product exceeds $10,000$ strictly decreases $alpha / m$.
-3. If $m(d)$ uses at most $5$ factors, the five largest multipliers give $alpha(d) <= 2 dot (3/2) dot (5/4) dot (7/6) dot (11/10) = 77/16$, so $alpha(d) / d <= 77 / (16 dot 10,001) = 77 / 160,016 approx 0.0004812$.
-4. If $m(d)$ uses at least $6$ factors, then $d >= m(d) >= 4 dot 3 dot 5 dot 7 dot 11 dot 13 = 60,060$, and adding further factors $q >= 17$ only reduces $alpha / d$; thus $alpha(d) / d <= (77/16 dot 13/12) / 60,060 = 1001 / (192 dot 60,060) = 1 / 11,520 < 77 / 160,016$.
+2. Because $alpha_r / r = 1/(r - 1) < 1$ for every $r >= 3$ (and $alpha_2 / 4 = 1/2 < 1$), adding any extra factor $q$ once a product exceeds $10000$ strictly decreases $alpha / m$.
+3. If $m(d)$ uses at most $5$ factors, the five largest multipliers give $alpha(d) <= 2 dot (3/2) dot (5/4) dot (7/6) dot (11/10) = 77/16$, so $alpha(d) / d <= 77 / (16 dot 10001) = 77 / 160016 approx 0.0004812$.
+4. If $m(d)$ uses at least $6$ factors, then $d >= m(d) >= 4 dot 3 dot 5 dot 7 dot 11 dot 13 = 60060$, and adding further factors $q >= 17$ only reduces $alpha / d$; thus $alpha(d) / d <= (77/16 dot 13/12) / 60060 = 1001 / (192 dot 60060) = 1 / 11520 < 77 / 160016$.
 
-In the $e_p <= 10,000$ table, the $323$ largest positive weights $mu(C_p)$ all exceed $77 / 160,016$ (the $323$rd is $1/1464 approx 0.000683$), and their exact sum is $approx 0.999821 < 1$. Therefore, *any* set $cal(S)$ of at most $323$ primes (regardless of period or orders) satisfies $sum_(p in cal(S)) mu(C_p) <= sum_(i=1)^323 w_i < 1$, leaving an uncovered exponent pair. Hence $|cal(S)| >= 324$. $square$
+In the $e_p <= 10000$ table, the $323$ largest positive weights $mu(C_p)$ all exceed $77 / 160016$ (the $323$rd is $1/1464 approx 0.000683$), and their exact sum is $approx 0.999821 < 1$. Therefore, *any* set $cal(S)$ of at most $323$ primes (regardless of period or orders) satisfies $sum_(p in cal(S)) mu(C_p) <= sum_(i=1)^323 w_i < 1$, leaving an uncovered exponent pair. Hence $|cal(S)| >= 324$. $square$
 
 = Algebraic-Hybrid Covers (Theorem 4, Lemma 5, and Corollaries 4–5)
 
@@ -131,8 +131,8 @@ For instance, $m = c^(12)$ ($c > 1$, $gcd(c, 6) = 1$) simultaneously triggers $A
 3. *(Origin-safe peeling):* For any odd prime $q >= 5$ peeled at $j = 1$ in Lemma 4, $< q$ lines in $FF_q^2$ leave at least $q$ uncovered points; avoiding $(0, 0) = A_q$ as well still leaves at least $q - 1 >= 1$ valid points, and bottom-up lifting preserves $(k, ell) != (0, 0) (mod q)$.
 
 *Corollary 4 (All Finite Polynomial-Coset Hybrid Covers).* Fix any admissible integer $m >= 1$ with $gcd(m, 6) = 1$, a finite prime pool $cal(S) subset.eq PP_(>3)$, and any finite family ${Lambda_i}_(i in I)$ of finite-index lattice cosets in $ZZ^2$, each admitting a nontrivial Laurent-polynomial factorization of $2^k 3^ell m + 1$ in the sense of Theorem 4. If any one of the following holds:
-1. $"lcm"_(p in cal(S)) e_p divides N_19 = "lcm"(1, dots, 19) = 232,792,560$,
-2. $max_(p in cal(S)) e_p <= 10,000$ (for arbitrary period), or
+1. $"lcm"_(p in cal(S)) e_p divides N_19 = "lcm"(1, dots, 19) = 232792560$,
+2. $max_(p in cal(S)) e_p <= 10000$ (for arbitrary period), or
 3. $|cal(S)| <= 323$ (for arbitrary period and arbitrary orders),
 then there exists a positive pair $(k_*, ell_*) in ZZ_(>0)^2$ such that $2^(k_*) 3^(ell_*) m + 1$ is divisible by no prime in $cal(S) union {2, 3\}$ and $(k_*, ell_*) in.not union_(i in I) Lambda_i$.
 
@@ -140,23 +140,35 @@ then there exists a positive pair $(k_*, ell_*) in ZZ_(>0)^2$ such that $2^(k_*)
 - *Transfer for $m = 1$:* Suppose first $m = 1$. For each $Lambda_i$, pick one qualifying exponent $e_i in {q_i, 4}$ from Theorem 4, let $D = "lcm"(1, e_1, e_2, dots)$ (with $D = 1$ if $I = emptyset$), and set $b = 1 + 6 product_(p in cal(S)) p$ and $m' = b^D > 1$. Then $gcd(m', 6) = 1$, $m'$ satisfies every required power condition for all $Lambda_i$, and $m' equiv 1 (mod p)$ for every $p in cal(S)$. Any positive pair $(k_*, ell_*)$ escaping $cal(S)$ and all $Lambda_i$ for $m'$ also escapes every $p in cal(S)$ and all $Lambda_i$ for $m = 1$. Thus we may assume $m > 1$, so only finitely many odd primes $q$ can satisfy $m = c^q$.
 
 Now we verify each regime for $m > 1$:
-- *(Extension of Theorem 1, $N_19$):* By Lemma 5(1)–(2) (`checkHybrid19` in `Period19.lean`), $mu_2(A_4) = 0$ and every deleted prime at $q in {3, 5, 7, 11, 13, 17, 19}$ satisfies $v_q(e_p) = v_q(p - 1)$, so $mu(A_q) = 0$ for all $q <= 19$. For the finitely many odd primes $q >= 23$ with $m = c^q$, $gcd(q, N_19) = 1$, so appending the CRT factor $mu_q = delta_((1, 1))$ on $FF_q^2$ sets $mu(A_q) = 0$ without altering any prime weight. The exact bound $71,495,179 / 119,439,360 < 1$ holds unchanged.
-- *(Extension of Theorem 2, $e_p <= 10,000$):* Every deleted prime at $q in {3, 5, 7, 11, 13, 17, 19, 23, 29, 31}$ satisfies $v_q(e_p) = v_q(p - 1)$, and every peeled odd prime $(q, 1)$ satisfies $q >= 37$ (`checkHybrid2` in `OrderCap10000.lean`), leaving $>= q - 1 >= 36$ points outside $A_q$. For primes peeled at level one, retain the origin-safe choices from Lemma 5 throughout lifting. For odd primes $q$ absent from the original pool period, append $mu_q = delta_((1, 1))$. This keeps $mu(A_q) = 0$ for all $q$ and $mu_2(A_4) = 0$, leaving the bound $183,441,121 / 203,212,800 < 1$ unchanged.
-- *(Extension of Theorem 3, $|cal(S)| >= 324$):* All $372$ odd primes $q <= 10,000$ in `strat3` have a deleted prime with $v_q(e_p) = v_q(p - 1)$ (`checkHybrid3` in `OrderCap10000.lean`), giving $mu(A_q) = 0$ alongside $mu(A_3) = mu(A_4) = 0$. For the remaining $855$ odd primes $5 <= q <= 10,000$ not in `strat3`, $mu_q$ is uniform on $FF_q^2$, so $mu(A_q) = 1/q^2 <= (floor(10^9 slash q^2) + 1)/10^9$, summing to at most $79,189 / 10^9$. For all odd primes $q > 10,000$, telescoping over odd integers $2n + 1 >= 10,001$ yields
-  $ sum_(q > 10,000) 1 / q^2 <= sum_(n = 5000)^infinity 1 / (2n + 1)^2 < 1 / 2 sum_(n = 5000)^infinity (1 / (2n) - 1 / (2n + 2)) = 1 / (20,000) = 50,000 / 10^9. $
-  Hence all admissible binomial algebraic classes together contribute at most $129,189 / 10^9 approx 0.0001292$. Since $"topSum3" + 129,189 / 10^9 approx 0.9999506 < 1$ (verified in `checkHybrid3`), any hybrid covering system still requires at least $324$ distinct primes. $square$
+- *(Extension of Theorem 1, $N_19$):* By Lemma 5(1)–(2) (`checkHybrid19` in `Period19.lean`), $mu_2(A_4) = 0$ and every deleted prime at $q in {3, 5, 7, 11, 13, 17, 19}$ satisfies $v_q(e_p) = v_q(p - 1)$, so $mu(A_q) = 0$ for all $q <= 19$. For the finitely many odd primes $q >= 23$ with $m = c^q$, $gcd(q, N_19) = 1$, so appending the CRT factor $mu_q = delta_((1, 1))$ on $FF_q^2$ sets $mu(A_q) = 0$ without altering any prime weight. The exact bound $71495179 / 119439360 < 1$ holds unchanged.
+- *(Extension of Theorem 2, $e_p <= 10000$):* Every deleted prime at $q in {3, 5, 7, 11, 13, 17, 19, 23, 29, 31}$ satisfies $v_q(e_p) = v_q(p - 1)$, and every peeled odd prime $(q, 1)$ satisfies $q >= 37$ (`checkHybrid2` in `OrderCap10000.lean`), leaving $>= q - 1 >= 36$ points outside $A_q$. For primes peeled at level one, retain the origin-safe choices from Lemma 5 throughout lifting. For odd primes $q$ absent from the original pool period, append $mu_q = delta_((1, 1))$. This keeps $mu(A_q) = 0$ for all $q$ and $mu_2(A_4) = 0$, leaving the bound $183441121 / 203212800 < 1$ unchanged.
+- *(Extension of Theorem 3, $|cal(S)| >= 324$):* All $372$ odd primes $q <= 10000$ in `strat3` have a deleted prime with $v_q(e_p) = v_q(p - 1)$ (`checkHybrid3` in `OrderCap10000.lean`), giving $mu(A_q) = 0$ alongside $mu(A_3) = mu(A_4) = 0$. For the remaining $855$ odd primes $5 <= q <= 10000$ not in `strat3`, $mu_q$ is uniform on $FF_q^2$, so $mu(A_q) = 1/q^2 <= (floor(10^9 slash q^2) + 1)/10^9$, summing to at most $79189 / 10^9$. For all odd primes $q > 10000$, telescoping over odd integers $2n + 1 >= 10001$ yields
+  $ sum_(q > 10000) 1 / q^2 <= sum_(n = 5000)^infinity 1 / (2n + 1)^2 < 1 / 2 sum_(n = 5000)^infinity (1 / (2n) - 1 / (2n + 2)) = 1 / (20000) = 50000 / 10^9. $
+  Hence all admissible binomial algebraic classes together contribute at most $129189 / 10^9 approx 0.0001292$. Since $"topSum3" + 129189 / 10^9 approx 0.9999506 < 1$ (verified in `checkHybrid3`), any hybrid covering system still requires at least $324$ distinct primes. $square$
 
 *Corollary 5 (Positive Escape Density and Stability under Affine Lines).* Under the hypotheses of Corollary 4, let $M$ be any positive common multiple of ${e_p : p in cal(S)}$ and ${[ZZ^2 : L_i] : i in I}$. Then the set of positive escaping pairs contains a full residue class $(k_*, ell_*) + M ZZ_(>= 0)^2$, which has natural density $1/M^2 > 0$ in ${1, dots, T}^2$. Even if the hybrid cover is further augmented by finitely many $1$-dimensional affine lattice lines and finitely many individual pairs, the surviving pairs still have lower natural density at least $1/M^2 > 0$. (This density measures escape from the prescribed finite cover and makes no assertion about how often surviving values are prime.)
 
 *Proof of Corollary 5.* For each $p in cal(S)$, $2^M equiv 3^M equiv 1 (mod p)$, so divisibility $p divides 2^k 3^ell m + 1$ depends only on $(k, ell) (mod M)$. For each coset $Lambda_i = t_i + L_i$, Lagrange's theorem gives $M ZZ^2 subset.eq L_i$, so membership $(k, ell) in Lambda_i$ also depends only on $(k, ell) (mod M)$. Therefore, for any escaping pair $(k_*, ell_*) in ZZ_(>0)^2$ supplied by Corollary 4, every positive pair $(k, ell) equiv (k_*, ell_*) (mod M)$ escapes $cal(S) union {2, 3}$ and every $Lambda_i$; in expanding squares ${1, dots, T}^2$, these pairs have natural density $1 / M^2 > 0$. Any finite union of $1$-dimensional affine lattice lines and individual points intersects ${1, dots, T}^2$ in $O(T)$ points, leaving lower natural density at least $1 / M^2 > 0$. $square$
 
+= Additional Computational Order-Cap Result
+
+The accompanying combined-screen computation reports a stronger obstruction for *pure* prime covering systems. For each $1 <= d <= 15000$, the program factors $g_d = gcd(2^d - 1, 3^d - 1)$ and collects the primes with joint order $e_p <= 15000$. It reports $2671$ such primes. On this pool, two rounds of safe peeling leave $792$ primes, and the product-measure union bound is
+
+$ sum_(p in cal(S)) mu(C_p) <= 420026718015391 / 421071146496000 approx 0.997520 < 1. $
+
+Subject to the completeness computation and the covering and peeling arguments in this manuscript, this excludes any pure prime covering system using only primes with $e_p <= 15000$. The computation uses exact rational arithmetic for the bound and was rerun successfully. The new bound has not been checked in Lean and has not received independent mathematical review. The hybrid-cover extensions above continue to use the $10000$ cap.
+
+The code, generated report, and exact rational output are in the accompanying combined-screen directory. The report distinguishes complete order-capped pools from bounded smooth-order pools and records the screening results for each tested pool.
+
 = Verification and Reproduction
 
-Every claim above is backed by both standalone Python (`gmpy2` + `sympy`) checks and compiled Lean 4.19.0 certificates (`native_decide`, depending only on standard Lean axioms `[propext, Lean.ofReduceBool, Quot.sound]`):
+The finite numerical ingredients of Theorems 1–3 and Corollary 4 have standalone Python and Lean checks. The general covering, peeling, classification, and hybrid arguments are manuscript proofs awaiting independent review. The additional $15000$ computation above has a separate Python check and has not been formalized in Lean.
+
+The existing numerical certificates use standalone Python (`gmpy2` + `sympy`) checks and compiled Lean 4.19.0 certificates (`native_decide`, depending only on standard Lean axioms `[propext, Lean.ofReduceBool, Quot.sound]`):
 - `verify_period19.py`: Factors $G_19$ completely ($322$ primes), checks $N_17$, Theorem 1 ($N_19$), and Corollary 4 alignment.
-- `verify_order_cap_and_min_primes.py`: Enumerates and certifies completeness of all $1,859$ primes with $e_p <= 10,000$, checks all $3$ safe peeling rounds, Theorems 2–3, and Corollary 4.
+- `verify_order_cap_and_min_primes.py`: Enumerates and certifies completeness of all $1859$ primes with $e_p <= 10000$, checks all $3$ safe peeling rounds, Theorems 2–3, and Corollary 4.
 - `Period19.lean`: Lean 4.19.0 certificate for Theorem 1 (`gcd_exact`, `period19_certificate`) and Corollary 4 (`checkHybrid19`).
-- `OrderCap10000.lean`: Lean 4.19.0 certificate for completeness ($1 <= d <= 10,000$), Theorems 2–3, and Corollary 4 (`checkHybrid2`, `checkHybrid3`).
+- `OrderCap10000.lean`: Lean 4.19.0 certificate for completeness ($1 <= d <= 10000$), Theorems 2–3, and Corollary 4 (`checkHybrid2`, `checkHybrid3`).
 
 Run in this directory:
 ```sh
