@@ -4,9 +4,9 @@ This research manuscript claims partial results for Erdős problem 203. The gene
 
 # Erdős Problem #203: Factorized $r$-Primary Product Measure Obstructions
 
-This directory contains self-contained Python and Lean 4.19.0 certificates proving three partial results on pure covering systems for [Erdős Problem #203](https://www.erdosproblems.com/203) (the unrestricted existence problem remains open).
+This directory contains a manuscript with Python and Lean 4.19.0 arithmetic certificates supporting three claimed partial results on pure covering systems for [Erdős Problem #203](https://www.erdosproblems.com/203) (the unrestricted existence problem remains open).
 
-## Summary of Results
+## Summary of Claimed Results
 
 1. **Period $N_{19} = \mathrm{lcm}(1, \dots, 19) = 232{,}792{,}560$ excluded (Theorem 1):**
    - Complete factorization of $\gcd(2^{N_{19}}-1, 3^{N_{19}}-1)$ into all $322$ primes (max prime $232{,}792{,}561$).
@@ -22,7 +22,7 @@ This directory contains self-contained Python and Lean 4.19.0 certificates provi
 
 ## Files
 
-- `paper.typ` / `paper.pdf` — Self-contained research note with full proofs.
+- `paper.typ` / `paper.pdf` — Research note presenting the arguments for review.
 - `verify_period19.py` — Independent Python (`gmpy2` + `sympy`) verifier for $N_{17}$ and Theorem 1 ($N_{19}$).
 - `verify_order_cap_and_min_primes.py` — Independent Python verifier for completeness ($1 \le d \le 10{,}000$), Theorem 2, and Theorem 3.
 - `gen_lean.py` — Deterministic generator for the Lean 4.19.0 certificates from the JSON outputs.
