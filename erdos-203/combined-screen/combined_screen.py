@@ -408,6 +408,7 @@ def compute_w_peel(rows: list[dict], disable_peel: bool = False) -> tuple[Fracti
     return total, {
         "peel_rounds_count": len(peel_rounds),
         "peel_rounds_summary": [len(rnd) for rnd in peel_rounds],
+        "peel_rounds": peel_rounds,
         "surviving_count": len(surviving),
         "rem_rs": rem_rs,
         "rem_r_counts": rem_r_counts,
@@ -885,7 +886,26 @@ def main() -> None:
     prime_e, skip_15k = sweep_orders(list(range(10_001, 15_001)), prime_e, builder, timeout_s=30)
     rows_15k = [builder.by_p[p] for p, e in sorted(prime_e.items()) if e <= 15_000]
     comp_15k = "Complete for e_p <= 15,000" if not skip_15k else f"Incomplete (skipped {len(skip_15k)} orders)"
-    results.append(screen_pool("OrderCap_15000_complete", "C (Order Cap)", comp_15k, rows_15k, m_thm2))
+    res_15k = screen_pool("OrderCap_15000_complete", "C (Order Cap)", comp_15k, rows_15k, m_thm2)
+    results.append(res_15k)
+
+    cert15_path = OUT_DIR / "order_cap_15000_certificate.json"
+    cert15_path.write_text(
+        json.dumps(
+            {
+                "b_max": 15_000,
+                "num_primes": len(rows_15k),
+                "peel_rounds": res_15k["peel_meta"]["peel_rounds"],
+                "surviving_count": res_15k["peel_meta"]["surviving_count"],
+                "rem_rs": res_15k["peel_meta"]["rem_rs"],
+                "strat": res_15k["peel_meta"]["strat"],
+                "exact_bound": [res_15k["W_peel"]["num"], res_15k["W_peel"]["den"]],
+                "rows": rows_15k,
+            },
+            indent=2,
+        )
+    )
+    print(f"Wrote {cert15_path}")
 
     prime_e, skip_20k = sweep_orders(list(range(15_001, 20_001)), prime_e, builder, timeout_s=30)
     rows_20k = [builder.by_p[p] for p, e in sorted(prime_e.items()) if e <= 20_000]
