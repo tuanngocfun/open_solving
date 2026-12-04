@@ -454,6 +454,143 @@ def main() -> None:
     print(f"  K=344 worst {alloc344}: pure={float(pure344):.10f} (<1), hybrid={float(hyb344):.10f} (<1) ==> |S| >= 345!")
     print(f"  K=345 worst {alloc345}: pure={float(pure345):.10f} (>1), hybrid={float(hyb345):.10f} (>1)")
 
+    # SHARPER TAIL BOUND alpha(d)/d <= 1/2304 FOR ALL d > 10,000
+    tail_2304 = Fraction(1, 2304)
+    assert Fraction(1, 2) * Fraction(1, 2) * Fraction(1, 4) * Fraction(1, 6) * Fraction(1, 10) * Fraction(1, 12) == Fraction(1, 11520) < tail_2304
+    assert Fraction(77, 16 * 11088) == tail_2304
+
+    def alpha_over_d_exact(d: int) -> Fraction:
+        fd_d = factorint(d)
+        num, den = 1, 1
+        if fd_d.get(2, 0) >= 2:
+            num *= 2
+        if fd_d.get(3, 0) >= 1:
+            num *= 3
+            den *= 2
+        for r in fd_d:
+            if r >= 5:
+                num *= r
+                den *= r - 1
+        return Fraction(num, den * d)
+
+    tail_max = Fraction(0)
+    tail_maximizers: list[int] = []
+    for d in range(B_MAX + 1, 11088):
+        val = alpha_over_d_exact(d)
+        if val > tail_max:
+            tail_max = val
+            tail_maximizers = [d]
+        elif val == tail_max:
+            tail_maximizers.append(d)
+    assert tail_max == tail_2304 and tail_maximizers == [10080, 10920]
+
+    # FROZEN UPGRADED DELETION STRATEGY strat473:
+    # 1line for r in {5, 7}; highest-weight aligned 2line for all r >= 11 when non-parallel pair exists
+    strat473: dict[int, tuple[str, list[int], tuple[int, int] | None]] = {}
+    for r in all_odd_rs:
+        cands473 = [
+            (
+                Fraction(1, row["e"]) * Fraction(*row["i2"]) * Fraction(*row["i3"]),
+                row["p"],
+                tuple(row["odd_slopes"][str(r)]),
+                padic_val(r, row["e"]) == padic_val(r, row["p"] - 1),
+            )
+            for row in rows
+            if str(r) in row["odd_slopes"] and row["p"] not in (5, 17, 7, 19)
+        ]
+        cands473.sort(reverse=True)
+        if not cands473:
+            continue
+        if r in (5, 7):
+            strat473[r] = next(("1line", [kp], sp) for _, kp, sp, al in cands473 if al)
+        else:
+            chosen = None
+            if len(cands473) >= 2:
+                for i in range(min(3, len(cands473))):
+                    _, k1, s1, a1 = cands473[i]
+                    for j in range(i + 1, len(cands473)):
+                        _, k2, s2, a2 = cands473[j]
+                        if (a1 or a2) and (s1[0] * s2[1] - s1[1] * s2[0]) % r != 0:
+                            chosen = ("2line", [k1, k2], None)
+                            break
+                    if chosen is not None:
+                        break
+            if chosen is None:
+                chosen = next(("1line", [kp], sp) for _, kp, sp, al in cands473 if al)
+            strat473[r] = chosen
+
+    assert set(strat473.keys()) == set(strat3.keys())
+    for q, (_, kset, _) in strat473.items():
+        assert any(padic_val(q, by_p[kp]["e"]) == padic_val(q, kp - 1) for kp in kset)
+
+    weights473 = []
+    for row in rows:
+        w = Fraction(1, row["e"]) * Fraction(*row["i2"]) * Fraction(*row["i3"])
+        if w == 0:
+            continue
+        for r_str in row["odd_slopes"]:
+            r = int(r_str)
+            if r not in strat473:
+                continue
+            kind, kset, s0 = strat473[r]
+            if row["p"] in kset:
+                w = Fraction(0)
+                break
+            if kind == "1line" and tuple(row["odd_slopes"][r_str]) == s0:
+                w *= Fraction(r, r - 1)
+            elif kind == "2line":
+                w *= Fraction(r, r - 1)
+        if w > 0:
+            weights473.append((w, row["p"], row["e"]))
+    weights473.sort(reverse=True)
+
+    def eval_padded_overlap(
+        ws_list: list[tuple[Fraction, int, int]], cap: Fraction, k_tot: int
+    ) -> tuple[Fraction, Fraction, tuple[int, int, int], tuple[int, int, int]]:
+        wA, wB, wC = [], [], []
+        for w, p_val, e_val in ws_list:
+            if w <= cap:
+                continue
+            row = by_p[p_val]
+            if not row["odd_slopes"]:
+                wA.append(w)
+            elif e_val % 2 != 0 and e_val % 3 != 0:
+                wB.append(w)
+            else:
+                wC.append(w)
+        pA, pB, pC = pref_fracs(wA), pref_fracs(wB), pref_fracs(wC)
+        assert pA[-1] < 1 and pB[-1] < 1
+        best_pure = Fraction(0)
+        best_alloc = (0, 0, 0)
+        for kA in range(min(k_tot, len(wA)) + 1):
+            a = pA[kA]
+            for kB in range(min(k_tot - kA, len(wB)) + 1):
+                kC = k_tot - kA - kB
+                c_val = pC[kC] if kC <= len(wC) else pC[-1] + (kC - len(wC)) * cap
+                val = a + pB[kB] - a * pB[kB] + c_val
+                if val > best_pure:
+                    best_pure = val
+                    best_alloc = (kA, kB, kC)
+        return best_pure, best_pure + alg_bound, best_alloc, (len(wA), len(wB), len(wC))
+
+    # Intermediate check under 77/160016 tail: |S| >= 464
+    p463, h463, a463, s463 = eval_padded_overlap(weights473, tail_cap, 463)
+    p464, h464, a464, _ = eval_padded_overlap(weights473, tail_cap, 464)
+    assert s463 == (19, 32, 317) and a463 == (18, 25, 420) and p463 < 1 and h463 < 1
+    assert a464 == (18, 25, 421) and p464 > 1 and h464 > 1
+
+    # Main 1/2304 tail check: |S| >= 473
+    p472, h472, a472, s472 = eval_padded_overlap(weights473, tail_2304, 472)
+    p473, h473, a473, _ = eval_padded_overlap(weights473, tail_2304, 473)
+    assert s472 == (19, 36, 345)
+    assert a472 == (19, 30, 423) and p472 < 1 and h472 < 1
+    assert a473 == (19, 30, 424) and p473 > 1 and h473 > 1
+
+    print(f"\nSHARPER TAIL + FROZEN strat473 UPGRADE:")
+    print(f"  Tail alpha(d)/d <= {tail_2304} verified for all d > {B_MAX} (max on [10001,11087] at d={tail_maximizers})")
+    print(f"  With tail {tail_cap} ({s463}): K=463 worst {a463} pure={float(p463):.10f} hybrid={float(h463):.10f} (<1); K=464 {a464} hybrid={float(h464):.10f} (>1) ==> |S| >= 464")
+    print(f"  With tail {tail_2304} ({s472}, 740 allocs): K=472 worst {a472} pure={float(p472):.10f} hybrid={float(h472):.10f} (<1); K=473 {a473} pure={float(p473):.10f} hybrid={float(h473):.10f} (>1) ==> |S| >= 473!")
+
     out_path = Path(__file__).parent / "order_cap_10000_data.json"
     out_path.write_text(
         json.dumps(
@@ -473,6 +610,8 @@ def main() -> None:
                 "missing_q_count": len(missing_q),
                 "miss_bound_num": miss_bound_num,
                 "alg_tail_num": 50_000,
+                "strat473": {str(k): v for k, v in strat473.items()},
+                "tail_cap_2304": [tail_2304.numerator, tail_2304.denominator],
                 "rows": rows,
             },
             indent=2,

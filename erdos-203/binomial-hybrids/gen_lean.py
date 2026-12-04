@@ -191,6 +191,7 @@ def gen_order_cap(data_path: Path, out_path: Path) -> None:
 
     strat2_str = fmt_strat(data["strat2"])
     strat3_str = fmt_strat(data["strat3"])
+    strat473_str = fmt_strat(data["strat473"])
 
     thm2_num, thm2_den = data["thm2_bound"]
     top_num, top_den = data["top_k_minus_1_sum"]
@@ -395,6 +396,9 @@ def strat2 : List (Nat × OddStrat) :=
 def strat3 : List (Nat × OddStrat) :=
 {strat3_str}
 
+def strat473 : List (Nat × OddStrat) :=
+{strat473_str}
+
 def thm2Sum : Nat × Nat :=
   match applyPeeling rows with
   | none => (999, 1)
@@ -528,10 +532,84 @@ def checkOverlap345 : Bool :=
       let c := pChyb[kC]!
       c.1 * a.2 * b.2 < c.2 * oneMinusANum * oneMinusBNum
 
+-- Sharper tail bound alpha(d)/d <= 1/2304 for d > 10000 and |S| >= 473 overlap check
+def alphaOverDLe2304 (d : Nat) : Bool :=
+  let n0 := if d % 4 == 0 then 2 else 1
+  let (num1, den1) := if d % 3 == 0 then (n0 * 3, 2) else (n0, 1)
+  let odds := (primeFactorsSmall d).filter (fun q => q ≥ 5)
+  let (num, den) := odds.foldl (fun (a, b) q => (a * q, b * (q - 1))) (num1, den1)
+  num * 2304 ≤ den * d
+
+def checkTail2304 : Bool :=
+  2 * 2 * 4 * 6 * 10 * 12 == 11520 &&
+  2304 < 11520 &&
+  77 * 2304 == 16 * 11088 &&
+  (List.range 1087).all (fun i => alphaOverDLe2304 (10001 + i))
+
+def missingPrimes473 : List Nat :=
+  (List.range 10001).filter (fun q => isPrime10000 q && !(strat473.any (fun s => s.1 == q)))
+
+def algBoundNum473 : Nat :=
+  missingPrimes473.foldl (fun acc q => acc + (1000000000 / (q * q) + 1)) 0 + 50000
+
+def checkHybrid473 : Bool :=
+  checkStratList strat473 &&
+  (strat473.all fun (q, st) => (stratDeletedPrimes st).any (hasExactQVal q)) &&
+  missingPrimes473.length == {data['missing_q_count']} &&
+  algBoundNum473 == {data['miss_bound_num'] + 50000}
+
+def weightsAbove2304 : List (Row × (Nat × Nat)) :=
+  (rows.map (fun r => (r, fullWeight strat473 r))).filter (fun rw => rw.2.1 * 2304 > rw.2.2)
+
+def weightsA473 : List (Nat × Nat) :=
+  sortDesc ((weightsAbove2304.filter (fun rw => rw.1.oddSlopes.isEmpty)).map Prod.snd)
+
+def weightsB473 : List (Nat × Nat) :=
+  sortDesc ((weightsAbove2304.filter (fun rw => rw.1.e % 2 != 0 && rw.1.e % 3 != 0)).map Prod.snd)
+
+def weightsC473 : List (Nat × Nat) :=
+  sortDesc ((weightsAbove2304.filter (fun rw => !rw.1.oddSlopes.isEmpty && (rw.1.e % 2 == 0 || rw.1.e % 3 == 0))).map Prod.snd)
+
+def checkOverlap473 : Bool :=
+  let wA := weightsA473
+  let wB := weightsB473
+  let wC := weightsC473
+  wA.length == 19 &&
+  wB.length == 36 &&
+  wC.length == 345 &&
+  wA.length + wB.length + wC.length == weightsAbove2304.length &&
+  isSortedDesc wA && isSortedDesc wB && isSortedDesc wC &&
+  wA.all (fun w => w.1 * 2304 > w.2) &&
+  wB.all (fun w => w.1 * 2304 > w.2) &&
+  wC.all (fun w => w.1 * 2304 > w.2) &&
+  let pA := prefSums wA
+  let pB := prefSums wB
+  let pC := prefSums wC
+  let pCpad := (List.range (473 - pC.size)).foldl (fun arr _ => arr.push (qAdd arr.back! (1, 2304))) pC
+  let alg : Nat × Nat := (algBoundNum473, 1000000000)
+  let pChyb := pCpad.map (fun c => qAdd c alg)
+  pA.back!.1 < pA.back!.2 &&
+  pB.back!.1 < pB.back!.2 &&
+  (List.range 20).all fun kA =>
+    let a := pA[kA]!
+    let oneMinusANum := a.2 - a.1
+    (List.range 37).all fun kB =>
+      let b := pB[kB]!
+      let oneMinusBNum := b.2 - b.1
+      let kC := 472 - kA - kB
+      let c := pChyb[kC]!
+      c.1 * a.2 * b.2 < c.2 * oneMinusANum * oneMinusBNum
+
 theorem all_slopes_certificate : checkAllSlopes = true := by
   native_decide
 
 theorem min_primes_345_certificate : checkOverlap345 = true := by
+  native_decide
+
+theorem tail_2304_certificate : checkTail2304 = true := by
+  native_decide
+
+theorem min_primes_473_certificate : checkOverlap473 = true := by
   native_decide
 
 theorem order_cap_and_min_primes_certificate :
@@ -551,11 +629,16 @@ theorem order_cap_and_min_primes_certificate :
     {top_num} < {top_den} ∧
     checkHybrid2 = true ∧
     checkHybrid3 = true ∧
-    checkOverlap345 = true := by
+    checkOverlap345 = true ∧
+    checkTail2304 = true ∧
+    checkHybrid473 = true ∧
+    checkOverlap473 = true := by
   native_decide
 
 #print axioms all_slopes_certificate
 #print axioms min_primes_345_certificate
+#print axioms tail_2304_certificate
+#print axioms min_primes_473_certificate
 #print axioms order_cap_and_min_primes_certificate
 end OrderCap10000
 """

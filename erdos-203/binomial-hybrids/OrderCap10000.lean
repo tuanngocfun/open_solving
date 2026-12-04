@@ -2546,6 +2546,382 @@ def strat3 : List (Nat × OddStrat) :=
   (9791, OddStrat.one 19583 1 3621)
 ]
 
+def strat473 : List (Nat × OddStrat) :=
+[
+  (5, OddStrat.one 11 1 3),
+  (7, OddStrat.one 29 1 5),
+  (11, OddStrat.two 23 67),
+  (13, OddStrat.two 53 79),
+  (17, OddStrat.two 409 307),
+  (19, OddStrat.two 191 457),
+  (23, OddStrat.two 47 139),
+  (29, OddStrat.two 59 349),
+  (31, OddStrat.two 311 373),
+  (37, OddStrat.two 149 223),
+  (41, OddStrat.two 83 739),
+  (43, OddStrat.two 431 173),
+  (47, OddStrat.two 283 4513),
+  (53, OddStrat.two 107 743),
+  (59, OddStrat.two 1181 2833),
+  (61, OddStrat.two 367 977),
+  (67, OddStrat.two 269 1609),
+  (71, OddStrat.two 5113 569),
+  (73, OddStrat.two 439 293),
+  (79, OddStrat.two 317 5531),
+  (83, OddStrat.two 167 499),
+  (89, OddStrat.two 179 2671),
+  (97, OddStrat.two 389 3881),
+  (101, OddStrat.two 607 809),
+  (103, OddStrat.two 2473 1031),
+  (107, OddStrat.two 643 857),
+  (109, OddStrat.two 5233 2617),
+  (113, OddStrat.two 227 1583),
+  (127, OddStrat.two 2287 509),
+  (131, OddStrat.two 263 787),
+  (137, OddStrat.two 823 6577),
+  (139, OddStrat.two 557 6673),
+  (149, OddStrat.two 2087 1193),
+  (151, OddStrat.two 1511 907),
+  (157, OddStrat.two 15073 1571),
+  (163, OddStrat.two 653 11411),
+  (167, OddStrat.two 2339 8017),
+  (173, OddStrat.two 347 12457),
+  (179, OddStrat.two 359 4297),
+  (181, OddStrat.two 1087 1811),
+  (191, OddStrat.two 383 2293),
+  (193, OddStrat.two 6563 773),
+  (197, OddStrat.two 4729 72497),
+  (199, OddStrat.two 797 11941),
+  (211, OddStrat.two 2111 4643),
+  (223, OddStrat.two 2677 7583),
+  (227, OddStrat.two 5449 5903),
+  (229, OddStrat.two 5039 2749),
+  (233, OddStrat.two 1399 467),
+  (239, OddStrat.two 479 5737),
+  (241, OddStrat.two 1447 4339),
+  (251, OddStrat.two 503 5021),
+  (257, OddStrat.two 1543 9767),
+  (263, OddStrat.two 1579 5261),
+  (269, OddStrat.two 3767 2153),
+  (271, OddStrat.two 2711 1627),
+  (277, OddStrat.two 1109 1663),
+  (281, OddStrat.two 563 3373),
+  (283, OddStrat.two 6793 1699),
+  (293, OddStrat.two 587 1759),
+  (307, OddStrat.two 1229 7369),
+  (311, OddStrat.two 1867 6221),
+  (313, OddStrat.two 1879 5009),
+  (317, OddStrat.two 15217 8243),
+  (331, OddStrat.two 1987 23833),
+  (337, OddStrat.two 3371 8089),
+  (347, OddStrat.two 16657 2083),
+  (349, OddStrat.two 8377 3491),
+  (353, OddStrat.one 4943 1 351),
+  (359, OddStrat.two 719 25849),
+  (367, OddStrat.two 2203 3671),
+  (373, OddStrat.two 1493 2239),
+  (379, OddStrat.two 6823 4549),
+  (383, OddStrat.two 91921 13789),
+  (389, OddStrat.two 51349 9337),
+  (397, OddStrat.two 2383 38113),
+  (401, OddStrat.two 3209 4813),
+  (409, OddStrat.two 9817 1637),
+  (419, OddStrat.two 839 5867),
+  (421, OddStrat.two 4211 17683),
+  (431, OddStrat.two 863 3449),
+  (433, OddStrat.two 31177 1733),
+  (439, OddStrat.two 4391 13171),
+  (443, OddStrat.two 887 2659),
+  (449, OddStrat.two 6287 3593),
+  (461, OddStrat.two 2767 41491),
+  (463, OddStrat.two 11113 5557),
+  (467, OddStrat.two 2803 457661),
+  (479, OddStrat.two 11497 5749),
+  (487, OddStrat.two 1949 4871),
+  (491, OddStrat.two 983 3929),
+  (499, OddStrat.two 1997 20959),
+  (503, OddStrat.two 12073 108649),
+  (509, OddStrat.two 1019 7127),
+  (523, OddStrat.two 5231 12553),
+  (541, OddStrat.two 11903 9739),
+  (547, OddStrat.two 5471 8753),
+  (557, OddStrat.two 3343 4457),
+  (563, OddStrat.two 50671 13513),
+  (569, OddStrat.two 10243 6829),
+  (571, OddStrat.two 5711 9137),
+  (577, OddStrat.two 2309 3463),
+  (587, OddStrat.two 15263 8219),
+  (593, OddStrat.two 1187 39139),
+  (599, OddStrat.two 28753 4793),
+  (601, OddStrat.two 3607 7213),
+  (607, OddStrat.two 3643 29137),
+  (613, OddStrat.two 6131 13487),
+  (617, OddStrat.two 4937 59233),
+  (619, OddStrat.one 2477 1 280),
+  (631, OddStrat.two 6311 7573),
+  (641, OddStrat.two 1283 3847),
+  (643, OddStrat.one 7717 1 618),
+  (647, OddStrat.two 16823 9059),
+  (653, OddStrat.two 1307 3919),
+  (659, OddStrat.two 1319 5273),
+  (661, OddStrat.two 3967 14543),
+  (673, OddStrat.two 2693 26921),
+  (677, OddStrat.two 16249 9479),
+  (683, OddStrat.two 1367 4099),
+  (691, OddStrat.two 6911 24877),
+  (709, OddStrat.one 2837 1 297),
+  (719, OddStrat.two 1439 34513),
+  (727, OddStrat.two 2909 4363),
+  (733, OddStrat.two 7331 16127),
+  (739, OddStrat.two 2957 17737),
+  (743, OddStrat.two 1487 19319),
+  (751, OddStrat.two 4507 9013),
+  (757, OddStrat.one 18169 1 454),
+  (761, OddStrat.two 1523 36529),
+  (769, OddStrat.two 36913 7691),
+  (773, OddStrat.two 9277 4639),
+  (787, OddStrat.one 4723 1 320),
+  (797, OddStrat.two 4783 11159),
+  (809, OddStrat.two 1619 19417),
+  (811, OddStrat.two 8111 9733),
+  (821, OddStrat.two 39409 6569),
+  (823, OddStrat.two 8231 19753),
+  (829, OddStrat.two 8291 9949),
+  (853, OddStrat.two 3413 5119),
+  (857, OddStrat.one 6857 1 176),
+  (859, OddStrat.one 41233 1 412),
+  (863, OddStrat.one 5179 1 664),
+  (883, OddStrat.two 8831 63577),
+  (887, OddStrat.one 5323 1 96),
+  (907, OddStrat.one 5443 1 571),
+  (911, OddStrat.one 1823 1 90),
+  (919, OddStrat.one 3677 1 678),
+  (929, OddStrat.two 105907 11149),
+  (937, OddStrat.two 5623 9371),
+  (941, OddStrat.two 5647 7529),
+  (947, OddStrat.two 5683 7577),
+  (953, OddStrat.one 1907 1 396),
+  (967, OddStrat.one 23209 1 732),
+  (971, OddStrat.one 5827 1 129),
+  (977, OddStrat.two 13679 7817),
+  (991, OddStrat.one 47569 1 732),
+  (997, OddStrat.one 3989 1 682),
+  (1013, OddStrat.two 6079 2027),
+  (1019, OddStrat.one 2039 1 515),
+  (1031, OddStrat.one 2063 1 325),
+  (1033, OddStrat.two 4133 6199),
+  (1039, OddStrat.two 4157 10391),
+  (1049, OddStrat.two 2099 151057),
+  (1061, OddStrat.one 6367 1 1045),
+  (1063, OddStrat.two 4253 6379),
+  (1087, OddStrat.one 4349 1 1049),
+  (1091, OddStrat.one 6547 1 203),
+  (1093, OddStrat.two 4373 78697),
+  (1097, OddStrat.one 15359 1 453),
+  (1103, OddStrat.two 2207 6619),
+  (1109, OddStrat.one 15527 1 110),
+  (1117, OddStrat.two 6703 53617),
+  (1123, OddStrat.two 4493 26953),
+  (1129, OddStrat.one 4517 1 222),
+  (1151, OddStrat.two 6907 9209),
+  (1171, OddStrat.one 7027 1 867),
+  (1187, OddStrat.one 9497 1 387),
+  (1193, OddStrat.two 7159 121687),
+  (1201, OddStrat.two 57649 7207),
+  (1217, OddStrat.one 29209 1 1179),
+  (1223, OddStrat.one 2447 1 252),
+  (1229, OddStrat.two 2459 17207),
+  (1231, OddStrat.one 34469 1 955),
+  (1279, OddStrat.two 38371 12791),
+  (1283, OddStrat.one 7699 1 1245),
+  (1289, OddStrat.two 2579 30937),
+  (1291, OddStrat.one 12911 1 779),
+  (1297, OddStrat.one 5189 1 81),
+  (1321, OddStrat.one 7927 1 356),
+  (1327, OddStrat.two 7963 5309),
+  (1361, OddStrat.one 8167 1 545),
+  (1381, OddStrat.one 8287 1 1353),
+  (1409, OddStrat.two 2819 19727),
+  (1423, OddStrat.two 5693 8539),
+  (1427, OddStrat.two 385291 8563),
+  (1429, OddStrat.one 5717 1 729),
+  (1433, OddStrat.one 8599 1 906),
+  (1439, OddStrat.two 2879 25903),
+  (1451, OddStrat.two 2903 8707),
+  (1453, OddStrat.two 5813 8719),
+  (1459, OddStrat.one 14591 1 381),
+  (1481, OddStrat.two 2963 8887),
+  (1483, OddStrat.one 14831 1 1411),
+  (1487, OddStrat.two 321193 8923),
+  (1489, OddStrat.one 71473 1 185),
+  (1499, OddStrat.one 2999 1 1233),
+  (1511, OddStrat.two 3023 18133),
+  (1531, OddStrat.one 9187 1 1117),
+  (1543, OddStrat.two 6173 101839),
+  (1549, OddStrat.one 6197 1 706),
+  (1553, OddStrat.two 9319 37273),
+  (1559, OddStrat.one 3119 1 1128),
+  (1567, OddStrat.two 6269 15671),
+  (1579, OddStrat.two 6317 15791),
+  (1583, OddStrat.one 3167 1 978),
+  (1597, OddStrat.one 6389 1 529),
+  (1601, OddStrat.one 3203 1 103),
+  (1607, OddStrat.one 9643 1 936),
+  (1613, OddStrat.two 38713 9679),
+  (1621, OddStrat.one 29179 1 693),
+  (1627, OddStrat.one 29287 1 942),
+  (1663, OddStrat.two 6653 16631),
+  (1723, OddStrat.one 17231 1 777),
+  (1733, OddStrat.one 3467 1 352),
+  (1747, OddStrat.one 17471 1 885),
+  (1753, OddStrat.one 7013 1 99),
+  (1777, OddStrat.one 7109 1 21),
+  (1789, OddStrat.one 125231 1 1445),
+  (1811, OddStrat.one 3623 1 1104),
+  (1831, OddStrat.one 18311 1 1020),
+  (1847, OddStrat.one 33247 1 108),
+  (1867, OddStrat.one 18671 1 1027),
+  (1879, OddStrat.one 7517 1 887),
+  (1889, OddStrat.one 3779 1 1088),
+  (1901, OddStrat.one 3803 1 1501),
+  (1931, OddStrat.two 50207 3863),
+  (1973, OddStrat.one 3947 1 1746),
+  (1979, OddStrat.one 47497 1 542),
+  (1987, OddStrat.two 11923 7949),
+  (1999, OddStrat.one 19991 1 704),
+  (2003, OddStrat.one 4007 1 1767),
+  (2017, OddStrat.two 48409 8069),
+  (2027, OddStrat.one 12163 1 1402),
+  (2029, OddStrat.one 8117 1 1300),
+  (2039, OddStrat.two 4079 24469),
+  (2063, OddStrat.one 4127 1 585),
+  (2069, OddStrat.one 4139 1 730),
+  (2099, OddStrat.one 50377 1 801),
+  (2129, OddStrat.one 4259 1 1343),
+  (2141, OddStrat.one 4283 1 320),
+  (2143, OddStrat.one 8573 1 737),
+  (2203, OddStrat.one 26437 1 525),
+  (2273, OddStrat.one 4547 1 51),
+  (2293, OddStrat.one 9173 1 179),
+  (2339, OddStrat.two 4679 28069),
+  (2351, OddStrat.one 4703 1 196),
+  (2383, OddStrat.two 9533 57193),
+  (2389, OddStrat.one 172009 1 2197),
+  (2393, OddStrat.one 4787 1 447),
+  (2399, OddStrat.two 4799 28789),
+  (2423, OddStrat.two 58153 174457),
+  (2437, OddStrat.one 9749 1 1736),
+  (2459, OddStrat.one 4919 1 1489),
+  (2543, OddStrat.one 5087 1 827),
+  (2549, OddStrat.one 5099 1 1537),
+  (2693, OddStrat.one 5387 1 690),
+  (2699, OddStrat.one 5399 1 915),
+  (2741, OddStrat.one 5483 1 651),
+  (2753, OddStrat.one 5507 1 1264),
+  (2819, OddStrat.one 5639 1 1176),
+  (2897, OddStrat.one 17383 1 1770),
+  (2903, OddStrat.one 5807 1 673),
+  (2939, OddStrat.one 5879 1 1378),
+  (2963, OddStrat.one 5927 1 44),
+  (2969, OddStrat.one 5939 1 1540),
+  (3023, OddStrat.one 6047 1 2244),
+  (3109, OddStrat.one 223849 1 2568),
+  (3121, OddStrat.one 1123561 1 2917),
+  (3181, OddStrat.one 19087 1 2705),
+  (3257, OddStrat.one 97711 1 1149),
+  (3299, OddStrat.one 6599 1 119),
+  (3307, OddStrat.one 19843 1 833),
+  (3319, OddStrat.one 33191 1 1348),
+  (3329, OddStrat.one 6659 1 2303),
+  (3359, OddStrat.one 6719 1 104),
+  (3389, OddStrat.one 6779 1 2029),
+  (3413, OddStrat.one 6827 1 934),
+  (3449, OddStrat.one 6899 1 1733),
+  (3457, OddStrat.one 20743 1 2094),
+  (3491, OddStrat.one 6983 1 82),
+  (3539, OddStrat.one 7079 1 564),
+  (3547, OddStrat.one 21283 1 2651),
+  (3593, OddStrat.two 21559 7187),
+  (3623, OddStrat.one 7247 1 1198),
+  (3631, OddStrat.one 21787 1 1606),
+  (3643, OddStrat.one 87433 1 183),
+  (3691, OddStrat.one 22147 1 859),
+  (3701, OddStrat.one 111031 1 2147),
+  (3761, OddStrat.one 7523 1 1177),
+  (3779, OddStrat.one 7559 1 2627),
+  (3803, OddStrat.one 7607 1 2276),
+  (3821, OddStrat.one 7643 1 1386),
+  (3851, OddStrat.one 7703 1 526),
+  (3863, OddStrat.one 7727 1 704),
+  (3911, OddStrat.one 7823 1 2062),
+  (4001, OddStrat.one 24007 1 3048),
+  (4019, OddStrat.one 8039 1 2949),
+  (4057, OddStrat.one 97369 1 3476),
+  (4073, OddStrat.one 8147 1 1563),
+  (4211, OddStrat.one 8423 1 2512),
+  (4271, OddStrat.one 8543 1 926),
+  (4349, OddStrat.one 8699 1 3330),
+  (4373, OddStrat.two 104953 8747),
+  (4391, OddStrat.one 8783 1 718),
+  (4409, OddStrat.one 8819 1 3670),
+  (4421, OddStrat.one 79579 1 1992),
+  (4481, OddStrat.one 8963 1 4429),
+  (4547, OddStrat.one 27283 1 4183),
+  (4643, OddStrat.one 65003 1 1196),
+  (4733, OddStrat.one 9467 1 622),
+  (4787, OddStrat.one 114889 1 3203),
+  (4793, OddStrat.one 9587 1 2851),
+  (4801, OddStrat.one 28807 1 2707),
+  (4871, OddStrat.one 9743 1 1742),
+  (4903, OddStrat.one 49031 1 2783),
+  (4919, OddStrat.one 9839 1 2697),
+  (4933, OddStrat.one 29599 1 3511),
+  (4943, OddStrat.one 9887 1 2100),
+  (4967, OddStrat.one 29803 1 4314),
+  (5003, OddStrat.one 10007 1 941),
+  (5039, OddStrat.one 10079 1 2230),
+  (5051, OddStrat.one 10103 1 4860),
+  (5171, OddStrat.one 10343 1 3631),
+  (5231, OddStrat.one 10463 1 190),
+  (5279, OddStrat.one 10559 1 1389),
+  (5303, OddStrat.one 10607 1 110),
+  (5399, OddStrat.one 10799 1 4816),
+  (5639, OddStrat.one 11279 1 5311),
+  (5711, OddStrat.one 11423 1 4749),
+  (5903, OddStrat.one 11807 1 4993),
+  (6131, OddStrat.one 12263 1 4944),
+  (6263, OddStrat.one 12527 1 5863),
+  (6323, OddStrat.one 12647 1 2913),
+  (6491, OddStrat.one 12983 1 3683),
+  (6551, OddStrat.one 13103 1 2367),
+  (6563, OddStrat.one 13127 1 1218),
+  (6899, OddStrat.one 13799 1 5788),
+  (6947, OddStrat.one 180623 1 4047),
+  (6983, OddStrat.one 13967 1 6431),
+  (7043, OddStrat.one 14087 1 5570),
+  (7079, OddStrat.one 14159 1 6993),
+  (7103, OddStrat.one 14207 1 4519),
+  (7151, OddStrat.one 14303 1 5470),
+  (7211, OddStrat.one 14423 1 4031),
+  (7529, OddStrat.one 105407 1 6358),
+  (7643, OddStrat.one 15287 1 7219),
+  (7691, OddStrat.one 15383 1 4145),
+  (7823, OddStrat.one 15647 1 2279),
+  (7883, OddStrat.one 15767 1 4087),
+  (8111, OddStrat.one 16223 1 2938),
+  (8243, OddStrat.one 16487 1 292),
+  (8317, OddStrat.one 382583 1 2573),
+  (8663, OddStrat.one 17327 1 2431),
+  (8951, OddStrat.one 17903 1 1222),
+  (9007, OddStrat.one 90071 1 7149),
+  (9059, OddStrat.one 18119 1 1191),
+  (9371, OddStrat.one 18743 1 7660),
+  (9419, OddStrat.one 18839 1 5707),
+  (9479, OddStrat.one 18959 1 5141),
+  (9539, OddStrat.one 19079 1 2618),
+  (9791, OddStrat.one 19583 1 3621)
+]
+
 def thm2Sum : Nat × Nat :=
   match applyPeeling rows with
   | none => (999, 1)
@@ -2679,10 +3055,84 @@ def checkOverlap345 : Bool :=
       let c := pChyb[kC]!
       c.1 * a.2 * b.2 < c.2 * oneMinusANum * oneMinusBNum
 
+-- Sharper tail bound alpha(d)/d <= 1/2304 for d > 10000 and |S| >= 473 overlap check
+def alphaOverDLe2304 (d : Nat) : Bool :=
+  let n0 := if d % 4 == 0 then 2 else 1
+  let (num1, den1) := if d % 3 == 0 then (n0 * 3, 2) else (n0, 1)
+  let odds := (primeFactorsSmall d).filter (fun q => q ≥ 5)
+  let (num, den) := odds.foldl (fun (a, b) q => (a * q, b * (q - 1))) (num1, den1)
+  num * 2304 ≤ den * d
+
+def checkTail2304 : Bool :=
+  2 * 2 * 4 * 6 * 10 * 12 == 11520 &&
+  2304 < 11520 &&
+  77 * 2304 == 16 * 11088 &&
+  (List.range 1087).all (fun i => alphaOverDLe2304 (10001 + i))
+
+def missingPrimes473 : List Nat :=
+  (List.range 10001).filter (fun q => isPrime10000 q && !(strat473.any (fun s => s.1 == q)))
+
+def algBoundNum473 : Nat :=
+  missingPrimes473.foldl (fun acc q => acc + (1000000000 / (q * q) + 1)) 0 + 50000
+
+def checkHybrid473 : Bool :=
+  checkStratList strat473 &&
+  (strat473.all fun (q, st) => (stratDeletedPrimes st).any (hasExactQVal q)) &&
+  missingPrimes473.length == 855 &&
+  algBoundNum473 == 129189
+
+def weightsAbove2304 : List (Row × (Nat × Nat)) :=
+  (rows.map (fun r => (r, fullWeight strat473 r))).filter (fun rw => rw.2.1 * 2304 > rw.2.2)
+
+def weightsA473 : List (Nat × Nat) :=
+  sortDesc ((weightsAbove2304.filter (fun rw => rw.1.oddSlopes.isEmpty)).map Prod.snd)
+
+def weightsB473 : List (Nat × Nat) :=
+  sortDesc ((weightsAbove2304.filter (fun rw => rw.1.e % 2 != 0 && rw.1.e % 3 != 0)).map Prod.snd)
+
+def weightsC473 : List (Nat × Nat) :=
+  sortDesc ((weightsAbove2304.filter (fun rw => !rw.1.oddSlopes.isEmpty && (rw.1.e % 2 == 0 || rw.1.e % 3 == 0))).map Prod.snd)
+
+def checkOverlap473 : Bool :=
+  let wA := weightsA473
+  let wB := weightsB473
+  let wC := weightsC473
+  wA.length == 19 &&
+  wB.length == 36 &&
+  wC.length == 345 &&
+  wA.length + wB.length + wC.length == weightsAbove2304.length &&
+  isSortedDesc wA && isSortedDesc wB && isSortedDesc wC &&
+  wA.all (fun w => w.1 * 2304 > w.2) &&
+  wB.all (fun w => w.1 * 2304 > w.2) &&
+  wC.all (fun w => w.1 * 2304 > w.2) &&
+  let pA := prefSums wA
+  let pB := prefSums wB
+  let pC := prefSums wC
+  let pCpad := (List.range (473 - pC.size)).foldl (fun arr _ => arr.push (qAdd arr.back! (1, 2304))) pC
+  let alg : Nat × Nat := (algBoundNum473, 1000000000)
+  let pChyb := pCpad.map (fun c => qAdd c alg)
+  pA.back!.1 < pA.back!.2 &&
+  pB.back!.1 < pB.back!.2 &&
+  (List.range 20).all fun kA =>
+    let a := pA[kA]!
+    let oneMinusANum := a.2 - a.1
+    (List.range 37).all fun kB =>
+      let b := pB[kB]!
+      let oneMinusBNum := b.2 - b.1
+      let kC := 472 - kA - kB
+      let c := pChyb[kC]!
+      c.1 * a.2 * b.2 < c.2 * oneMinusANum * oneMinusBNum
+
 theorem all_slopes_certificate : checkAllSlopes = true := by
   native_decide
 
 theorem min_primes_345_certificate : checkOverlap345 = true := by
+  native_decide
+
+theorem tail_2304_certificate : checkTail2304 = true := by
+  native_decide
+
+theorem min_primes_473_certificate : checkOverlap473 = true := by
   native_decide
 
 theorem order_cap_and_min_primes_certificate :
@@ -2702,10 +3152,15 @@ theorem order_cap_and_min_primes_certificate :
     41445007798808709694527962170287723651482372387943588578516277042145149767593051 < 41452409649412633416545143831360348370032472815908181782708333489523459068096000 ∧
     checkHybrid2 = true ∧
     checkHybrid3 = true ∧
-    checkOverlap345 = true := by
+    checkOverlap345 = true ∧
+    checkTail2304 = true ∧
+    checkHybrid473 = true ∧
+    checkOverlap473 = true := by
   native_decide
 
 #print axioms all_slopes_certificate
 #print axioms min_primes_345_certificate
+#print axioms tail_2304_certificate
+#print axioms min_primes_473_certificate
 #print axioms order_cap_and_min_primes_certificate
 end OrderCap10000
