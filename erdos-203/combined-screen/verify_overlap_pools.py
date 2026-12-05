@@ -1,14 +1,17 @@
-"""Standalone exact-rational verifier for product-measure overlap exclusions
-on OrderCap_20000_complete and Smooth_41_le100000 from combined_screen_results.json.
+"""Standalone stdlib exact-rational verifier for product-measure overlap bounds
+on OrderCap_20000_complete, Smooth_41_le100000, and Smooth_43_le100000 from
+combined_screen_results.json (both the 479-survivor subset and all survivors).
 
-Both pools pass all four baseline screens ("SURVIVES ALL 4") in combined_screen_report.md.
-This script independently verifies:
+All three pools pass all four baseline screens ("SURVIVES ALL 4") in combined_screen_report.md.
+This script independently verifies (using ONLY the Python standard library):
   1. The 479-prime survivor subset from order_cap_10000_data.json satisfies every
-     Lemma 4 peeling threshold internally (so all 479 primes survive peeling in any superset).
-  2. Exact rational overlap corrections and resulting < 1 bounds for:
-     - Smooth_41_le100000 (71 + {13, 37, 97}, and full {2, 3} | {>= 5} bipartition)
-     - OrderCap_20000_complete (71 + 163 primes whose orders are coprime to 35,
-       and full {2, 3} | {>= 5} bipartition)
+     Lemma 4 peeling threshold internally, and yields < 1 overlap bounds for
+     Smooth_41_le100000 and OrderCap_20000_complete.
+  2. Using all surviving rows in overlap_full_survivors_data.json, verifies internal
+     peeling thresholds, exact W_peel match, and full-survivor {2, 3} | {>= 5} bounds:
+     - OrderCap_20000_complete (950 survivors):  < 1 (excluded)
+     - Smooth_41_le100000     (1,855 survivors): < 1 (excluded)
+     - Smooth_43_le100000     (2,040 survivors): > 1 (survives, remains open)
 """
 from __future__ import annotations
 
@@ -21,6 +24,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 RESULTS_PATH = HERE / "combined_screen_results.json"
 CAP10K_PATH = HERE.parent / "binomial-hybrids" / "order_cap_10000_data.json"
+FULL_SURV_PATH = HERE / "overlap_full_survivors_data.json"
 
 
 def min_peel_j(r: int) -> int:
@@ -137,6 +141,60 @@ def main() -> None:
         assert bound_ab < 1
         print(f"  Overlap 2 ({{2,3}} [S_A={s_a}] | {{>=5}} [S_B={s_b}] on 479-survivor subset):")
         print(f"    correction = -{corr_ab} -> bound = {bound_ab} ({float(bound_ab):.10f} < 1)")
+
+    # 3. Full-survivor {2, 3} | {>= 5} bipartition across ALL survivors of 20k, 41-smooth, and 43-smooth
+    full_data = json.loads(FULL_SURV_PATH.read_text())
+    full_by_p = {row["p"]: row for row in full_data["rows"]}
+    expected_full_bounds = {
+        "OrderCap_20000_complete": Fraction(318215458446739162241, 320148814103838720000),
+        "Smooth_41_le100000": Fraction(116490010424109735795953, 118020076416648806400000),
+        "Smooth_43_le100000": Fraction(119190184411356185140903, 118020076416648806400000),
+    }
+
+    print("\n=== Full-Survivor {2,3} | {>=5} Overlap Checks ===")
+    for pool_name, exp_bound in expected_full_bounds.items():
+        info = results[pool_name]
+        orig = Fraction(info["W_peel"]["num"], info["W_peel"]["den"])
+        rem_rs = set(info["peel_meta"]["rem_rs"])
+        strat = {
+            int(k): (v[0], v[1], tuple(v[2]) if v[2] else None)
+            for k, v in info["peel_meta"]["strat"].items()
+        }
+        pool_surv = [full_by_p[p] for p in full_data["pool_survivors"][pool_name]]
+        assert len(pool_surv) == info["peel_meta"]["surviving_count"]
+
+        full_cnt: Counter[tuple[int, int]] = Counter()
+        for row in pool_surv:
+            for r_str, b in row["fd"].items():
+                r = int(r_str)
+                for j in range(min_peel_j(r), b + 1):
+                    full_cnt[(r, j)] += 1
+        for (r, j), count in full_cnt.items():
+            assert count >= r, f"{pool_name} failed internal peeling threshold at ({r}, {j}): {count} < {r}"
+
+        tot_w = sum((weight_under_strat(row, strat, rem_rs) for row in pool_surv), Fraction(0))
+        assert tot_w == orig
+
+        s_a_full = sum(
+            (weight_under_strat(row, strat, rem_rs) for row in pool_surv if not row["odd_slopes"]),
+            Fraction(0),
+        )
+        s_b_full = sum(
+            (
+                weight_under_strat(row, strat, rem_rs)
+                for row in pool_surv
+                if row["e"] % 2 != 0 and row["e"] % 3 != 0
+            ),
+            Fraction(0),
+        )
+        assert s_a_full < 1 and s_b_full < 1
+        bound_full = orig - s_a_full * s_b_full
+        assert bound_full == exp_bound
+        verdict = "EXCLUDED (< 1)" if bound_full < 1 else "SURVIVES (>= 1, remains open)"
+        print(f"  {pool_name} ({len(pool_surv)} survivors):")
+        print(f"    W_peel = {orig} ({float(orig):.10f})")
+        print(f"    S_A = {s_a_full} ({float(s_a_full):.10f}), S_B = {s_b_full} ({float(s_b_full):.10f})")
+        print(f"    overlap bound = {bound_full} ({float(bound_full):.10f}) -> {verdict}")
 
 
 if __name__ == "__main__":

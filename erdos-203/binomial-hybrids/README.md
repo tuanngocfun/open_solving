@@ -26,13 +26,16 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
    - **Corollary 4** extends Theorems 1–3 (`|S| >= 473` primes $> 3$ via `checkOverlap473`, `0.9997825727 < 1`) to all finite prime-plus-polynomial-coset hybrid covers (both $m > 1$ and $m = 1$); **Corollary 5** proves positive escape density $\ge 1/M^2 > 0$.
 5. **Separate $e_p \le 15{,}000$ and $e_p \le 20{,}000$ pure-cover computations:**
    - `combined_screen.py` excludes $e_p \le 15{,}000$ directly (`2,671` primes, `792` survivors, union bound `420026718015391/421071146496000 ≈ 0.997520 < 1`, independently reproduced in PARI at `y5pmzf`), and [`../combined-screen/replay_order_cap_15000.py`](../combined-screen/replay_order_cap_15000.py) replays the recorded peeling counts and exact fraction offline from `order_cap_15000_certificate.json` without rerunning the search (`replay_order_cap_15000.py` was also checked in `xzjpke`).
-   - `combined_screen.py` reports $e_p \le 20{,}000$ (`3,469` primes, `1.012247`) and $41$-smooth $e_p \le 100{,}000$ (`1,964` primes, `1.004562`) as surviving all four baseline screens (`SURVIVES ALL 4`); applying the product-measure overlap correction in [`../combined-screen/verify_overlap_pools.py`](../combined-screen/verify_overlap_pools.py) reduces $e_p \le 20{,}000$ to `402478236463843/402763705344000 ≈ 0.999291 < 1` (via `71` + `163` primes whose **orders** are coprime to `35` from the `479`-survivor subset) and `0.996453 < 1` (via `{2, 3} | {>= 5}`), and reduces $41$-smooth $e_p \le 100{,}000$ to `0.999800 < 1` (via `71` + `{13, 37, 97}`) and `0.988768 < 1` (via `{2, 3} | {>= 5}`). Both pools and reductions were independently reproduced in PARI in [`xzjpke`](https://erdosproblemaday.com/submission/xzjpke) at commit `38d0816` (pure covers only; not formalized in Lean).
+   - `combined_screen.py` reports $e_p \le 20{,}000$ (`3,469` primes, `1.012247`), $41$-smooth $e_p \le 100{,}000$ (`1,964` primes, `1.004562`), and $43$-smooth $e_p \le 100{,}000$ (`2,156` primes, `1.027809`) as surviving all four baseline screens (`SURVIVES ALL 4`); [`../combined-screen/verify_overlap_pools.py`](../combined-screen/verify_overlap_pools.py) verifies the product-measure overlap bounds in pure stdlib Python from `overlap_full_survivors_data.json` and `order_cap_10000_data.json`:
+     - On the `479`-survivor subset: reduces $e_p \le 20{,}000$ to `0.999291 < 1` (`71` + `163` coprime-to-`35` primes) / `0.996453 < 1` (`{2, 3} | {>= 5}`), and $41$-smooth to `0.999800 < 1` / `0.988768 < 1` (both reproduced in PARI in [`xzjpke`](https://erdosproblemaday.com/submission/xzjpke) at `38d0816`).
+     - Across **all** survivors: `{2, 3} | {>= 5}` reduces $e_p \le 20{,}000$ (`950` survivors) to `0.9939610719 < 1` (excluded) and $41$-smooth (`1,855` survivors) to `0.9870355448 < 1` (excluded), while $43$-smooth (`2,040` survivors) gives `1.0099144826 >= 1` and remains open (pure covers only; not formalized in Lean).
 
 ## Files
 
 - `paper.typ` / `paper.pdf` — Self-contained research note with full proofs and references.
 - `verify_period19.py` — Independent Python (`gmpy2` + `sympy`) verifier for $N_{17}$, Theorem 1 ($N_{19}$), and Corollary 4 alignment.
-- `verify_order_cap_and_min_primes.py` — Independent Python verifier for completeness ($1 \le d \le 10{,}000$), Theorems 2–3, the `345`-prime regression check, the sharper `1/2304` tail bound, the `473`-prime padded overlap check, and Corollary 4.
+- `verify_order_cap_and_min_primes.py` — Independent Python (`gmpy2` + `sympy`) verifier for completeness ($1 \le d \le 10{,}000$), Theorems 2–3, the `345`-prime regression check, the sharper `1/2304` tail bound, the `473`-prime padded overlap check, and Corollary 4.
+- `replay_min_primes_473.py` — Zero-dependency Python stdlib verifier replaying primality, `o2`, `o3`, `e_p`, slopes, `mu2`/`mu3` inflations, `1/2304` tail, hybrid allowance, and all `740` allocations at `K = 472` and `K = 473` directly from the supplied `order_cap_10000_data.json` table (plus `strat3` regression at `K = 344` / `345`).
 - `gen_lean.py` — Deterministic generator for the Lean 4.19.0 certificates from the JSON outputs (including `checkAllSlopes`, `checkTail2304`, `checkOverlap345`, and `checkOverlap473`).
 - `Period19.lean` — Lean 4.19.0 certificate for Theorem 1 (`Period19.period19_certificate`, `Period19.gcd_exact`) and `Period19.all_slopes_certificate`.
 - `OrderCap10000.lean` — Lean 4.19.0 certificate for completeness ($1 \le d \le 10{,}000$), `OrderCap10000.all_slopes_certificate`, `OrderCap10000.min_primes_345_certificate`, `OrderCap10000.tail_2304_certificate`, `OrderCap10000.min_primes_473_certificate`, Theorems 2–3 (`OrderCap10000.order_cap_and_min_primes_certificate`), and Corollary 4.
@@ -43,6 +46,7 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
 ```sh
 uv run --with gmpy2 --with sympy python3 verify_period19.py
 uv run --with gmpy2 --with sympy python3 verify_order_cap_and_min_primes.py
+python3 replay_min_primes_473.py
 python3 gen_lean.py
 lean Period19.lean
 lean OrderCap10000.lean
