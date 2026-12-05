@@ -60,7 +60,9 @@ where the *$r$-primary inflation* of $p$ is
 $ "inf"_r (p) = r^(b_r) max_(c in ZZ slash r^(b_r) ZZ) mu_r ({(k, ell) : u k + v ell equiv c (mod r^(b_r))}), quad b_r = min(v_r (e_p), a_r). $
 If $sum_(p in cal(S)) mu(C_p) < 1$ (or more generally if $mu(union_(p in cal(S)) C_p) < 1$), then some $(k_0, ell_0) in (ZZ slash N ZZ)^2$ avoids every $C_p$ ($p in cal(S)$); choosing positive representatives $k, ell > 0$ in $(k_0, ell_0)$ yields $2^k 3^ell m + 1$ divisible by no prime in $cal(S) union {2, 3\}$.
 
-*Proof.* By CRT, the pullback of $C_p$ to $(ZZ slash N ZZ)^2$ is a Cartesian product over $r divides N$ of $C_(p, r)$ lifted from $r^(v_r (e_p))$ to $r^(A_r)$ (for $r divides e_p$) and the full space $(ZZ slash r^(A_r) ZZ)^2$ (for $r divides.not e_p$). Uniform lifting implies that if $v_r(e_p) > a_r$, a fraction $r^(-(v_r(e_p) - a_r))$ of the lifts of each point in the reduced coset satisfies the higher congruence, preserving the inflation bound, while each lift above $v_r(e_p)$ has uniform mass sum across its fibres. By the union bound, $mu(union_(p in cal(S)) C_p) <= sum_(p in cal(S)) mu(C_p) < 1$. $square$
+*Proof.* By CRT, the pullback of $C_p$ to $(ZZ slash N ZZ)^2$ is a Cartesian product over $r divides N$ of $C_(p, r)$ lifted from $r^(v_r (e_p))$ to $r^(A_r)$ (for $r divides e_p$) and the full space $(ZZ slash r^(A_r) ZZ)^2$ (for $r divides.not e_p$). Writing $v = v_r(e_p)$, $b = min(v, a_r)$, and $H_j (c) = {(k, ell) : u k + v ell equiv c (mod r^j)}$, uniform lifting gives
+$ mu_r (H_v (c)) = r^(-(v - b)) mu_r (H_b (c)) <= r^(-(v - b)) dot r^(-b) "inf"_r (p) = r^(-v) "inf"_r (p), $
+which simultaneously covers $v > a_r$ ($b = a_r$) and $v <= a_r$ ($b = v$), while each lift above $v$ has uniform mass sum across its fibres. By the union bound, $mu(union_(p in cal(S)) C_p) <= sum_(p in cal(S)) mu(C_p) < 1$. $square$
 
 = Explicit Local Measures at $r = 2$, $r = 3$, and $r >= 5$
 
