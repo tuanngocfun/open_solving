@@ -20,4 +20,4 @@ The [covering-system manuscript and certificates](binomial-hybrids/README.md) gi
 
 The proof of the bounded-witness criterion is in `Arithmetic.lean` under `bounded_iff_global`. The numerical statements are in `Square.lean`.
 
-Research follow-up: [Neon re-audit and 47-smooth pilot](combined-screen/NEON_REAUDIT.md). The direction census is reproducible. The [47-smooth proof candidate](combined-screen/SMOOTH_47_CANDIDATE.md) passes its arithmetic replay and awaits independent review.
+Research follow-up: [Neon re-audit and 47-smooth pilot](combined-screen/NEON_REAUDIT.md). The direction census is reproducible. The [47-smooth proof candidate](combined-screen/SMOOTH_47_CANDIDATE.md) passes its arithmetic replay; Neon reported an independent re-audit, but no 47-smooth site verdict exists. The next [53-smooth census and ray-cap notes](combined-screen/SMOOTH_53_CENSUS.md) record geometry, not an exclusion.
