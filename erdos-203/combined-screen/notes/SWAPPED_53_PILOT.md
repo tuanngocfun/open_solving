@@ -19,3 +19,6 @@
 The second optimization is not joint over all anchor pairs and partitions. Neither bound improves the trivial nonnegative floor to a positive one. Consequently no conditional mean or rare-direction penalty is certified, and neither an exclusion nor a cover follows. A next test is to jointly vary the split and anchors, or bound overlap among mixed-support rows with a separately proved offset-uniform inequality.
 
 **Replay.** From the repository root, run `python3 erdos-203/combined-screen/tools/pilot_swapped_53.py` with Python 3.10+. The script checks the pool hash, compares the optimized pair against direct per-row summation, and checks both exact floors.
+
+A [recursive split test](RECURSIVE_53_SPLIT.md) narrowed the deficit further
+for the same fixed anchors, but still did not certify a positive floor.

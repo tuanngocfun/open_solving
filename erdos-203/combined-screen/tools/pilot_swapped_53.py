@@ -8,7 +8,8 @@ from verify_smooth_43_exclusion import extract_slope, factor_int
 from verify_smooth_47_candidate import RULES, SMALL_MEASURES, TWO_THREE_KILLED, odd_local_caps, small_cap
 
 
-def main():
+def build_swapped_base():
+    """Pinned 53-smooth core and 47-free weights before q=53 deletion."""
     rows={r['p']:r['e'] for r in json.loads(CERT.read_text())['rows']+json.loads(REPORT.read_text())['new_rows']}
     old_ds=smooth_orders()
     ds=sorted(p*d for p in (53,53**2) for d in old_ds if p*d<=MAX_E)
@@ -40,6 +41,18 @@ def main():
     normal={p:extract_slope(p,e,53,1) for p,e in old.items() if not e%53}
     spare={(1,i) for i in (18,33,37,40)}
     require(not spare.intersection(normal.values()),'spare normal occupied')
+    return rows, core, old, w, normal
+
+
+def anchored_caps(w, normal, p, r):
+    require(p in normal and r in normal and normal[p] != normal[r], 'invalid anchors')
+    chosen = {normal[p], normal[r]}
+    return {t:F(0) if t in (p,r) else v/(52 if normal[t] in chosen else 53)
+            if t in normal else v for t,v in w.items()}
+
+
+def main():
+    _, core, old, w, normal = build_swapped_base()
     A=sum(w[p] for p,e in old.items() if set(factor_int(e))<={2,3})
     # Every tested split bound needs A and B at most one, not only the winner.
     B_upper = sum(v / (52 if p in normal else 1) for p, v in w.items()
@@ -58,8 +71,7 @@ def main():
             L=baseline-(H[n]+H[m])/(52*53)+(cost[p]+cost[r])/52
             if best is None or L>best[0]: best=(L,p,r)
     L,p,r=best
-    chosen={normal[p],normal[r]}
-    u={t:F(0) if t in (p,r) else v/(52 if normal[t] in chosen else 53) if t in normal else v for t,v in w.items()}
+    u=anchored_caps(w, normal, p, r)
     B=sum(v for t,v in u.items() if math.gcd(old[t],6)==1)
     require(0<=A<=1 and 0<=B<=1 and 1-sum(u.values())+A*B==L,'direct replay failed')
     print(f'core={len(core)} old={len(old)} anchors={len(normal)} pairs={pairs} winner={p,r} baseline={baseline} L={L} approx={float(L):.12f} A={A} B={B}')
