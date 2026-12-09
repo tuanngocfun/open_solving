@@ -24,11 +24,13 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
 4. **Capelli criterion on finite-index lattice cosets & algebraic-hybrid extension (Theorem 4, Lemma 5, Corollaries 4–5):**
    - Crediting [Veljanoski’s README](https://github.com/veljjanoski/erdos203#setup) for identifying the odd-power ($x^q + 1$) and Sophie Germain ($4x^4 + 1$) shapes via Capelli’s theorem for polynomials in $t$ ($m = t^{N_0}$), **Theorem 4** applies Capelli’s theorem to the Laurent polynomial associated with each finite-index lattice coset $\Lambda = t + L \subseteq \mathbb{Z}^2$ (*if and only if* $m = c^q, \Lambda \subseteq q\mathbb{Z}^2$ for odd prime $q$, or $m = c^4, \Lambda \subseteq (2,0) + 4\mathbb{Z}^2$).
    - **Corollary 4** extends Theorems 1–3 (`|S| >= 473` primes $> 3$ via `checkOverlap473`, `0.9997825727 < 1`) to all finite prime-plus-polynomial-coset hybrid covers (both $m > 1$ and $m = 1$); **Corollary 5** proves positive escape density $\ge 1/M^2 > 0$.
-5. **Separate $e_p \le 15{,}000$ and $e_p \le 20{,}000$ pure-cover computations:**
+5. **Separate $e_p \le 15{,}000$, $e_p \le 20{,}000$, $41$-smooth, and $43$-smooth pure-cover computations:**
    - `combined_screen.py` excludes $e_p \le 15{,}000$ directly (`2,671` primes, `792` survivors, union bound `420026718015391/421071146496000 ≈ 0.997520 < 1`, independently reproduced in PARI at `y5pmzf`), and [`../combined-screen/replay_order_cap_15000.py`](../combined-screen/replay_order_cap_15000.py) replays the recorded peeling counts and exact fraction offline from `order_cap_15000_certificate.json` without rerunning the search (`replay_order_cap_15000.py` was also checked in `xzjpke`).
    - `combined_screen.py` reports $e_p \le 20{,}000$ (`3,469` primes, `1.012247`), $41$-smooth $e_p \le 100{,}000$ (`1,964` primes, `1.004562`), and $43$-smooth $e_p \le 100{,}000$ (`2,156` primes, `1.027809`) as surviving all four baseline screens (`SURVIVES ALL 4`); [`../combined-screen/verify_overlap_pools.py`](../combined-screen/verify_overlap_pools.py) verifies the product-measure overlap bounds in pure stdlib Python from `overlap_full_survivors_data.json` and `order_cap_10000_data.json`:
      - On the `479`-survivor subset: reduces $e_p \le 20{,}000$ to `0.999291 < 1` (`71` + `163` coprime-to-`35` primes) / `0.996453 < 1` (`{2, 3} | {>= 5}`), and $41$-smooth to `0.999800 < 1` / `0.988768 < 1` (both reproduced in PARI in [`xzjpke`](https://erdosproblemaday.com/submission/xzjpke) at `38d0816`).
-     - Across **all** survivors: `{2, 3} | {>= 5}` reduces $e_p \le 20{,}000$ (`950` survivors) to `0.9939610719 < 1` (excluded) and $41$-smooth (`1,855` survivors) to `0.9870355448 < 1` (excluded), while $43$-smooth (`2,040` survivors) gives `1.0099144826 >= 1` and remains open (pure covers only; not formalized in Lean).
+     - Across **all** survivors: `{2, 3} | {>= 5}` reduces $e_p \le 20{,}000$ (`950` survivors) to `0.9939610719 < 1` (excluded) and $41$-smooth (`1,855` survivors) to `0.9870355448 < 1` (excluded), while $43$-smooth (`2,040` survivors) gives `1.0099144826 >= 1`.
+   - **$43$-smooth exclusion ($e_p \le 100{,}000$, all `2,156` primes):** Pairing the `Smooth_41` full-survivor escaping complementary mass ($E \ge E_{\min} \approx 0.0129644552$) with the `185` surviving $43$-divisible primes ($43/44$ directions mod $43$, missing `(1, 40)`, max multiplicity `13`), Blokhuis's theorem forces $\ge 65$ active $43$-primes on every escaping fiber, contradicting the capped Markov average upper bound `78759170127806510076987 / 1530065992539070604047 ≈ 51.474362 < 65` (`21` terms capped at `1`), then lifting through the `7` peeled $43$-primes (`1` at `(23, 2)` and `6` at `(43, 2)`). Verified in pure stdlib Python by [`../combined-screen/verify_smooth_43_exclusion.py`](../combined-screen/verify_smooth_43_exclusion.py) from `smooth_43_certificate.json` (awaits independent review; not formalized in Lean).
+   - *(Note: S. Ambepitiya separately established the period-free pure-cover order-cap exclusion up to $e_p \le 28{,}000$ via offset-adaptive product measures at [`erdosproblemaday.com/submission/p373ba`](https://erdosproblemaday.com/submission/p373ba).)*
 
 ## Files
 
@@ -39,6 +41,7 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
 - `gen_lean.py` — Deterministic generator for the Lean 4.19.0 certificates from the JSON outputs (including `checkAllSlopes`, `checkTail2304`, `checkOverlap345`, and `checkOverlap473`).
 - `Period19.lean` — Lean 4.19.0 certificate for Theorem 1 (`Period19.period19_certificate`, `Period19.gcd_exact`) and `Period19.all_slopes_certificate`.
 - `OrderCap10000.lean` — Lean 4.19.0 certificate for completeness ($1 \le d \le 10{,}000$), `OrderCap10000.all_slopes_certificate`, `OrderCap10000.min_primes_345_certificate`, `OrderCap10000.tail_2304_certificate`, `OrderCap10000.min_primes_473_certificate`, Theorems 2–3 (`OrderCap10000.order_cap_and_min_primes_certificate`), and Corollary 4.
+- `../combined-screen/verify_smooth_43_exclusion.py` — Standalone stdlib verifier for the complete `Smooth_43_le100000` Blokhuis + capped Markov exclusion from `smooth_43_certificate.json`.
 - `lean-toolchain` — Pins `leanprover/lean4:v4.19.0`.
 
 ## Reproduction
@@ -52,5 +55,6 @@ lean Period19.lean
 lean OrderCap10000.lean
 python3 ../combined-screen/replay_order_cap_15000.py
 python3 ../combined-screen/verify_overlap_pools.py
+python3 ../combined-screen/verify_smooth_43_exclusion.py
 typst compile paper.typ paper.pdf
 ```
