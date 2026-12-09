@@ -8,23 +8,23 @@ out at most one graph, for arbitrary offsets.
 namespace Erdos203.PrimeSquarePeeling
 open ReversePeeling
 
-/-- Equality mod q² forces a normalized equation for the two new digits.
+/-- Equality mod lower*q forces a normalized equation for the two new digits.
 When the lower cell is incompatible there is no hit, and this one-way
 implication is still sufficient for peeling. -/
-theorem digit_congruence {q : Nat} (hq : 0 < q)
+theorem digit_congruence_at {q lower : Nat} (hq : 0 < q) (hlower : 0 < lower)
     (a b x y dx dy c : Nat)
-    (hh : (a * (x + q * dx) + b * (y + q * dy)) % (q*q) = c % (q*q)) :
+    (hh : (a * (x + lower * dx) + b * (y + lower * dy)) % (lower*q) = c % (lower*q)) :
     (a*dx + b*dy) % q =
-      (c/q + (q - ((a*x + b*y)/q)%q)) % q := by
+      (c/lower + (q - ((a*x + b*y)/lower)%q)) % q := by
   have regroup :
-      a * (x + q*dx) + b * (y + q*dy) = (a*x + b*y) + q * (a*dx + b*dy) := by
-    simp only [Nat.mul_add, ← Nat.mul_assoc, Nat.mul_comm a q, Nat.mul_comm b q]
+      a * (x + lower*dx) + b * (y + lower*dy) = (a*x + b*y) + lower * (a*dx + b*dy) := by
+    simp only [Nat.mul_add, ← Nat.mul_assoc, Nat.mul_comm a lower, Nat.mul_comm b lower]
     omega
   rw [regroup] at hh
-  have hd := congrArg (fun t : Nat => t / q) hh
-  simp only [Nat.mod_mul_right_div_self, Nat.add_mul_div_left _ _ hq] at hd
-  let s := (a*x + b*y)/q
-  change (s + (a*dx+b*dy)) % q = c/q % q at hd
+  have hd := congrArg (fun t : Nat => t / lower) hh
+  simp only [Nat.mod_mul_right_div_self, Nat.add_mul_div_left _ _ hlower] at hd
+  let s := (a*x + b*y)/lower
+  change (s + (a*dx+b*dy)) % q = c/lower % q at hd
   have cancel : s%q + (q-s%q) = q := by have := Nat.mod_lt s hq; omega
   have hsum := congrArg (fun t : Nat => (t + (q - s%q)) % q) hd
   simp only [Nat.mod_add_mod] at hsum
@@ -34,6 +34,14 @@ theorem digit_congruence {q : Nat} (hq : 0 < q)
       rw [← Nat.mod_add_mod, cancel, Nat.mod_self]
     rw [← Nat.add_mod_mod (a*dx+b*dy) (s + (q - s%q)) q, hs, Nat.add_zero]
   exact hl.symm.trans hsum
+
+/-- Prime-square specialization of the digit carry formula. -/
+theorem digit_congruence {q : Nat} (hq : 0 < q)
+    (a b x y dx dy c : Nat)
+    (hh : (a * (x + q * dx) + b * (y + q * dy)) % (q*q) = c % (q*q)) :
+    (a*dx + b*dy) % q =
+      (c/q + (q - ((a*x + b*y)/q)%q)) % q :=
+  digit_congruence_at hq hq a b x y dx dy c hh
 
 /-- Multiplying a primitive digit equation by an explicitly checked
 inverse solves for x. The offset is normalized modulo q automatically. -/
@@ -120,53 +128,60 @@ theorem square_divisor_cases {q : Nat} (hq : 0 < q)
       have hq' := Nat.eq_of_mul_eq_mul_right hq hj
       omega
 
-private theorem nontrivial_power {q g p k : Nat}
-    (dcase : ∀ d, (q*q) % d = 0 → d = q*q ∨ q % d = 0) (hp : 1 < p)
-    (hfull : g^(q*q) % p = 1) (hshort : g^q % p ≠ 1)
-    (hk : 0 < k) (hk' : k < q*q) : g^k % p ≠ 1 := by
+private theorem nontrivial_power {period lower g p k : Nat}
+    (dcase : ∀ d, period % d = 0 → d = period ∨ lower % d = 0) (hp : 1 < p)
+    (hfull : g^period % p = 1) (hshort : g^lower % p ≠ 1)
+    (hk : 0 < k) (hk' : k < period) : g^k % p ≠ 1 := by
   intro h
-  let d := Nat.gcd (q*q) k
+  let d := Nat.gcd period k
   have hdk : d ∣ k := Nat.gcd_dvd_right _ _
-  have hd' : d < q*q := Nat.lt_of_le_of_lt (Nat.le_of_dvd hk hdk) hk'
-  have hdiv : q*q % d = 0 := Nat.dvd_iff_mod_eq_zero.mp (Nat.gcd_dvd_left _ _)
+  have hd' : d < period := Nat.lt_of_le_of_lt (Nat.le_of_dvd hk hdk) hk'
+  have hdiv : period % d = 0 := Nat.dvd_iff_mod_eq_zero.mp (Nat.gcd_dvd_left _ _)
   rcases dcase d hdiv with he | he
   · omega
   · obtain ⟨j, hj⟩ := Nat.dvd_iff_mod_eq_zero.mpr he
-    have hg : g^d % p = 1 := pow_gcd (q*q) k hfull h
+    have hg : g^d % p = 1 := pow_gcd period k hfull h
     apply hshort
     rw [hj, pow_multiple hg, Nat.mod_eq_of_lt hp]
 
-private theorem strict_powers_distinct {q g p a b : Nat}
-    (dcase : ∀ d, (q*q) % d = 0 → d = q*q ∨ q % d = 0) (hp : 1 < p)
-    (hfull : g^(q*q) % p = 1) (hshort : g^q % p ≠ 1)
-    (hab : a < b) (hb : b < q*q) : g^a % p ≠ g^b % p := by
+private theorem strict_powers_distinct {period lower g p a b : Nat}
+    (dcase : ∀ d, period % d = 0 → d = period ∨ lower % d = 0) (hp : 1 < p)
+    (hfull : g^period % p = 1) (hshort : g^lower % p ≠ 1)
+    (hab : a < b) (hb : b < period) : g^a % p ≠ g^b % p := by
   intro h
-  have ha' : a + (q*q-a) = q*q := by omega
-  have hb' : b + (q*q-a) = q*q + (b-a) := by omega
-  have h' := congrArg (fun t : Nat => (t*g^(q*q-a))%p) h
+  have ha' : a + (period-a) = period := by omega
+  have hb' : b + (period-a) = period + (b-a) := by omega
+  have h' := congrArg (fun t : Nat => (t*g^(period-a))%p) h
   simp only [Nat.mod_mul_mod, ← Nat.pow_add, ha', hb'] at h'
-  have hred := pow_reduce hfull (q*q + (b-a))
-  rw [Nat.add_mod_left, Nat.mod_eq_of_lt (by omega : b-a < q*q)] at hred
+  have hred := pow_reduce hfull (period + (b-a))
+  rw [Nat.add_mod_left, Nat.mod_eq_of_lt (by omega : b-a < period)] at hred
   exact nontrivial_power dcase hp hfull hshort (by omega : 0 < b-a)
-    (by omega : b-a < q*q) (hred.symm.trans (h'.symm.trans hfull))
+    (by omega : b-a < period) (hred.symm.trans (h'.symm.trans hfull))
 
-/-- The projected base 2 has exact period q²: two powers are
-equal iff their exponents agree modulo q*q. -/
-theorem power_eq_iff_exponents {q g p : Nat} (hq : 0 < q)
-    (dcase : ∀ d, (q*q) % d = 0 → d = q*q ∨ q % d = 0) (hp : 1 < p)
-    (hfull : g^(q*q) % p = 1) (hshort : g^q % p ≠ 1) (a b : Nat) :
-    g^a % p = g^b % p ↔ a%(q*q) = b%(q*q) := by
+/-- The projected base 2 has exact period given by the finite divisor check: two powers are
+equal iff their exponents agree modulo that period. -/
+theorem periodic_power_eq_iff_exponents {period lower g p : Nat} (hperiod : 0 < period)
+    (dcase : ∀ d, period % d = 0 → d = period ∨ lower % d = 0) (hp : 1 < p)
+    (hfull : g^period % p = 1) (hshort : g^lower % p ≠ 1) (a b : Nat) :
+    g^a % p = g^b % p ↔ a%period = b%period := by
   rw [pow_reduce hfull a, pow_reduce hfull b]
   constructor
   · intro h
-    rcases Nat.lt_trichotomy (a%(q*q)) (b%(q*q)) with hl | he | hg
-    · exact False.elim (strict_powers_distinct dcase hp hfull hshort hl (Nat.mod_lt _ (Nat.mul_pos hq hq)) h)
+    rcases Nat.lt_trichotomy (a%period) (b%period) with hl | he | hg
+    · exact False.elim (strict_powers_distinct dcase hp hfull hshort hl (Nat.mod_lt _ hperiod) h)
     · exact he
-    · exact False.elim (strict_powers_distinct dcase hp hfull hshort hg (Nat.mod_lt _ (Nat.mul_pos hq hq)) h.symm)
+    · exact False.elim (strict_powers_distinct dcase hp hfull hshort hg (Nat.mod_lt _ hperiod) h.symm)
   · intro h
     rw [h]
 
-private theorem pow_of_reduced_base (g p n : Nat) :
+/-- Prime-square specialization retained for the earlier blocks. -/
+theorem power_eq_iff_exponents {q g p : Nat} (hq : 0 < q)
+    (dcase : ∀ d, (q*q) % d = 0 → d = q*q ∨ q % d = 0) (hp : 1 < p)
+    (hfull : g^(q*q) % p = 1) (hshort : g^q % p ≠ 1) (a b : Nat) :
+    g^a % p = g^b % p ↔ a%(q*q) = b%(q*q) :=
+  periodic_power_eq_iff_exponents (Nat.mul_pos hq hq) dcase hp hfull hshort a b
+
+theorem pow_of_reduced_base (g p n : Nat) :
     (g % p)^n % p = g^n % p := by
   induction n with
   | zero => rfl
@@ -284,11 +299,13 @@ theorem original_prime_targets_missed {q : Nat} (hq : 0 < q)
   rw [← hpow, ← power_projection q, hh]
 
 
+#print axioms digit_congruence_at
 #print axioms digit_congruence
 #print axioms hits_invertibleX
 #print axioms hits_invertibleY
 #print axioms row_digit_lift
 #print axioms square_divisor_cases
+#print axioms periodic_power_eq_iff_exponents
 #print axioms power_eq_iff_exponents
 #print axioms projected_prime_targets_missed
 #print axioms original_prime_targets_missed

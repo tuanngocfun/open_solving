@@ -11,6 +11,7 @@ From this directory, with the pinned Lean 4.19.0 toolchain:
 ```sh
 bash check_lean_bridges.sh
 python3 verify_peel43_rows.py
+python3 verify_peel_higher_rows.py --fixtures
 ```
 
 Set `LEAN_BIN` to the path of a Lean 4.19.0 executable if not using elan.
@@ -149,6 +150,45 @@ The unresolved cells are `2^16, 3^9, 5^6, 7^5, 11^3, 13^3, 17^3,
 outside this result. The `(29,3)` block is a small next test of an
 arbitrary-power lemma: its only row is `p=48779` in the recorded pool.
 
+## First-round milestone: all fourteen local lifts
+
+[PrimePowerPeeling.lean](PrimePowerPeeling.lean) generalizes the digit
+carry from `q²` to `lower*q`: it preserves the residue modulo
+`lower` and chooses one digit modulo `q` in each coordinate.
+It accepts either primitive orientation, using projected base 3 when
+base 2 does not generate the full subgroup. The divisor check tests
+both factors of every sufficiently small factor pair; the general
+power lemma then derives exact order from a period at `lower*q`
+and a non-period at `lower`.
+
+The documented pilot is the `(29,3)` row `p=48779`, joint order
+`48778`, normalized slope **17444 mod 24389**. Its theorem
+`avoid_48779` lifts every mod-841 cell and avoids any prescribed
+target at that prime for every completion. The same construction
+checks all nine higher-power blocks in
+[PeelHigherBatch.lean](PeelHigherBatch.lean), including the swapped
+orientation at `65537`.
+
+The theorem `actual_first_round_avoids` combines all **14** lower
+cells with no extra input cells. For arbitrary targets, there is
+one exponent pair which preserves every first-round lower residue
+and avoids all **89 distinct removed primes** (61 square rows and
+28 higher-power rows). The coprime CRT grid and counts are also
+checked in Lean. The independent replay rebuilds the orders, orientations
+and slopes; the optional direct-power fixtures test 30 independently
+chosen cells and target lists.
+
+Mutation checks rejected a slope shift by 841 at `48779`, an incorrect
+base-2 orientation at `65537`, and dropping `353737`.
+
+This is the local avoidance and CRT part of the first round, **not**
+the full reverse-round theorem for the concrete pool. The Python
+replay establishes that the **2067 surviving orders divide the
+lower period**; its sample checks preserved their original hit
+values as well. The remaining Lean task is to connect that table
+and the joint-order power identities to survivor preservation for
+all input exponents, then connect later rounds.
+
 ## Remaining application obligations
 
 1. For **each arbitrary offset vector**, encode the original prime-hit
@@ -167,11 +207,10 @@ arbitrary-power lemma: its only row is `p=48779` in the recorded pool.
    formalize the applicable [Blokhuis theorem](https://doi.org/10.1007/BF01305953)
    before claiming an end-to-end Lean theorem. It is not declared as
    a project axiom here.
-4. Prove the local avoidance and lower-residue preservation for the
-   nine remaining higher-power first-round blocks, and connect the later rounds.
-   Instantiate the preservation and charging implications for all
-   actual rows, including previously restored ones. The CRT machinery
-   now combines those local results once furnished.
+4. Connect the concrete first-round survivors to the lower-residue
+   preservation proof, then instantiate later rounds, including
+   preservation of all previously restored rows. The first-round
+   local avoidance and CRT assembly are already proved.
 
 Review checklist: the inequality must be strict; the escape floor must
 be positive; the geometric threshold must count the same rows as the
