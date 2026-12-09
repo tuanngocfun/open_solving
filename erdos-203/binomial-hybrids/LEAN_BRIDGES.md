@@ -15,7 +15,8 @@ python3 verify_peel_higher_rows.py --fixtures
 ```
 
 Set `LEAN_BIN` to the path of a Lean 4.19.0 executable if not using elan.
-The script builds with an isolated import path and warnings as errors,
+The script first checks the generated survivor list against the pinned JSON
+certificate, then builds with an isolated import path and warnings as errors,
 then checks printed theorem dependencies against the standard axiom
 allowlist (`propext`, `Classical.choice`, `Quot.sound`). None of the new
 proofs uses `native_decide`, `sorry`, or a project-specific axiom.
@@ -181,13 +182,31 @@ chosen cells and target lists.
 Mutation checks rejected a slope shift by 841 at `48779`, an incorrect
 base-2 orientation at `65537`, and dropping `353737`.
 
-This is the local avoidance and CRT part of the first round, **not**
-the full reverse-round theorem for the concrete pool. The Python
-replay establishes that the **2067 surviving orders divide the
-lower period**; its sample checks preserved their original hit
-values as well. The remaining Lean task is to connect that table
-and the joint-order power identities to survivor preservation for
-all input exponents, then connect later rounds.
+### Round 1: preservation of the concrete survivors
+
+[SurvivorPeriods.lean](SurvivorPeriods.lean) proves that equality at
+every lower modulus implies equality at their LCM. Its binary modular
+exponentiation computes one square per digit with a proved connection
+to ordinary natural powers. If a row's period divides the LCM and both
+bases have that period modulo the row modulus, equality at the LCM
+implies equality of the original hit values.
+
+[PeelRound1Rows.lean](PeelRound1Rows.lean) contains the **2,067** survivor
+rows exported from the pinned 43-smooth certificate. Lean checks the
+row count, period divisibility, and both modular-power identities by
+kernel reduction in small batches. The bridge checks that the certified
+period equals the LCM of the real fourteen lower moduli. In
+[PeelRound1Preservation.lean](PeelRound1Preservation.lean),
+`actual_first_round_preserves_and_avoids` proves that for arbitrary
+input exponents and targets, one pair preserves **every** survivor hit
+value and avoids **every** one of the 89 removed prime targets. The
+adversarial row `(p=5, e=2)` passes divisibility but fails the
+modular-power check.
+
+The Python generator's `--check` mode binds the Lean table to the exact
+reviewed JSON bytes and first-round ledger. This is reproducible source
+provenance, not a Lean proof of pool completeness. The local theorem
+needs valid common periods, not primality or minimal orders.
 
 ## Remaining application obligations
 
@@ -207,10 +226,10 @@ all input exponents, then connect later rounds.
    formalize the applicable [Blokhuis theorem](https://doi.org/10.1007/BF01305953)
    before claiming an end-to-end Lean theorem. It is not declared as
    a project axiom here.
-4. Connect the concrete first-round survivors to the lower-residue
-   preservation proof, then instantiate later rounds, including
-   preservation of all previously restored rows. The first-round
-   local avoidance and CRT assembly are already proved.
+4. Formalize Round 2: avoid all 27 charged primes, preserve the ten
+   untouched moduli as extra CRT cells and certify all 2,040 core
+   survivor hit values. Compose the two rounds in reverse order. Round
+   1 already proves preservation and avoidance for the concrete lists.
 
 Review checklist: the inequality must be strict; the escape floor must
 be positive; the geometric threshold must count the same rows as the

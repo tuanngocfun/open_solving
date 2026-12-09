@@ -2,7 +2,7 @@ import ReversePeeling
 
 /-!
 Shared digit-layer argument for normalized rows modulo a prime square.
-A lower cell is lifted by choosing two digits modulo 43. A row can rule
+A lower cell is lifted by choosing two digits modulo the layer prime. A row can rule
 out at most one graph, for arbitrary offsets.
 -/
 namespace Erdos203.PrimeSquarePeeling
@@ -85,7 +85,7 @@ private theorem pow_multiple {g p d : Nat} (hd : g^d % p = 1) (k : Nat) :
   | succ k ih =>
     rw [Nat.mul_succ, Nat.pow_add, Nat.mul_mod, ih, hd, Nat.mod_mul_mod, Nat.one_mul]
 
-private theorem pow_reduce {g p d : Nat} (hd : g^d % p = 1) (n : Nat) :
+theorem pow_reduce {g p d : Nat} (hd : g^d % p = 1) (n : Nat) :
     g^n % p = g^(n%d) % p := by
   calc
     g^n % p = g^(d*(n/d)+n%d) % p := by rw [Nat.div_add_mod]
@@ -273,7 +273,7 @@ private theorem power_projection (q : Nat) (r : Row) (A B : Nat) :
     ← pow_of_reduced_base (3^(r.e/(q*q))) r.p B, ← Nat.mul_mod]
 
 /-- A local certificate for the original hit predicates. Every
-completion of the chosen mod-q² cell avoids all six prime targets.
+completion of the chosen mod-q² cell avoids all supplied prime targets.
 No claim that a CRT completion with the prescribed other coordinates
 exists is needed here; that is a separate assembly obligation. -/
 theorem original_prime_targets_missed {q : Nat} (hq : 0 < q)
@@ -305,6 +305,7 @@ theorem original_prime_targets_missed {q : Nat} (hq : 0 < q)
 #print axioms hits_invertibleY
 #print axioms row_digit_lift
 #print axioms square_divisor_cases
+#print axioms pow_reduce
 #print axioms periodic_power_eq_iff_exponents
 #print axioms power_eq_iff_exponents
 #print axioms projected_prime_targets_missed

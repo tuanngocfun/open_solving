@@ -10,11 +10,13 @@ if [[ $version != 'Lean (version 4.19.0,'* ]]; then
   exit 1
 fi
 
+python3 gen_peel_round1_survivors.py --check
+
 build_dir=$(mktemp -d)
 trap 'rm -rf -- "$build_dir"' EXIT
 export LEAN_PATH=$build_dir
 
-for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch; do
+for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound1Rows PeelRound1Preservation; do
   "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
     | tee -a "$build_dir/axioms.txt"
 done
@@ -49,6 +51,7 @@ awk -F "\047" '
     expected["Erdos203.PrimeSquarePeeling.hits_invertibleY"] = 1
     expected["Erdos203.PrimeSquarePeeling.row_digit_lift"] = 1
     expected["Erdos203.PrimeSquarePeeling.square_divisor_cases"] = 1
+    expected["Erdos203.PrimeSquarePeeling.pow_reduce"] = 1
     expected["Erdos203.PrimeSquarePeeling.periodic_power_eq_iff_exponents"] = 1
     expected["Erdos203.PrimeSquarePeeling.power_eq_iff_exponents"] = 1
     expected["Erdos203.PrimeSquarePeeling.projected_prime_targets_missed"] = 1
@@ -110,6 +113,15 @@ awk -F "\047" '
     expected["Erdos203.PeelHigherBatch.first_round_distinct_rows"] = 1
     expected["Erdos203.PeelHigherBatch.first_round_row_count"] = 1
     expected["Erdos203.PeelHigherBatch.actual_first_round_avoids"] = 1
+    expected["Erdos203.SurvivorPeriods.powModBits_eq"] = 1
+    expected["Erdos203.SurvivorPeriods.mod_listPeriod"] = 1
+    expected["Erdos203.SurvivorPeriods.rowCheck_preserves"] = 1
+    expected["Erdos203.PeelRound1Rows.first_round_survivor_count"] = 1
+    expected["Erdos203.PeelRound1Rows.first_round_survivor_checks"] = 1
+    expected["Erdos203.PeelRound1Preservation.first_round_lower_period"] = 1
+    expected["Erdos203.PeelRound1Preservation.first_round_preserves"] = 1
+    expected["Erdos203.PeelRound1Preservation.actual_first_round_preserves_and_avoids"] = 1
+    expected["Erdos203.PeelRound1Preservation.rejects_dividing_nonperiod"] = 1
     expected["SmoothFiberInterface.escape_full_of_capped_certificate"] = 1
     expected["SmoothFiberInterface.strict_on_scaled_caps"] = 1
     expected["SmoothFiberInterface.escape_core_of_capped_certificate"] = 1
@@ -175,4 +187,4 @@ awk -F "\047" '
     if (bad) exit 1
   }
 ' "$build_dir/axioms.txt"
-printf 'All ten modules built; audited declarations use only the standard axiom allowlist.\n'
+printf 'All 13 modules built; audited declarations use only the standard axiom allowlist.\n'
