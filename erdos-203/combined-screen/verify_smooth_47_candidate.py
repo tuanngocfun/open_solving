@@ -15,7 +15,7 @@ import math
 
 from screen_smooth_47 import CERT, REPORT, build, require
 from verify_smooth_43_exclusion import (
-    build_mu2, build_mu3, extract_slope, factor_int, replay_peeling, verify_certificate,
+    build_mu2, build_mu3, expect_rejection, extract_slope, factor_int, replay_peeling, verify_certificate,
 )
 
 F = Fraction
@@ -37,6 +37,35 @@ TWO_THREE_KILLED = {p for rules in SMALL_DELETIONS.values() for p, _, _ in rules
 
 def normals(q):
     return [(1, t) for t in range(q)] + [(0, 1)]
+
+
+def check_47_direction_gate(counts):
+    """Check the two nontrivial blocking-set conditions separately."""
+    directions = set(normals(47))
+    require(set(counts) <= directions and all(c > 0 for c in counts.values()),
+            "47 direction gate: invalid histogram")
+    missing = directions.difference(counts)
+    require(missing, "47 direction gate: all 48 directions present")
+    require(max(counts.values(), default=0) < 47,
+            "47 direction gate: at least 47 parallel rows")
+    return 3 * (47 + 1) // 2 - 1
+
+
+def test_47_direction_gate(verified_counts):
+    # Deliberately start at the production gate: an earlier slope or census
+    # rejection would not test either pencil condition.
+    affine = verified_counts.copy()
+    affine[(1, 11)] = 1
+    expect_rejection(lambda: check_47_direction_gate(affine),
+                     "47 direction gate: all 48 directions present")
+    parallel = verified_counts.copy()
+    direction, _ = parallel.most_common(1)[0]
+    parallel[direction] = 46
+    require(check_47_direction_gate(parallel) == 71,
+            "47 direction gate: 46 parallel rows must pass")
+    parallel[direction] = 47
+    expect_rejection(lambda: check_47_direction_gate(parallel),
+                     "47 direction gate: at least 47 parallel rows")
 
 
 def odd_local_caps(q, deleted, extra):
@@ -141,6 +170,7 @@ def arithmetic(seed, census, *, double_rays=True):
     direction_counts = Counter(extract_slope(r["p"], r["e"], 47, 1) for r in new)
     report_hist = {(a, b): c for a, b, c in census["core_47"]["directions_with_counts"] if c}
     require(direction_counts == report_hist, "47 direction histogram disagreement")
+    threshold = check_47_direction_gate(direction_counts)
     missing = [n for n in normals(47) if n not in direction_counts]
     require(missing == [(1, 11)] and max(direction_counts.values()) == 7,
             "47 direction gate: no certified nontrivial blocking-set bound")
@@ -168,6 +198,9 @@ def main():
     require(result["escape_floor"] == F(14022278371315184780020918752247, 1444872543306436787500792074240000)
             and result["capped_mean_upper"] == F(892160744931224037349539750405097, 14022278371315184780020918752247)
             and result["terms_capped_at_one"] == 31, "Exact arithmetic regression")
+    test_47_direction_gate(Counter({
+        (a, b): c for a, b, c in census["core_47"]["directions_with_counts"] if c
+    }))
     try:
         arithmetic(seed, census, double_rays=False)
     except ValueError as exc:
@@ -177,7 +210,7 @@ def main():
         raise AssertionError("Replacing the double-ray measures should fail the escape gate")
     for name, val in result.items():
         print(f"{name}: {val} (~{float(val):.11f})")
-    print("47-smooth candidate arithmetic passed; written argument awaits independent review.")
+    print("47-smooth candidate finite arithmetic passed; this is not an unrestricted exclusion.")
 
 
 if __name__ == "__main__":

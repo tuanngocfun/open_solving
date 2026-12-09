@@ -1,6 +1,34 @@
-# Erdős #203: re-audit and next 47-smooth experiment
+# Erdős #203: 47-smooth re-audit and bounded follow-up
 
 **Review baseline:** [nnc2bz at `3e0b736`](https://erdosproblemaday.com/submission/nnc2bz). That review covers the 43-smooth **pure-cover** exclusion for joint orders at most 100,000. It is not a Lean proof or a solution to the original problem. The later maintenance commit does not change the certificate or extend its theorem. The 47-smooth census and the unsuccessful uniform-weight pilot below were the baseline for an improved, independently replayable [doubled-ray proof candidate](SMOOTH_47_CANDIDATE.md). Re-audit that candidate first; the fallback experiments below are only useful if it fails review.
+
+## What the two reviews established
+
+- **Erdős Problem a Day / Claude:** the published 43-smooth review is
+  pinned to `3e0b736`. Its concrete follow-ups were to explain the sole
+  missing-direction source and make the geometry tests reach the intended
+  gates. The 43 maintenance patch does both without changing the certificate.
+- **Gemini 4 Neon:** reported an independent replay of 47-smooth commit
+  [`c9e02f8`](https://github.com/tuanngocfun/open_solving/commit/c9e02f83c9d020a2a2646027b82f56565b816de9),
+  using separate gcd/order and rational-arithmetic code, direct local
+  histograms, and separate checks of mixed 43×47 rows and the reverse lift.
+  It reproduced all 9,639 completeness checks and the exact strict squeeze
+  against 71. This is a model re-audit, not a 47-smooth site verdict. The
+  supplied review is a transcript; its independent script and logs are
+  not part of the repository.
+- **Verification follow-up:** the 47 verifier now tests missing-affine and
+  excessive-parallel directions at the same gate used by the real replay.
+  Filling `(1,11)` must fail, 46 parallel rows must pass the gate, and
+  47 must fail. These synthetic tests intentionally bypass input checks;
+  the production proof still uses recomputed slopes and the pinned census.
+  Reverting the ray weights separately still fails at the escape gate.
+
+For a subsequent independent reviewer: save or attach a clean replay
+script and machine-readable results, record the pinned commit, command
+and dependency versions, and distinguish byte checks, arithmetic
+checks and mathematical reasoning. Ask the site reviewer to examine the
+47 result separately, in particular the offset-independent reverse lift
+and the blocking-set argument. Nothing has been submitted for 47.
 
 ## Reproduce from the repository root
 
@@ -9,12 +37,12 @@ git status --short
 git log -3 --oneline
 git diff 3e0b736..HEAD --exit-code -- erdos-203/combined-screen/smooth_43_certificate.json
 python3 erdos-203/combined-screen/verify_smooth_43_exclusion.py
-python3 erdos-203/combined-screen/screen_smooth_47.py --full
+python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full
 # For the pilot only, in an environment with gmpy2 2.3.2 and sympy 1.14.0:
 python3 erdos-203/combined-screen/pilot_smooth_47_bounds.py > /tmp/erdos-203-smooth47-bounds.json
 ```
 
-The first two Python checks require only the standard library. Do not use Python optimization for the 43 verifier. The fast census (omit `--full`) rebuilds the 899 new indices on the pinned 43 seed. The full run independently checks gcd residuals at all 9,639 eligible indices, including all 8,740 old indices. Neither mode rewrites the reference JSON unless asked to with `--write-report`. This run's PDF was built from `paper.typ` with Typst 0.15.2.
+The first two Python checks require only the standard library. Run without Python optimization (both verifiers check the 43 seed using assertions). The fast 47 replay (omit `--full`) rebuilds the 899 new indices on the pinned 43 seed. The full run independently checks gcd residuals at all 9,639 eligible indices, including all 8,740 old indices. Neither mode rewrites the reference JSON unless asked to with `--write-report`. This run's PDF was built from `paper.typ` with Typst 0.15.2.
 
 ### 43-smooth maintenance acceptance criteria
 
@@ -46,10 +74,10 @@ The script emits exact fractions and forest edges. Rounding below is only for re
 
 A negative lower bound is vacuous, not a measured negative probability. These are bounds for this strategy and these edge sets, not impossibility results for better measures. The two marginal means do **not** guarantee a common good point.
 
-## Next task for Neon 4
+## Original re-audit brief
 
 **First: try to break the [47-smooth candidate](SMOOTH_47_CANDIDATE.md).** Run
-`python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full` and then build an independent replay. The doubled-ray weights give a positive floor ≈0.00970485 and exact capped mean ≈63.62452 < 71. Do not advance to the fallback experiments unless you find a flaw; do not submit based on our replay alone.
+`python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full` and then build an independent replay. The doubled-ray weights give a positive floor ≈0.00970485 and exact capped mean ≈63.62452 < 71. This is the brief issued before Neon’s report above. Do not submit based on our replay alone.
 
 ### Fallback only if the candidate fails re-audit
 

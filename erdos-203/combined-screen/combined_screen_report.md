@@ -13,6 +13,8 @@ Reproduce on Linux with Python 3, SymPy and gmpy2 using `python3 combined_screen
 
 The [overlap verifier](verify_overlap_pools.py) replays the exclusions for joint orders up to 20,000 and for 41-smooth joint orders up to 100,000. The [43-smooth verifier](verify_smooth_43_exclusion.py) replays the finite calculations for the pure-cover exclusion at 43-smooth joint orders up to 100,000 from the [2,156-prime certificate](smooth_43_certificate.json). The [manuscript](../binomial-hybrids/paper.pdf) gives the proofs.
 
+The separate [47-smooth pure-cover candidate](SMOOTH_47_CANDIDATE.md) applies only to joint orders at most 100,000 inside the exact 47-smooth pool. Neon reported an independent replay of the pinned candidate; this is not an Erdős Problem a Day verdict. See [audit status and reproduction](NEON_REAUDIT.md). The four baseline values below are unchanged.
+
 | Group | Pool | Size | Completeness | $L_{19}$ (pass $\ge 1$) | $L_{\mathrm{Thm2}}$ (pass $\ge 1$) | $W_{19}$ (pass $\ge 1$) | $W_{\mathrm{peel}}$ (pass $\ge 1$) | Baseline result | Follow-up exclusion |
 |---|---|---:|---|---|---|---|---|---|---|
 | A (Calibration) | `N17_complete` | 192 | Complete for period N17 (12,252,240) | `0/1` (0.000000, FAIL) | `70/1` (70.000000, PASS) | `93511/165888` (0.563700, FAIL) | `93511/165888` (0.563700, FAIL) | Excluded | — |
@@ -41,7 +43,7 @@ The [overlap verifier](verify_overlap_pools.py) replays the exclusions for joint
 | D (N19 U Smooth) | `N19_union_Smooth_41_le100000` | 2046 | Explicit subset (N19 U 41-smooth e_p <= 100,000) | `103.799962` (PASS) | `1404.911488` (PASS) | `1.158262` (PASS) | `1.004961` (PASS) | Passes all four | — |
 | D (Smooth <= 100k) | `Smooth_43_le100000` | 2156 | Complete for 43-smooth e_p <= 100,000 (NOT complete for period) | `105.800480` (PASS) | `1468.051023` (PASS) | `1.217142` (PASS) | `1.027809` (PASS) | Passes all four | [Excluded](verify_smooth_43_exclusion.py) |
 | D (N19 U Smooth) | `N19_union_Smooth_43_le100000` | 2238 | Explicit subset (N19 U 43-smooth e_p <= 100,000) | `105.800480` (PASS) | `1550.051023` (PASS) | `1.217616` (PASS) | `1.028208` (PASS) | Passes all four | — |
-| D (Smooth <= 100k) | `Smooth_47_le100000` | 2339 | Complete for 47-smooth e_p <= 100,000 (NOT complete for period) | `107.571603` (PASS) | `1609.074278` (PASS) | `1.251979` (PASS) | `1.056118` (PASS) | Passes all four | — |
+| D (Smooth <= 100k) | `Smooth_47_le100000` | 2339 | Complete for 47-smooth e_p <= 100,000 (NOT complete for period) | `107.571603` (PASS) | `1609.074278` (PASS) | `1.251979` (PASS) | `1.056118` (PASS) | Passes all four | [47-smooth candidate, independently replayed](SMOOTH_47_CANDIDATE.md) |
 | D (N19 U Smooth) | `N19_union_Smooth_47_le100000` | 2421 | Explicit subset (N19 U 47-smooth e_p <= 100,000) | `107.571603` (PASS) | `1691.074278` (PASS) | `1.252453` (PASS) | `1.056517` (PASS) | Passes all four | — |
 | D (Smooth <= 100k) | `Smooth_53_le100000` | 2506 | Complete for 53-smooth e_p <= 100,000 (NOT complete for period) | `108.886463` (PASS) | `1739.349750` (PASS) | `1.282000` (PASS) | `1.072483` (PASS) | Passes all four | — |
 | D (N19 U Smooth) | `N19_union_Smooth_53_le100000` | 2588 | Explicit subset (N19 U 53-smooth e_p <= 100,000) | `108.886463` (PASS) | `1821.349750` (PASS) | `1.282474` (PASS) | `1.072882` (PASS) | Passes all four | — |

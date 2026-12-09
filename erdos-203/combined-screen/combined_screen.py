@@ -682,9 +682,12 @@ def render_markdown_report(summary: dict) -> str:
         "",
         "The [overlap verifier](verify_overlap_pools.py) replays the exclusions for joint orders up to 20,000 and for 41-smooth joint orders up to 100,000. The [43-smooth verifier](verify_smooth_43_exclusion.py) replays the finite calculations for the pure-cover exclusion at 43-smooth joint orders up to 100,000 from the [2,156-prime certificate](smooth_43_certificate.json). The [manuscript](../binomial-hybrids/paper.pdf) gives the proofs.",
         "",
+        "The separate [47-smooth pure-cover candidate](SMOOTH_47_CANDIDATE.md) applies only to joint orders at most 100,000 inside the exact 47-smooth pool. Neon reported an independent replay of the pinned candidate; this is not an Erdős Problem a Day verdict. See [audit status and reproduction](NEON_REAUDIT.md). The four baseline values below are unchanged.",
+        "",
         "| Group | Pool | Size | Completeness | $L_{19}$ (pass $\\ge 1$) | $L_{\\mathrm{Thm2}}$ (pass $\\ge 1$) | $W_{19}$ (pass $\\ge 1$) | $W_{\\mathrm{peel}}$ (pass $\\ge 1$) | Baseline result | Follow-up exclusion |",
         "|---|---|---:|---|---|---|---|---|---|---|",
     ]
+    candidates = {"Smooth_47_le100000": "SMOOTH_47_CANDIDATE.md"}
     for res in summary["results"]:
         def cell(key: str) -> str:
             info = res[key]
@@ -696,7 +699,13 @@ def render_markdown_report(summary: dict) -> str:
 
         verdict = "Passes all four" if res["pass"]["ALL"] else "Excluded"
         verifier = follow_ups.get(res["name"])
-        follow_up = f"[Excluded]({verifier})" if verifier else "—"
+        candidate = candidates.get(res["name"])
+        if verifier:
+            follow_up = f"[Excluded]({verifier})"
+        elif candidate:
+            follow_up = f"[47-smooth candidate, independently replayed]({candidate})"
+        else:
+            follow_up = "—"
         lines.append(
             f"| {res['group']} | `{res['name']}` | {res['size']} | {res['completeness']} | "
             f"{cell('L19')} | {cell('L_Thm2')} | {cell('W19')} | {cell('W_peel')} | {verdict} | {follow_up} |"

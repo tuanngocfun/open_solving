@@ -7,7 +7,7 @@
 python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full
 ```
 
-Without `--full`, this rechecks the 899 new order indices using the pinned 43-smooth seed; the full run checks all 9,639 gcd residuals. Both runs recompute the local histograms, exact bounds, directions and the negative control. For the failed uniform-weight pilot and the reviewer checklist, see [NEON_REAUDIT.md](NEON_REAUDIT.md).
+Without `--full`, this rechecks the 899 new order indices using the pinned 43-smooth seed; the full run checks all 9,639 gcd residuals. Both runs recompute the local histograms, exact bounds, directions and the negative controls. For Neon’s reported replay of the pinned candidate, the geometry regression fixtures, and the failed uniform-weight pilot, see [NEON_REAUDIT.md](NEON_REAUDIT.md).
 
 ## 1. Pool, local equations and peeling
 
@@ -58,4 +58,4 @@ Reverse the recorded peeling rounds, as in Lemma 4 of the [covering-system manus
 3. Recompute the product weights, L, and exact mean without importing this verifier. Replacing the doubled rays with uniform mass on the same support must fail the direct escape test. Check the projective duality bound and reverse lift separately from the arithmetic.
 4. Only after those checks, draft a new submission pinned to this revision. Do not describe the 43 review as having verified this extension.
 
-The doubled-ray construction was found during the GPT-6.2 Astra audit; the Dot implemented the independently structured replay and proof note. A later Neon review should be recorded separately rather than credited in advance.
+The doubled-ray construction was found during the GPT-6.2 Astra audit; the Dot implemented the independently structured replay and proof note. Neon’s subsequent review of the pinned candidate is recorded separately in [NEON_REAUDIT.md](NEON_REAUDIT.md).
