@@ -117,6 +117,38 @@ direction mod 23 but wrong mod 529), or replacing the `41²` upper
 modulus with a conflicting `43²` are all rejected by both the Lean
 build and the independent data check.
 
+## All five prime-square blocks on the same CRT grid
+
+[PeelSquareBatch.lean](PeelSquareBatch.lean) verifies the three remaining
+prime-square blocks: `(31,2)` has **15** rows, `(37,2)` has **11**,
+and `(41,2)` has **8**. The exact mod-`q²` projected power
+certificates and local proof use the same coefficient-one argument
+as for 23 and 43. The Lean build checks that the five block lists
+contain **61 distinct primes**; the Python data replay rebuilds them
+independently from the certificate (including their exact joint
+orders and normalized slopes).
+
+The theorem `actual_round_one_square_batch` ends in **one** exponent
+pair: for arbitrary lower digits and targets it preserves the five
+lower residues, misses all 61 original prime targets, and realizes
+any prescribed residues at the other **nine** upper moduli. It composes
+via `assemble_local_blocks`, a generic interface that can later
+admit larger prime powers without replacing the CRT argument. It
+does not assume simultaneous avoidance at the five verified blocks
+as a separate premise: each supplies its own formally checked lift.
+
+Mutation checks: both Lean and the data replay reject omitting the
+`5477` row, changing the `44207` slope from `909` to `940`
+(same normal mod 31, wrong mod 961), or replacing `29³` with a
+conflicting `31³`. A separate direct-power smoke test also checked
+30 seeded examples with independently chosen targets and nine other
+cell residues; this is supplementary testing, not the proof.
+
+The unresolved cells are `2^16, 3^9, 5^6, 7^5, 11^3, 13^3, 17^3,
+19^3, 29^3`. Their local avoidance proofs and the later rounds remain
+outside this result. The `(29,3)` block is a small next test of an
+arbitrary-power lemma: its only row is `p=48779` in the recorded pool.
+
 ## Remaining application obligations
 
 1. For **each arbitrary offset vector**, encode the original prime-hit
@@ -136,7 +168,7 @@ build and the independent data check.
    before claiming an end-to-end Lean theorem. It is not declared as
    a project axiom here.
 4. Prove the local avoidance and lower-residue preservation for the
-   twelve remaining first-round blocks, and connect the later rounds.
+   nine remaining higher-power first-round blocks, and connect the later rounds.
    Instantiate the preservation and charging implications for all
    actual rows, including previously restored ones. The CRT machinery
    now combines those local results once furnished.

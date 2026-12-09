@@ -14,7 +14,7 @@ build_dir=$(mktemp -d)
 trap 'rm -rf -- "$build_dir"' EXIT
 export LEAN_PATH=$build_dir
 
-for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT; do
+for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch; do
   "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
     | tee -a "$build_dir/axioms.txt"
 done
@@ -66,6 +66,13 @@ awk -F "\047" '
     expected["Erdos203.PeelRoundCRT.other_round_one_coprime"] = 1
     expected["Erdos203.PeelRoundCRT.other_round_one_coprime_to_23_and_43"] = 1
     expected["Erdos203.PeelRoundCRT.actual_round_one_grid"] = 1
+    expected["Erdos203.PeelSquareBatch.block_counts"] = 1
+    expected["Erdos203.PeelSquareBatch.block_arithmetic"] = 1
+    expected["Erdos203.PeelSquareBatch.assemble_local_blocks"] = 1
+    expected["Erdos203.PeelSquareBatch.square_batch_grid_coprime"] = 1
+    expected["Erdos203.PeelSquareBatch.square_batch_distinct_rows"] = 1
+    expected["Erdos203.PeelSquareBatch.square_batch_row_count"] = 1
+    expected["Erdos203.PeelSquareBatch.actual_round_one_square_batch"] = 1
     expected["SmoothFiberInterface.escape_full_of_capped_certificate"] = 1
     expected["SmoothFiberInterface.strict_on_scaled_caps"] = 1
     expected["SmoothFiberInterface.escape_core_of_capped_certificate"] = 1
@@ -131,4 +138,4 @@ awk -F "\047" '
     if (bad) exit 1
   }
 ' "$build_dir/axioms.txt"
-printf 'All seven modules built; audited declarations use only the standard axiom allowlist.\n'
+printf 'All eight modules built; audited declarations use only the standard axiom allowlist.\n'

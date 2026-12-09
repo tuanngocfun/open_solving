@@ -1,4 +1,4 @@
-"""Rebuild the Lean (23,2), (43,2), and round-one CRT data from the reviewed JSON."""
+"""Rebuild all five first-round prime-square blocks and CRT data from the reviewed JSON."""
 
 from math import isqrt
 from pathlib import Path
@@ -6,7 +6,7 @@ import json
 import re
 
 HERE = Path(__file__).resolve().parent
-EXPECTED_COUNTS = {23: 21, 43: 6}
+EXPECTED_COUNTS = {23: 21, 31: 15, 37: 11, 41: 8, 43: 6}
 
 
 def require(condition, message):
@@ -43,31 +43,39 @@ def recompute(cert, q=43):
     return sorted(proof_rows)
 
 
-def verify_rows(source, expected):
-    match = re.search(r"^def rows : List Row :=\s*\[([^\]]*)\]", source, re.MULTILINE)
+def verify_rows(source, expected, name="rows"):
+    match = re.search(rf"^def {re.escape(name)} : List Row :=\s*\[([^\]]*)\]", source, re.MULTILINE)
     require(match is not None, "Lean row declaration missing")
     entries = re.findall(r"⟨\s*(\d+),\s*(\d+),\s*(\d+)⟩", match[1])
     observed = [tuple(map(int, entry)) for entry in entries]
     require(observed == expected, "Lean rows differ from the independently rebuilt block data")
 
 
-def verify_grid(source, first_round):
-    match = re.search(r"^def otherRoundOneModuli : List Nat :=\s*\[([^\]]*)\]",
+def verify_grid(source, first_round, name="otherRoundOneModuli", omitted=(23, 43)):
+    match = re.search(rf"^def {re.escape(name)} : List Nat :=\s*\[([^\]]*)\]",
                       source, re.MULTILINE)
     require(match is not None, "Lean round-one grid declaration missing")
     observed = [tuple(map(int, part.strip().split("^"))) for part in match[1].split(",")]
-    expected = [(q, j) for q, j, _ in first_round if (q, j) not in {(23, 2), (43, 2)}]
+    expected = [(q, j) for q, j, _ in first_round if not (q in omitted and j == 2)]
     require(observed == expected, "Lean CRT grid differs from the recorded first round")
 
 
 if __name__ == "__main__":
     cert = json.loads((HERE.parent / "combined-screen" / "smooth_43_certificate.json").read_text())
     blocks = {}
-    for q in (23, 43):
+    batch = (HERE / "PeelSquareBatch.lean").read_text()
+    for q in EXPECTED_COUNTS:
         blocks[q] = recompute(cert, q)
-        verify_rows((HERE / f"Peel{q}Layer.lean").read_text(), blocks[q])
-        print(f"All {len(blocks[q])} ({q},2) rows match:", blocks[q])
-    require({p for p, _, _ in blocks[23]}.isdisjoint(p for p, _, _ in blocks[43]),
-            "23 and 43 blocks should have disjoint prime rows")
-    verify_grid((HERE / "PeelRoundCRT.lean").read_text(), cert["smooth43_peel_rounds"][0])
-    print("All 14 upper moduli match the round-one ledger.")
+        if q in (23, 43):
+            verify_rows((HERE / f"Peel{q}Layer.lean").read_text(), blocks[q])
+        else:
+            verify_rows(batch, blocks[q], f"rows{q}")
+        print(f"All {len(blocks[q])} ({q},2) rows match.")
+    ids = [p for rows in blocks.values() for p, _, _ in rows]
+    require(len(set(ids)) == len(ids) == 61, "expected 61 distinct prime-square rows")
+    first_round = cert["smooth43_peel_rounds"][0]
+    require({q for q, j, _ in first_round if j == 2} == set(EXPECTED_COUNTS),
+            "prime-square block coverage differs from the first round")
+    verify_grid((HERE / "PeelRoundCRT.lean").read_text(), first_round)
+    verify_grid(batch, first_round, "remainingModuli", EXPECTED_COUNTS)
+    print("All 61 rows are distinct; the five verified and nine external cells match the ledger.")
