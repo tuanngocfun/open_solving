@@ -37,36 +37,22 @@ HERE = Path(__file__).resolve().parent
 CERT_PATH = HERE / "smooth_43_certificate.json"
 
 SMOOTH_43_PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]
-MR_BASES_DET = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37)
 
 
-def is_prime_det(n: int) -> bool:
-    """Deterministic primality check for n < 3.317 * 10^24 via trial division + Miller-Rabin."""
+def is_prime_exact(n: int) -> bool:
+    """Exact deterministic primality check by 6k +- 1 trial division through math.isqrt(n)."""
     if n < 2:
         return False
-    for q in (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37):
-        if n == q:
-            return True
-        if n % q == 0:
-            return False
-    if n < 41 * 41:
+    if n in (2, 3):
         return True
-    assert n < 3_317_044_064_679_887_385_961_981, f"Prime {n} exceeds deterministic MR bound"
-    d = n - 1
-    s = 0
-    while d % 2 == 0:
-        d //= 2
-        s += 1
-    for a in MR_BASES_DET:
-        x = pow(a, d, n)
-        if x == 1 or x == n - 1:
-            continue
-        for _ in range(s - 1):
-            x = (x * x) % n
-            if x == n - 1:
-                break
-        else:
+    if n % 2 == 0 or n % 3 == 0:
+        return False
+    limit = math.isqrt(n)
+    d = 5
+    while d <= limit:
+        if n % d == 0 or n % (d + 2) == 0:
             return False
+        d += 6
     return True
 
 
@@ -223,7 +209,7 @@ def verify_certificate(cert: dict) -> dict:
     for row in rows43:
         p = row["p"]
         o2, o3, e = row["o2"], row["o3"], row["e"]
-        if p <= 3 or p in seen_ps or not is_prime_det(p):
+        if p <= 3 or p in seen_ps or not is_prime_exact(p):
             raise ValueError(f"Invalid or duplicate prime {p}")
         seen_ps.add(p)
         if e > 100_000 or math.lcm(o2, o3) != e:

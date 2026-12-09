@@ -11,7 +11,7 @@ This script independently verifies (using ONLY the Python standard library):
      peeling thresholds, exact W_peel match, and full-survivor {2, 3} | {>= 5} bounds:
      - OrderCap_20000_complete (950 survivors):  < 1 (excluded)
      - Smooth_41_le100000     (1,855 survivors): < 1 (excluded)
-     - Smooth_43_le100000     (2,040 survivors): > 1 (survives, remains open)
+     - Smooth_43_le100000     (2,040 survivors): > 1 (overlap test inconclusive; excluded by verify_smooth_43_exclusion.py)
 """
 from __future__ import annotations
 
@@ -190,7 +190,11 @@ def main() -> None:
         assert s_a_full < 1 and s_b_full < 1
         bound_full = orig - s_a_full * s_b_full
         assert bound_full == exp_bound
-        verdict = "EXCLUDED (< 1)" if bound_full < 1 else "SURVIVES (>= 1, remains open)"
+        verdict = (
+            "EXCLUDED (< 1)"
+            if bound_full < 1
+            else "Overlap test inconclusive (>= 1); see verify_smooth_43_exclusion.py"
+        )
         print(f"  {pool_name} ({len(pool_surv)} survivors):")
         print(f"    W_peel = {orig} ({float(orig):.10f})")
         print(f"    S_A = {s_a_full} ({float(s_a_full):.10f}), S_B = {s_b_full} ({float(s_b_full):.10f})")
