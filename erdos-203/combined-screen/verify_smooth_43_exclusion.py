@@ -18,7 +18,8 @@ What this script certifies starting from smooth_43_certificate.json (2,156 prime
      - The 185 primes occupy 43 of 44 directions mod 43 (normalized pair (1, 40) absent,
        max parallel multiplicity 13 < 43), so Blokhuis's theorem on PG(2, 43)* forces at
        least 3*(43+1)/2 - 1 = 65 active 43-primes on every escaping fiber -> CONTRADICTION!
-  4. Negative self-tests reject a tampered peeling count and a synthetic (1, 40) slope.
+  4. Check the provenance of the missing direction and exercise both pencil gates.
+     Separate end-to-end tampering tests reject altered peeling counts and slopes.
 
 Scope: Pool completeness across all 43-smooth orders 1 <= d <= 100,000 is established by
 combined_screen.py; this stdlib verifier certifies every theorem/certificate step from the
@@ -30,6 +31,7 @@ import copy
 import json
 import math
 from collections import Counter
+from collections.abc import Iterable
 from fractions import Fraction
 from pathlib import Path
 
@@ -194,8 +196,32 @@ def mu_other_weight(
     return w
 
 
+def check_43_direction_gate(
+    normals: Iterable[tuple[int, int]],
+) -> tuple[int, list[tuple[int, int]], int, int]:
+    """Return the line-cover bound only if neither kind of pencil is possible.
+
+    Input is a multiset of canonical mod-43 line normals. Counting rows rather
+    than distinct affine lines is conservative when several primes give the
+    same line. Arithmetic validation of the normals is done by the caller.
+    """
+    all_dirs = [(1, v) for v in range(43)] + [(0, 1)]
+    dirs = Counter(normals)
+    if not dirs or not dirs.keys() <= set(all_dirs):
+        raise ValueError("Direction gate: expected nonempty canonical mod-43 normals")
+    missing_dirs = [d for d in all_dirs if d not in dirs]
+    max_mult = max(dirs.values())
+    if not missing_dirs:
+        raise ValueError("Direction gate: all 44 directions present (affine pencil possible)")
+    if max_mult >= 43:
+        raise ValueError("Direction gate: at least 43 parallel rows (parallel pencil possible)")
+    return len(dirs), missing_dirs, max_mult, 65
+
+
 def verify_certificate(cert: dict) -> dict:
     """Verify every step of the Smooth_43_le100000 pure-cover exclusion."""
+    if not __debug__:
+        raise RuntimeError("Assertions are required: run without Python -O or PYTHONOPTIMIZE")
     rows43 = cert["rows"]
     if len(rows43) != 2156:
         raise ValueError(f"Expected 2,156 rows, got {len(rows43)}")
@@ -346,16 +372,20 @@ def verify_certificate(cert: dict) -> dict:
     assert capped_count == 21
     assert max_avg_active == Fraction(78759170127806510076987, 1530065992539070604047)
 
-    # Blokhuis (1994) nontrivial blocking-set conditions on F_43^2
-    dirs = Counter(tuple(r["odd_slopes"]["43"]) for r in core_div43)
-    all_dirs = [(1, v) for v in range(43)] + [(0, 1)]
-    missing_dirs = [d for d in all_dirs if d not in dirs]
-    max_mult = max(dirs.values())
-    if len(missing_dirs) == 0 or max_mult >= 43:
-        raise ValueError(
-            f"Blocking-set nontriviality failed: missing={missing_dirs}, max_mult={max_mult}"
-        )
-    blokhuis_bound = (3 * (43 + 1)) // 2 - 1  # 65 active affine lines needed on every escaping fiber
+    # Recomputed normals on the core rule out both projective pencils.
+    core_normals = [tuple(r["odd_slopes"]["43"]) for r in core_div43]
+    distinct_dirs, missing_dirs, max_mult, blokhuis_bound = check_43_direction_gate(core_normals)
+    if missing_dirs != [(1, 40)]:
+        raise ValueError(f"Unexpected missing mod-43 directions: {missing_dirs}")
+    missing_sources = [r for r in rows_div43 if r["odd_slopes"]["43"] == [1, 40]]
+    if (
+        len(missing_sources) != 1
+        or missing_sources[0]["p"] != 73961
+        or missing_sources[0]["e"] != 2**3 * 5 * 43**2
+        or missing_sources[0] not in peeled_43_sq
+        or not any(r == 43 and j == 2 for r, j, _ in cert["smooth43_peel_rounds"][0])
+    ):
+        raise ValueError("Missing-direction provenance failed: expected p=73961 peeled at (43,2)")
     if not (max_avg_active < blokhuis_bound):
         raise ValueError(f"Contradiction failed: {float(max_avg_active)} >= {blokhuis_bound}")
 
@@ -363,11 +393,24 @@ def verify_certificate(cert: dict) -> dict:
         "e_min": e_min,
         "max_avg_active": max_avg_active,
         "capped_count": capped_count,
-        "distinct_dirs": len(dirs),
+        "distinct_dirs": distinct_dirs,
         "missing_dirs": missing_dirs,
         "max_mult": max_mult,
         "blokhuis_bound": blokhuis_bound,
+        "core_normals": core_normals,
     }
+
+
+def expect_rejection(check, expected_prefix: str) -> None:
+    """Require the intended rejection, not merely any failure upstream."""
+    try:
+        check()
+    except ValueError as exc:
+        if not str(exc).startswith(expected_prefix):
+            raise AssertionError(f"Expected {expected_prefix!r}, got {str(exc)!r}") from exc
+        print(f"Negative self-test passed: {exc}")
+    else:
+        raise AssertionError(f"Expected rejection: {expected_prefix}")
 
 
 def main() -> None:
@@ -384,29 +427,37 @@ def main() -> None:
         f"  F_43^2 geometry: {res['distinct_dirs']}/44 directions occupied, missing {res['missing_dirs']}, "
         f"max multiplicity {res['max_mult']} < 43 -> Blokhuis bound >= {res['blokhuis_bound']}."
     )
+    print("  Missing (1, 40) is supplied only by p=73961 before peeling at (43,2).")
     print(f"  CONTRADICTION: {float(res['max_avg_active']):.6f} < {res['blokhuis_bound']} -> NO PURE COVER IN Smooth_43_le100000!")
 
-    # Negative self-test 1: altered peeling count in smooth43_peel_rounds
+    # End-to-end fixtures still exercise the input-validation checks.
     bad_peel = copy.deepcopy(cert)
     for entry in bad_peel["smooth43_peel_rounds"][0]:
         if entry[0] == 23:
             entry[2] = 23
-    try:
-        verify_certificate(bad_peel)
-        raise AssertionError("Expected altered peel count to fail")
-    except ValueError as exc:
-        print(f"Negative self-test 1 passed (rejected altered peel count: {exc})")
+    expect_rejection(lambda: verify_certificate(bad_peel), "Peel count mismatch")
 
-    # Negative self-test 2: synthetic mutation filling missing (1, 40) direction
-    bad_dir = copy.deepcopy(cert)
-    surv41_set = {r["p"] for r in replay_peeling([r for r in cert["rows"] if "43" not in r["fd"]], cert["smooth41_peel_rounds"])}
-    target_row = next(r for r in bad_dir["rows"] if "43" in r["fd"] and r["p"] not in surv41_set and r["fd"].get("43") == 1)
-    target_row["odd_slopes"]["43"] = [1, 40]
-    try:
-        verify_certificate(bad_dir)
-        raise AssertionError("Expected missing-direction mutation to fail")
-    except ValueError as exc:
-        print(f"Negative self-test 2 passed (rejected tampered mod-43 slope: {exc})")
+    bad_slope = copy.deepcopy(cert)
+    target = next(r for r in bad_slope["rows"] if r["p"] == 173)
+    target["odd_slopes"]["43"] = [1, 40]
+    expect_rejection(lambda: verify_certificate(bad_slope), "Odd slope mismatch mod 43 for p=173")
+
+    # These two synthetic geometry fixtures start at the gate by design.
+    # Adding a projection does not reintroduce p=73961 into the verified core.
+    normals = res["core_normals"]
+    restored = tuple(next(r for r in cert["rows"] if r["p"] == 73961)["odd_slopes"]["43"])
+    expect_rejection(
+        lambda: check_43_direction_gate([*normals, restored]),
+        "Direction gate: all 44 directions present",
+    )
+    direction, multiplicity = Counter(normals).most_common(1)[0]
+    at_limit = [*normals, *([direction] * (42 - multiplicity))]
+    if check_43_direction_gate(at_limit)[2] != 42:
+        raise AssertionError("Expected 42 parallel rows to pass the direction gate")
+    expect_rejection(
+        lambda: check_43_direction_gate([*at_limit, direction]),
+        "Direction gate: at least 43 parallel rows",
+    )
 
     print("\nScope note: Completeness of the 2,156-prime table for 43-smooth 1 <= d <= 100,000 is established separately by combined_screen.py.")
 
