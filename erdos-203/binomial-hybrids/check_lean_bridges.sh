@@ -11,12 +11,13 @@ if [[ $version != 'Lean (version 4.19.0,'* ]]; then
 fi
 
 python3 gen_peel_round1_survivors.py --check
+python3 gen_smooth43_fiber_caps.py --check
 
 build_dir=$(mktemp -d)
 trap 'rm -rf -- "$build_dir"' EXIT
 export LEAN_PATH=$build_dir
 
-for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound2Blocks PeelRound1Rows PeelRound1Preservation Peel43Restore; do
+for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound2Blocks PeelRound1Rows PeelRound1Preservation Peel43Restore Smooth43FiberCaps Smooth43CoreBridge; do
   "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
     | tee -a "$build_dir/axioms.txt"
 done
@@ -133,6 +134,16 @@ awk -F "\047" '
     expected["Erdos203.Peel43Restore.listed_pool_count"] = 1
     expected["Erdos203.Peel43Restore.restore_second_round"] = 1
     expected["Erdos203.Peel43Restore.restore_full_pool"] = 1
+    expected["Erdos203.Smooth43FiberCaps.fiber_count"] = 1
+    expected["Erdos203.Smooth43FiberCaps.fiber_rows_match"] = 1
+    expected["Erdos203.Smooth43FiberCaps.floor_pos"] = 1
+    expected["Erdos203.Smooth43FiberCaps.exact_scaled_budget"] = 1
+    expected["Erdos203.Smooth43FiberCaps.cap_count"] = 1
+    expected["Erdos203.Smooth43CoreBridge.combine_coordinates"] = 1
+    expected["Erdos203.Smooth43CoreBridge.old_hit_independent"] = 1
+    expected["Erdos203.Smooth43CoreBridge.projected_value_independent"] = 1
+    expected["Erdos203.Smooth43CoreBridge.new_hit_implies_active"] = 1
+    expected["Erdos203.Smooth43CoreBridge.escape_listed43_of_bounds"] = 1
     expected["SmoothFiberInterface.escape_full_of_capped_certificate"] = 1
     expected["SmoothFiberInterface.strict_on_scaled_caps"] = 1
     expected["SmoothFiberInterface.escape_core_of_capped_certificate"] = 1
@@ -198,4 +209,4 @@ awk -F "\047" '
     if (bad) exit 1
   }
 ' "$build_dir/axioms.txt"
-printf 'All 15 modules built; audited declarations use only the standard axiom allowlist.\n'
+printf 'All 17 modules built; audited declarations use only the standard axiom allowlist.\n'

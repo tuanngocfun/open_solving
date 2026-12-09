@@ -13,6 +13,7 @@ bash check_lean_bridges.sh
 python3 verify_peel43_rows.py
 python3 verify_peel_higher_rows.py --fixtures
 python3 verify_peel_two_rounds.py
+python3 verify_smooth43_fiber_bridge.py
 ```
 
 Set `LEAN_BIN` to the path of a Lean 4.19.0 executable if not using elan.
@@ -232,27 +233,46 @@ The independent Python test additionally exhibits a change in the
 original hit at that prime and checks 20 full two-round lifts using
 direct modular powers.
 
+### Concrete weighted interface for the mod-43 fiber
+
+[Smooth43FiberCaps.lean](Smooth43FiberCaps.lean) checks that the 185
+exported rows are exactly the 43-divisible rows of the actual
+2,040-row Lean core. It recomputes the capped sum and the count of 21
+capped terms, using the common denominator 118020076416648806400000.
+The ratio is exactly 78759170127806510076987 / 1530065992539070604047,
+strictly below 65. The table is reproduced by
+`python3 gen_smooth43_fiber_caps.py --check` from the unchanged pinned
+JSON and the Python replay. These row data and exact arithmetic do not
+prove that the exported bounds hold for all target choices.
+
+[Smooth43CoreBridge.lean](Smooth43CoreBridge.lean) uses a real pair of
+CRT coordinates: the base period is the Round 2 lower period divided
+by 43, and the final fiber is `Fin 43 × Fin 43`. Lean proves that each
+old core hit is independent of the fiber. For a fresh row, the base
+event is the original equation raised to the 43rd power: Lean proves
+that an original hit at any point of the fiber implies this projected
+event. The model does not assume that the converse holds for a given
+fiber point. The theorem `escape_listed43_of_bounds` applies the
+checked capped sum to those actual predicates and calls both reverse
+lifts. The mass scale is an arbitrary positive multiple of the
+certificate scale, so actual point weights may use a larger common
+denominator.
+
 ## Remaining application obligations
 
-1. For **each arbitrary offset vector**, encode the original prime-hit
-   events and the CRT fiber over the other primary coordinates. Identify
-   the surviving old and new lists with one occurrence per prime.
-2. Prove pool completeness and connect arithmetic data to that
-   encoding. Establish, for each fixed offset vector, the actual product
-   measure, the positive escape floor, and every old-coordinate
-   activation cap (including mixed rows). Clear a common denominator of
-   all weights, the floor, and the caps. Show the finite weighted sums
-   satisfy the exact hypotheses of the interface. A Python table replay
-   does not discharge these Lean propositions.
-3. Prove the geometry hypothesis: the active rows become affine lines
-   with the verified normals and multiplicities, and adding the line
-   at infinity and dualizing gives a nontrivial blocking set. Import or
-   formalize the applicable [Blokhuis theorem](https://doi.org/10.1007/BF01305953)
-   before claiming an end-to-end Lean theorem. It is not declared as
-   a project axiom here.
-4. Connect the weighted and geometric core-existence argument to the
-   concrete `round2Core` predicates. The composed lift is already
-   proved for any supplied core escape.
+1. For each arbitrary target vector, construct the actual complementary
+   measure, prove the positive escape floor for the 1,855 old predicates,
+   and prove the 185 projected activation caps under that same measure.
+   These bounds are explicit hypotheses of `escape_listed43_of_bounds`.
+2. Prove the geometric cover implication for the actual fresh hit
+   equations: connect them to affine lines with the verified normals
+   and multiplicities, then add the line at infinity and dualize. Import
+   or formalize the applicable [Blokhuis theorem](https://doi.org/10.1007/BF01305953)
+   before claiming an end-to-end Lean theorem. The cover threshold of
+   65 is an explicit hypothesis, not a project axiom.
+3. Prove pool completeness and connect the pinned list to the
+   mathematical universe of 43-smooth orders at most 100,000. The
+   conditional Lean theorem concludes avoidance of the listed pool.
 
 Review checklist: the inequality must be strict; the escape floor must
 be positive; the geometric threshold must count the same rows as the
