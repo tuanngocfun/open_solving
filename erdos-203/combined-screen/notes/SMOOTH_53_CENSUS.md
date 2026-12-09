@@ -5,9 +5,9 @@ The cutoff is joint order `e_p <= 100,000`. Reproduce from the root with
 Python 3.10+ and the standard library:
 
 ```sh
-python3 erdos-203/combined-screen/screen_smooth_53.py --full
-python3 erdos-203/combined-screen/check_ray_cap_frontier.py
-python3 erdos-203/combined-screen/pilot_smooth_53_anchors.py
+python3 erdos-203/combined-screen/tools/screen_smooth_53.py --full
+python3 erdos-203/combined-screen/tools/check_ray_cap_frontier.py
+python3 erdos-203/combined-screen/tools/pilot_smooth_53_anchors.py
 ```
 
 The full run divides out known factors from the gcd at every one of
@@ -76,3 +76,8 @@ bounds or show that a cover exists.
   their script, the clean-run command and the first failed inequality
   or exact positive slack. Keep this work separate from the 47-smooth
   submission candidate.
+
+The [swapped-fiber pilot](SWAPPED_53_PILOT.md) tried putting 53 in the base and
+using 47 as the final fiber. Optimizing the split for its winning anchor
+pair improved the certified lower bound to about `-0.00396651`, still
+nonpositive. The pilot did not certify a conditional mean or an exclusion.

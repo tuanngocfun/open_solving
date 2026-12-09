@@ -6,6 +6,10 @@ import json
 import math
 
 from screen_smooth_47 import CERT, REPORT, build, peel, require
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from verify_smooth_43_exclusion import extract_slope, factor_int
 from verify_smooth_47_candidate import (
     RULES, SMALL_MEASURES, TWO_THREE_KILLED, odd_local_caps, small_cap,

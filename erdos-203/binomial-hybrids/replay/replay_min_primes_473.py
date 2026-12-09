@@ -16,8 +16,8 @@ import math
 from fractions import Fraction
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-DATA_PATH = HERE / "order_cap_10000_data.json"
+HERE = Path(__file__).resolve().parents[1]
+DATA_PATH = HERE / "data" / "order_cap_10000_data.json"
 
 
 def is_prime_trial(n: int) -> bool:

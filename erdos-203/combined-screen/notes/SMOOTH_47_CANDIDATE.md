@@ -4,7 +4,7 @@
 
 ```sh
 # From the repository root, Python 3.10+, standard library only:
-python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full
+python3 erdos-203/combined-screen/tools/verify_smooth_47_candidate.py --full
 ```
 
 Without `--full`, this rechecks the 899 new order indices using the pinned 43-smooth seed; the full run checks all 9,639 gcd residuals. Both runs recompute the local histograms, exact bounds, directions and the negative controls. For Neon’s reported replay of the pinned candidate, the geometry regression fixtures, and the failed uniform-weight pilot, see [NEON_REAUDIT.md](NEON_REAUDIT.md).
@@ -49,7 +49,7 @@ The exact slack is `103421019432154082031945481004440 / 140222783713151847800209
 
 ## 4. Lift back to the full pool
 
-Reverse the recorded peeling rounds, as in Lemma 4 of the [covering-system manuscript](../binomial-hybrids/paper.pdf). For a recorded (r,j), hold the current exponent pair mod r^(j−1) fixed (and hold other primary coordinates fixed). Each selected row forbids at most one affine line of lifts in the next F_r² layer. The start-of-round count is less than r, so the union cannot fill this layer. Choose a lift outside their union and extend the higher digits arbitrarily. The rows that survived that round have valuation below j in that coordinate, so their avoidance is preserved. At different r in the same round the coordinates can be chosen independently: for each restored row it suffices that it miss in one coordinate at which it was peeled. Repeating in reverse lifts a core escape to the full pool. Positive exponents can be chosen by adding a common CRT period.
+Reverse the recorded peeling rounds, as in Lemma 4 of the [covering-system manuscript](../../binomial-hybrids/paper.pdf). For a recorded (r,j), hold the current exponent pair mod r^(j−1) fixed (and hold other primary coordinates fixed). Each selected row forbids at most one affine line of lifts in the next F_r² layer. The start-of-round count is less than r, so the union cannot fill this layer. Choose a lift outside their union and extend the higher digits arbitrarily. The rows that survived that round have valuation below j in that coordinate, so their avoidance is preserved. At different r in the same round the coordinates can be chosen independently: for each restored row it suffices that it miss in one coordinate at which it was peeled. Repeating in reverse lifts a core escape to the full pool. Positive exponents can be chosen by adding a common CRT period.
 
 ## Independent re-audit requests
 

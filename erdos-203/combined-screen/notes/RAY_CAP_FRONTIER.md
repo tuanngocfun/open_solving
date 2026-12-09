@@ -53,7 +53,7 @@ on the right line. Thus the line caps above divide by `q^(a-1)`.
    and the reverse peeling lift.
 
 Reproduce the local formulas by exact point enumeration:
-`python3 erdos-203/combined-screen/check_ray_cap_frontier.py`.
+`python3 erdos-203/combined-screen/tools/check_ray_cap_frontier.py`.
 
 ## A conditional geometry bound when a missing direction fills
 

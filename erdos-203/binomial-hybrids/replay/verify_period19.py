@@ -371,7 +371,7 @@ def main() -> None:
     print(f"  N_19 odd strategies:     {strat19}")
     print("  Corollary 4 (Algebraic-hybrid alignment): verified v_q(e_p) = v_q(p-1) for q in {3,5,7,11,13,17,19} and A_4, A_3!")
 
-    out_path = Path(__file__).parent / "period19_data.json"
+    out_path = Path(__file__).resolve().parents[1] / "data" / "period19_data.json"
     out_path.write_text(
         json.dumps(
             {

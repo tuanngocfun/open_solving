@@ -23,8 +23,8 @@ from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-CERT_PATH = HERE / "order_cap_15000_certificate.json"
+HERE = Path(__file__).resolve().parents[1]
+CERT_PATH = HERE / "data" / "order_cap_15000_certificate.json"
 
 
 def is_prime_trial(n: int) -> bool:

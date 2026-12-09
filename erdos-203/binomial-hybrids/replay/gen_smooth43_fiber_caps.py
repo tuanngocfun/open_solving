@@ -9,11 +9,11 @@ import sys
 
 from gen_peel_round1_survivors import CERT, PIN
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(CERT.parent))
 from verify_smooth_43_exclusion import mu_other_weight, replay_peeling, verify_certificate
 
-OUT = HERE / "Smooth43FiberCaps.lean"
+OUT = HERE / "lean" / "Smooth43FiberCaps.lean"
 
 
 def render():

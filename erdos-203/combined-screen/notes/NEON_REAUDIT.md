@@ -37,9 +37,9 @@ git status --short
 git log -3 --oneline
 git diff 3e0b736..HEAD --exit-code -- erdos-203/combined-screen/smooth_43_certificate.json
 python3 erdos-203/combined-screen/verify_smooth_43_exclusion.py
-python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full
+python3 erdos-203/combined-screen/tools/verify_smooth_47_candidate.py --full
 # For the pilot only, in an environment with gmpy2 2.3.2 and sympy 1.14.0:
-python3 erdos-203/combined-screen/pilot_smooth_47_bounds.py > /tmp/erdos-203-smooth47-bounds.json
+python3 erdos-203/combined-screen/tools/pilot_smooth_47_bounds.py > /tmp/erdos-203-smooth47-bounds.json
 ```
 
 The first two Python checks require only the standard library. Run without Python optimization (both verifiers check the 43 seed using assertions). The fast 47 replay (omit `--full`) rebuilds the 899 new indices on the pinned 43 seed. The full run independently checks gcd residuals at all 9,639 eligible indices, including all 8,740 old indices. Neither mode rewrites the reference JSON unless asked to with `--write-report`. This run's PDF was built from `paper.typ` with Typst 0.15.2.
@@ -77,7 +77,7 @@ A negative lower bound is vacuous, not a measured negative probability. These ar
 ## Original re-audit brief
 
 **First: try to break the [47-smooth candidate](SMOOTH_47_CANDIDATE.md).** Run
-`python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full` and then build an independent replay. The doubled-ray weights give a positive floor ≈0.00970485 and exact capped mean ≈63.62452 < 71. This is the brief issued before Neon’s report above. Do not submit based on our replay alone.
+`python3 erdos-203/combined-screen/tools/verify_smooth_47_candidate.py --full` and then build an independent replay. The doubled-ray weights give a positive floor ≈0.00970485 and exact capped mean ≈63.62452 < 71. This is the brief issued before Neon’s report above. Do not submit based on our replay alone.
 
 ### Fallback only if the candidate fails re-audit
 

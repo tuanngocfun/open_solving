@@ -21,10 +21,10 @@ from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-RESULTS_PATH = HERE / "combined_screen_results.json"
-CAP10K_PATH = HERE.parent / "binomial-hybrids" / "order_cap_10000_data.json"
-FULL_SURV_PATH = HERE / "overlap_full_survivors_data.json"
+HERE = Path(__file__).resolve().parents[1]
+RESULTS_PATH = HERE / "data" / "combined_screen_results.json"
+CAP10K_PATH = HERE.parent / "binomial-hybrids" / "data" / "order_cap_10000_data.json"
+FULL_SURV_PATH = HERE / "data" / "overlap_full_survivors_data.json"
 
 
 def min_peel_j(r: int) -> int:

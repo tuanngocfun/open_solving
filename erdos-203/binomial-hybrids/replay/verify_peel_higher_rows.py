@@ -9,7 +9,7 @@ import sys
 
 from verify_peel43_rows import EXPECTED_COUNTS, recompute, require
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 
 
 def higher_rows(cert, q, j, n):
@@ -123,7 +123,7 @@ def smoke_tests(blocks, surviving):
 
 if __name__ == "__main__":
     cert = json.loads((HERE.parent / "combined-screen" / "smooth_43_certificate.json").read_text())
-    blocks, surviving = rebuild(cert, (HERE / "PeelHigherBatch.lean").read_text())
+    blocks, surviving = rebuild(cert, (HERE / "lean" / "PeelHigherBatch.lean").read_text())
     print("All 89 first-round rows match: 61 square, 28 higher-power; 2067 survivor orders divide the lower period.")
     if "--fixtures" in sys.argv:
         smoke_tests(blocks, surviving)

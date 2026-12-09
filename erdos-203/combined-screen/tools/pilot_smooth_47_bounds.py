@@ -12,6 +12,10 @@ import math
 from fractions import Fraction
 from functools import lru_cache
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from combined_screen import PrimeRowBuilder, compute_w_peel
 from verify_smooth_43_exclusion import (
     CERT_PATH, HERE, build_mu2, build_mu3, replay_peeling, verify_certificate,
@@ -181,7 +185,7 @@ def main():
     args = parser.parse_args()
     reviewed = json.loads(CERT_PATH.read_text())
     verify_certificate(reviewed)
-    census = json.loads((HERE / "smooth_47_census.json").read_text())
+    census = json.loads((HERE / "data" / "smooth_47_census.json").read_text())
     builder = PrimeRowBuilder([])
     rows = [builder.get_or_build(r["p"], r["e"]) for r in [*reviewed["rows"], *census["new_rows"]]]
     core = replay_peeling(rows, census["peel_rounds"])

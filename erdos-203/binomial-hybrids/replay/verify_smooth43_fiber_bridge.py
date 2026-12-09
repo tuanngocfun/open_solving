@@ -12,7 +12,7 @@ from verify_peel_two_rounds import hit
 
 def main():
     cert = json.loads(CERT.read_bytes())
-    _, survivors = rebuild(cert, (HERE / "PeelHigherBatch.lean").read_text())
+    _, survivors = rebuild(cert, (HERE / "lean" / "PeelHigherBatch.lean").read_text())
     _, _, period, core = round2_data(cert, survivors)
     base, residue = divmod(period, 43)
     require(residue == 0 and gcd(base, 43) == 1, "wrong period decomposition")

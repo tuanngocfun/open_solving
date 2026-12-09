@@ -22,12 +22,12 @@ import gmpy2
 from gmpy2 import mpz
 from sympy import divisors, factorint, isprime, primerange
 
-BASE_DIR = Path(__file__).resolve().parent.parent / "binomial-hybrids"
+BASE_DIR = Path(__file__).resolve().parent.parent / "binomial-hybrids" / "data"
 OUT_DIR = Path(__file__).resolve().parent
 
 FOLLOW_UP_EXCLUSIONS = {
-    "OrderCap_20000_complete": "verify_overlap_pools.py",
-    "Smooth_41_le100000": "verify_overlap_pools.py",
+    "OrderCap_20000_complete": "tools/verify_overlap_pools.py",
+    "Smooth_41_le100000": "tools/verify_overlap_pools.py",
     "Smooth_43_le100000": "verify_smooth_43_exclusion.py",
 }
 
@@ -665,7 +665,10 @@ def smooth_numbers_upto(primes: list[int], limit: int) -> list[int]:
 
 def render_markdown_report(summary: dict) -> str:
     """Render the four baseline tests and link the separate exclusions."""
-    follow_ups = summary.get("follow_up_exclusions", FOLLOW_UP_EXCLUSIONS)
+    follow_ups = {
+        name: "tools/verify_overlap_pools.py" if path == "verify_overlap_pools.py" else path
+        for name, path in summary.get("follow_up_exclusions", FOLLOW_UP_EXCLUSIONS).items()
+    }
     lines = [
         "# Erdős #203 Combined Pure-Prime Pool Screen",
         "",
@@ -680,14 +683,16 @@ def render_markdown_report(summary: dict) -> str:
         "",
         "## Baseline Screening Table",
         "",
-        "The [overlap verifier](verify_overlap_pools.py) replays the exclusions for joint orders up to 20,000 and for 41-smooth joint orders up to 100,000. The [43-smooth verifier](verify_smooth_43_exclusion.py) replays the finite calculations for the pure-cover exclusion at 43-smooth joint orders up to 100,000 from the [2,156-prime certificate](smooth_43_certificate.json). The [manuscript](../binomial-hybrids/paper.pdf) gives the proofs.",
+        "The [overlap verifier](tools/verify_overlap_pools.py) replays the exclusions for joint orders up to 20,000 and for 41-smooth joint orders up to 100,000. The [43-smooth verifier](verify_smooth_43_exclusion.py) replays the finite calculations for the pure-cover exclusion at 43-smooth joint orders up to 100,000 from the [2,156-prime certificate](smooth_43_certificate.json). The [manuscript](../binomial-hybrids/paper.pdf) gives the proofs.",
         "",
-        "The separate [47-smooth pure-cover candidate](SMOOTH_47_CANDIDATE.md) applies only to joint orders at most 100,000 inside the exact 47-smooth pool. Neon reported an independent replay of the pinned candidate; this is not an Erdős Problem a Day verdict. See [audit status and reproduction](NEON_REAUDIT.md). The four baseline values below are unchanged.",
+        "The separate [47-smooth pure-cover candidate](notes/SMOOTH_47_CANDIDATE.md) applies only to joint orders at most 100,000 inside the exact 47-smooth pool. Neon reported an independent replay of the pinned candidate; this is not an Erdős Problem a Day verdict. See [audit status and reproduction](notes/NEON_REAUDIT.md). The four baseline values below are unchanged.",
+        "",
+        "The separate [53-smooth swapped-fiber pilot](notes/SWAPPED_53_PILOT.md) improved the available escape lower bound but did not make it positive. It does not certify a 53-smooth exclusion.",
         "",
         "| Group | Pool | Size | Completeness | $L_{19}$ (pass $\\ge 1$) | $L_{\\mathrm{Thm2}}$ (pass $\\ge 1$) | $W_{19}$ (pass $\\ge 1$) | $W_{\\mathrm{peel}}$ (pass $\\ge 1$) | Baseline result | Follow-up exclusion |",
         "|---|---|---:|---|---|---|---|---|---|---|",
     ]
-    candidates = {"Smooth_47_le100000": "SMOOTH_47_CANDIDATE.md"}
+    candidates = {"Smooth_47_le100000": "notes/SMOOTH_47_CANDIDATE.md"}
     for res in summary["results"]:
         def cell(key: str) -> str:
             info = res[key]
@@ -751,7 +756,7 @@ def render_markdown_report(summary: dict) -> str:
 
 def main() -> None:
     t_start = time.time()
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUT_DIR / "data").mkdir(parents=True, exist_ok=True)
 
     p19_data = json.loads((BASE_DIR / "period19_data.json").read_text())
     cap_data = json.loads((BASE_DIR / "order_cap_10000_data.json").read_text())
@@ -912,7 +917,7 @@ def main() -> None:
     res_15k = screen_pool("OrderCap_15000_complete", "C (Order Cap)", comp_15k, rows_15k, m_thm2)
     results.append(res_15k)
 
-    cert15_path = OUT_DIR / "order_cap_15000_certificate.json"
+    cert15_path = OUT_DIR / "data" / "order_cap_15000_certificate.json"
     cert15_path.write_text(
         json.dumps(
             {
@@ -984,7 +989,7 @@ def main() -> None:
         "follow_up_exclusions": FOLLOW_UP_EXCLUSIONS,
     }
 
-    json_path = OUT_DIR / "combined_screen_results.json"
+    json_path = OUT_DIR / "data" / "combined_screen_results.json"
     md_path = OUT_DIR / "combined_screen_report.md"
     json_path.write_text(json.dumps(summary, indent=2))
     md_path.write_text(render_markdown_report(summary))

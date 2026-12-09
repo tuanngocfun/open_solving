@@ -10,10 +10,10 @@ From this directory, with the pinned Lean 4.19.0 toolchain:
 
 ```sh
 bash check_lean_bridges.sh
-python3 verify_peel43_rows.py
-python3 verify_peel_higher_rows.py --fixtures
-python3 verify_peel_two_rounds.py
-python3 verify_smooth43_fiber_bridge.py
+python3 replay/verify_peel43_rows.py
+python3 replay/verify_peel_higher_rows.py --fixtures
+python3 replay/verify_peel_two_rounds.py
+python3 replay/verify_smooth43_fiber_bridge.py
 ```
 
 Set `LEAN_BIN` to the path of a Lean 4.19.0 executable if not using elan.
@@ -25,7 +25,7 @@ proofs uses `native_decide`, `sorry`, or a project-specific axiom.
 
 ## What is formalized
 
-- [WeightedFiberBridge.lean](WeightedFiberBridge.lean) proves the identity
+- [lean/WeightedFiberBridge.lean](lean/WeightedFiberBridge.lean) proves the identity
   between the weighted sum of active row counts and the sum of row
   intersection masses. If the finite escape set has integer-scaled mass
   at least `L > 0` and the unconditional cap for a row is `c`, it proves
@@ -34,7 +34,7 @@ proofs uses `native_decide`, `sorry`, or a project-specific axiom.
   required number of rows gives a positive-weight escaped base point
   with an uncovered fiber, assuming the geometry lower bound for
   covering fibers. No independence of individual rows is assumed.
-- [ReversePeeling.lean](ReversePeeling.lean) proves that fewer than
+- [lean/ReversePeeling.lean](lean/ReversePeeling.lean) proves that fewer than
   `q` graphs of the form `x = f(y)` or `y = f(x)` cannot cover a
   `q × q` digit layer. It proves the strict bound is sharp using
   `q` parallel graphs. Normalized mod-`q` affine equations with a unit
@@ -45,7 +45,7 @@ proofs uses `native_decide`, `sorry`, or a project-specific axiom.
   (`stable`: old-row hits pull back; `charged`: a new hit forces a
   graph hit on some block). The proof is pointwise, not a theorem about
   pushing an entire probability measure through the lift.
-- [SmoothFiberInterface.lean](SmoothFiberInterface.lean) identifies
+- [lean/SmoothFiberInterface.lean](lean/SmoothFiberInterface.lean) identifies
   escape by a Boolean test against the old rows, and interprets an
   uncovered fiber as a point missing both old and new rows. It uses
   cross-multiplied integer budgets, and checks the two published
@@ -58,11 +58,11 @@ proofs uses `native_decide`, `sorry`, or a project-specific axiom.
 
 ## First actual instance: the (43, 2) peeling block
 
-[Peel43Layer.lean](Peel43Layer.lean) instantiates the local argument
+[lean/Peel43Layer.lean](lean/Peel43Layer.lean) instantiates the local argument
 on the six rows in the first round with joint order divisible by
 `43²`: `22189, 73961, 77659, 96149, 355009, 576889`. Their normalized
 second coefficients **mod 1849** are `328, 1158, 1103, 294, 1603, 776`.
-The [independent data check](verify_peel43_rows.py) matches all six
+The [independent data check](replay/verify_peel43_rows.py) matches all six
 rows to the start-of-round ledger, tests primality and exact joint order,
 and recomputes the projected discrete logs. Prime `90989` was removed in
 the same round at `(23, 2)`, not in this block.
@@ -92,15 +92,15 @@ rejects both mutations too.
 
 ## CRT milestone: assemble the (23, 2) and (43, 2) blocks
 
-[PrimeSquarePeeling.lean](PrimeSquarePeeling.lean) shares the
+[lean/PrimeSquarePeeling.lean](lean/PrimeSquarePeeling.lean) shares the
 quotient/carry, period, projection and avoidance arguments across both
-blocks. [Peel23Layer.lean](Peel23Layer.lean) applies them to the **21**
+blocks. [lean/Peel23Layer.lean](lean/Peel23Layer.lean) applies them to the **21**
 rows of the first-round `(23,2)` block. For `90989`, the joint order is
 `90988` and the normalized second coefficient is **110 modulo 529**.
 The separate data replay now independently verifies both row lists and
 all 14 upper moduli against the JSON first-round ledger.
 
-[PeelRoundCRT.lean](PeelRoundCRT.lean) proves CRT for an arbitrary finite
+[lean/PeelRoundCRT.lean](lean/PeelRoundCRT.lean) proves CRT for an arbitrary finite
 list of pairwise-coprime moduli using an integer Bézout proof and
 nonnegative representatives. Its `actual_round_one_grid` theorem
 combines the two actual blocks: for arbitrary targets and lower
@@ -123,7 +123,7 @@ build and the independent data check.
 
 ## All five prime-square blocks on the same CRT grid
 
-[PeelSquareBatch.lean](PeelSquareBatch.lean) verifies the three remaining
+[lean/PeelSquareBatch.lean](lean/PeelSquareBatch.lean) verifies the three remaining
 prime-square blocks: `(31,2)` has **15** rows, `(37,2)` has **11**,
 and `(41,2)` has **8**. The exact mod-`q²` projected power
 certificates and local proof use the same coefficient-one argument
@@ -155,7 +155,7 @@ arbitrary-power lemma: its only row is `p=48779` in the recorded pool.
 
 ## First-round milestone: all fourteen local lifts
 
-[PrimePowerPeeling.lean](PrimePowerPeeling.lean) generalizes the digit
+[lean/PrimePowerPeeling.lean](lean/PrimePowerPeeling.lean) generalizes the digit
 carry from `q²` to `lower*q`: it preserves the residue modulo
 `lower` and chooses one digit modulo `q` in each coordinate.
 It accepts either primitive orientation, using projected base 3 when
@@ -169,7 +169,7 @@ The documented pilot is the `(29,3)` row `p=48779`, joint order
 `avoid_48779` lifts every mod-841 cell and avoids any prescribed
 target at that prime for every completion. The same construction
 checks all nine higher-power blocks in
-[PeelHigherBatch.lean](PeelHigherBatch.lean), including the swapped
+[lean/PeelHigherBatch.lean](lean/PeelHigherBatch.lean), including the swapped
 orientation at `65537`.
 
 The theorem `actual_first_round_avoids` combines all **14** lower
@@ -186,19 +186,19 @@ base-2 orientation at `65537`, and dropping `353737`.
 
 ### Round 1: preservation of the concrete survivors
 
-[SurvivorPeriods.lean](SurvivorPeriods.lean) proves that equality at
+[lean/SurvivorPeriods.lean](lean/SurvivorPeriods.lean) proves that equality at
 every lower modulus implies equality at their LCM. Its binary modular
 exponentiation computes one square per digit with a proved connection
 to ordinary natural powers. If a row's period divides the LCM and both
 bases have that period modulo the row modulus, equality at the LCM
 implies equality of the original hit values.
 
-[PeelRound1Rows.lean](PeelRound1Rows.lean) contains the **2,067** survivor
+[lean/PeelRound1Rows.lean](lean/PeelRound1Rows.lean) contains the **2,067** survivor
 rows exported from the pinned 43-smooth certificate. Lean checks the
 row count, period divisibility, and both modular-power identities by
 kernel reduction in small batches. The bridge checks that the certified
 period equals the LCM of the real fourteen lower moduli. In
-[PeelRound1Preservation.lean](PeelRound1Preservation.lean),
+[lean/PeelRound1Preservation.lean](lean/PeelRound1Preservation.lean),
 `actual_first_round_preserves_and_avoids` proves that for arbitrary
 input exponents and targets, one pair preserves **every** survivor hit
 value and avoids **every** one of the 89 removed prime targets. The
@@ -212,7 +212,7 @@ needs valid common periods, not primality or minimal orders.
 
 ### Round 2 and composition of both lifts
 
-[PeelRound2Blocks.lean](PeelRound2Blocks.lean) verifies the four local
+[lean/PeelRound2Blocks.lean](lean/PeelRound2Blocks.lean) verifies the four local
 blocks `(3,8)`, `(5,5)`, `(7,4)` and `(29,2)` (27 removed primes)
 and the full CRT grid, including these ten untouched moduli:
 `2^15, 11^2, 13^2, 17^2, 19^2, 23, 31, 37, 41, 43`.
@@ -222,7 +222,7 @@ filtering the already verified Round 1 rows, not by copying them.
 Lean checks its count (**2,040**) and both base-period identities at
 every core row using the actual Round 2 lower LCM.
 
-[Peel43Restore.lean](Peel43Restore.lean) proves
+[lean/Peel43Restore.lean](lean/Peel43Restore.lean) proves
 `actual_second_round_preserves_and_avoids` for arbitrary exponents
 and targets, and composes the two concrete lifts in reverse order.
 The theorem `restore_full_pool` takes **one provided core-escaping
@@ -235,17 +235,17 @@ direct modular powers.
 
 ### Concrete weighted interface for the mod-43 fiber
 
-[Smooth43FiberCaps.lean](Smooth43FiberCaps.lean) checks that the 185
+[lean/Smooth43FiberCaps.lean](lean/Smooth43FiberCaps.lean) checks that the 185
 exported rows are exactly the 43-divisible rows of the actual
 2,040-row Lean core. It recomputes the capped sum and the count of 21
 capped terms, using the common denominator 118020076416648806400000.
 The ratio is exactly 78759170127806510076987 / 1530065992539070604047,
 strictly below 65. The table is reproduced by
-`python3 gen_smooth43_fiber_caps.py --check` from the unchanged pinned
+`python3 replay/gen_smooth43_fiber_caps.py --check` from the unchanged pinned
 JSON and the Python replay. These row data and exact arithmetic do not
 prove that the exported bounds hold for all target choices.
 
-[Smooth43CoreBridge.lean](Smooth43CoreBridge.lean) uses a real pair of
+[lean/Smooth43CoreBridge.lean](lean/Smooth43CoreBridge.lean) uses a real pair of
 CRT coordinates: the base period is the Round 2 lower period divided
 by 43, and the final fiber is `Fin 43 × Fin 43`. Lean proves that each
 old core hit is independent of the fiber. For a fresh row, the base
@@ -260,14 +260,14 @@ denominator.
 
 ### Offset-uniform primary cap certificate
 
-[LocalOffsetCaps.lean](LocalOffsetCaps.lean) proves the normalized
+[lean/LocalOffsetCaps.lean](lean/LocalOffsetCaps.lean) proves the normalized
 line parametrization, the unique dependent digit above any compatible
 lower cell, translation of line offsets, and an exact Cartesian event
 mass identity. The two small weighted grids use weights in integer
 units (256 and 108 total respectively). The odd grids delete the
 normalized one or two zero-offset lines.
 
-[Smooth43PrimaryData.lean](Smooth43PrimaryData.lean) certifies all
+[lean/Smooth43PrimaryData.lean](lean/Smooth43PrimaryData.lean) certifies all
 offsets at **164 low profiles**. Its **543 primary factors** match all
 **185 actual fiber caps** by prime, order, and scaled bound. It checks
 each local full-power slope directly by binary modular exponentiation,
@@ -276,13 +276,13 @@ and the cleared-denominator cap inequality for each row. For example,
 the mod-4 slope `(1,3)` has masses `[0,64,128,64]` in the 256-unit
 measure, and lowering the cap from 128 to 127 fails the kernel check.
 
-The independent `python3 gen_smooth43_primary_caps.py --check` rebuilds
+The independent `python3 replay/gen_smooth43_primary_caps.py --check` rebuilds
 the full primary histograms by enumeration, not just the low tables.
 For each primary modulus it checks every offset, verifies the uniform
 lifting factor, and tests that translated support only permutes the
 histogram. It does not enumerate the giant Cartesian product.
 
-[Smooth43CapApplication.lean](Smooth43CapApplication.lean) replaces
+[lean/Smooth43CapApplication.lean](lean/Smooth43CapApplication.lean) replaces
 the 185 activation-cap hypotheses by one family of primary-coordinate
 factorizations of the actual projected events. The concrete CRT product
 measure and that factorization are still to be connected in Lean; the
@@ -313,7 +313,7 @@ weighted sum; and a round must preserve the avoidance of every row
 already restored. Compile and examine `#print axioms` on the final
 statement, not only on helper lemmas.
 
-The two existing numerical certificates, `Period19.lean` and
-`OrderCap10000.lean`, also build with the pinned toolchain. They
+The two existing numerical certificates, `lean/legacy/Period19.lean` and
+`lean/legacy/OrderCap10000.lean`, also build with the pinned toolchain. They
 continue to use `native_decide` and report `Lean.ofReduceBool`
 where applicable. That trust boundary is separate from this replay.

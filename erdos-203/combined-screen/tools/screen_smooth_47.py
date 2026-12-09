@@ -10,15 +10,18 @@ from collections import Counter, defaultdict
 import hashlib
 import json
 import math
+
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from verify_smooth_43_exclusion import (
     SMOOTH_43_PRIMES, factor_int, is_prime_exact, min_peel_j,
 )
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 CERT = HERE / 'smooth_43_certificate.json'
-REPORT = HERE / 'smooth_47_census.json'
+REPORT = HERE / "data" / 'smooth_47_census.json'
 SEED_SHA = '34cc038975029faf9a30536e1135a13ec0fd403fa05ffdc0a2891efe40c978b0'
 MAX_E = 100_000
 # Discovery resource guard ONLY: an unfactored residual stops the run, rather

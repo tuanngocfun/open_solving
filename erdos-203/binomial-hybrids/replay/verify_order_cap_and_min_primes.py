@@ -591,7 +591,7 @@ def main() -> None:
     print(f"  With tail {tail_cap} ({s463}): K=463 worst {a463} pure={float(p463):.10f} hybrid={float(h463):.10f} (<1); K=464 {a464} hybrid={float(h464):.10f} (>1) ==> |S| >= 464")
     print(f"  With tail {tail_2304} ({s472}, 740 allocs): K=472 worst {a472} pure={float(p472):.10f} hybrid={float(h472):.10f} (<1); K=473 {a473} pure={float(p473):.10f} hybrid={float(h473):.10f} (>1) ==> |S| >= 473!")
 
-    out_path = Path(__file__).parent / "order_cap_10000_data.json"
+    out_path = Path(__file__).resolve().parents[1] / "data" / "order_cap_10000_data.json"
     out_path.write_text(
         json.dumps(
             {

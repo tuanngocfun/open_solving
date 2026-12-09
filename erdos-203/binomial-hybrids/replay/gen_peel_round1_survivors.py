@@ -8,10 +8,10 @@ from pathlib import Path
 from verify_peel_higher_rows import rebuild
 from gen_peel_round2_blocks import render_blocks, round2_data
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 CERT = HERE.parent / "combined-screen" / "smooth_43_certificate.json"
-OUTPUT = HERE / "PeelRound1Rows.lean"
-BLOCKS = HERE / "PeelRound2Blocks.lean"
+OUTPUT = HERE / "lean" / "PeelRound1Rows.lean"
+BLOCKS = HERE / "lean" / "PeelRound2Blocks.lean"
 PIN = "34cc038975029faf9a30536e1135a13ec0fd403fa05ffdc0a2891efe40c978b0"
 CHUNK = 32
 
@@ -21,7 +21,7 @@ def render():
     if hashlib.sha256(raw).hexdigest() != PIN:
         raise ValueError("reviewed 43-smooth certificate checksum changed")
     cert = json.loads(raw)
-    _, survivors = rebuild(cert, (HERE / "PeelHigherBatch.lean").read_text())
+    _, survivors = rebuild(cert, (HERE / "lean" / "PeelHigherBatch.lean").read_text())
     blocks, extra, period2, core = round2_data(cert, survivors)
     core_ps = {r["p"] for r in core}
     rows = sorted((r["p"], r["e"]) for r in survivors)

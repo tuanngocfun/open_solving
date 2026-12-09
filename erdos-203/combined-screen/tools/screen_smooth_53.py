@@ -14,6 +14,10 @@ from screen_smooth_47 import (
     CERT, REPORT, MAX_E, build, directions, discover, peel, require, residual,
     smooth_orders,
 )
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from verify_smooth_43_exclusion import extract_slope
 
 Q = 53

@@ -5,7 +5,7 @@ from pathlib import Path
 import json
 import re
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 EXPECTED_COUNTS = {23: 21, 31: 15, 37: 11, 41: 8, 43: 6}
 
 
@@ -63,11 +63,11 @@ def verify_grid(source, first_round, name="otherRoundOneModuli", omitted=(23, 43
 if __name__ == "__main__":
     cert = json.loads((HERE.parent / "combined-screen" / "smooth_43_certificate.json").read_text())
     blocks = {}
-    batch = (HERE / "PeelSquareBatch.lean").read_text()
+    batch = (HERE / "lean" / "PeelSquareBatch.lean").read_text()
     for q in EXPECTED_COUNTS:
         blocks[q] = recompute(cert, q)
         if q in (23, 43):
-            verify_rows((HERE / f"Peel{q}Layer.lean").read_text(), blocks[q])
+            verify_rows((HERE / "lean" / f"Peel{q}Layer.lean").read_text(), blocks[q])
         else:
             verify_rows(batch, blocks[q], f"rows{q}")
         print(f"All {len(blocks[q])} ({q},2) rows match.")
@@ -76,6 +76,6 @@ if __name__ == "__main__":
     first_round = cert["smooth43_peel_rounds"][0]
     require({q for q, j, _ in first_round if j == 2} == set(EXPECTED_COUNTS),
             "prime-square block coverage differs from the first round")
-    verify_grid((HERE / "PeelRoundCRT.lean").read_text(), first_round)
+    verify_grid((HERE / "lean" / "PeelRoundCRT.lean").read_text(), first_round)
     verify_grid(batch, first_round, "remainingModuli", EXPECTED_COUNTS)
     print("All 61 rows are distinct; the five verified and nine external cells match the ledger.")

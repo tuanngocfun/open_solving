@@ -40,7 +40,7 @@ def lift(blocks, extra, x, y, target):
 
 def main():
     cert = json.loads(CERT.read_bytes())
-    first, survivors = rebuild(cert, (HERE / "PeelHigherBatch.lean").read_text())
+    first, survivors = rebuild(cert, (HERE / "lean" / "PeelHigherBatch.lean").read_text())
     second, extra, period, core = round2_data(cert, survivors)
     first = [(q, j, rows) for (q, j), rows in first.items()]
     rng = random.Random(203_43_2)

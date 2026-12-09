@@ -11,7 +11,7 @@ from pathlib import Path
 from gen_peel_round1_survivors import CERT, PIN
 from verify_peel43_rows import require
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(CERT.parent))
 from verify_smooth_43_exclusion import replay_peeling  # ledger only
 
@@ -173,8 +173,8 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     data, anchors, count, shifted = render()
-    source = HERE / "Smooth43PrimaryCaps.lean"
-    target = HERE / "Smooth43PrimaryData.lean"
+    source = HERE / "lean" / "Smooth43PrimaryCaps.lean"
+    target = HERE / "lean" / "Smooth43PrimaryData.lean"
     for q, aa in anchors.items():
         definition = f"  | {q} => [" + ", ".join(f"({u},{v})" for u,v in aa) + "]"
         require(definition in source.read_text().splitlines(), f"Lean anchor data mismatch at {q}: {definition}")

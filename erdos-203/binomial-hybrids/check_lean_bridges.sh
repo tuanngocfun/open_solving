@@ -3,6 +3,7 @@
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 lean_bin=${LEAN_BIN:-lean}
+if [[ $lean_bin == */* ]]; then lean_bin=$(realpath -- "$lean_bin"); fi
 version=$("$lean_bin" --version)
 printf '%s\n' "$version"
 if [[ $version != 'Lean (version 4.19.0,'* ]]; then
@@ -10,16 +11,17 @@ if [[ $version != 'Lean (version 4.19.0,'* ]]; then
   exit 1
 fi
 
-python3 gen_peel_round1_survivors.py --check
-python3 gen_smooth43_fiber_caps.py --check
-python3 gen_smooth43_primary_caps.py --check
+python3 replay/gen_peel_round1_survivors.py --check
+python3 replay/gen_smooth43_fiber_caps.py --check
+python3 replay/gen_smooth43_primary_caps.py --check
 
 build_dir=$(mktemp -d)
 trap 'rm -rf -- "$build_dir"' EXIT
 export LEAN_PATH=$build_dir
 
 for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound2Blocks PeelRound1Rows PeelRound1Preservation Peel43Restore Smooth43FiberCaps Smooth43CoreBridge LocalOffsetCaps Smooth43PrimaryCaps Smooth43PrimaryData Smooth43CapApplication; do
-  "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
+  printf "Checking %s\n" "$module" >&2
+  (cd lean && "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean") \
     | tee -a "$build_dir/axioms.txt"
 done
 

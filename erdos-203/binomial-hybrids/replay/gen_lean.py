@@ -903,6 +903,6 @@ end Period19
 
 
 if __name__ == "__main__":
-    base = Path(__file__).parent
-    gen_order_cap(base / "order_cap_10000_data.json", base / "OrderCap10000.lean")
-    gen_period19(base / "period19_data.json", base / "Period19.lean")
+    base = Path(__file__).resolve().parents[1]
+    gen_order_cap(base / "data" / "order_cap_10000_data.json", base / "lean" / "legacy" / "OrderCap10000.lean")
+    gen_period19(base / "data" / "period19_data.json", base / "lean" / "legacy" / "Period19.lean")

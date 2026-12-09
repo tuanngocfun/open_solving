@@ -14,6 +14,10 @@ import json
 import math
 
 from screen_smooth_47 import CERT, REPORT, build, require
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from verify_smooth_43_exclusion import (
     build_mu2, build_mu3, expect_rejection, extract_slope, factor_int, replay_peeling, verify_certificate,
 )
