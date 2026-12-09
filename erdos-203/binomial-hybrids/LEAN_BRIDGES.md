@@ -10,6 +10,7 @@ From this directory, with the pinned Lean 4.19.0 toolchain:
 
 ```sh
 bash check_lean_bridges.sh
+python3 verify_peel43_rows.py
 ```
 
 Set `LEAN_BIN` to the path of a Lean 4.19.0 executable if not using elan.
@@ -51,6 +52,40 @@ proofs uses `native_decide`, `sorry`, or a project-specific axiom.
   `coreHit` compatibility proof transferring hits between these two
   models, not the existence of an escape in the full pool.
 
+## First actual instance: the (43, 2) peeling block
+
+[Peel43Layer.lean](Peel43Layer.lean) instantiates the local argument
+on the six rows in the first round with joint order divisible by
+`43²`: `22189, 73961, 77659, 96149, 355009, 576889`. Their normalized
+second coefficients **mod 1849** are `328, 1158, 1103, 294, 1603, 776`.
+The [independent data check](verify_peel43_rows.py) matches all six
+rows to the start-of-round ledger, tests primality and exact joint order,
+and recomputes the projected discrete logs. Prime `90989` was removed in
+the same round at `(23, 2)`, not in this block.
+
+Lean checks the projected bases: raising 2 and 3 to `e/1849` gives
+`g` and `g^s` modulo the row prime; `g^1849=1` and `g^43!=1`.
+The formal argument derives the exact-period equivalence from those
+two tests, not from unverified enumerated offsets. A quotient-and-carry
+calculation sends any hit in a mod-`q²` congruence to an affine equation
+in the next two digits; an explicit inverse of either coefficient
+solves that equation as one graph. The six concrete rows already have
+first coefficient one. In an incompatible lower cell the row has no
+hits, so charging at most one graph is still sound.
+
+The headline theorem `six_original_prime_targets_missed` applies to
+**every** lower exponent cell and **every** choice of six targets,
+including zero. It chooses an upper cell modulo 1849, retaining both
+coordinates modulo 43. Any nonnegative exponent pair completing
+that cell avoids the six original equations `2^A * 3^B = target (mod p)`.
+It does not assert that an exponent pair simultaneously meeting all
+other prescribed primary coordinates has already been constructed.
+
+Failure checks: removing the `73961` row breaks the Lean row-count
+proof; changing its slope from `1158` to `1201` (with the same slope
+mod 43) breaks the Lean mod-1849 power check. The Python data check
+rejects both mutations too.
+
 ## Remaining application obligations
 
 1. For **each arbitrary offset vector**, encode the original prime-hit
@@ -69,13 +104,11 @@ proofs uses `native_decide`, `sorry`, or a project-specific axiom.
    formalize the applicable [Blokhuis theorem](https://doi.org/10.1007/BF01305953)
    before claiming an end-to-end Lean theorem. It is not declared as
    a project axiom here.
-4. Connect reverse peeling to the recorded rounds: justify the primitive
-   congruence on each digit layer (including division by the lower
-   power and normalization of the invertible primitive coefficient),
-   construct the CRT lift, and supply the preservation and charging
-   implications for every ledger round, including previously restored
-   rows. Then transport the resulting CRT escape to the original
-   variables.
+4. Assemble compatible primary coordinates via CRT, plug the mod-43
+   block into the complete first round, and connect every remaining
+   ledger block. Prove the preservation and charging implications,
+   including previously restored rows, and transport the completed
+   escape to the original variables.
 
 Review checklist: the inequality must be strict; the escape floor must
 be positive; the geometric threshold must count the same rows as the
