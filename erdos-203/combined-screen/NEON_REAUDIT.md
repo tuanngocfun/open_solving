@@ -1,6 +1,6 @@
 # Erdős #203: re-audit and next 47-smooth experiment
 
-**Review baseline:** [nnc2bz at `3e0b736`](https://erdosproblemaday.com/submission/nnc2bz). That review covers the 43-smooth **pure-cover** exclusion for joint orders at most 100,000. It is not a Lean proof or a solution to the original problem. The later maintenance commit does not change the certificate or extend its theorem. The 47-smooth work below is a replayable diagnostic and an unsuccessful first proof attempt, not an exclusion claim.
+**Review baseline:** [nnc2bz at `3e0b736`](https://erdosproblemaday.com/submission/nnc2bz). That review covers the 43-smooth **pure-cover** exclusion for joint orders at most 100,000. It is not a Lean proof or a solution to the original problem. The later maintenance commit does not change the certificate or extend its theorem. The 47-smooth census and the unsuccessful uniform-weight pilot below were the baseline for an improved, independently replayable [doubled-ray proof candidate](SMOOTH_47_CANDIDATE.md). Re-audit that candidate first; the fallback experiments below are only useful if it fails review.
 
 ## Reproduce from the repository root
 
@@ -47,6 +47,11 @@ The script emits exact fractions and forest edges. Rounding below is only for re
 A negative lower bound is vacuous, not a measured negative probability. These are bounds for this strategy and these edge sets, not impossibility results for better measures. The two marginal means do **not** guarantee a common good point.
 
 ## Next task for Neon 4
+
+**First: try to break the [47-smooth candidate](SMOOTH_47_CANDIDATE.md).** Run
+`python3 erdos-203/combined-screen/verify_smooth_47_candidate.py --full` and then build an independent replay. The doubled-ray weights give a positive floor ≈0.00970485 and exact capped mean ≈63.62452 < 71. Do not advance to the fallback experiments unless you find a flaw; do not submit based on our replay alone.
+
+### Fallback only if the candidate fails re-audit
 
 1. **Audit before optimizing.** Independently rebuild the 47 pool and the two histograms from orders, compare the core partition, and replay the unsuccessful bounds above. Check the small-factor translations and the division by the higher-lift modulus in the forest weights. Do not sum overlapping Bonferroni/Hunter corrections. The combined pilot is valid because the forest only uses rows outside both bipartition blocks.
 2. **Try the joint 43×47 gate.** Fix arbitrary prime offsets. On the ≤41 escape set, let `a,b,c` count active pure-43, pure-47, and mixed rows. It suffices to certify a base point with `a<=64, b<=70, a+b+c<=134`: allocate each mixed row to either coordinate within capacities 64 and 70. The resulting line sets cannot cover their respective planes by the missing-direction/cap bounds. Choose an escaping point in each plane; every mixed rectangle is avoided in at least its assigned coordinate. The lower bounds on lines in a covering fiber are 65 and 71, respectively.
