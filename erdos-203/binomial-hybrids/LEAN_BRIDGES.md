@@ -258,12 +258,45 @@ lifts. The mass scale is an arbitrary positive multiple of the
 certificate scale, so actual point weights may use a larger common
 denominator.
 
+### Offset-uniform primary cap certificate
+
+[LocalOffsetCaps.lean](LocalOffsetCaps.lean) proves the normalized
+line parametrization, the unique dependent digit above any compatible
+lower cell, translation of line offsets, and an exact Cartesian event
+mass identity. The two small weighted grids use weights in integer
+units (256 and 108 total respectively). The odd grids delete the
+normalized one or two zero-offset lines.
+
+[Smooth43PrimaryData.lean](Smooth43PrimaryData.lean) certifies all
+offsets at **164 low profiles**. Its **543 primary factors** match all
+**185 actual fiber caps** by prime, order, and scaled bound. It checks
+each local full-power slope directly by binary modular exponentiation,
+its reduction to the low profile, the product of the primary moduli,
+and the cleared-denominator cap inequality for each row. For example,
+the mod-4 slope `(1,3)` has masses `[0,64,128,64]` in the 256-unit
+measure, and lowering the cap from 128 to 127 fails the kernel check.
+
+The independent `python3 gen_smooth43_primary_caps.py --check` rebuilds
+the full primary histograms by enumeration, not just the low tables.
+For each primary modulus it checks every offset, verifies the uniform
+lifting factor, and tests that translated support only permutes the
+histogram. It does not enumerate the giant Cartesian product.
+
+[Smooth43CapApplication.lean](Smooth43CapApplication.lean) replaces
+the 185 activation-cap hypotheses by one family of primary-coordinate
+factorizations of the actual projected events. The concrete CRT product
+measure and that factorization are still to be connected in Lean; the
+generic Cartesian identity does not establish them for this pool.
+
 ## Remaining application obligations
 
 1. For each arbitrary target vector, construct the actual complementary
-   measure, prove the positive escape floor for the 1,855 old predicates,
-   and prove the 185 projected activation caps under that same measure.
-   These bounds are explicit hypotheses of `escape_listed43_of_bounds`.
+   measure and prove that the actual projected events factor into the
+   certified primary equations, including the anchor translations and
+   uniform lift weights. Then prove the positive escape floor for the
+   1,855 old predicates under that same measure. The theorem
+   `escape_listed43_of_primary_factorization` leaves this factorization
+   and floor as explicit hypotheses; the cap budget is discharged.
 2. Prove the geometric cover implication for the actual fresh hit
    equations: connect them to affine lines with the verified normals
    and multiplicities, then add the line at infinity and dualize. Import

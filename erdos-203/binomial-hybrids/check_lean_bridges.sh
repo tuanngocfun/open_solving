@@ -12,12 +12,13 @@ fi
 
 python3 gen_peel_round1_survivors.py --check
 python3 gen_smooth43_fiber_caps.py --check
+python3 gen_smooth43_primary_caps.py --check
 
 build_dir=$(mktemp -d)
 trap 'rm -rf -- "$build_dir"' EXIT
 export LEAN_PATH=$build_dir
 
-for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound2Blocks PeelRound1Rows PeelRound1Preservation Peel43Restore Smooth43FiberCaps Smooth43CoreBridge; do
+for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound2Blocks PeelRound1Rows PeelRound1Preservation Peel43Restore Smooth43FiberCaps Smooth43CoreBridge LocalOffsetCaps Smooth43PrimaryCaps Smooth43PrimaryData Smooth43CapApplication; do
   "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
     | tee -a "$build_dir/axioms.txt"
 done
@@ -144,6 +145,26 @@ awk -F "\047" '
     expected["Erdos203.Smooth43CoreBridge.projected_value_independent"] = 1
     expected["Erdos203.Smooth43CoreBridge.new_hit_implies_active"] = 1
     expected["Erdos203.Smooth43CoreBridge.escape_listed43_of_bounds"] = 1
+    expected["Erdos203.LocalOffsetCaps.offsetsOK_bounds"] = 1
+    expected["Erdos203.LocalOffsetCaps.solve_spec"] = 1
+    expected["Erdos203.LocalOffsetCaps.solve_unique"] = 1
+    expected["Erdos203.LocalOffsetCaps.oddOffsetsOK_bounds"] = 1
+    expected["Erdos203.LocalOffsetCaps.scaled_product_bound"] = 1
+    expected["Erdos203.LocalOffsetCaps.normalized_point_spec"] = 1
+    expected["Erdos203.LocalOffsetCaps.normalized_point_complete"] = 1
+    expected["Erdos203.LocalOffsetCaps.digit_lift_unique"] = 1
+    expected["Erdos203.LocalOffsetCaps.form_translate"] = 1
+    expected["Erdos203.LocalOffsetCaps.cartesian_event_mass"] = 1
+    expected["Erdos203.Smooth43PrimaryCaps.local_offset_bound"] = 1
+    expected["Erdos203.Smooth43PrimaryCaps.product_of_offset_caps"] = 1
+    expected["Erdos203.Smooth43PrimaryCaps.product_den_pos"] = 1
+    expected["Erdos203.Smooth43PrimaryData.low_normalizers"] = 1
+    expected["Erdos203.Smooth43PrimaryData.checks"] = 1
+    expected["Erdos203.Smooth43PrimaryData.rows_match"] = 1
+    expected["Erdos203.Smooth43PrimaryData.factor_count"] = 1
+    expected["Erdos203.Smooth43PrimaryData.every_fiber_row_has_offset_caps"] = 1
+    expected["Erdos203.Smooth43CapApplication.activation_bounds_of_factorization"] = 1
+    expected["Erdos203.Smooth43CapApplication.escape_listed43_of_primary_factorization"] = 1
     expected["SmoothFiberInterface.escape_full_of_capped_certificate"] = 1
     expected["SmoothFiberInterface.strict_on_scaled_caps"] = 1
     expected["SmoothFiberInterface.escape_core_of_capped_certificate"] = 1
@@ -209,4 +230,4 @@ awk -F "\047" '
     if (bad) exit 1
   }
 ' "$build_dir/axioms.txt"
-printf 'All 17 modules built; audited declarations use only the standard axiom allowlist.\n'
+printf 'All 21 modules built; audited declarations use only the standard axiom allowlist.\n'
