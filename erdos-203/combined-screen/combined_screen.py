@@ -5,7 +5,7 @@ Implements Astra 6.2's four instructions for screening finite prime pools S subs
      including primes with e_p > 10,000 dividing M_Thm2 (weight 1), rejecting strictly on < 1.
   2. Certified weighted bounds: W19 (fixed Theorem 1 base measure extended uniformly over shifts)
      and W_peel (freshly certified Lemma 4 safe peeling + r-primary coordinate descent on S itself).
-  3. Explicit completeness labeling per pool and detailed inspection of the first survivor (if any).
+  3. Explicit completeness labeling per pool and detailed inspection of the first pool passing the baseline tests.
   4. Reproducible exact Fraction output and structured JSON + Markdown artifacts.
 """
 from __future__ import annotations
@@ -24,6 +24,12 @@ from sympy import divisors, factorint, isprime, primerange
 
 BASE_DIR = Path(__file__).resolve().parent.parent / "binomial-hybrids"
 OUT_DIR = Path(__file__).resolve().parent
+
+FOLLOW_UP_EXCLUSIONS = {
+    "OrderCap_20000_complete": "verify_overlap_pools.py",
+    "Smooth_41_le100000": "verify_overlap_pools.py",
+    "Smooth_43_le100000": "verify_smooth_43_exclusion.py",
+}
 
 N13 = math.lcm(*range(1, 14))
 N17 = math.lcm(*range(1, 18))
@@ -658,7 +664,8 @@ def smooth_numbers_upto(primes: list[int], limit: int) -> list[int]:
 
 
 def render_markdown_report(summary: dict) -> str:
-    """Render concise Markdown summary table + first survivor breakdown."""
+    """Render the four baseline tests and link the separate exclusions."""
+    follow_ups = summary.get("follow_up_exclusions", FOLLOW_UP_EXCLUSIONS)
     lines = [
         "# Erdős #203 Combined Pure-Prime Pool Screen",
         "",
@@ -667,14 +674,16 @@ def render_markdown_report(summary: dict) -> str:
         f"- $N_{{19}} = {N19}$",
         f"- $M_{{\\mathrm{{Thm2}}}} = \\mathrm{{lcm}}\\{{e_p : e_p \\le 10{{,}}000\\}}$ ({summary['M_Thm2_digits']} digits, {summary['M_Thm2_bits']} bits)",
         "",
-        "> Note: Erdős Problem #203 remains open. A failed necessary screen excludes the listed pool and all of its subsets; surviving all four screens means only that the pool passes these necessary density checks and warrants shift-compatibility testing.",
+        "> Erdős Problem #203 remains open. A failed baseline test excludes the listed pool and all of its subsets. A pool that passes all four tests can still be excluded by a separate argument listed in the last column.",
         "",
         "Reproduce on Linux with Python 3, SymPy and gmpy2 using `python3 combined_screen.py`. The reported bounds are computational results for pure prime pools and rely on the manuscript’s covering arguments.",
         "",
-        "## Screening Table",
+        "## Baseline Screening Table",
         "",
-        "| Group | Pool | Size | Completeness | $L_{19}$ (pass $\\ge 1$) | $L_{\\mathrm{Thm2}}$ (pass $\\ge 1$) | $W_{19}$ (pass $\\ge 1$) | $W_{\\mathrm{peel}}$ (pass $\\ge 1$) | Verdict |",
-        "|---|---|---:|---|---|---|---|---|---|",
+        "The [overlap verifier](verify_overlap_pools.py) replays the exclusions for joint orders up to 20,000 and for 41-smooth joint orders up to 100,000. The [43-smooth verifier](verify_smooth_43_exclusion.py) replays the finite calculations for the pure-cover exclusion at 43-smooth joint orders up to 100,000 from the [2,156-prime certificate](smooth_43_certificate.json). The [manuscript](../binomial-hybrids/paper.pdf) gives the proofs.",
+        "",
+        "| Group | Pool | Size | Completeness | $L_{19}$ (pass $\\ge 1$) | $L_{\\mathrm{Thm2}}$ (pass $\\ge 1$) | $W_{19}$ (pass $\\ge 1$) | $W_{\\mathrm{peel}}$ (pass $\\ge 1$) | Baseline result | Follow-up exclusion |",
+        "|---|---|---:|---|---|---|---|---|---|---|",
     ]
     for res in summary["results"]:
         def cell(key: str) -> str:
@@ -685,10 +694,12 @@ def render_markdown_report(summary: dict) -> str:
                 return f"`{info['float']:.6f}` ({status})"
             return f"`{s}` ({info['float']:.6f}, {status})"
 
-        verdict = "**SURVIVES ALL 4**" if res["pass"]["ALL"] else "EXCLUDED"
+        verdict = "Passes all four" if res["pass"]["ALL"] else "Excluded"
+        verifier = follow_ups.get(res["name"])
+        follow_up = f"[Excluded]({verifier})" if verifier else "—"
         lines.append(
             f"| {res['group']} | `{res['name']}` | {res['size']} | {res['completeness']} | "
-            f"{cell('L19')} | {cell('L_Thm2')} | {cell('W19')} | {cell('W_peel')} | {verdict} |"
+            f"{cell('L19')} | {cell('L_Thm2')} | {cell('W19')} | {cell('W_peel')} | {verdict} | {follow_up} |"
         )
 
     if summary["skipped_pools"]:
@@ -697,19 +708,22 @@ def render_markdown_report(summary: dict) -> str:
             lines.append(f"- `{item['name']}`: {item['reason']}")
 
     first = summary.get("first_survivor")
-    lines.extend(["", "## First Candidate Surviving All Four Screens", ""])
+    lines.extend(["", "## First Pool Passing All Four Baseline Tests", ""])
     if first is None:
-        lines.append("No pool in Groups B–D survived all four screens.")
+        lines.append("No pool in Groups B–D passed all four baseline tests.")
     else:
+        verifier = follow_ups.get(first["name"])
+        if verifier:
+            lines.extend([f"This pool is [excluded by a separate argument]({verifier}).", ""])
         lines.extend([
-            f"**First survivor:** `{first['name']}` ({first['size']} primes, completeness: {first['completeness']})",
+            f"**Pool** `{first['name']}` ({first['size']} primes, completeness: {first['completeness']})",
             f"- `L19` = `{first['L19']['str']}` ($\\approx {first['L19']['float']:.9f}$)",
             f"- `L_Thm2` = `{first['L_Thm2']['str']}` ($\\approx {first['L_Thm2']['float']:.9f}$, primes with $e_p > 10{{,}}000$ dividing $M_{{\\mathrm{{Thm2}}}}$: **{first['dividing_M_thm2_gt10000']}**)",
             f"- `W19` = `{first['W19']['str']}` ($\\approx {first['W19']['float']:.9f}$)",
             f"- `W_peel` = `{first['W_peel']['str']}` ($\\approx {first['W_peel']['float']:.9f}$)",
             f"- Peeling on `{first['name']}`: {first['peel_meta']['peel_rounds_count']} rounds -> {first['peel_meta']['surviving_count']} surviving primes; blocking odd primes `rem_rs` = `{first['peel_meta']['rem_rs']}` with surviving prime counts `{first['peel_meta']['rem_r_counts']}`",
             "",
-            "### Top Contributors in First Survivor",
+            "### Largest Contributions in This Pool",
             "",
             "| Rank | Top $L_{19}$ primes ($p, e_p$, weight) | Top $L_{\\mathrm{Thm2}}$ primes ($p, e_p$, div-$M_{\\mathrm{Thm2}}$, weight) | Top $W_{\\mathrm{peel}}$ surviving primes ($p, e_p$, weight) |",
             "|---:|---|---|---|",
@@ -958,6 +972,7 @@ def main() -> None:
         "skipped_pools": skipped_pools,
         "results": results,
         "first_survivor": first_survivor,
+        "follow_up_exclusions": FOLLOW_UP_EXCLUSIONS,
     }
 
     json_path = OUT_DIR / "combined_screen_results.json"
@@ -969,7 +984,10 @@ def main() -> None:
     print(f"Wrote {json_path}")
     print(f"Wrote {md_path}")
     for res in results:
-        tag = "SURVIVES ALL 4" if res["pass"]["ALL"] else "EXCLUDED"
+        tag = "PASSES ALL FOUR BASELINE TESTS" if res["pass"]["ALL"] else "EXCLUDED BY BASELINE"
+        verifier = FOLLOW_UP_EXCLUSIONS.get(res["name"])
+        if verifier:
+            tag += f" | EXCLUDED BY FOLLOW-UP ({verifier})"
         print(
             f"  {res['name']:30s} | n={res['size']:4d} | L19={res['L19']['float']:.5f} "
             f"| L2={res['L_Thm2']['float']:.5f} (divM={res['dividing_M_thm2_gt10000']}) "

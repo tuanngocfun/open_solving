@@ -16,4 +16,6 @@ Lean checks that the divisor search is equivalent to factorization into two inte
 
 The compiled paper is [square.pdf](square.pdf). [SUBMISSION.md](SUBMISSION.md) contains the form fields, author-review draft and self-contained checker.
 
+The [covering-system manuscript and certificates](binomial-hybrids/README.md) give the 473-prime lower bound and the 43-smooth pure-cover exclusion for joint orders up to 100,000. The [pool screening report](combined-screen/combined_screen_report.md) links the arithmetic replays for the individual pool exclusions.
+
 The proof of the bounded-witness criterion is in `Arithmetic.lean` under `bounded_iff_global`. The numerical statements are in `Square.lean`.

@@ -1,4 +1,6 @@
-# Submission draft for author review
+# Finite-square submission draft for author review
+
+The [covering-system manuscript and certificates](binomial-hybrids/README.md) describe the separate 43-smooth pure-cover exclusion and how to reproduce it.
 
 **Problem number** 203
 

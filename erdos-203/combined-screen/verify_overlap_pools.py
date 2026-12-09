@@ -2,7 +2,7 @@
 on OrderCap_20000_complete, Smooth_41_le100000, and Smooth_43_le100000 from
 combined_screen_results.json (both the 479-survivor subset and all survivors).
 
-All three pools pass all four baseline screens ("SURVIVES ALL 4") in combined_screen_report.md.
+All three pools pass the four baseline tests in combined_screen_report.md.
 This script independently verifies (using ONLY the Python standard library):
   1. The 479-prime survivor subset from order_cap_10000_data.json satisfies every
      Lemma 4 peeling threshold internally, and yields < 1 overlap bounds for
@@ -91,7 +91,7 @@ def main() -> None:
         }
 
         print(f"\n=== {pool_name} ===")
-        print(f"  Original W_peel (combined_screen.py): {orig} ({float(orig):.10f}) [baseline: SURVIVES ALL 4]")
+        print(f"  Original W_peel (combined_screen.py): {orig} ({float(orig):.10f}) [passes all four baseline tests]")
 
         w71 = weight_under_strat(by_p[71], strat, rem_rs)
         assert by_p[71]["e"] == 35 and w71 == Fraction(1, 35)

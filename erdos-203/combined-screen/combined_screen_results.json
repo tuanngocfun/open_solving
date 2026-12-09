@@ -33337,5 +33337,10 @@
         }
       }
     ]
+  },
+  "follow_up_exclusions": {
+    "OrderCap_20000_complete": "verify_overlap_pools.py",
+    "Smooth_41_le100000": "verify_overlap_pools.py",
+    "Smooth_43_le100000": "verify_smooth_43_exclusion.py"
   }
 }

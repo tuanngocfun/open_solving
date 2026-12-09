@@ -4,6 +4,8 @@ This directory contains a manuscript claiming three partial results on pure cove
 
 The two Lean 4.19.0 modules and both Python programs were rerun successfully. The Lean modules check finite arithmetic with `native_decide`; the general covering argument is written in the paper and has not been formally verified end-to-end. The mathematical claims are submitted for independent review.
 
+The [later covering-system manuscript](../binomial-hybrids/README.md) includes the 473-prime lower bound and the 43-smooth pure-cover exclusion for joint orders up to 100,000.
+
 ## Summary of Claimed Results
 
 1. **Period $N_{19} = \mathrm{lcm}(1, \dots, 19) = 232{,}792{,}560$ excluded (Theorem 1):**
