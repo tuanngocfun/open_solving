@@ -1,0 +1,73 @@
+#!/usr/bin/env bash
+# Build and audit the new proofs with a fresh import path. No Mathlib needed.
+set -euo pipefail
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+lean_bin=${LEAN_BIN:-lean}
+version=$("$lean_bin" --version)
+printf '%s\n' "$version"
+if [[ $version != 'Lean (version 4.19.0,'* ]]; then
+  printf 'Expected Lean 4.19.0, as pinned by lean-toolchain.\n' >&2
+  exit 1
+fi
+
+build_dir=$(mktemp -d)
+trap 'rm -rf -- "$build_dir"' EXIT
+export LEAN_PATH=$build_dir
+
+for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface; do
+  "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
+    | tee -a "$build_dir/axioms.txt"
+done
+
+# Fail closed on unexpected axioms, including sorryAx and compiler trust.
+# Match each public theorem audit, so a removed audit cannot go unnoticed.
+awk -F "\047" '
+  BEGIN {
+    expected["WeightedFiberBridge.capped_conditional_mass"] = 1
+    expected["WeightedFiberBridge.weighted_incidence_identity"] = 1
+    expected["WeightedFiberBridge.exists_light_escape"] = 1
+    expected["WeightedFiberBridge.exists_uncovered"] = 1
+    expected["Erdos203.ReversePeeling.exists_avoiding_graphs"] = 1
+    expected["Erdos203.ReversePeeling.hits_unitGraphX"] = 1
+    expected["Erdos203.ReversePeeling.hits_unitGraphY"] = 1
+    expected["Erdos203.ReversePeeling.parallel_boundary"] = 1
+    expected["Erdos203.ReversePeeling.appendDigit_mod"] = 1
+    expected["Erdos203.ReversePeeling.restoreRound"] = 1
+    expected["Erdos203.ReversePeeling.restoreStages"] = 1
+    expected["SmoothFiberInterface.escape_full_of_capped_certificate"] = 1
+    expected["SmoothFiberInterface.strict_on_scaled_caps"] = 1
+    expected["SmoothFiberInterface.escape_core_of_capped_certificate"] = 1
+    expected["SmoothFiberInterface.smooth43_budget_comparison"] = 1
+    expected["SmoothFiberInterface.smooth47_budget_comparison"] = 1
+  }
+  NF == 3 && $1 == "" && ($3 ~ /^ depends on axioms: / ||
+                            $3 == " does not depend on any axioms") {
+    seen[$2]++
+  }
+  /depends on axioms:/ {
+    list = $0
+    if (list !~ /depends on axioms: \[.*\]$/) {
+      print "Unrecognized axiom output: " list > "/dev/stderr"
+      bad = 1
+    }
+    sub(/^.*depends on axioms: \[/, "", list)
+    sub(/\]$/, "", list)
+    n = split(list, ax, /, */)
+    for (i = 1; i <= n; i++) {
+      if (ax[i] != "propext" && ax[i] != "Classical.choice" && ax[i] != "Quot.sound") {
+        print "Unexpected axiom: " ax[i] > "/dev/stderr"
+        bad = 1
+      }
+    }
+  }
+  END {
+    for (name in expected) {
+      if (seen[name] != 1) {
+        print "Expected exactly one axiom result for " name > "/dev/stderr"
+        bad = 1
+      }
+    }
+    if (bad) exit 1
+  }
+' "$build_dir/axioms.txt"
+printf 'All three modules built; audited declarations use only the standard axiom allowlist.\n'

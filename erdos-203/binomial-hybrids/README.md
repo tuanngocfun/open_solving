@@ -47,6 +47,8 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
 
 The [screening report](../combined-screen/combined_screen_report.md) records the four baseline tests and links the separate exclusions for order 20,000 and the 41-smooth and 43-smooth pools.
 
+The [Lean bridge notes](LEAN_BRIDGES.md) record the new kernel-checked finite implications, their replay, and the remaining obligations before an end-to-end formalization.
+
 ## Reproduction
 
 ```sh
