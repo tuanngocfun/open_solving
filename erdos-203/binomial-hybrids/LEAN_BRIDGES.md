@@ -86,6 +86,37 @@ proof; changing its slope from `1158` to `1201` (with the same slope
 mod 43) breaks the Lean mod-1849 power check. The Python data check
 rejects both mutations too.
 
+## CRT milestone: assemble the (23, 2) and (43, 2) blocks
+
+[PrimeSquarePeeling.lean](PrimeSquarePeeling.lean) shares the
+quotient/carry, period, projection and avoidance arguments across both
+blocks. [Peel23Layer.lean](Peel23Layer.lean) applies them to the **21**
+rows of the first-round `(23,2)` block. For `90989`, the joint order is
+`90988` and the normalized second coefficient is **110 modulo 529**.
+The separate data replay now independently verifies both row lists and
+all 14 upper moduli against the JSON first-round ledger.
+
+[PeelRoundCRT.lean](PeelRoundCRT.lean) proves CRT for an arbitrary finite
+list of pairwise-coprime moduli using an integer Bézout proof and
+nonnegative representatives. Its `actual_round_one_grid` theorem
+combines the two actual blocks: for arbitrary targets and lower
+23-/43-adic cells, there is **one** exponent pair that avoids the 27
+rows, preserves both lower cells, and realizes any supplied residues
+for the **other twelve recorded upper moduli**. The coprimality of
+those particular moduli is checked in Lean, not assumed by that
+headline theorem. In particular, the other coordinates may be supplied
+by positive-digit lifts rather than frozen at an old value.
+
+The other twelve local avoidance arguments are **not** proved by this
+assembly. Their residues are inputs, and the theorem does not assert
+they avoid their own rows or preserve residues below their local
+thresholds unless those conditions hold for the supplied choices.
+
+Mutation checks: dropping `90989`, changing its slope by 23 (same
+direction mod 23 but wrong mod 529), or replacing the `41²` upper
+modulus with a conflicting `43²` are all rejected by both the Lean
+build and the independent data check.
+
 ## Remaining application obligations
 
 1. For **each arbitrary offset vector**, encode the original prime-hit
@@ -104,11 +135,11 @@ rejects both mutations too.
    formalize the applicable [Blokhuis theorem](https://doi.org/10.1007/BF01305953)
    before claiming an end-to-end Lean theorem. It is not declared as
    a project axiom here.
-4. Assemble compatible primary coordinates via CRT, plug the mod-43
-   block into the complete first round, and connect every remaining
-   ledger block. Prove the preservation and charging implications,
-   including previously restored rows, and transport the completed
-   escape to the original variables.
+4. Prove the local avoidance and lower-residue preservation for the
+   twelve remaining first-round blocks, and connect the later rounds.
+   Instantiate the preservation and charging implications for all
+   actual rows, including previously restored ones. The CRT machinery
+   now combines those local results once furnished.
 
 Review checklist: the inequality must be strict; the escape floor must
 be positive; the geometric threshold must count the same rows as the

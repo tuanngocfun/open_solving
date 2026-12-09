@@ -14,7 +14,7 @@ build_dir=$(mktemp -d)
 trap 'rm -rf -- "$build_dir"' EXIT
 export LEAN_PATH=$build_dir
 
-for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface Peel43Layer; do
+for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT; do
   "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
     | tee -a "$build_dir/axioms.txt"
 done
@@ -43,23 +43,43 @@ awk -F "\047" '
     expected["Erdos203.Peel43Layer.power_eq_iff_exponents"] = 1
     expected["Erdos203.Peel43Layer.six_projected_prime_targets_missed"] = 1
     expected["Erdos203.Peel43Layer.six_original_prime_targets_missed"] = 1
+    expected["Erdos203.PrimeSquarePeeling.digit_congruence"] = 1
+    expected["Erdos203.PrimeSquarePeeling.hits_invertibleX"] = 1
+    expected["Erdos203.PrimeSquarePeeling.hits_invertibleY"] = 1
+    expected["Erdos203.PrimeSquarePeeling.row_digit_lift"] = 1
+    expected["Erdos203.PrimeSquarePeeling.square_divisor_cases"] = 1
+    expected["Erdos203.PrimeSquarePeeling.power_eq_iff_exponents"] = 1
+    expected["Erdos203.PrimeSquarePeeling.projected_prime_targets_missed"] = 1
+    expected["Erdos203.PrimeSquarePeeling.original_prime_targets_missed"] = 1
+    expected["Erdos203.Peel23Layer.row_count"] = 1
+    expected["Erdos203.Peel23Layer.row_arithmetic"] = 1
+    expected["Erdos203.Peel23Layer.twenty_one_row_digit_lift"] = 1
+    expected["Erdos203.Peel23Layer.power_eq_iff_exponents"] = 1
+    expected["Erdos203.Peel23Layer.twenty_one_projected_prime_targets_missed"] = 1
+    expected["Erdos203.Peel23Layer.twenty_one_original_prime_targets_missed"] = 1
+    expected["Erdos203.PeelRoundCRT.crt_pair"] = 1
+    expected["Erdos203.PeelRoundCRT.crt_many"] = 1
+    expected["Erdos203.PeelRoundCRT.assemble23and43"] = 1
+    expected["Erdos203.PeelRoundCRT.avoid23and43_with_remainder"] = 1
+    expected["Erdos203.PeelRoundCRT.avoid23and43"] = 1
+    expected["Erdos203.PeelRoundCRT.avoid23and43_with_other_cells"] = 1
+    expected["Erdos203.PeelRoundCRT.other_round_one_coprime"] = 1
+    expected["Erdos203.PeelRoundCRT.other_round_one_coprime_to_23_and_43"] = 1
+    expected["Erdos203.PeelRoundCRT.actual_round_one_grid"] = 1
     expected["SmoothFiberInterface.escape_full_of_capped_certificate"] = 1
     expected["SmoothFiberInterface.strict_on_scaled_caps"] = 1
     expected["SmoothFiberInterface.escape_core_of_capped_certificate"] = 1
     expected["SmoothFiberInterface.smooth43_budget_comparison"] = 1
     expected["SmoothFiberInterface.smooth47_budget_comparison"] = 1
   }
-  NF == 3 && $1 == "" && ($3 ~ /^ depends on axioms: / ||
-                            $3 == " does not depend on any axioms") {
-    seen[$2]++
-  }
-  /depends on axioms:/ {
-    list = $0
-    if (list !~ /depends on axioms: \[.*\]$/) {
+  function inspect(report, list, n, i, ax) {
+    list = report
+    if (list !~ /^ depends on axioms: \[.*\]$/) {
       print "Unrecognized axiom output: " list > "/dev/stderr"
       bad = 1
+      return
     }
-    sub(/^.*depends on axioms: \[/, "", list)
+    sub(/^ depends on axioms: \[/, "", list)
     sub(/\]$/, "", list)
     n = split(list, ax, /, */)
     for (i = 1; i <= n; i++) {
@@ -69,7 +89,39 @@ awk -F "\047" '
       }
     }
   }
+  NF == 3 && $1 == "" && $3 == " does not depend on any axioms" {
+    if (report != "") bad = 1
+    seen[$2]++
+    next
+  }
+  NF == 3 && $1 == "" && $3 ~ /^ depends on axioms: / {
+    if (report != "") bad = 1
+    seen[$2]++
+    report = $3
+    if (report ~ /\]$/) {
+      inspect(report)
+      report = ""
+    }
+    next
+  }
+  report != "" {
+    if ($0 !~ /^ [[:alnum:]_., ]+\]?$/) {
+      print "Unrecognized continuation: " $0 > "/dev/stderr"
+      bad = 1
+    }
+    report = report $0
+    if (report ~ /\]$/) {
+      inspect(report)
+      report = ""
+    }
+    next
+  }
+  /depends on axioms/ {
+    print "Unrecognized axiom line: " $0 > "/dev/stderr"
+    bad = 1
+  }
   END {
+    if (report != "") bad = 1
     for (name in expected) {
       if (seen[name] != 1) {
         print "Expected exactly one axiom result for " name > "/dev/stderr"
@@ -79,4 +131,4 @@ awk -F "\047" '
     if (bad) exit 1
   }
 ' "$build_dir/axioms.txt"
-printf 'All four modules built; audited declarations use only the standard axiom allowlist.\n'
+printf 'All seven modules built; audited declarations use only the standard axiom allowlist.\n'
