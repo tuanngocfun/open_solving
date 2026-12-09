@@ -19,3 +19,5 @@ The compiled paper is [square.pdf](square.pdf). [SUBMISSION.md](SUBMISSION.md) c
 The [covering-system manuscript and certificates](binomial-hybrids/README.md) give the 473-prime lower bound and the 43-smooth pure-cover exclusion for joint orders up to 100,000. The [pool screening report](combined-screen/combined_screen_report.md) links the arithmetic replays for the individual pool exclusions.
 
 The proof of the bounded-witness criterion is in `Arithmetic.lean` under `bounded_iff_global`. The numerical statements are in `Square.lean`.
+
+Research follow-up: [Neon re-audit and 47-smooth pilot](combined-screen/NEON_REAUDIT.md). The direction census is reproducible; a 47-smooth exclusion is not established.
