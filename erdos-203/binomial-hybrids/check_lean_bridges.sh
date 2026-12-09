@@ -16,7 +16,7 @@ build_dir=$(mktemp -d)
 trap 'rm -rf -- "$build_dir"' EXIT
 export LEAN_PATH=$build_dir
 
-for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound1Rows PeelRound1Preservation; do
+for module in WeightedFiberBridge ReversePeeling SmoothFiberInterface PrimeSquarePeeling Peel43Layer Peel23Layer PeelRoundCRT PeelSquareBatch PrimePowerPeeling PeelHigherBatch SurvivorPeriods PeelRound2Blocks PeelRound1Rows PeelRound1Preservation Peel43Restore; do
   "$lean_bin" -DwarningAsError=true -o "$build_dir/$module.olean" "$module.lean" \
     | tee -a "$build_dir/axioms.txt"
 done
@@ -122,6 +122,17 @@ awk -F "\047" '
     expected["Erdos203.PeelRound1Preservation.first_round_preserves"] = 1
     expected["Erdos203.PeelRound1Preservation.actual_first_round_preserves_and_avoids"] = 1
     expected["Erdos203.PeelRound1Preservation.rejects_dividing_nonperiod"] = 1
+    expected["Erdos203.PeelRound2Blocks.round2_removed_from_blocks"] = 1
+    expected["Erdos203.PeelRound2Blocks.round2_grid"] = 1
+    expected["Erdos203.PeelRound2Blocks.round2_count"] = 1
+    expected["Erdos203.PeelRound2Blocks.round2_period"] = 1
+    expected["Erdos203.PeelRound2Blocks.omitting_43_rejects_core_row"] = 1
+    expected["Erdos203.PeelRound1Rows.round2_core_count"] = 1
+    expected["Erdos203.PeelRound1Rows.round2_core_checks"] = 1
+    expected["Erdos203.Peel43Restore.actual_second_round_preserves_and_avoids"] = 1
+    expected["Erdos203.Peel43Restore.listed_pool_count"] = 1
+    expected["Erdos203.Peel43Restore.restore_second_round"] = 1
+    expected["Erdos203.Peel43Restore.restore_full_pool"] = 1
     expected["SmoothFiberInterface.escape_full_of_capped_certificate"] = 1
     expected["SmoothFiberInterface.strict_on_scaled_caps"] = 1
     expected["SmoothFiberInterface.escape_core_of_capped_certificate"] = 1
@@ -187,4 +198,4 @@ awk -F "\047" '
     if (bad) exit 1
   }
 ' "$build_dir/axioms.txt"
-printf 'All 13 modules built; audited declarations use only the standard axiom allowlist.\n'
+printf 'All 15 modules built; audited declarations use only the standard axiom allowlist.\n'

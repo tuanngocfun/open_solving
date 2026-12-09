@@ -12,6 +12,7 @@ From this directory, with the pinned Lean 4.19.0 toolchain:
 bash check_lean_bridges.sh
 python3 verify_peel43_rows.py
 python3 verify_peel_higher_rows.py --fixtures
+python3 verify_peel_two_rounds.py
 ```
 
 Set `LEAN_BIN` to the path of a Lean 4.19.0 executable if not using elan.
@@ -203,10 +204,33 @@ value and avoids **every** one of the 89 removed prime targets. The
 adversarial row `(p=5, e=2)` passes divisibility but fails the
 modular-power check.
 
-The Python generator's `--check` mode binds the Lean table to the exact
-reviewed JSON bytes and first-round ledger. This is reproducible source
+The Python generator's `--check` mode binds both Lean round tables to the
+exact reviewed JSON bytes and peel ledger. This is reproducible source
 provenance, not a Lean proof of pool completeness. The local theorem
 needs valid common periods, not primality or minimal orders.
+
+### Round 2 and composition of both lifts
+
+[PeelRound2Blocks.lean](PeelRound2Blocks.lean) verifies the four local
+blocks `(3,8)`, `(5,5)`, `(7,4)` and `(29,2)` (27 removed primes)
+and the full CRT grid, including these ten untouched moduli:
+`2^15, 11^2, 13^2, 17^2, 19^2, 23, 31, 37, 41, 43`.
+For each untouched modulus, both residues of the original pair are
+prescribed as extra CRT cells. The `round2Core` list is formed by
+filtering the already verified Round 1 rows, not by copying them.
+Lean checks its count (**2,040**) and both base-period identities at
+every core row using the actual Round 2 lower LCM.
+
+[Peel43Restore.lean](Peel43Restore.lean) proves
+`actual_second_round_preserves_and_avoids` for arbitrary exponents
+and targets, and composes the two concrete lifts in reverse order.
+The theorem `restore_full_pool` takes **one provided core-escaping
+exponent pair** and constructs an escape for the whole listed pool
+(**2,040 → 2,067 → 2,156**). An arithmetic negative control confirms
+that omitting mod 43 breaks the certificate at `(p,e)=(431,43)`.
+The independent Python test additionally exhibits a change in the
+original hit at that prime and checks 20 full two-round lifts using
+direct modular powers.
 
 ## Remaining application obligations
 
@@ -226,10 +250,9 @@ needs valid common periods, not primality or minimal orders.
    formalize the applicable [Blokhuis theorem](https://doi.org/10.1007/BF01305953)
    before claiming an end-to-end Lean theorem. It is not declared as
    a project axiom here.
-4. Formalize Round 2: avoid all 27 charged primes, preserve the ten
-   untouched moduli as extra CRT cells and certify all 2,040 core
-   survivor hit values. Compose the two rounds in reverse order. Round
-   1 already proves preservation and avoidance for the concrete lists.
+4. Connect the weighted and geometric core-existence argument to the
+   concrete `round2Core` predicates. The composed lift is already
+   proved for any supplied core escape.
 
 Review checklist: the inequality must be strict; the escape floor must
 be positive; the geometric threshold must count the same rows as the
