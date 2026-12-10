@@ -91,3 +91,13 @@ uses the CRT over the 2- and 3-parts, and that tail entries can occupy
 any budget slot without introducing an undercount. Recompute all
 12 orbit bounds and keep this pure-cover result separate from any
 hybrid or universal claim. No result has been submitted to a review site.
+
+### Regression for the first crossing
+
+The traversal evaluates each newly formed support **before** pruning
+its descendants. In the exact regression with small coordinates
+5, 7, 11, and 97, the product jumps from 385 to 37,345. The complete
+support gives 1/18,000, strictly larger than the best bound for
+any proper subset. The replay rejects any change that skips that
+crossing node. This is a test of the upper-bound calculation, not
+a claim about existence of a prime of that order.

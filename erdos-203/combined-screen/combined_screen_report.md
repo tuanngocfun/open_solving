@@ -96,3 +96,8 @@ excludes all finite pure covers with at most 1,199 distinct primes,
 without restricting joint orders or using the bounded pool's peel.
 It enlarges the deletion schedule and bounds every order outside the
 census analytically. This does not certify the same bound for hybrids.
+
+The separate [hybrid replay](notes/MOD36_HYBRID1200.md) now extends
+the same cardinality bound to the finite polynomial-coset model of
+Theorem 4. It certifies the cube and noncube cases separately and does
+not assume arbitrary translations preserve the algebraic loci.

@@ -58,7 +58,7 @@ def tail_by_g(inflations, g):
         return z
     return visit(0,g,F(1))
 
-def row_profiles(rows,anchors,fl):
+def row_profiles(rows,anchors,fl,local=None):
     used=set(FIXED)
     for q,ps in anchors.items():
         require(1<=len(ps)<q and not used.intersection(ps), 'invalid anchor count or repeated prime')
@@ -74,18 +74,22 @@ def row_profiles(rows,anchors,fl):
         t=profile(p,e)
         c=F(t[0],e)
         for q in f:
-            if q in fl and (len(anchors[q])>1 or norm(p,e,q)==norm(anchors[q][0],rows[anchors[q][0]],q)):
-                c*=fl[q]
+            if local is not None:
+                c *= local(p,e,q)
+            elif q in fl and (len(anchors[q])>1 or norm(p,e,q)==norm(anchors[q][0],rows[anchors[q][0]],q)):
+                c *= fl[q]
         b=0 if f.keys()<={2,3} else 1 if gcd(e,6)==1 else 2
-        data.append((b,t,c))
+        saturated3 = e%3==0 and ((p-1)//e)%3!=0
+        data.append((b,t,c,saturated3))
     return data
 
 def ceil_weight(x):
     return -(-x.numerator*SCALE//x.denominator)
 
-def build(rows,anchors,budget):
-    fl=inflation_factors(anchors)
-    data=row_profiles(rows,anchors,fl)
+def build(rows,anchors,budget,*, cases=None, fl=None, local=None, tail_multiplier=F(1), cube=False):
+    if fl is None:
+        fl=inflation_factors(anchors)
+    data=row_profiles(rows,anchors,fl,local)
     divs=(1,2,3,4,6,9,12,18,36)
     tf={g: tail_by_g(fl,g) for g in divs}
     # All primitive coefficient pairs, not just ones in the bounded pool.
@@ -99,23 +103,25 @@ def build(rows,anchors,budget):
         d2=directions(2,1 if m==2 else 2) if m>1 else [(0,0)]
         d3=directions(3,1 if n==3 else 2) if n>1 else [(0,0)]
         types[g]=[(g,crt(a,c,m,n),crt(b,d,m,n)) for a,b in d2 for c,d in d3]
-    measures=json.loads(CERTIFICATE.read_text())['weights']
-    reps=orbit_representatives(rows)
-    require(len(measures)==len(reps), 'missing mod-36 orbit measure')
-    for rep,w in zip(reps,measures):
+    if cases is None:
+        measures=json.loads(CERTIFICATE.read_text())['weights']
+        reps=orbit_representatives(rows)
+        require(len(measures)==len(reps), 'missing mod-36 orbit measure')
+        cases=zip(reps,measures)
+    for rep,w in cases:
         require(len(w)==len(POINTS) and all(type(x) is int and x>=0 for x in w) and sum(w)==D
                 and all(allowed(i,rep) for i,x in enumerate(w) if x), 'invalid mod-36 measure')
         @lru_cache(None)
-        def mass(t):
+        def mass(t,zero3=False):
             counts=[0]*t[0]
             for s,v in zip(labels(t),w):
                 counts[s]+=v
-            return F(max(counts),D)
-        upper={g: max(g*mass(t) for t in types[g])*tf[g] for g in divs}
+            return F(max(counts[::3] if zero3 else counts),D)
+        upper={g: max(g*mass(t) for t in types[g])*tf[g]*tail_multiplier for g in divs}
         tails=[max(upper.values()),upper[1],max(upper.values())]
         pool=[[ceil_weight(z)]*budget for z in tails]
-        for b,t,c in data:
-            pool[b].append(ceil_weight(c*mass(t)))
+        for b,t,c,saturated3 in data:
+            pool[b].append(ceil_weight(c*mass(t,cube and saturated3)))
         prefix=[]
         for vals in pool:
             p=[0]
@@ -164,6 +170,13 @@ def self_test():
                     d,c = d*q,c*ff[q]
             e = d*(CAP//d+1)
             require(e>CAP and c/e<=upper, 'tail support escaped cap')
+    # The first crossing can be the unique maximum. Dropping the
+    # crossing node itself, rather than just its descendants, fails here.
+    crossing = {5:F(5,4), 7:F(7,6), 11:F(11,10), 97:F(97,75)}
+    full = F(1, 4*6*10*75)
+    require(tail_by_g(crossing, 1) == full, 'first crossing was lost')
+    require(all(full>tail_by_g({q:v for q,v in crossing.items() if q!=r}, 1)
+                for r in crossing), 'crossing example did not distinguish pruning')
     print('allocation and tail controls passed', flush=True)
 
 
