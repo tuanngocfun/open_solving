@@ -88,3 +88,11 @@ indices and excludes all finite pure covers with joint orders at most
 35,000. It uses 5,713 raw rows, 1,704 after peeling, and checks all 12
 offset orbits in exact fractions. The separate unrestricted
 cardinality pilot does not certify an 800-prime bound.
+
+### Unrestricted cardinality bound for pure covers
+
+A separate [mod-36 cardinality replay](notes/MOD36_CARDINALITY1200.md)
+excludes all finite pure covers with at most 1,199 distinct primes,
+without restricting joint orders or using the bounded pool's peel.
+It enlarges the deletion schedule and bounds every order outside the
+census analytically. This does not certify the same bound for hybrids.

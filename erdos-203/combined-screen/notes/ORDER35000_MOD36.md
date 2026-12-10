@@ -81,3 +81,14 @@ A possible next test is a count-aware peel: for a known layer with
 $c<q$ rows, retaining that layer in a minimal cover would need at
 least $q-c$ additional rows in that layer. These budget charges are not additive when one unknown row
 touches multiple layers.
+
+### Reverse-peeling re-audit
+
+Counting directly at the start of each round gives 5,713 → 1,723 →
+1,704 rows. All 1,067 tested level counts satisfy $0<c<q$ for
+$q^j\mid e_p$, not merely for $q\mid e_p$. In particular, the
+second round has $(q,j,c)=(3,7,2)$ and $(19,2,17)$.
+The escape lift restores round 2 before round 1.
+
+The [later 1,200-prime certificate](MOD36_CARDINALITY1200.md) uses
+a different schedule and the full table without peeling.
