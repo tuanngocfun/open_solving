@@ -44,7 +44,9 @@ For a saturated anchor $q\nmid h$, so $j\equiv0\bmod q$ and the
 projected deleted line passes through the origin. If an anchor
 has no hit, prescribe an origin line as its dummy for active $q$.
 There is no need to exclude an additional point at anchored
-coordinates. This uses saturation, not just $q\mid e_p$.
+coordinates. The active origin already has measure zero and is not
+charged to Group B; in particular the proof does not use a post-deletion
+uniform mass of $1/q^2$. This uses saturation, not just $q\mid e_p$.
 
 At every other odd $q\ge5$, use the uniform local measure conditioned
 away from the origin when needed. A line then has mass at most

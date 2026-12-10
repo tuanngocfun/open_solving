@@ -9,26 +9,28 @@
   ]
   #v(0.4em)
   #text(size: 10pt)[
-    Partial results via $r$-primary lattice decomposition, safe prime-power peeling, and formal verification in Lean 4.19.0
+    Partial results via primary product measures, exact mod-36 certificates, and partial Lean verification
   ]
   #v(0.2em)
-  #text(size: 9pt, style: "italic")[9 December 2026]
+  #text(size: 9pt, style: "italic")[10 December 2026]
 ]
 
 #v(0.6em)
 
-*Status and Scope.* Erdős Problem \#203 asks whether there exists a positive integer $m$ coprime to $6$ such that $2^k 3^ell m + 1$ is composite for every pair of nonnegative integers $k, ell >= 0$. The general problem *remains open*. The main unconditional contribution of this note is that *every finite pure prime covering system for Erdős \#203—and every finite polynomial-coset hybrid cover in the stated model—requires at least $473$ distinct primes $> 3$*, with no restriction on the covering period or prime orders (Theorem 3 with the frozen upgraded deletion strategy `strat473`, the sharper tail bound $1/2304$, and product-measure overlap; the baseline union bound gives $324$, the `38d0816` overlap bound gives $345$, and the same frozen strategy under the older $77/160016$ tail gives $464$), together with a period-free exclusion of all primes of joint order $e_p <= 10000$ (Theorem 2). Whether a $473$-prime cover exists remains open. The same 2D $r$-primary product-measure method also yields an independent proof of the period-$N_19 = "lcm"(1, dots, 19) = 232792560$ exclusion (Theorem 1, overlapping Filip Majchrzak's Zenodo v2.0.0 exclusion up to $11 N_19$), an application of Capelli's theorem to the Laurent polynomial associated with each finite-index lattice coset (Theorem 4), and extensions of all three obstructions to finite prime-plus-polynomial-coset hybrid covers (Corollaries 4–5).
+*Status and Scope.* Erdős Problem \#203 asks whether there exists a positive integer $m$ coprime to $6$ such that $2^k 3^ell m + 1$ is composite for every pair of nonnegative integers $k, ell >= 0$. The general problem *remains open*. This revision proves that any finite pure or Theorem-4 polynomial-coset hybrid cover requires at least *1200 distinct primes* $p>3$, without restricting the joint orders or period. It also excludes pure covers with all $e_p <= 35000$ and pure covers with $53$-smooth joint orders $e_p <= 100000$. These are covering-system obstructions, not a negative answer to the original problem. The earlier $473$-prime theorem is retained as a separate baseline with its own verification status.
 
 *Review Status.* Public *VERIFIED* AI referee reports cover specific claims at pinned commits:
 - `https://erdosproblemaday.com/submission/2uz8xd` on commit `63cd9b1` (Theorems 1–2 and the $324$-prime baseline of Theorem 3);
 - `https://erdosproblemaday.com/submission/y5pmzf` on commit `97987f5` (rebuilt both Lean 4.19.0 certificates with `checkAllSlopes`, checked Theorem 4 against direct polynomial factorization on $15000$ small cosets, confirmed Corollaries 4–5 as stated at the $324$-prime baseline, and independently rebuilt the order-$15000$ pure-cover pool in PARI to recover $2671$ primes, $792$ survivors, and $420026718015391 / 421071146496000$);
 - `https://erdosproblemaday.com/submission/xzjpke` on commit `38d0816` (independently recomputed the `345`-prime overlap bound—$0.9995809864$ pure and $0.9997101754$ hybrid at $(18, 25, 301)$—brute-force checked cell weights and product independence on a $5040 times 5040$ grid, rebuilt the order-$20000$ and $41$-smooth overlap bounds in PARI, and ran `replay_order_cap_15000.py`; `xzjpke` recomputed the arithmetic without rebuilding the Lean files).
 - `https://erdosproblemaday.com/submission/nnc2bz` on commit `3e0b736` (the $43$-smooth pure-cover exclusion for $e_p <= 100000$; independently replayed the pool, peeling, exact mass and line average, and reviewed the geometric argument and reverse lift). The verifier and explanatory changes after that commit are not covered by that verdict.
-The earlier reviews did not certify the $473$-prime upgrade. The public review of the bounded $43$-smooth exclusion covered the written proof and arithmetic at commit `3e0b736`. The newer Lean development checks both concrete reverse peeling rounds, the weighted bridge, and the offset-uniform primary cap arithmetic. The full exclusion is not yet an end-to-end Lean theorem: the concrete CRT factorization of projected hits, the escaping-mass floor, the Blokhuis geometry, and pool completeness are explicit remaining obligations. See `LEAN_BRIDGES.md` for the verification boundary. The separate $47$-smooth candidate and $53$-smooth experiments are not claimed as results of this manuscript.
+The earlier reviews did not certify the $473$-prime upgrade. The public review of the bounded $43$-smooth exclusion covered the written proof and arithmetic at commit `3e0b736`. The newer Lean development checks both concrete reverse peeling rounds, the weighted bridge, and the offset-uniform primary cap arithmetic. The full exclusion is not yet an end-to-end Lean theorem: the concrete CRT factorization of projected hits, the escaping-mass floor, the Blokhuis geometry, and pool completeness are explicit remaining obligations. See `LEAN_BRIDGES.md` for the verification boundary. The separate $47$-smooth candidate is not claimed here. The new mod-$36$ results are proved with a written argument and exact Python replays, and have no public referee verdict yet.
 
 #pagebreak(weak: true)
 
 = Summary of Main Results
+
+*Latest mod-36 results (Section 8):* at least $1200$ primes for every finite pure or Theorem-4 hybrid cover; no pure cover with all joint orders at most $35000$; no pure cover with all joint orders $53$-smooth and at most $100000$. The following comparison table describes the earlier primary-product benchmarks.
 
 For each prime $p > 3$, let $H_p = chevron.l 2, 3 chevron.r subset.eq (ZZ slash p ZZ)^times$ and let $e_p = |H_p| = "lcm"("ord"_p (2), "ord"_p (3))$. A finite set of primes $cal(S) subset.eq PP_(>3)$ forms a *pure covering system* for $m$ (with $gcd(m, 6) = 1$) if for every $k, ell >= 0$ there is some $p in cal(S)$ with $p divides 2^k 3^ell m + 1$.
 
@@ -221,6 +223,51 @@ The accompanying combined-screen computations extend the pure-cover order-cap bo
   2. *Reverse lift to all $2156$ primes:* Beyond the $109$ peeled $41$-smooth primes, the $7$ extra peeled $43$-divisible primes consist of $p = 90989$ ($e_p = 90988$, raising Round-1 $(23, 2)$ count from $20$ to $21 < 23$) and $6$ primes with $43^2 divides e_p$ peeled in Round 1 at $(43, 2)$ ($6 < 43$). Reverse-order Lemma 4 lifting extends the escaping core residue to avoid all $2156$ primes. Verified offline in stdlib Python by `../combined-screen/verify_smooth_43_exclusion.py` from `../combined-screen/smooth_43_certificate.json`.
 
 Relatedly, S. Ambepitiya (`https://erdosproblemaday.com/submission/p373ba`) later extended the period-free pure-cover order cap further to $e_p <= 28000$ via offset-adaptive product measures. Subject to the Python `combined_screen.py` / PARI completeness sweeps and the covering, peeling, independence, and blocking-set arguments in this manuscript, these computations exclude any pure covering system inside those pools. The $20000$, $41$-smooth, and $43$-smooth exclusions use exact rational arithmetic and have not been formalized in Lean.
+
+= Mod-36 Certificates: Bounded Pools and Unrestricted Cardinality
+
+*New results (exact arithmetic, with reproducible certificates).* Let $e_p$ be the joint order defined above.
+- No finite pure cover uses only primes with $e_p <= 100000$ and all prime factors of $e_p$ at most $53$. This certificate is on the complete pool of $2506$ primes and does not use peeling.
+- No finite pure cover uses only primes with $e_p <= 35000$, with no restriction on their smoothness. The complete pool of $5713$ primes peels to $1723$ and then $1704$.
+- Every finite pure cover, and every finite polynomial-coset hybrid of Theorem 4, requires at least $1200$ distinct primes $p>3$. There is no order, period, or smoothness restriction. The unrestricted checks use the raw order-$35000$ census and do not use peeling.
+
+== Common measure and exact bounded replays
+
+Fix the four prime anchors $p=5,7,13,19$ in the mod-$36$ pair. For any completion of their offsets (including dummy offsets for missing or empty hits), translations give twelve pure offset orbits. The verifier constructs these orbits from the characters read against modular powers, then uses a nonnegative integer vector of total $10^9$ avoiding the four target classes in each orbit.
+
+At an odd coordinate $q>=5$, delete $k_q$ distinct-direction lines at their actual offsets. For $k_q>=2$ their complement has at least $(q-1)(q-k_q+1)$ points; another line has at most $q-1$ points there. For a single deletion, parallel lines have conditional mass at most $1/(q-1)$ and transverse lines have mass $1/q$. Uniform higher digits and the cyclicity of $H_p$ imply that a hit with $g=gcd(e_p,36)$ has mass at most its maximal projected mod-$g$ coset mass times $g/e_p$ and the odd-coordinate inflation factors. The factor $g/e_p$ comes from a primitive linear character on each primary cyclic quotient; conditioned on a compatible lower offset, all uniform digit lifts have the same number of solutions.
+
+Split the hits into orders supported on the primes 2 and 3, orders coprime to $6$, and mixed orders. The first two unions are independent because they depend on disjoint coordinates. Their capped sums $A,B$ are clipped to $1$, and the mixed sum $C$ gives the upper bound $A+B+C-A B$. The bounded certificates verify complete pools by gcd residual division at every eligible exponent and compute this upper bound in exact fractions. The worst bounds are $0.982461579496$ for the $53$-smooth pool and $0.961318584788$ on the order-$35000$ core (decimals rounded). In the second case, the reverse lift preserves the lower $j-1$ digits at every removed level $(q,j)$ and chooses a next-digit pair avoiding the fewer than $q$ rows with $q^j$ dividing their orders. This restores round two before round one.
+
+== Unrestricted tail and cardinality
+
+For an order beyond $T=35000$, let $S$ consist of the inflated odd coordinates at most $100$ dividing the order, let $n$ be the number of inflated coordinates above $100$ among those at most $T$, and put $d=g product_(q in S) q$. If $c_q$ is the local inflation and $c_("*")$ bounds the large-coordinate inflations, an upper bound is the mod-$g$ mass times
+$ g (product_(q in S) c_q) c_("*")^n / max(T+1, d dot 101^n). $
+This bounds orders with arbitrarily many factors. Since $c_("*")<101$, values with $n>3$ are dominated by the $n=3$ value. For the small support, evaluate the first node at or above $T+1$ before pruning: once there, an added factor changes every candidate by $c_q/q<1$. The threshold-crossing regression specifically detects dropping that first node.
+
+Known rows and enough copies of uniform tail caps are ranked independently in each block. Caps are rounded upward to multiples of $10^(-12)$ by integer division. The verifier tries every allocation of $1199$ positions among the three blocks, for each orbit; it does not truncate possible tail orders or count any unknown prime as unavailable. The worst pure-cover upper bound is $0.991265963770$ (rounded).
+
+== Polynomial-coset hybrids: the additional checks
+
+Theorem 4 reduces the added cosets to finitely many active origin classes modulo odd primes and the fourth-power locus $A_4=(2,0)+4 ZZ^2$. If $m$ is a fourth power and $5$ does not divide $m$, the actual $p=5$ hit contains $A_4$. If the hit is empty or the prime is absent, prescribe the offset $2$ for its character $k+3ell$ modulo $4$ as a dummy. In both cases all of $A_4$ has measure zero.
+
+At each of the $1068$ anchored coordinates $q>=5$, at least one selected anchor has $v_q(e_p)=v_q(p-1)=1$. When $m$ is a $q$th power and $p$ does not divide $m$, a nonempty hit has $-m^(-1)$ a $q$th power; writing it as $z^(h j)$ for $h=(p-1)/e_p$ shows $q$ divides $j$. Its deleted line therefore contains the origin (use an origin dummy if the hit is absent). At unanchored coordinates we condition the uniform factor away from the origin and use inflation $q^2/(q^2-1)$. For coordinates beyond $T$ the product is bounded by $(T+1)/T$ via the telescoping product over all integers greater than $T$. Thus active odd algebraic loci have measure zero; they are not charged to Group B, and no uniform $1/q^2$ estimate is used after line deletions.
+
+If $m$ is a cube, use only translations zero modulo $3$ in each component. Direct modular-power checks give $192$ admissible anchor tuples in four orbits of $48$. Measures are transported to those representatives, conditioned off the origin mod $3$, and renormalized with exact integer weights. Restrict the mod-$3$ offset of a known prime only when $3$ divides $e_p$ and $3$ does not divide $(p-1)/e_p$. For nonsaturated primes and tail rows no such restriction is imposed. The same cardinality check now gives $0.991267629940$ for noncubes (all twelve orbits) and $0.948316868427$ for cubes (all four orbits), rounded. The finite family of moduli makes the CRT construction applicable also for $m=1$.
+
+== Reproduction and scope of the latest revision
+
+From the repository root, run:
+```sh
+python3 -S -O erdos-203/combined-screen/tools/verify_mod36_smooth53.py --full
+python3 -S -O erdos-203/combined-screen/tools/verify_mod36_order35000.py
+python3 -S -O erdos-203/combined-screen/tools/verify_mod36_cardinality1200.py
+python3 -S -O erdos-203/combined-screen/tools/verify_mod36_hybrid1200.py
+```
+
+The certificate snapshots are pinned at commits 75da5a8 (53-smooth), 6d650fe (order 35,000), c06c109 (pure cardinality), and 21fb79a (hybrid cardinality).
+The new proofs combine a written argument and standard-library Python arithmetic; they are not Lean formalizations or public referee verdicts. The separate 47-smooth candidate is not part of these claims. Even excluding every finite pure or stated hybrid cover would not rule out a multiplier whose compositeness has no such finite description. In particular, the original existence question remains open.
+
 
 = Verification and Reproduction
 

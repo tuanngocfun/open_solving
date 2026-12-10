@@ -1,6 +1,6 @@
 # Finite-square submission draft for author review
 
-The [covering-system manuscript and certificates](binomial-hybrids/README.md) describe the separate 43-smooth pure-cover exclusion and how to reproduce it.
+The [covering-system manuscript and certificates](binomial-hybrids/README.md) describe the separate covering-system results. For the latest mod-36 package use [SUBMISSION_COVERING.md](SUBMISSION_COVERING.md), not this finite-square draft.
 
 **Problem number** 203
 
