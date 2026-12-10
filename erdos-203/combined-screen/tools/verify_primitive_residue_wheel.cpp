@@ -70,7 +70,7 @@ struct Mono {
     }
     int size()const{return int(residue.size());}
     Matrix zero()const{return Matrix(size(),Dist(size()));}
-    bool passes(int e)const{return slope2(e)>=0&&(m!=120||e%5!=4);}
+    bool passes(int e)const{return slope2(e)>=0&&(m==24||e%5!=4)&&(m!=840||e%7!=6);}
     Sparse sparse(const Dist &d)const{
         Sparse out;
         for(int i=0;i<size();++i)if(d[i])out.emplace_back(i,d[i]);
@@ -96,32 +96,39 @@ struct Mono {
 struct Local {
     int r;
     const Mono &m;
-    int rpow[5]{};
-    F t[5]{};
+    const int period;
+    int rpow[13]{};
+    F t[13]{};
     Sparse current,single;
     Matrix both,uu;
     std::map<int,Sparse> memo;
-    Local(int r,const Mono &m):r(r),m(m),both(m.zero()),uu(m.zero()){
+    Local(int r,const Mono &m):r(r),m(m),period(m.m==840?12:4),both(m.zero()),uu(m.zero()){
         rpow[0]=1;
-        I powers[5]={1};
-        for(int i=1;i<=4;++i){
-            rpow[i]=rpow[i-1]*r%m.m;
-            powers[i]=powers[i-1]*r;
+        for(int i=1;i<=period;++i)rpow[i]=rpow[i-1]*r%m.m;
+        require(rpow[period]*r%m.m==r%m.m,"invalid positive-power period");
+        if(period==4){
+            I powers[5]={1};
+            for(int i=1;i<=period;++i)powers[i]=powers[i-1]*r;
+            for(int i=1;i<=period;++i)t[i]=rat(powers[period-i],powers[period]-1);
+        }else{
+            F inverse[13]={1};
+            for(int i=1;i<=period;++i)inverse[i]=inverse[i-1]/r;
+            I low=S-inverse[period].hi, high=S-inverse[period].lo;
+            for(int i=1;i<=period;++i)
+                t[i]={floor_scaled(W(inverse[i].lo)*S,high),
+                      ceil_scaled(W(inverse[i].hi)*S,low)};
         }
-        if(r!=5||m.m==24)require(rpow[4]==1,"invalid four-period");
-        else require(rpow[4]*r%m.m==r%m.m,"invalid mod-5 nonunit period");
-        for(int i=1;i<=4;++i)t[i]=rat(powers[4-i],powers[4]-1);
         Dist c(m.size()),s(m.size());
         s[0]=1;
         both[0][0]=1;
-        for(int i=1;i<=4;++i){
+        for(int i=1;i<=period;++i){
             auto x=at(i);
             c[x]+=t[i];
             s[x]+=2*t[i];
             both[0][x]+=2*t[i];
             both[x][0]+=2*t[i];
             both[x][x]+=2*t[i];
-            for(int j=1;j<=4;++j){
+            for(int j=1;j<=period;++j){
                 auto y=at(i+j);
                 both[x][y]+=2*t[i]*t[j];
                 both[y][x]+=2*t[i]*t[j];
@@ -131,13 +138,13 @@ struct Local {
         current=m.sparse(c);
         single=m.sparse(s);
     }
-    int at(int e)const{return e?m.index[rpow[1+(e-1)%4]]:0;}
+    int at(int e)const{return e?m.index[rpow[1+(e-1)%period]]:0;}
     const Sparse &fixed(int d,int v){
         auto [it,made]=memo.try_emplace(d);
         if(made){
             Dist f(m.size());
             for(int i=0;i<=d;++i)f[at(i)]+=rat(2,v);
-            for(int i=1;i<=4;++i)f[at(d+i)]+=(2*t[i])/v;
+            for(int i=1;i<=period;++i)f[at(d+i)]+=(2*t[i])/v;
             it->second=m.sparse(f);
         }
         return it->second;
@@ -226,9 +233,9 @@ int main(int argc,char **argv){
     const int mode=argc>3?std::atoi(argv[3]):3;
     constexpr I base_hi=5'694'449'847'790'960LL;  // earlier exact base proof, rescaled
     std::cout<<"interval scale "<<S<<"; base upper "<<base_hi<<std::endl;
-    Mono monoid(mode==3?120:24);
+    Mono monoid(mode==4?840:mode==3?120:24);
     const bool geom=mode>=2;
-    require(T>=10&&T<=50'000'000&&Q>=5&&Q<=127&&mode>=1&&mode<=3,"invalid argument");
+    require(T>=10&&T<=50'000'000&&Q>=5&&Q<=127&&mode>=1&&mode<=4,"invalid argument");
     std::vector<int> spf(std::max(T+1,Q)+1);
     for(int p=2;p<int(spf.size());++p)if(!spf[p]){
         spf[p]=p;
@@ -313,6 +320,11 @@ int main(int argc,char **argv){
     auto head=known+cross+both;
     I total_hi=base_hi+head.hi;
     std::cout<<"total upper through "<<Q<<' '<<total_hi<<'/'<<S<<'\n';
+    if(T==16'000'000 && Q==127 && mode==4) {
+        require(nr==125'048 && na==35'749 && wide==15'759 && total_hi==9'664'118'319'554'161LL,
+                "mod-840 exact regression mismatch");
+        require(total_hi<S,"no strict bound for 127-smooth family");
+    }
     if(T==16'000'000 && Q==127 && mode==3) {
         require(nr==141'326 && na==35'749 && wide==15'759 && total_hi==9'953'488'237'522'825LL,
                 "127-smooth exact regression mismatch");

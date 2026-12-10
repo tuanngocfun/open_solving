@@ -41,7 +41,9 @@ coordinate of the exponent space:
 | 10, 12 | $(1,0)$ |
 
 The allowed prime residues mod 24 exclude 1 and 23 on this test. Also
-$e\not\equiv4\pmod5$ for $p\ne5$. The exception $p=5$ is not discarded:
+$e
+ot\equiv4\pmod5$ for $p
+e5$. The exception $p=5$ is not discarded:
 it is in the base-only accounting, handled separately below. These
 tests are necessary, not sufficient for primality or full joint
 order. Their effect need not equal a uniform fraction of the
@@ -167,3 +169,17 @@ including any later stages. This is a failure of this particular
 upper bound, not evidence for the existence of a cover. The most
 valuable next target in this setup is the missing/missing term,
 not the already small known-pair term or a proof of convergence.
+
+## Mod-840 refinement
+
+Mode 4 adds mod 7. The odd-stage exception $p=7$ belongs to the
+separate base, as does $p=5$. Work over the full monoid of 280
+odd residues coprime to 3 modulo 840, retaining residues divisible
+by 5 or 7. Positive powers repeat with period dividing 12 (not
+including exponent zero at a nonunit); replace each four-term
+geometric residue block above by a twelve-term block. The same
+mode applies in every exact-complement term. For stages through
+127 with cutoff 16 million, the resulting total is
+$9664118319554161/10^{16}<1$, with unchanged genuine census.
+See the [stage-gap proof](PRIMITIVE_STAGE_GAP.md) for an application
+that allows arbitrarily large greatest prime divisors.
