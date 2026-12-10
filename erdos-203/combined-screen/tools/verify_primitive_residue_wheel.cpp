@@ -43,6 +43,13 @@ std::ostream &operator<<(std::ostream &o,F a){return o<<'['<<a.lo<<','<<a.hi<<']
 // the original half-threshold certificate and regression outputs.
 int early_pct=50, mid_pct=50, early_last=7, gap_top=0, census_end=0, late_pct=50;
 std::vector<int> schedule;
+bool conditional71=false;
+std::array<F,4> at7, after7;  // Bit 0: support at 5; bit 1: support at 7.
+int support57(int n){return (n%5==0?1:0)|(n%7==0?2:0);}
+F conditional_factor(int q,int support){
+    if(!conditional71||q<7)return F(1);
+    return q==7?at7[support]:after7[support];
+}
 int threshold(int q){
     if(q<int(schedule.size()) && schedule[q]>=0)return schedule[q];
     if(q>census_end)return q<=gap_top?0:late_pct;
@@ -220,8 +227,9 @@ struct Odd{int r,d,v,dir=-1;};
 struct Row{
     int g,u,a,b,s2,s3=-1;
     std::vector<Odd> prev;
+    int support=0;
 };
-F pair(const Row &a,const Row &b,bool base_geometry,bool all_geometry){
+F pair(int q,const Row &a,const Row &b,bool base_geometry,bool all_geometry){
     I n=1,d=std::lcm<I>(a.g,b.g)*a.u*b.u;
     F w=1;
     const bool legacy=early_pct==50&&mid_pct==50&&schedule.empty()&&gap_top==0&&late_pct==50;
@@ -242,7 +250,8 @@ F pair(const Row &a,const Row &b,bool base_geometry,bool all_geometry){
                 ?I(x.v)*y.v:std::max(x.v,y.v);
         }
     }
-    return legacy?rat(n,d):w/d;
+    auto raw=legacy?rat(n,d):w/d;
+    return conditional71&&q>=7?raw*conditional_factor(q,a.support|b.support):raw;
 }
 int main(int argc,char **argv){
     const int T=argc>1?std::atoi(argv[1]):16'000'000;
@@ -286,7 +295,7 @@ int main(int argc,char **argv){
         int a=__builtin_ctz(unsigned(e)),b=0,n=e>>a;
         while(n%3==0)n/=3,++b;
         int g=e/n;if(n==1)continue;
-        Row row{g,1,a,b,slope2(e),-1,{}};
+        Row row{g,1,a,b,slope2(e),-1,{},support57(n)};
         while(n>1){
             Odd f{spf[n],0,1};
             do{n/=f.r;f.v*=f.r;++f.d;}while(n%f.r==0);
@@ -308,6 +317,17 @@ int main(int argc,char **argv){
         for(auto &f:row.prev)if(f.r<=53)f.dir=direction(e,p,f.r);
         live[q].push_back(row);
     }
+    conditional71=argc>13&&std::string(argv[13])=="conditional71";
+    if(conditional71){
+        require(mode==4&&Q>=7&&argc>12&&std::string(argv[12])=="unit-shifts",
+                "conditional 71 requires the mod-840 unit-shift verifier");
+        const F b=lambda(5)/5;
+        for(int s=0;s<4;++s){
+            const F rho=s&1?F(1):b;
+            at7[s]=F(1)+rat(13,36)*rho;
+            after7[s]=s&2?F(1)+rho/6:F(1);
+        }
+    }
     inverse_powers();
     BaseTerms base_terms(monoid,geom);
     I beta_hi=0;
@@ -317,12 +337,15 @@ int main(int argc,char **argv){
     std::vector<Local> earlier;
     F mass=0,known=0,cross=0,both=0;
     std::size_t nr=0,na=0,wide=0;
+    std::vector<int> flags;
+    for(int s:monoid.residue)flags.push_back(support57(s));
     for(int q=5;q<=Q;q+=2)if(spf[q]==q){
         Local qr(q,monoid);
         auto mp=monoid.convolution(op,qr.uu);
         F full=0;
         for(int i=0;i<monoid.size();++i)for(int j=0;j<monoid.size();++j)
-            full+=mp[i][j]*base_terms.full[i][j];
+            full+=mp[i][j]*base_terms.full[i][j]*
+                  conditional_factor(q,flags[i]|flags[j]);
         auto row_total=[&](const Row &r){
             const auto &t=base_terms.row(r.a,r.b,r.s2);
             Dist v(monoid.size());v[0]=1;
@@ -335,6 +358,8 @@ int main(int argc,char **argv){
             }
             require(j==r.prev.size(),"unprocessed factor");
             v=monoid.convolution(v,qr.current);
+            if(conditional71&&q>=7)
+                for(int i=0;i<monoid.size();++i)v[i]=v[i]*conditional_factor(q,r.support|flags[i]);
             return std::inner_product(v.begin(),v.end(),t.begin(),F{})/r.u;
         };
         const auto &p=raw[q],&a=live[q];
@@ -343,12 +368,12 @@ int main(int argc,char **argv){
         F pa=0,pp=0,ap=0,aa=0,la=0;
         for(std::size_t i=0;i<p.size();++i){
             pa+=row_total(p[i]);
-            for(std::size_t j=0;j<=i;++j)pp+=(i==j?1:2)*pair(p[i],p[j],geom,false);
+            for(std::size_t j=0;j<=i;++j)pp+=(i==j?1:2)*pair(q,p[i],p[j],geom,false);
         }
         for(std::size_t i=0;i<a.size();++i){
             la+=row_total(a[i]);
-            for(const auto &r:p)ap+=pair(a[i],r,geom,false);
-            for(std::size_t j=0;j<=i;++j)aa+=(i==j?1:2)*pair(a[i],a[j],geom,true);
+            for(const auto &r:p)ap+=pair(q,a[i],r,geom,false);
+            for(std::size_t j=0;j<=i;++j)aa+=(i==j?1:2)*pair(q,a[i],a[j],geom,true);
         }
         F z=charge_multiplier(q);
         known+=z*aa;cross+=z*2*difference(la,ap);both+=z*difference(full+pp,2*pa);mass+=full;
@@ -358,6 +383,11 @@ int main(int argc,char **argv){
                      <<" raw "<<nr<<" live "<<na<<" above_three "<<wide<<" Euler "<<mass<<std::endl;
         op=monoid.convolution(op,qr.both);
         if(q<census_end)earlier.push_back(std::move(qr));
+    }
+    if(conditional71){
+        // Every subsequent residue shift preserves both support flags.
+        for(int i=0;i<monoid.size();++i)for(int j=0;j<monoid.size();++j)
+            op[i][j]=op[i][j]*conditional_factor(Q+1,flags[i]|flags[j]);
     }
     if(mode==4 && Q>=7) {
         // Future primes are units modulo 840 and preserve the two gcd
@@ -404,17 +434,17 @@ int main(int argc,char **argv){
     auto head=known+cross+both;
     I total_hi=base_hi+head.hi;
     std::cout<<"total upper through "<<Q<<' '<<total_hi<<'/'<<S<<'\n';
-    if(legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==4) {
+    if(!conditional71 && legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==4) {
         require(nr==125'048 && na==35'749 && wide==15'759 && total_hi==9'664'118'319'554'161LL,
                 "mod-840 exact regression mismatch");
         require(total_hi<S,"no strict bound for 127-smooth family");
     }
-    if(legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==3) {
+    if(!conditional71 && legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==3) {
         require(nr==141'326 && na==35'749 && wide==15'759 && total_hi==9'953'488'237'522'825LL,
                 "127-smooth exact regression mismatch");
         require(total_hi<S,"no strict bound for the claimed family");
     }
-    if(legacy && census_end==Q && extra_cut==T && T==4'000'000 && Q==97 && mode==3) {
+    if(!conditional71 && legacy && census_end==Q && extra_cut==T && T==4'000'000 && Q==97 && mode==3) {
         require(nr==45'954 && na==12'798 && total_hi==9'883'029'899'111'682LL,
                 "97-smooth exact regression mismatch");
         require(total_hi<S,"no strict bound for the claimed family");

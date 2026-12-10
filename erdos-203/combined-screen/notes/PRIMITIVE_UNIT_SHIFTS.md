@@ -4,6 +4,9 @@ This strengthens the arithmetic in [the full-order proof](PRIMITIVE_FULL_JOINT_O
 It does **not** rule out all covers with joint-order index at most 2,
 hybrid covers, or the original Erdős #203.
 
+The [conditional-71 replay](PRIMITIVE_CONDITIONAL71.md) rules out the
+remaining single-exception case and gives a finite census for two.
+
 ## Audit of the pinned full-order proof
 
 At a fixed stage, the analytic full sum, fixed-row sums and finite
