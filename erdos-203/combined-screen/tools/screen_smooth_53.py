@@ -29,7 +29,7 @@ def digest(rows):
     return hashlib.sha256(''.join(f'{p} {rows[p]}\n' for p in sorted(rows)).encode('ascii')).hexdigest()
 
 
-def census(full=False):
+def census(full=False, *, return_rows=False):
     prior = build(False)
     require(json.dumps(prior, indent=2, sort_keys=True) + '\n' == REPORT.read_text(),
             '47-smooth seed differs from committed census')
@@ -129,7 +129,7 @@ def census(full=False):
         'new_rows_digest': digest(extra), 'all_rows_digest': digest(rows),
         'omission_control': {'p': p, 'd': d, 'residual': omitted},
     }
-    return report
+    return (report, rows) if return_rows else report
 
 
 if __name__ == '__main__':

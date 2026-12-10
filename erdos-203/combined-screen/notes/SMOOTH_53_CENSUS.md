@@ -81,3 +81,5 @@ The [swapped-fiber pilot](SWAPPED_53_PILOT.md) tried putting 53 in the base and
 using 47 as the final fiber. Optimizing the split for its winning anchor
 pair improved the certified lower bound to about `-0.00396651`, still
 nonpositive. The pilot did not certify a conditional mean or an exclusion.
+
+**Later result:** A different [mod-36 + multi-line construction](SMOOTH_53_MOD36.md) gives an exact strict bound for the entire bounded pure pool. The census and the earlier negative pilots remain unchanged in scope.

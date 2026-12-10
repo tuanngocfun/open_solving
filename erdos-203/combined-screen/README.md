@@ -24,3 +24,5 @@ are in the companion directory. Neither the 47-smooth candidate nor the
 Independent hybrid replays: [65,520 line relaxation](notes/PERIOD_65520_HYBRID.md)
 and [55,440 power signatures](notes/PERIOD_55440_HYBRID.md).
 Both periods already fall under the manuscript's Corollary 4.
+
+New proof candidate: [53-smooth pure-cover exclusion via mod 36 and multi-line deletions](notes/SMOOTH_53_MOD36.md). Exact replay and certificate; still within the 100,000 order cutoff.
