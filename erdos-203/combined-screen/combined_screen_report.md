@@ -80,3 +80,11 @@ This pool is [excluded by a separate argument](tools/verify_overlap_pools.py).
 | 13 | `27457` ($e=13728$, `1/2`) | `10099` ($e=10098$, div $M$, `1/1`) | `103` ($e=102$, `0.010417`) |
 | 14 | `14561` ($e=14560$, `1/2`) | `10111` ($e=10110$, div $M$, `1/1`) | `193` ($e=96$, `0.010417`) |
 | 15 | `359041` ($e=17952$, `1/2`) | `20233` ($e=10116$, div $M$, `1/1`) | `313` ($e=156$, `0.010417`) |
+
+### Complete order-35,000 pure-pool certificate
+
+The [mod-36 replay](notes/ORDER35000_MOD36.md) exhausts all 35,000 gcd
+indices and excludes all finite pure covers with joint orders at most
+35,000. It uses 5,713 raw rows, 1,704 after peeling, and checks all 12
+offset orbits in exact fractions. The separate unrestricted
+cardinality pilot does not certify an 800-prime bound.
