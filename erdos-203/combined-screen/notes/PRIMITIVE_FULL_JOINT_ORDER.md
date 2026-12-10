@@ -12,6 +12,9 @@ concerns the finite pure-cover model, not every possible reason that
 all terms in Erdős #203 might be composite. It does not settle #203.
 It does not assert an analogous statement for hybrid covers.
 
+See [the sharper unit-shift replay](PRIMITIVE_UNIT_SHIFTS.md) for a
+smaller numerical bound and a restricted mixed-index corollary.
+
 ## Replay
 
 ~~~sh

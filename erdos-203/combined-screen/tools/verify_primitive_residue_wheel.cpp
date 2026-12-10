@@ -352,7 +352,7 @@ int main(int argc,char **argv){
         }
         F z=charge_multiplier(q);
         known+=z*aa;cross+=z*2*difference(la,ap);both+=z*difference(full+pp,2*pa);mass+=full;
-        if(q==11||q==31||(q>=61&&q<=499)||q>=Q-5||q==997||q==4093)
+        if(q<=23||q==31||(q>=61&&q<=499)||q>=Q-5||q==997||q==4093)
             std::cout<<"q "<<q<<" known "<<known
                      <<" cross "<<cross<<" both "<<both<<" head "<<(known+cross+both)
                      <<" raw "<<nr<<" live "<<na<<" above_three "<<wide<<" Euler "<<mass<<std::endl;
@@ -376,6 +376,30 @@ int main(int argc,char **argv){
                 envelope=floor_scaled(W(envelope)+ceil_scaled(W(a[i])*b[i],S),1);
         }
         std::cout<<"orbit envelope "<<envelope<<" / "<<S<<'\n';
+        if (argc>12 && std::string(argv[12])=="unit-shifts") {
+            std::vector<int> units;
+            for(int s=0;s<monoid.size();++s)
+                if(std::gcd(monoid.residue[s],840)==1)units.push_back(s);
+            require(units.size()==192,"wrong mod-840 unit count");
+            // Nonnegative partial sums are bounded by envelope*S, which
+            // fits W (both factors are nonnegative signed 64-bit integers).
+            W mx=0;
+            int best_u=0,best_v=0;
+            for(int u:units)for(int v:units){
+                W total=0;
+                const auto &shift_v=monoid.multiply[v];
+                for(int i=0;i<monoid.size();++i){
+                    const auto &src=op[i];
+                    const auto &dst=base_terms.full[monoid.multiply[u][i]];
+                    for(int j=0;j<monoid.size();++j)
+                        total+=W(src[j].hi)*dst[shift_v[j]].hi;
+                }
+                require(total<=W(envelope)*S,"unit shift exceeded rearrangement");
+                if(total>mx)mx=total,best_u=monoid.residue[u],best_v=monoid.residue[v];
+            }
+            std::cout<<"unit shift envelope "<<ceil_scaled(mx,S)<<" / "<<S
+                     <<" at "<<best_u<<" "<<best_v<<'\n';
+        }
     }
     auto head=known+cross+both;
     I total_hi=base_hi+head.hi;

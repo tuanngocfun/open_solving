@@ -27,15 +27,15 @@ def validated_schedule(table):
     return dict(pairs)
 
 
-def suffix_bound(table, envelope):
-    """Scaled bounds for Q < q <= N and q > N, starting at product 1.
+def suffix_bound(table, envelope, cutoff=Q):
+    """Scaled bounds for cutoff < q <= N and q > N, starting at product 1.
 
-    The envelope already contains the earlier-prime product through Q.
+    The envelope already contains the earlier-prime product through cutoff.
     """
     require(envelope > 0, "non-positive orbit envelope")
     product, finite = S, 0
     for q in table:
-        if q <= Q:
+        if q <= cutoff:
             continue
         m = q-1
         # Chosen delta=3/10, charge multiplier 25/21.
