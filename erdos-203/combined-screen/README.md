@@ -20,3 +20,7 @@ python3 tools/screen_smooth_53.py --full
 [manuscript](../binomial-hybrids/paper.pdf) and [Lean verification boundary](../binomial-hybrids/LEAN_BRIDGES.md)
 are in the companion directory. Neither the 47-smooth candidate nor the
 53-smooth experiments settle the original problem.
+
+Independent hybrid replays: [65,520 line relaxation](notes/PERIOD_65520_HYBRID.md)
+and [55,440 power signatures](notes/PERIOD_55440_HYBRID.md).
+Both periods already fall under the manuscript's Corollary 4.

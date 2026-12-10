@@ -1,0 +1,17 @@
+# Period 55,440: exact power-residue quotient replay
+
+This is an independent check of a restricted case of the existing hybrid-exclusion theorem (55,440 divides lcm(1,…,19)), not a new period exclusion. It gives an explicit uniform escape-density bound. The only covering primes allowed are those with joint order dividing 55,440. The factorization part is for any finite list of cosets in the paper’s Capelli model.
+
+## Arithmetic certificate and covering bound
+
+From the repository root, run `python3 erdos-203/combined-screen/tools/period55440_hybrid.py` (Python 3.10+, standard library). The pool consists of 55 primes. The replay checks primality by trial division and divides the exact gcd of 2^55440−1 and 3^55440−1 to 1, accounting for prime powers. Omitting 332641 leaves that prime as the exact residual. The script computes independent primitive-root discrete logs; it neither imports the N19 verifier nor reads its tables.
+
+Put N=55,440 and use CRT factors (16,9,5,7,11). For each fixed m, let R be the product of those among (4,3,5,7,11) for which m is an integer power of that exponent, including all five when m=1. This R determines a signature; m is an R-th power by unique factorization. If m is a unit mod p, primitive-root discrete logs a,b for 2,3 give d=gcd(a,b,p−1), e=(p−1)/d. The exponent row, if nonempty, has the equation (a/d)k+(b/d)ℓ=t mod e. The condition on its right-hand side is exactly gcd(R,p−1) | ((p−1)/2−dt): this is exactly solvability of the congruence R·s≡(p−1)/2−dt mod (p−1). If m vanishes mod p, omit its row.
+
+For each CRT factor, further cut away the signature's local algebraic class as appropriate: (2,0) mod 4 for fourth powers, and (0,0) mod q for the odd primes. On that same factor delete the local row induced by one anchor p, using (5,7,11,29,23) in factor order. If an anchor is absent or its row is empty one may delete any line among the admissible local offsets (or offset zero if there are no admissible offsets). These deletions are permitted extra restrictions and all local supports are nonempty. For a general row, compute the finite histogram of its local form on the remaining points. Maximize each normalized histogram entry over every possible anchor offset, multiply the resulting caps over CRT factors, and maximize over the row’s feasible global offsets. Taking the maxima separately only weakens the bound; no simultaneous-realizability assumption is made. The anchor rows themselves have zero mass.
+
+The largest summed row bound across all 32 signatures is 181207/302400 < 0.600, at R=1. At R=4620 it is 11093/23760 < 0.467. Every signature leaves positive support mass.
+
+## Density on all exponent pairs
+
+For every signature, multiply one minus its capped sum by the smallest local support densities over allowed offsets. For the finite algebraic coset family, any needed odd prime q outside N can be handled by excluding (0,0) mod q. Those restrictions are independent of mod N by CRT. Their product density is at least 11/12: the sum of q^-2 for these q is bounded by the sum over all integers n≥13, which is less than the integral from 12 to infinity of t^-2. The minimum final density lower bound over signatures is 121193/1058400 (about 11.45%), attained by this bounding calculation at R=1. This is density of exponent pairs escaping a prescribed finite hybrid cover, not density of primes and not an exclusion for covers with larger period.
