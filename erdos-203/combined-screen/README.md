@@ -48,3 +48,9 @@ are in the companion directory. The 47-smooth candidate is not part of the curre
 Independent hybrid replays: [65,520 line relaxation](notes/PERIOD_65520_HYBRID.md)
 and [55,440 power signatures](notes/PERIOD_55440_HYBRID.md).
 Both periods already fall under the manuscript's Corollary 4.
+
+## After the mod-36 submission
+
+[Full joint orders with at most one distinct prime factor outside 2 and 3](notes/PRIMITIVE_ONE_ODD_COORDINATE.md):
+an infinite-family pure-cover obstruction, with exact proof replay.
+It is separate from the submitted mod-36 package.
