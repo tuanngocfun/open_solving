@@ -1,5 +1,8 @@
 # Full joint orders: a stage-gap exclusion and tail diagnostics
 
+The gap assumption is removed for the same full-order family in the
+[weighted full-order proof](PRIMITIVE_FULL_JOINT_ORDER.md).
+
 Write $P^+(e)$ for the largest prime divisor of an integer $e>1$.
 In any finite pure cover for Erdős #203 formed entirely from primes
 $p>3$ of full joint order $e_p=p-1$, there must be a row with

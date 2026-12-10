@@ -6,6 +6,8 @@
 #include <cstdint>
 #include <cstdlib>
 #include <iostream>
+#include <fstream>
+#include <string>
 #include <map>
 #include <limits>
 #include <numeric>
@@ -31,12 +33,23 @@ struct F {
 F rat(I n,I d){return {floor_scaled(W(n)*S,d),ceil_scaled(W(n)*S,d)};}
 F operator+(F a,F b){return a+=b;}
 F operator*(F a,F b){return {floor_scaled(W(a.lo)*b.lo,S),ceil_scaled(W(a.hi)*b.hi,S)};}
-F operator/(F a,int b){return {floor_scaled(a.lo,b),ceil_scaled(a.hi,b)};}
+F operator/(F a,I b){return {floor_scaled(a.lo,b),ceil_scaled(a.hi,b)};}
 F difference(F a,F b){
     require(a.hi>=b.lo,"inconsistent nonnegative difference");
     return {std::max<I>(0,a.lo-b.hi),a.hi-b.lo};
 }
 std::ostream &operator<<(std::ostream &o,F a){return o<<'['<<a.lo<<','<<a.hi<<']';}
+// Optional exact schedule, in percentage units. Default 50 preserves
+// the original half-threshold certificate and regression outputs.
+int early_pct=50, mid_pct=50, early_last=7, gap_top=0, census_end=0, late_pct=50;
+std::vector<int> schedule;
+int threshold(int q){
+    if(q<int(schedule.size()) && schedule[q]>=0)return schedule[q];
+    if(q>census_end)return q<=gap_top?0:late_pct;
+    return q<=early_last?early_pct:mid_pct;
+}
+F lambda(int q){return rat(100,100-threshold(q));}
+F charge_multiplier(int q){I d=threshold(q);return d?rat(2500,d*(100-d)):F(0);}
 int slope2(int e){
     switch(e%24){
         case 4:case 18:return 1;
@@ -118,20 +131,21 @@ struct Local {
                 t[i]={floor_scaled(W(inverse[i].lo)*S,high),
                       ceil_scaled(W(inverse[i].hi)*S,low)};
         }
+        const F l=lambda(r);
         Dist c(m.size()),s(m.size());
         s[0]=1;
         both[0][0]=1;
         for(int i=1;i<=period;++i){
             auto x=at(i);
             c[x]+=t[i];
-            s[x]+=2*t[i];
-            both[0][x]+=2*t[i];
-            both[x][0]+=2*t[i];
-            both[x][x]+=2*t[i];
+            s[x]+=l*t[i];
+            both[0][x]+=l*t[i];
+            both[x][0]+=l*t[i];
+            both[x][x]+=l*t[i];
             for(int j=1;j<=period;++j){
                 auto y=at(i+j);
-                both[x][y]+=2*t[i]*t[j];
-                both[y][x]+=2*t[i]*t[j];
+                both[x][y]+=l*t[i]*t[j];
+                both[y][x]+=l*t[i]*t[j];
             }
         }
         for(int i=0;i<m.size();++i)for(int j=0;j<m.size();++j)uu[i][j]=c[i]*c[j];
@@ -142,9 +156,10 @@ struct Local {
     const Sparse &fixed(int d,int v){
         auto [it,made]=memo.try_emplace(d);
         if(made){
+            const F l=lambda(r);
             Dist f(m.size());
-            for(int i=0;i<=d;++i)f[at(i)]+=rat(2,v);
-            for(int i=1;i<=period;++i)f[at(d+i)]+=(2*t[i])/v;
+            for(int i=0;i<=d;++i)f[at(i)]+=l/v;
+            for(int i=1;i<=period;++i)f[at(d+i)]+=(l*t[i])/v;
             it->second=m.sparse(f);
         }
         return it->second;
@@ -208,6 +223,8 @@ struct Row{
 };
 F pair(const Row &a,const Row &b,bool base_geometry,bool all_geometry){
     I n=1,d=std::lcm<I>(a.g,b.g)*a.u*b.u;
+    F w=1;
+    const bool legacy=early_pct==50&&mid_pct==50&&schedule.empty()&&gap_top==0&&late_pct==50;
     if((base_geometry||all_geometry)&&a.s2!=b.s2)
         d*=I(1)<<std::min(a.a,b.a);
     if(all_geometry&&a.s3>=0&&b.s3>=0&&a.s3!=b.s3)
@@ -215,27 +232,48 @@ F pair(const Row &a,const Row &b,bool base_geometry,bool all_geometry){
     std::size_t i=0,j=0;
     while(i<a.prev.size()||j<b.prev.size()){
         if(i==a.prev.size()||(j<b.prev.size()&&b.prev[j].r<a.prev[i].r))
-            {n*=2;d*=b.prev[j++].v;}
+            {if(legacy)n*=2;else w=w*lambda(b.prev[j].r);d*=b.prev[j++].v;}
         else if(j==b.prev.size()||a.prev[i].r<b.prev[j].r)
-            {n*=2;d*=a.prev[i++].v;}
+            {if(legacy)n*=2;else w=w*lambda(a.prev[i].r);d*=a.prev[i++].v;}
         else{
             auto x=a.prev[i++],y=b.prev[j++];
-            n*=2;
+            if(legacy)n*=2;else w=w*lambda(x.r);
             d*=all_geometry&&x.dir>=0&&y.dir>=0&&x.dir!=y.dir
                 ?I(x.v)*y.v:std::max(x.v,y.v);
         }
     }
-    return rat(n,d);
+    return legacy?rat(n,d):w/d;
 }
 int main(int argc,char **argv){
     const int T=argc>1?std::atoi(argv[1]):16'000'000;
     const int Q=argc>2?std::atoi(argv[2]):127;
     const int mode=argc>3?std::atoi(argv[3]):3;
+    if(argc>4)early_pct=std::atoi(argv[4]);
+    if(argc>5)mid_pct=std::atoi(argv[5]);
+    if(argc>6)early_last=std::atoi(argv[6]);
+    census_end=argc>8?std::atoi(argv[8]):Q;
+    const int extra_cut=argc>9?std::atoi(argv[9]):T;
+    gap_top=argc>10?std::atoi(argv[10]):0;
+    late_pct=argc>11?std::atoi(argv[11]):mid_pct;
+    require(1<=late_pct&&late_pct<=50&&5<=census_end&&census_end<=Q&&extra_cut>=10&&extra_cut<=T,"invalid tail/census parameters");
+    if(argc>7&&std::string(argv[7])!="-"){
+        std::ifstream in(argv[7]);
+        require(in.good(),"unable to open schedule");
+        int r,k,previous=3;
+        schedule.assign(Q+1,-1);
+        while(in>>r>>k){
+            require(previous<r&&r<=Q&&r%2==1&&k>=1&&k<=50,"invalid schedule entry");
+            schedule[r]=k;previous=r;
+        }
+        require(in.eof(),"invalid schedule text");
+    }
+    require(1<=early_pct&&early_pct<=50&&1<=mid_pct&&mid_pct<=50,"invalid percent threshold");
+    const bool legacy=early_pct==50&&mid_pct==50&&schedule.empty()&&gap_top==0&&late_pct==50;
     constexpr I base_hi=5'694'449'847'790'960LL;  // earlier exact base proof, rescaled
     std::cout<<"interval scale "<<S<<"; base upper "<<base_hi<<std::endl;
     Mono monoid(mode==4?840:mode==3?120:24);
     const bool geom=mode>=2;
-    require(T>=10&&T<=50'000'000&&Q>=5&&Q<=127&&mode>=1&&mode<=4,"invalid argument");
+    require(T>=10&&T<=50'000'000&&Q>=5&&Q<=24000&&mode>=1&&mode<=4,"invalid argument");
     std::vector<int> spf(std::max(T+1,Q)+1);
     for(int p=2;p<int(spf.size());++p)if(!spf[p]){
         spf[p]=p;
@@ -255,7 +293,7 @@ int main(int argc,char **argv){
             row.prev.push_back(f);
         }
         const auto q=row.prev.back().r;
-        if(q>Q)continue;
+        if(q>census_end||(q>127&&e>extra_cut))continue;
         row.u=row.prev.back().v;row.prev.pop_back();
         raw[q].push_back(row);
         const int p=e+1;
@@ -272,6 +310,9 @@ int main(int argc,char **argv){
     }
     inverse_powers();
     BaseTerms base_terms(monoid,geom);
+    I beta_hi=0;
+    for(const auto &row:base_terms.full)for(F b:row)beta_hi=std::max(beta_hi,b.hi);
+    std::cout<<"base-filter maximum "<<beta_hi<<" / "<<S<<std::endl;
     auto op=monoid.zero();op[0][0]=1;
     std::vector<Local> earlier;
     F mass=0,known=0,cross=0,both=0;
@@ -309,28 +350,47 @@ int main(int argc,char **argv){
             for(const auto &r:p)ap+=pair(a[i],r,geom,false);
             for(std::size_t j=0;j<=i;++j)aa+=(i==j?1:2)*pair(a[i],a[j],geom,true);
         }
-        known+=aa;cross+=2*difference(la,ap);both+=difference(full+pp,2*pa);mass+=full;
-        if(q==11||q==31||q>=61)
+        F z=charge_multiplier(q);
+        known+=z*aa;cross+=z*2*difference(la,ap);both+=z*difference(full+pp,2*pa);mass+=full;
+        if(q==11||q==31||(q>=61&&q<=499)||q>=Q-5||q==997||q==4093)
             std::cout<<"q "<<q<<" known "<<known
                      <<" cross "<<cross<<" both "<<both<<" head "<<(known+cross+both)
                      <<" raw "<<nr<<" live "<<na<<" above_three "<<wide<<" Euler "<<mass<<std::endl;
         op=monoid.convolution(op,qr.both);
-        earlier.push_back(std::move(qr));
+        if(q<census_end)earlier.push_back(std::move(qr));
+    }
+    if(mode==4 && Q>=7) {
+        // Future primes are units modulo 840 and preserve the two gcd
+        // flags with 35. Rearrangement bounds every such shifted pairing.
+        std::map<std::pair<int,int>,std::pair<std::vector<I>,std::vector<I>>> blocks;
+        for(int i=0;i<monoid.size();++i)for(int j=0;j<monoid.size();++j){
+            auto &block=blocks[{std::gcd(monoid.residue[i],35),std::gcd(monoid.residue[j],35)}];
+            block.first.push_back(base_terms.full[i][j].hi);
+            block.second.push_back(op[i][j].hi);
+        }
+        I envelope=0;
+        for(auto &entry:blocks){
+            auto &[a,b]=entry.second;
+            std::sort(a.begin(),a.end());std::sort(b.begin(),b.end());
+            for(std::size_t i=0;i<a.size();++i)
+                envelope=floor_scaled(W(envelope)+ceil_scaled(W(a[i])*b[i],S),1);
+        }
+        std::cout<<"orbit envelope "<<envelope<<" / "<<S<<'\n';
     }
     auto head=known+cross+both;
     I total_hi=base_hi+head.hi;
     std::cout<<"total upper through "<<Q<<' '<<total_hi<<'/'<<S<<'\n';
-    if(T==16'000'000 && Q==127 && mode==4) {
+    if(legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==4) {
         require(nr==125'048 && na==35'749 && wide==15'759 && total_hi==9'664'118'319'554'161LL,
                 "mod-840 exact regression mismatch");
         require(total_hi<S,"no strict bound for 127-smooth family");
     }
-    if(T==16'000'000 && Q==127 && mode==3) {
+    if(legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==3) {
         require(nr==141'326 && na==35'749 && wide==15'759 && total_hi==9'953'488'237'522'825LL,
                 "127-smooth exact regression mismatch");
         require(total_hi<S,"no strict bound for the claimed family");
     }
-    if(T==4'000'000 && Q==97 && mode==3) {
+    if(legacy && census_end==Q && extra_cut==T && T==4'000'000 && Q==97 && mode==3) {
         require(nr==45'954 && na==12'798 && total_hi==9'883'029'899'111'682LL,
                 "97-smooth exact regression mismatch");
         require(total_hi<S,"no strict bound for the claimed family");

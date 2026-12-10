@@ -155,7 +155,7 @@ there are 45,954 candidates and 12,798 genuine rows. The bound
 including the base is already $9883029899111682/10^{16}<1$ for
 that smaller stage range.
 
-## Why removing the stage cutoff is still open
+## Why the original schedule did not remove the stage cutoff
 
 Keeping the lower order cutoff $T=4{,}000{,}000$ and summing through 127, the
 mod-24, mod-5 and mod-2 geometry calculation gives approximately
@@ -183,3 +183,6 @@ mode applies in every exact-complement term. For stages through
 $9664118319554161/10^{16}<1$, with unchanged genuine census.
 See the [stage-gap proof](PRIMITIVE_STAGE_GAP.md) for an application
 that allows arbitrarily large greatest prime divisors.
+
+A [weighted full-order proof](PRIMITIVE_FULL_JOINT_ORDER.md) removes
+the stage cutoff using a nonconstant schedule and a residue envelope.
