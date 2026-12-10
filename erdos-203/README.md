@@ -18,6 +18,10 @@ The compiled paper is [square.pdf](square.pdf). [SUBMISSION.md](SUBMISSION.md) c
 
 ## Covering systems
 
+The [preprint PDF](preprint/Erdos203_Preprint_v3_ORCID.pdf) brings together the
+structural and quantitative results. See the [LaTeX source and replay guide](preprint/README.md)
+for the pinned proof commits and reproduction instructions.
+
 The [updated manuscript](binomial-hybrids/paper.pdf) and [exact replays](combined-screen/README.md)
 give a 1,200-prime lower bound for pure and Theorem-4 hybrid covers without
 an order cap, the pure order-35,000 exclusion, and the bounded 53-smooth
