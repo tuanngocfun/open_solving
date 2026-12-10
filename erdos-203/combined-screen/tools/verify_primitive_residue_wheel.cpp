@@ -43,7 +43,8 @@ std::ostream &operator<<(std::ostream &o,F a){return o<<'['<<a.lo<<','<<a.hi<<']
 // the original half-threshold certificate and regression outputs.
 int early_pct=50, mid_pct=50, early_last=7, gap_top=0, census_end=0, late_pct=50;
 std::vector<int> schedule;
-bool conditional71=false;
+bool conditional71=false, pair_trace=false;
+int projection=0;
 std::array<F,4> at7, after7;  // Bit 0: support at 5; bit 1: support at 7.
 int support57(int n){return (n%5==0?1:0)|(n%7==0?2:0);}
 F conditional_factor(int q,int support){
@@ -55,8 +56,15 @@ int threshold(int q){
     if(q>census_end)return q<=gap_top?0:late_pct;
     return q<=early_last?early_pct:mid_pct;
 }
-F lambda(int q){return rat(100,100-threshold(q));}
-F charge_multiplier(int q){I d=threshold(q);return d?rat(2500,d*(100-d)):F(0);}
+F lambda(int q){
+    const F x=rat(100,100-threshold(q));
+    return q==projection?x*rat(q,q-1):x;
+}
+F charge_multiplier(int q){
+    const I d=threshold(q);
+    const F x=d?rat(2500,d*(100-d)):F(0);
+    return q==projection?x*rat(I(q)*q,I(q-1)*(q-1)):x;
+}
 int slope2(int e){
     switch(e%24){
         case 4:case 18:return 1;
@@ -318,6 +326,12 @@ int main(int argc,char **argv){
         live[q].push_back(row);
     }
     conditional71=argc>13&&std::string(argv[13])=="conditional71";
+    pair_trace=argc>13&&std::string(argv[13])=="pair-trace";
+    if(pair_trace&&argc>14&&std::string(argv[14])=="project43")projection=43;
+    require(!pair_trace||(argc>12&&std::string(argv[12])=="unit-shifts"&&mode==4&&Q>=43),
+            "pair trace needs the mod-840 unit-shift verifier");
+    require(!projection||!legacy,"projection needs a nonlegacy schedule");
+    if(pair_trace)std::cout<<"pair trace projection "<<projection<<'\n';
     if(conditional71){
         require(mode==4&&Q>=7&&argc>12&&std::string(argv[12])=="unit-shifts",
                 "conditional 71 requires the mod-840 unit-shift verifier");
@@ -377,7 +391,7 @@ int main(int argc,char **argv){
         }
         F z=charge_multiplier(q);
         known+=z*aa;cross+=z*2*difference(la,ap);both+=z*difference(full+pp,2*pa);mass+=full;
-        if(q<=23||q==31||(q>=61&&q<=499)||q>=Q-5||q==997||q==4093)
+        if(pair_trace||q<=23||q==31||(q>=61&&q<=499)||q>=Q-5||q==997||q==4093)
             std::cout<<"q "<<q<<" known "<<known
                      <<" cross "<<cross<<" both "<<both<<" head "<<(known+cross+both)
                      <<" raw "<<nr<<" live "<<na<<" above_three "<<wide<<" Euler "<<mass<<std::endl;
@@ -434,17 +448,17 @@ int main(int argc,char **argv){
     auto head=known+cross+both;
     I total_hi=base_hi+head.hi;
     std::cout<<"total upper through "<<Q<<' '<<total_hi<<'/'<<S<<'\n';
-    if(!conditional71 && legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==4) {
+    if(!conditional71 && !pair_trace && legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==4) {
         require(nr==125'048 && na==35'749 && wide==15'759 && total_hi==9'664'118'319'554'161LL,
                 "mod-840 exact regression mismatch");
         require(total_hi<S,"no strict bound for 127-smooth family");
     }
-    if(!conditional71 && legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==3) {
+    if(!conditional71 && !pair_trace && legacy && census_end==Q && extra_cut==T && T==16'000'000 && Q==127 && mode==3) {
         require(nr==141'326 && na==35'749 && wide==15'759 && total_hi==9'953'488'237'522'825LL,
                 "127-smooth exact regression mismatch");
         require(total_hi<S,"no strict bound for the claimed family");
     }
-    if(!conditional71 && legacy && census_end==Q && extra_cut==T && T==4'000'000 && Q==97 && mode==3) {
+    if(!conditional71 && !pair_trace && legacy && census_end==Q && extra_cut==T && T==4'000'000 && Q==97 && mode==3) {
         require(nr==45'954 && na==12'798 && total_hi==9'883'029'899'111'682LL,
                 "97-smooth exact regression mismatch");
         require(total_hi<S,"no strict bound for the claimed family");

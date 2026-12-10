@@ -134,7 +134,8 @@ available one-row-deletion mass test in either direction. For
 the latter test an extra factor \(r/(r-1)\) is only charged if
 the second row constrains the altered coordinate \(r\).
 These are necessary screening tests, not constructions or
-exclusions of the surviving pairs.
+exclusions of the surviving pairs. See the [bounded projection pass](PRIMITIVE_TWO_EXCEPTION_PASS.md)
+for the next screen of these 309 pairs.
 
 ## Replay
 
