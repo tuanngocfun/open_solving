@@ -3,6 +3,7 @@
 **Status: partial results.** These notes are separate from the preprint and from submissions vcmt52 and 4UAAZ8. They do not settle the existence of (m) for the original problem. GPT-6.3 Astra explored independent pure-cover and hybrid arguments; Miso checked the arithmetic, integrated the proofs and supplied the replays. No literature-priority, referee, or Lean certification claim is made.
 
 - [Pure covers: a direction-sensitive double peel](double-peel.md). An offset-uniform obstruction with no upper order cutoff for a restricted family. It handles the cluster $\{23,47,71\}$ together with 328 further actual non-full-order primes.
+- [Three necessary exceptions](three-nonfull.md). Same measures, sharper union accounting and an exact 309-pair replay.
 - [Hybrid covers: punctured fibres and algebraic density](hybrid.md). Essential odd algebraic cells need at least $2(q-1)$ eligible prime rows, with no restriction on prime order or $q$-adic depth. The standard algebraic cells alone occupy at most $1-15/(2\pi^2)$ of the plane.
 - [Initial notes](initial-notes.md). The earlier 1,804-row regression and CRT construction on finitely many rays. The ray direction is closed here: it does not generate a full two-dimensional witness.
 
