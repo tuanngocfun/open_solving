@@ -7,6 +7,7 @@
 - [Four necessary exceptions for pure covers](four-nonfull.md). Exact off-base savings and a ten-triple gate.
 - [Saturated hybrid transport](hybrid-saturation.md). The original transport and cube bound.
 - [Four necessary exceptions for standard hybrids](hybrid-four-nonfull.md). The noncube off-base transfer and a restriction on which primes can supply the exceptions.
+- [Full order plus odd-order index two](odd-index-two/README.md). An obstruction for both pure and standard hybrid covers, allowing arbitrarily many index-two rows of odd order.
 - [Hybrid covers: punctured fibres and algebraic density](hybrid.md). Essential odd algebraic cells need at least $2(q-1)$ eligible prime rows, with no restriction on prime order or $q$-adic depth. The standard algebraic cells alone occupy at most $1-15/(2\pi^2)$ of the plane.
 - [Initial notes](initial-notes.md). The earlier 1,804-row regression and CRT construction on finitely many rays. The ray direction is closed here: it does not generate a full two-dimensional witness.
 
