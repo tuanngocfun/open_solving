@@ -1,0 +1,169 @@
+\subsection{Structural obstruction: exceptional rows and hybrid transport}
+
+The calculations below use the complement of a base-anchor union $U_0$
+without renormalizing the base law. The union is charged once; all later
+charges are integrated on $U_0^c$. Since $U_0$ is determined by the
+initial coordinates, the fibre inequality applies before that restriction
+is integrated. The certificate index in Appendix~\ref{app:frontier}
+identifies the finite ledgers and their exact gates.
+
+\paragraph{Pure covers.}
+Retain the kernels and analytic tails of the two-exception ledger.
+Replace the charge for the six-anchor subtree by the actual anchor union.
+On selected genuine ordered pairs, bound the part of the base fibre
+outside this union, using one of three disjoint groups of pairs: a
+parity bound using the smaller anchor mass in the two parity classes, or
+transverse anchor cuts of relative size $1/4$ or $1/6$. The resulting
+uniform saving is $64449557/10^9$. It replaces the earlier pair-ledger
+savings and is not subtracted from the signed wheel complement.
+With the predecessor bounds for all rejected pairs, this gives a
+uniform pair reserve $\eta=80262102074309019/(2\cdot10^{18})$.
+A third exceptional row has marginal at most $(5/3)w(e)$ in the
+retained reference recipes, and $w(e)\le e^{-3/4}$. If a cover has
+exactly three exceptions, considering each of its three pairs
+forces every exceptional order to satisfy $w(e)\ge3\eta/5$.
+The ensuing joint-order census leaves five primes; checking the
+ten triples gives upper mass
+$4084538683538884227961/4100250000000000000000<1$.
+The predecessor excludes the cases of at most two exceptions.
+
+\paragraph{Hybrid covers.}
+On a finite period it suffices to avoid active odd algebraic origins
+at coordinates in the period; active moduli outside it can be avoided
+by the Chinese remainder theorem. At an active odd coordinate $q$,
+use the uniform reference off the \emph{whole} origin modulo $q$,
+not a fixed nonzero residue class. For a hit with $q\mid e_p$ and
+$q\nmid i_p$, the target $-m^{-1}$ is in $H_p^q$ and its projected
+line passes through the origin. Its local mass changes from $q^{-j}$
+to $q^{1-j}/(q+1)$, where $j=v_q(e_p)$. A transverse pair of such
+hits has empty intersection on the punctured reference; otherwise the
+smaller marginal bounds it. These comparisons preserve the old
+majorants, not necessarily the actual pair intersections. For
+unsaturated rows keep an inflation factor $q^2/(q^2-1)$, with product
+at most $3/2$. The fourth-power coset, if active, is contained in the
+locked $p=5$ row, with a charged dummy row if that hit is absent.
+
+Use the same special deletions at $23,47,71$, including the
+$20/71$ trigger bound for the conditional deletion at $71$.
+For noncubes the initial $2,3$ law is unchanged. For a retained
+pair, if its base cap changes from $b$ to $b-d$, its original odd
+factor is $M$, and $F\ge1$ is an enlargement cap, then
+$FM(b-d)\le FMb-Md$. Thus the same known-pair saving is available
+without a second deduction from the analytic complement or the
+special increments. For cubes use a separate punctured base and
+its own forest saving. The five routes, according to the subset of
+special rows, each leave positive residual mass with at most three
+non-full-order rows.
+
+To show that two non-full-order rows must lie outside the special set,
+apply all three deletions, using admissible dummy lines for absent
+special rows. In the cube case, charge both base anchors $5,7$ (real
+or dummy) before restricting the $p=11$ stage-$5$ diagonal.
+Their union meets either admissible $k$-parity in mass at least
+$5/32$. With the old stage-$5$ coefficient, this removes
+$(5/32)(1/25)/[4(29/100)(71/100)]=125/16472$
+from the diagonal majorant. It does not remove a term from the
+already charged base. The exact cube residual after adding one
+outsider exceeds $0.0006394$. The noncube route also excludes one
+outsider. To transfer this bound to an arbitrary pure cover, choose
+a common $m$ by the CRT in Section~1 and impose $m\equiv r\pmod{r^2}$
+at an auxiliary prime $r>3$ outside the cover. Then $v_r(m)=1$, so
+$m$ is not a proper power and no algebraic cells are active. This proves
+Theorem~\ref{thm:structural} (Figure~\ref{fig:hybrid_gates}).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig3_hybrid_and_gates.pdf}
+  \caption{\textbf{Punctured hybrid geometry and exact v9 certificate gates.}
+  (a)~For a cube hybrid ($q=3$), conditioning off the entire origin $3\Z^2$ leaves $8$ live cells in $\F_3^2 \setminus \{(0,0)\}$: a saturated line through the origin carries weight $2/8 = (3/4)\cdot(1/3)$, and any transverse saturated line has zero live overlap.
+  (b)~Rounded display of rational upper bounds from six structural and index-two certificate routes in Sections~3.5--3.6, all strictly below the obstruction threshold $1.0$ (with residual margins $\Delta = 1 - B$).}
+  \label{fig:hybrid_gates}
+\end{figure}
+
+\subsection{Index-two obstruction and even-order witnesses}
+
+At index two, $H_p$ is the subgroup of squares, so quadratic
+reciprocity gives $p\equiv1,23\pmod{24}$. An odd order has
+$e_p\equiv11\pmod{12}$ and imposes no $2$- or $3$-primary equation;
+an even order is divisible by $12$. Add the odd order branch
+$p=2e_p+1$ to the mod-$840$ wheel, keeping ordered pairs between
+the two branches. In this certificate $\delta_5=1/5$, so the
+conditional $71$ trigger is bounded by $1/4$, not $20/71$.
+The hits for $23,47,71$ have zero reference mass; the rows remain in
+the raw table $P$ but not in its charged subset $A$. With
+$R=\Omega\setminus P$ the analytic terms are still
+$2D(A,R)+D(R,R)$, so a deleted row does not return in the complement.
+
+For both branches every odd divisor is saturated. The hybrid
+comparison therefore keeps the same odd-coordinate majorants.
+Use the six-anchor restriction with the uniform base for pure
+covers and noncube hybrids, and the punctured base for cubes.
+The finite reductions to the known-pair sum, together with the
+analytic wheel complement and infinite suffix, give upper bounds
+\[
+ \frac{201696613694864069}{202500000000000000}
+ \quad\text{and}\quad
+ \frac{4622618823926511679687}{4723920000000000000000},
+\]
+respectively.
+Both are strictly below $1$, proving Theorem~\ref{thm:index}.
+
+\paragraph{Pure covers and noncube hybrids.}
+To allow even-order index-two rows with largest factor $5$, replace
+the entire stage-$5$ charge. The five heavy depth-one rows have
+distinct directions. For $1\le n\le5$ active lines, their union
+has mass at most $(1+4n)/25$ on the uniform reference (each later
+line meets the first), and at most $n/6$ off the origin by saturation.
+Either gives distorted charge at most $(n-1)_+/5$, also valid for $n=0$. The other stage-$5$ rows are bounded
+by their marginals with coefficient $5/4$, with geometric bounds
+beyond the table. To keep the higher stages unchanged, retain the
+pointwise cap $\lambda_5=5/4$ and the $1/4$ trigger cap. In the old
+bound remove the original additive stage-$5$ term, keep the base
+term, and restore a uniform upper bound for the previous stage-$5$
+deductions before inserting the new cap. For the exact stage-$5$
+pieces $J_5,U_5,H_5,V_5$ of the four old pair sums
+(Appendix~\ref{app:frontier}), the amount to restore is bounded by
+\[
+  \frac{11080}{20736}(J_5+V_5)+U_5+H_5
+  = \frac{413004519942619}{12093235200000000}.
+\]
+Indeed, in every anchor configuration $2y\le x\le11080$, and the
+old global coefficients were rounded downward. This replacement is
+valid before maximizing over offsets. One can then add all $2,3$-smooth
+even-order index-two rows other than $73,97$ outside the charged
+anchors. The resulting upper bound is
+$84806890917763878598331/85030560000000000000000<1$.
+
+\paragraph{Cube hybrids.}
+A sharper base calculation uses the same anchor complement for the
+old pair sum and for the added even-order rows. On the punctured
+$3$-primary law, a transverse pair of saturated projections has
+zero intersection; a single retained equation of index $3^j$ has
+mass $3/(4\cdot3^j)$. The remaining budget exceeds $0.0929$.
+The largest $39$ marginal caps sum to less than $0.0927$.
+Indeed, for $e=12n$, bounding each odd inflation factor by the
+fourth root of its prime gives a cap at most $1/(16n^{3/4})$,
+which is below the $39$th cap for $n\ge1025$.
+
+Separately, for $Q=\{5,7,11,13,17\}$ the reciprocal sum over all
+order shapes $e=2^a3^b\prod_{q\in Q}q^{v_q}$, $a\ge2$, $b\ge1$,
+is $\frac14\prod_{q\in Q}q/(q-1)$. Subtract the reciprocal sum
+over \emph{all} enumerated shapes through the cutoff, not just the
+prime-producing ones, and bound the remaining contribution with the
+$3/4$ saturation factor and the product of the largest possible
+odd inflation factors. There is at most one newly allowed row per
+order. The finite sum plus this infinite remainder is less than
+$0.0929$. Thus a cover cannot have at most $39$ even-order index-two rows,
+nor can all of its even-order index-two rows be $17$-smooth.
+These two separate constraints prove the cube part of
+Corollary~\ref{cor:even-index} (see Figure~\ref{fig:cube40_diag} for
+the cube census cutoff and the separate noncube stage-$5$/$7$ finite diagnostic).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig4_cube40_and_stage7.pdf}
+  \caption{\textbf{Cube $\ge 40$ weight census and noncube index-two finite diagnostic.}
+  (a)~Exact punctured cube marginal caps $W(n)$ for all $222$ eligible even-order index-two primes with $n = e_p/12 \le 1024$ against the analytic envelope $1/(16 n^{3/4})$ and the $39$th-weight cutoff $25/41472$; the top $39$ weights sum to $< 0.0927 < 0.09298$, and the analytic cap is strictly below the $39$th entry for every unenumerated $n\ge1025$.
+  (b)~Separate finite noncube pair-charge diagnostic ($e_p\le50{,}000$, $5\le P^+(e_p)\le499$, not a theorem claim): stages $q=5$ and $q=7$ account for $58.6\%$ of the finite increment, and local incidence/fibre splits cut them by $21.6\%$ and $27.0\%$ respectively, yet each tightened upper charge still exceeds the baseline noncube slack $\approx 0.00397$. These are comparisons of upper estimates, not a lower bound, and the two refinements are shown separately.}
+  \label{fig:cube40_diag}
+\end{figure}

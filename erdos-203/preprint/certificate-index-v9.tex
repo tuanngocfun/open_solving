@@ -1,0 +1,55 @@
+\section{Certificate index for the structural and index-two bounds}
+\label{app:frontier}
+
+\paragraph{Structural ledger.}
+The \href{https://github.com/tuanngocfun/open_solving/blob/a02e1ae85a86ef8a0c30145d391daa7a713b0ac7/erdos-203/astra63-frontier/three-nonfull.md}{two-exception replay}
+supplies the earlier $309$ pair recipes.
+The \href{https://github.com/tuanngocfun/open_solving/blob/aac781275212262d00219a777f82d7e2ec1577b4/erdos-203/astra63-frontier/four-nonfull.md}{pure-certificate note and replay}
+replace their earlier two corrections by a single lower bound on the saving.
+For anchor counts $x=|U_0|$ and $y$ the smaller $k$-parity count of $U_0$ on the mod-$144$ base, the replacement is
+\[
+ \frac{953}{1728}-\frac{x}{20736}+\frac{2y}{20736}J+U+H.
+\]
+Here $J$ contains the whole baseline weights of the parity group and $U,H$ include the $1/4,1/6$ discounts, respectively.
+The verifier checks $124{,}416$ anchor configurations and computes $J,U,H$ by downward floors on a subset of $82{,}135$ ordered pairs.
+The last-row census is $\{23,47,71,73,431\}$.
+For the distinct
+\href{https://github.com/tuanngocfun/open_solving/blob/c34c31f9f4eb8153a1241ee55e9b6e42290c89fe/erdos-203/astra63-frontier/hybrid-four-nonfull.md}{hybrid certificate},
+the enlarged outsider census is $\{73,97,167,191,431,601\}$.
+The two rows of orders $95$ and $75$ constrain coordinate $5$ but not $7$, so the normalized conditional kernel at $7$ integrates to $1$ on every $5$-fibre for their marginals.
+The cube diagonal cut is checked on all $16$ combinations of the two charged targets and the parity.
+
+\paragraph{Index certificate.}
+The pinned
+\href{https://github.com/tuanngocfun/open_solving/tree/13c5121640b8c70d084457a81f96539b05deb54c/erdos-203/astra63-frontier/odd-index-two}{odd-index-two replay}
+has $76{,}042$ genuine rows in the raw odd-stage table before deleting three hits from the reference.
+Use the same flags, schedule, and kernels in every signed difference.
+The $192^2$ shift envelope after $997$ bounds the infinite suffix;
+the upper before the known-pair deductions is $10773512734602971/10^{16}$.
+The checker tightens only eligible genuine pair terms on the off-anchor base.
+The original stage-$5$ term is $1381971486672195/10^{16}$.
+Before downward rounding the stage-$5$ contributions to the old
+pair sums are
+\[
+  J_5=\frac{169}{5000},\quad
+  U_5=\frac{192020795142619}{12093235200000000},\quad
+  H_5=\frac{1489}{6998400},\quad V_5=0 .
+\]
+Here $J_5$ is the parity group and $U_5,H_5$ are the discounted
+transverse groups; $V_5$ would count pairs of two odd orders, but
+there are no odd index-two rows at stage $5$. The global
+configuration-dependent factors multiplying $J_5$ and $V_5$ are
+$2y/20736$ and $x/20736$, respectively.
+The replacement stage cap is $26531630039/298598400000$.
+The
+\href{https://github.com/tuanngocfun/open_solving/tree/864d38c4b5d4aba00b87083fc60b0355553af595/erdos-203/astra63-frontier/stages-five-seven}{stage-$5$ replay}
+also checks the separate $2,3$-smooth addition and the $17$-smooth cube remainder.
+
+\paragraph{Cube details.}
+The
+\href{https://github.com/tuanngocfun/open_solving/tree/864d38c4b5d4aba00b87083fc60b0355553af595/erdos-203/astra63-frontier/even-index-two}{cube budget replay}
+maximizes the six-anchor mass over $36{,}864$ punctured-base configurations, giving $8760/18432$.
+The $39$th marginal is $25/41472$; the strict integer inequality
+\[16^4\cdot1025^3(25/41472)^4>1\] verifies the tail against this last entry.
+For the separate smooth-family sum there are $4{,}131$ order shapes through $4{,}000{,}000$, of which $717$ give the required index-two prime.
+These are cutoff and count checks for the certificates, not restrictions in the theorem statements.

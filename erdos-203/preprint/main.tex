@@ -51,15 +51,15 @@
 \newcommand{\ord}{\operatorname{ord}}
 
 \title{\vspace{-1.0em}\textbf{\Large Structural and Quantitative Obstructions to Finite Covers for Erd\H{o}s Problem \#203}}
-\author{Nguyen Tuan Ngoc\thanks{Companion proof notes, exact arithmetic certificates, and replay scripts are maintained at \url{https://github.com/tuanngocfun/open_solving} (\texttt{erdos-203/}).}\\[0.25em]{\small ORCID: \href{https://orcid.org/0009-0002-8306-6269}{0009-0002-8306-6269}}}
-\date{\today}
+\author{Nguyen Tuan Ngoc\thanks{Proof notes and replay scripts: \url{https://github.com/tuanngocfun/open_solving} (\texttt{erdos-203/}).}\\[0.25em]{\small ORCID: \href{https://orcid.org/0009-0002-8306-6269}{0009-0002-8306-6269}}}
+\date{Version 9, 12 December 2026}
 
 \begin{document}
 \maketitle
 \thispagestyle{plain}
 
 \begin{abstract}
-\noindent Erd\H{o}s Problem~\#203 asks whether there is a positive integer $m$, coprime to $6$, for which $2^k 3^\ell m + 1$ is composite for every pair of nonnegative integers $k,\ell$. A finite pure cover by prime-divisor classes would give such an $m$. We prove that any such cover must use at least two primes $p>3$ for which the joint order $e_p = |\langle 2,3\rangle \subseteq \F_p^\times|$ is less than $p-1$. The proof combines a two-dimensional distortion argument, exact integer bounds for the full-order family, and separate exclusion of the possible single-exception primes. We also prove that at least $1{,}200$ distinct primes $p>3$ are necessary, both for finite pure covers and for a specified model allowing additional polynomial-factorization cosets. In the pure model we exclude covers whose joint orders are all at most $35{,}000$, and those whose joint orders are all $53$-smooth and at most $100{,}000$. Our proofs use exact arithmetic certificates and explicit analytic bounds where the parameter ranges are unbounded. These results constrain covering constructions; they do not resolve the original existence question.
+\noindent Erd\H{o}s Problem~\#203 asks whether a positive integer $m$ coprime to $6$ makes $2^k3^\ell m+1$ composite for all nonnegative $k,\ell$. We consider finite pure covers by prime-divisor classes and a specified hybrid model that also allows polynomial-factorization cosets. Both models require at least four primes at which $2$ and $3$ generate a proper subgroup, at least two outside $\{23,47,71\}$. If every subgroup index is at most two, a cover must contain an index-two prime of even joint order. In pure covers and noncube hybrids under this hypothesis, some such prime is $73$ or $97$, or has joint order with a prime factor at least $7$. Under the same index restriction, cube hybrids require at least forty even-order index-two primes, at least one with joint order divisible by a prime at least $19$. We also give a lower bound of $1{,}200$ fixed primes in both models and exclude pure covers with all joint orders at most $35{,}000$, or all $53$-smooth and at most $100{,}000$. The proofs combine two-dimensional distortion, exact arithmetic, and explicit bounds for infinite tails. These results do not resolve the original existence question.
 \end{abstract}
 
 \section{Problem, Models, and Main Statements}
@@ -68,10 +68,10 @@
 \[
   2^k 3^\ell m + 1 \quad \text{is composite for all integers } k,\ell \ge 0.
 \]
-In the one-dimensional analogue ($2^k m + 1$, Sierpi\'nski numbers), classical constructions rely on a finite covering system of congruences, occasionally supplemented by algebraic factorizations when $m$ is a perfect power (see, e.g.,~\cite{filaseta2008}). Recent work on Erd\H{o}s~\#203 has ruled out small covering periods up to $65{,}520$ and selected larger periods up to $720{,}720$~\cite{epad203a,epad203b}. Here we establish unconditional infinite-family obstructions and quantitative lower bounds within two explicitly specified covering models. The mathematical reduction steps are presented in Sections~2--4 and Appendix~\ref{app:supplement}; the finite prime tables, rational base vectors, and deterministic exact arithmetic replays are archived in the pinned commits~\cite{repo_cond71,repo_unitshifts,repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53}.
+In the one-dimensional analogue ($2^k m + 1$, Sierpi\'nski numbers), classical constructions rely on a finite covering system of congruences, occasionally supplemented by algebraic factorizations when $m$ is a perfect power (see, e.g.,~\cite{filaseta2008}). For pure covers, finite block-union bounds exclude all periods $N=\lcm_p e_p\le65{,}520$~\cite{epad203a}; a later quotient-line cut gives a second proof and excludes divisors of five specified larger periods, including $720{,}720$~\cite{epad203b}. These period restrictions are different from the prime-wise subgroup restrictions studied here. Here we establish unconditional infinite-family obstructions and quantitative lower bounds within two explicitly specified covering models. The mathematical reduction steps are presented in Sections~2--4 and Appendices~\ref{app:supplement} and~\ref{app:frontier}; the finite prime tables, rational base vectors, and deterministic exact arithmetic replays are archived in the pinned commits~\cite{repo_cond71,repo_unitshifts,repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53}.
 
 \begin{definition}[Finite pure cover and polynomial-coset hybrid cover]\label{def:models}
-For each prime $p>3$, let $H_p = \langle 2,3 \rangle \le \F_p^\times$, let $e_p = |H_p| = \lcm(\ord_p 2, \ord_p 3)$ be its \emph{joint order}, and let
+For each prime $p>3$, let $H_p = \langle 2,3 \rangle \le \F_p^\times$, let $e_p = |H_p| = \lcm(\ord_p 2, \ord_p 3)$ be its \emph{joint order}, and write $i_p=(p-1)/e_p$ for its subgroup index. Let
 \[
   L_p = \{(k,\ell) \in \Z^2 : 2^k 3^\ell \equiv 1 \pmod p\}
 \]
@@ -85,11 +85,19 @@ In the \emph{specified polynomial-coset hybrid model} (motivated by Capelli's bi
 The cardinality $|\mathcal{P}|$ counts only the \emph{distinct fixed primes} $p>3$, not the algebraic cosets; no claim is made for arbitrary algebraic factorization mechanisms outside these permitted coset families.
 \end{definition}
 
-Our three main results are as follows.
+Write $P^+(e)$ for the largest prime factor of $e>1$, and set $P^+(1)=1$. The first two results use the distortion argument in Section~3. The cardinality and order results in Section~4 use a separate mod-$36$ construction.
 
-\begin{theorem}[Structural theorem]\label{thm:structural}
-Every finite pure cover $\mathcal{P}$ for Erd\H{o}s Problem~\#203 contains at least two primes $p>3$ satisfying $e_p < p - 1$. Within the finite pure-cover model, this conclusion holds with no upper bound on the orders $e_p$, smoothness, subgroup indices $(p-1)/e_p$, or cardinality $|\mathcal{P}|$.
+\begin{theorem}[Structural obstruction]\label{thm:structural}
+Every finite pure cover and every finite hybrid cover of Definition~\ref{def:models} contains at least four distinct primes with $i_p>1$, at least two of them outside $\{23,47,71\}$. There are no order, index, smoothness, or cardinality caps.
 \end{theorem}
+
+\begin{theorem}[Index-two obstruction]\label{thm:index}
+In either model, if $i_p\le2$ for every fixed prime in a finite cover, some fixed prime has $i_p=2$ and even joint order. For such a prime, $p\equiv1\pmod{24}$ and $12\mid e_p$.
+\end{theorem}
+
+\begin{corollary}[Necessary even-order witnesses]\label{cor:even-index}
+Under the hypothesis of Theorem~\ref{thm:index}, a pure cover or a hybrid with noncube $m$ requires an even-order index-two prime that is $73$ or $97$ or has $P^+(e_p)\ge7$. Under the same index restriction, a hybrid with cube $m$ requires at least $40$ distinct even-order index-two primes, at least one of which has $P^+(e_p)\ge19$.
+\end{corollary}
 
 \begin{theorem}[Cardinality theorem]\label{thm:cardinality}
 Every finite pure cover, and every finite cover in the specified polynomial-coset hybrid model of Definition~\ref{def:models}, uses at least $1{,}200$ distinct fixed primes $p>3$.
@@ -105,12 +113,13 @@ Neither (a) nor (b) drops its stated order cap, and neither is claimed for the h
 \end{theorem}
 
 \begin{remark}[CRT implication and asymmetry]
+An identity associated with a permitted hybrid coset still requires a proper-factor check at any exceptional parameter values. The hybrid model here records the covering condition, not a compositeness certificate for those exceptional values.
 If a finite pure cover prescribes $C_p = \{(k,\ell) : 2^k 3^\ell \equiv h_p \pmod p\}$ for each $p \in \mathcal{P}$, the Chinese Remainder Theorem produces $m \ge 1$ satisfying $\gcd(m,6)=1$ and $m \equiv -h_p^{-1} \pmod p$ for all $p \in \mathcal{P}$; choosing $m > \max \mathcal{P}$ ensures that every certified prime divisor $p \mid 2^k 3^\ell m + 1$ is proper, thereby resolving Erd\H{o}s~\#203 in the affirmative. Conversely, excluding finite covers—even unconditionally—does not by itself force $2^k 3^\ell m + 1$ to be prime for some $(k,\ell)$, since composite values could in principle be witnessed by prime factors varying with $(k,\ell)$.
 \end{remark}
 
 \section{Shared Two-Dimensional Geometry}
 
-For any prime $p>3$, the surjection $\phi_p : \Z^2 \to H_p$, $(k,\ell) \mapsto 2^k 3^\ell \bmod p$, factors through the finite exponent torus $(\Z/e_p\Z)^2$. Write the prime-power factorization $e_p = \prod_r r^{v_r(e_p)}$, and distinguish the \emph{joint order} $e_p$ from the \emph{subgroup index} $\iota_p = (p-1)/e_p$. By the Chinese Remainder Theorem, $C_p = \bigcap_{r \mid e_p} C_{p,r}$, where $C_{p,r}$ is a coset of a cyclic subgroup of index $r^{v_r}$ in $(\Z/r^{v_r}\Z)^2$ defined by a primitive linear congruence
+For any prime $p>3$, the surjection $\phi_p : \Z^2 \to H_p$, $(k,\ell) \mapsto 2^k 3^\ell \bmod p$, factors through the finite exponent torus $(\Z/e_p\Z)^2$. Write the prime-power factorization $e_p = \prod_r r^{v_r(e_p)}$, and distinguish the \emph{joint order} $e_p$ from the \emph{subgroup index} $i_p = (p-1)/e_p$. By the Chinese Remainder Theorem, $C_p = \bigcap_{r \mid e_p} C_{p,r}$, where $C_{p,r}$ is a coset of a cyclic subgroup of index $r^{v_r}$ in $(\Z/r^{v_r}\Z)^2$ defined by a primitive linear congruence
 \[
   u_{p,r}\, k + v_{p,r}\, \ell \equiv c_{p,r} \pmod{r^{v_r}}, \qquad \gcd(u_{p,r}, v_{p,r}, r) = 1.
 \]
@@ -141,9 +150,9 @@ Let $R = \Z / r^{\max(v_1,v_2)}\Z$. In case~(a), the $2\times 2$ coefficient mat
   \label{fig:transverse}
 \end{figure}
 
-\section{First Proof Track: Full-Order Obstruction and the Second Exception}
+\section{First Proof Track: Structural Obstructions via Distortion}
 
-Theorem~\ref{thm:structural} adapts the distortion method of Balister, Bollob\'as, Morris, Sahasrabudhe, and Tiba~\cite{bbmst2022} (building on Hough~\cite{hough2015}) to two-dimensional lattices, ordered by the largest prime factor $q = P^+(e_p)$.
+This proof track adapts the distortion method of Balister, Bollob\'as, Morris, Sahasrabudhe, and Tiba~\cite{bbmst2022} (building on Hough~\cite{hough2015}) to two-dimensional lattices, ordered by the largest prime factor $q = P^+(e_p)$.
 
 \subsection{Uniform \texorpdfstring{$\{2,3\}$}{\{2,3\}}-base and spanning-forest deduction}
 We keep the probability measure on the $\{2,3\}$-primary torus completely uniform (zero distortion at $r \in \{2,3\}$). For any finite set of events $\{C_p\}$ and any spanning forest $T$ whose edges $(p_1, p_2)$ are transverse at both $r=2$ and $r=3$ (whenever both divide $e_{p_i}$), the Hunter--Worsley forest bound gives
@@ -206,7 +215,9 @@ For any single non-full-order exception $p$ with joint order $e = e_p < p-1$, it
   \]
   for the full-order union in this conditional $p=71$ case.
 \end{itemize}
-Combining the full-order exclusion with the elimination of every single-exception candidate completes the proof of Theorem~\ref{thm:structural}.
+This proves the earlier pure one-exception exclusion. We use it as a dependency of the stronger bounds below.
+
+\input{structural-v9.tex}
 
 \section{Second Proof Track: Mod-\texorpdfstring{$36$}{36} Obstructions and Minimum Cardinality}
 
@@ -295,17 +306,19 @@ None of Theorems~\ref{thm:cardinality},~\ref{thm:orders}(a), or~\ref{thm:orders}
 
 \section{Reproducibility, Verification Boundaries, and Limitations}
 
-Every decisive inequality in Theorems~\ref{thm:structural}--\ref{thm:orders} is backed by exact integer or rational arithmetic without floating-point rounding. Table~\ref{tab:repro} records the result-by-result verification status, separating exact arithmetic certificates, separately checked arithmetic (including an independent PARI/GP recomputation of the three Track~2 claims at \texttt{3696c5e}~\cite{epad_vcmt52} which obtained $0.991265963069$ (pure), $0.991267629524$ (noncube hybrid), and $0.948316318308$ (independently renormalized cube hybrid), an automated review rather than human refereeing or Lean formalization and separate from the Track~1 theorem at \texttt{d4597fd}), and the limited Lean~4 bridges. A companion \texttt{README.md} in the source archive lists the pinned commit hashes, build commands, and expected exact outputs.
+Every decisive numerical inequality in the stated results is backed by exact integer or rational arithmetic without floating-point rounding. Table~\ref{tab:repro} records the result-by-result verification status, separating exact arithmetic certificates, separately checked arithmetic (including an independent PARI/GP recomputation of the three Track~2 claims at \texttt{3696c5e}~\cite{epad_vcmt52} which obtained $0.991265963069$ (pure), $0.991267629524$ (noncube hybrid), and $0.948316318308$ (independently renormalized cube hybrid), an automated review rather than human refereeing or Lean formalization and separate from the Track~1 theorem at \texttt{d4597fd}), and the limited Lean~4 bridges. A companion \texttt{README.md} in the source archive lists the pinned commit hashes, build commands, and expected exact outputs.
 
 \begin{table}[!htbp]
   \centering
   \caption{Pinned evidence and result-by-result verification matrix.}
   \label{tab:repro}
-  \begin{tabularx}{\linewidth}{l l l >{\raggedright\arraybackslash}X}
+  \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.25\linewidth} >{\raggedright\arraybackslash}p{.14\linewidth} >{\raggedright\arraybackslash}p{.19\linewidth} >{\raggedright\arraybackslash}X}
     \toprule
     \textbf{Claim} & \textbf{Model} & \textbf{Pinned commit} & \textbf{Verification type \& scope} \\
     \midrule
-    $\ge 2$ non-full-order primes & Finite pure & \href{https://github.com/tuanngocfun/open_solving/blob/d4597fdf43f03af44c96cf48bbca7fa2e7794646/erdos-203/combined-screen/notes/PRIMITIVE_CONDITIONAL71.md}{\texttt{d4597fd}} & Companion proof note + exact C++ integer arithmetic ($10^{16}$ scale); $1{,}000$ example fibre checks serve only as a separate sanity test \\
+    Theorems~\ref{thm:structural}, \ref{thm:index} & Pure \& hybrid & \texttt{aac7812}, \texttt{c34c31f}, \texttt{13c5121} & Exact arithmetic and written proofs; distinct from the automated \texttt{vcmt52} review and not Lean-formalized \\
+    Corollary~\ref{cor:even-index} & Pure \& hybrid & \texttt{6d9812f}, \texttt{864d38c} & Rational finite checks and explicit analytic tails \\
+    Earlier $\ge 2$ non-full-order primes & Finite pure & \href{https://github.com/tuanngocfun/open_solving/blob/d4597fdf43f03af44c96cf48bbca7fa2e7794646/erdos-203/combined-screen/notes/PRIMITIVE_CONDITIONAL71.md}{\texttt{d4597fd}} & Companion proof note + exact C++ integer arithmetic ($10^{16}$ scale); $1{,}000$ example fibre checks serve only as a separate sanity test \\
     Full-order family exclusion & Finite pure & \href{https://github.com/tuanngocfun/open_solving/blob/dcf245f6f46eafbcf00c17b22aaf6503bcad6d1a/erdos-203/combined-screen/notes/PRIMITIVE_UNIT_SHIFTS.md}{\texttt{dcf245f}} & Companion proof note + exact integer mod-$840$ wheel ($36{,}864$ unit shifts after $997$); finite $13$-prime tree separately checked in \texttt{generate\_fig1.py} \\
     $\ge 1{,}200$ fixed primes & Pure \& hybrid & \href{https://github.com/tuanngocfun/open_solving/blob/3696c5e1078f78bc57ed55fb153dae42257d4e50/erdos-203/combined-screen/notes/MOD36_CARDINALITY1200.md}{\texttt{3696c5e}} & Exact rational mod-$36$ verification for pure~\cite{repo_card1200} and specified hybrid~\cite{repo_hybrid1200} \\
     Order $\le 35{,}000$ \& $53$-smooth & Finite pure & \href{https://github.com/tuanngocfun/open_solving/blob/3696c5e1078f78bc57ed55fb153dae42257d4e50/erdos-203/combined-screen/notes/ORDER35000_MOD36.md}{\texttt{3696c5e}} & Exact rational verification across all $12$ anchor orbits~\cite{repo_order35000} and raw $53$-smooth pool~\cite{repo_smooth53} \\
@@ -315,7 +328,7 @@ Every decisive inequality in Theorems~\ref{thm:structural}--\ref{thm:orders} is 
 \end{table}
 
 \paragraph{Limitations.}
-Extending the infinite-family distortion method beyond full-order primes faces two distinct barriers. First, for unrestricted subgroup indices $\iota_p = (p-1)/e_p$, the order multiplicity $m(d) = \#\{p : e_p = d\} \le \omega(\gcd(2^d - 1, 3^d - 1))$ satisfies elementary effective bounds such as $m(d) \le d \log 2 / \log(d+1)$ (since $p \equiv 1 \pmod d$ and $p \mid 2^d - 1$), while stronger asymptotic bounds of Bugeaud--Corvaja--Zannier~\cite{bcz2003} rely on Schmidt's Subspace Theorem and are ineffective; currently available effective bounds do not close this distortion argument. Second, as noted in Section~1, even a complete exclusion of all finite covering systems would not settle Erd\H{o}s Problem~\#203 itself. Three bounded supplementary diagnostics—a $309$-pair screen, a constructive search through order $50{,}000$, and a fixed-schedule index-$1$ plus odd-order index-$2$ trial—are recorded in Appendix~\ref{app:diagnostics}.
+Extending these infinite-family distortion bounds to unrestricted subgroup indices faces two distinct barriers. First, for unrestricted subgroup indices $i_p = (p-1)/e_p$, the order multiplicity $m(d) = \#\{p : e_p = d\} \le \omega(\gcd(2^d - 1, 3^d - 1))$ satisfies elementary effective bounds such as $m(d) \le d \log 2 / \log(d+1)$ (since $p \equiv 1 \pmod d$ and $p \mid 2^d - 1$), while stronger asymptotic bounds of Bugeaud--Corvaja--Zannier~\cite{bcz2003} rely on Schmidt's Subspace Theorem and are ineffective; currently available effective bounds do not close this distortion argument. Second, as noted in Section~1, even a complete exclusion of all finite covering systems would not settle Erd\H{o}s Problem~\#203 itself. Three earlier bounded diagnostics—a $309$-pair screen, a constructive search through order $50{,}000$, and a fixed-schedule index-$1$ plus odd-order index-$2$ trial—are retained as historical benchmarks in Appendix~\ref{app:diagnostics}; the first and third are now superseded by Theorems~\ref{thm:structural} and~\ref{thm:index}.
 
 \paragraph{Acknowledgments and AI-Assistance Disclosure.}
 In accordance with arXiv's policy on generative AI language tools, the author remains the sole human author and discloses the specific roles of AI systems used during this project: \textbf{OpenAI ChatGPT/Codex} (Astra/Miso) assisted with proof-strategy iteration, exact replay verification, and independent manuscript and certificate auditing; \textbf{Google Gemini} (Neon) assisted with two-dimensional distortion and line-deletion analysis, figure generation, and \LaTeX{} manuscript drafting; and \textbf{Anthropic Claude} assisted with proof-checking discussions. Separately from manuscript preparation, an automated PARI/GP recomputation of the Track~2 claims at commit \texttt{3696c5e} was performed by Claude on \texttt{erdosproblemaday.com} (\texttt{vcmt52}~\cite{epad_vcmt52}); this automated verification is distinct from both manuscript drafting and human peer review. All decisive numerical inequalities are backed by deterministic exact integer or rational arithmetic certificates, and the human author takes full responsibility for all mathematical claims, proofs, and errors.
@@ -327,7 +340,7 @@ In accordance with arXiv's policy on generative AI language tools, the author re
 
 This appendix records the three remaining mathematical reduction steps underlying Sections~3 and~4 in exact alignment with the pinned proof notes and verifiers~\cite{repo_cond71,repo_card1200,repo_hybrid1200}; the finite prime tables, rational base vectors, and exact integer/rational replay scripts remain in the pinned repository commits.
 
-\subsection{Conditional \texorpdfstring{$p=71$}{p=71} pair multipliers (Track~1, Theorem~\ref{thm:structural})}
+\subsection{Conditional \texorpdfstring{$p=71$}{p=71} pair multipliers (Track~1 baseline)}
 In the single-exception exclusion of $p = 71$ ($e_{71} = 35 = 5 \cdot 7$), we forbid the mod-$7$ line $C_{71,7}$ \emph{only} on fibres where $X_5 \in C_{71,5}$. Let $E_5 = \{X_5 \in C_{71,5}\}$ denote this trigger event. Under the certified stage-$5$ BBMST distortion cap $\lambda_5 = (1-\delta_5)^{-1}$, we have $\mathbb{P}(E_5) \le \lambda_5 / 5 = 20/71$.
 
 Restrict the reference stage-$7$ fibre to the complement of the lift
@@ -455,9 +468,9 @@ strictly below $1$~\cite{repo_hybrid1200}.
 The experiments below are \emph{diagnostics}, not theorems, and are kept strictly separate from the main theorem tables.
 
 \begin{enumerate}[\normalfont(1)]
-  \item \textbf{$309$-pair exception screen (\texttt{242f74a}):} Screening the $145$ eligible non-full-order primes reduced the two-exception case to $309$ candidate pairs. A single bounded pass (including a mod-$43$ line deletion eliminating all $120$ pairs containing $p=431$) excluded $245/309$ pairs, leaving $64$ unresolved pairs ($50$ of which contain at least one of $\{23,47,71\}$, plus pairs such as $(73,97)$). No three-exception theorem is claimed.
+  \item \textbf{$309$-pair exception screen (\texttt{242f74a}):} Screening the $145$ eligible non-full-order primes reduced the two-exception case to $309$ candidate pairs. A single bounded pass (including a mod-$43$ line deletion eliminating all $120$ pairs containing $p=431$) excluded $245/309$ pairs, leaving $64$ unresolved pairs ($50$ of which contain at least one of $\{23,47,71\}$, plus pairs such as $(73,97)$). This was a historical diagnostic; the later structural argument in Section~3 supersedes it.
   \item \textbf{Constructive YES pilot through order $50{,}000$:} Extending the exact GCD census through $e_p \le 50{,}000$ yielded $7{,}871$ primes ($2{,}200$ post-peel core primes, $412$ with $e_p > 35{,}000$; raw period $17{,}690$ bits). Three greedy plus $5$-sweep restarts achieved $100\%$ coverage on $16{,}384$ training points, with best descriptive core holdout $14{,}716/16{,}384$ ($89.82\%$). The saved assignment (a different restart, $14{,}683/16{,}384$ holdout) fails to cover $(k,\ell) = (2,0)$ against all $7{,}871$ primes by direct modular exponentiation. Removing the $412$ new core orders from the frozen assignments reduces holdout hits by $9$--$14$ points (a frozen-assignment ablation, not an optimized counterfactual and not evidence against the existence of a cover).
-  \item \textbf{Fixed-schedule index-$1$ plus odd-order index-$2$ trial:} Extending the exact integer mod-$840$ wheel to include all $10{,}704$ finite odd-order index-$2$ primes ($p \equiv 23 \pmod{24}$, $d \equiv 11 \pmod{12}$; $76{,}042$ genuine rows through $q=499$) under a fixed schedule gave total upper bounds $1.099067706$ without deletions and $1.076409970$ when banning $\{23, 47, 71\}$ (cumulative head through $q=997$ already $1.011635089$; Figure~\ref{fig:stages}, reproduced from \path{data/delete_23_47_71.log} and \path{data/schedule.tsv} via \path{generate_fig2.py}). Failure of a sufficient upper bound under one fixed schedule does not exclude other schedules, and no verified full index-$\le 2$ run (including the even-order branch $p \equiv 1 \pmod{24}$) was performed.
+  \item \textbf{Fixed-schedule index-$1$ plus odd-order index-$2$ trial:} Extending the exact integer mod-$840$ wheel to include all $10{,}704$ finite odd-order index-$2$ primes ($p \equiv 23 \pmod{24}$, $d \equiv 11 \pmod{12}$; $76{,}042$ genuine rows through $q=499$) under a fixed schedule gave total upper bounds $1.099067706$ without deletions and $1.076409970$ when banning $\{23, 47, 71\}$ (cumulative head through $q=997$ already $1.011635089$; Figure~\ref{fig:stages}, reproduced from \path{data/delete_23_47_71.log} and \path{data/schedule.tsv} via \path{generate_fig2.py}). Failure of a sufficient upper bound under one fixed schedule does not exclude other schedules, and the odd-order exclusion of Theorem~\ref{thm:index} uses different accounting. The unrestricted index-two family, including all even orders, is not excluded.
 \end{enumerate}
 
 \begin{figure}[!htbp]
@@ -466,6 +479,8 @@ The experiments below are \emph{diagnostics}, not theorems, and are kept strictl
   \caption{Supplementary diagnostic: exact integer mod-$840$ stage-charge profile for the fixed-schedule index-$1$ plus odd-order index-$2$ trial ($q \le 997$). (a)~Cumulative decomposition into known--known $2$D table, mixed complement $2D(A,R)$, and analytic wheel $D(R,R)$ stages. (b)~Concentration of per-stage charge $\Delta\,\mathrm{head}(q)$ in the first $7$ odd prime stages ($q \le 23$, accounting for $64.2\%$ of the head charge) alongside the non-uniform threshold schedule $\delta_q$.}
   \label{fig:stages}
 \end{figure}
+
+\input{certificate-index-v9.tex}
 
 \begin{thebibliography}{17}
 \raggedright
