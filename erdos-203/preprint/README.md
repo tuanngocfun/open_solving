@@ -9,7 +9,7 @@ The versioned companion proof notes in the pinned commits of `https://github.com
 ## 1. Building Figures and PDF Locally
 
 - **Python dependencies (figures):** Python 3, `numpy`, `matplotlib`
-- **Primary LaTeX engine:** `pdfLaTeX` (TeX Live; produces the canonical 10-page PDF; Tectonic also compiles cleanly with font-substitution pagination differences)
+- **Primary LaTeX engine:** `pdfLaTeX` (TeX Live; produces the canonical 14-page PDF; Tectonic also compiles cleanly with font-substitution pagination differences)
 
 ```bash
 # 1. Regenerate both vector figures (also independently verifies the 13-prime spanning tree fractions)
@@ -57,3 +57,8 @@ python3 erdos-203/combined-screen/tools/verify_mod36_smooth53.py --full
 | Theorem 1.4(a) ($e_p \le 35{,}000$) | Finite pure | `3696c5e` | Companion note `ORDER35000_MOD36.md` + exact rational replay across all 12 anchor orbits (5,713 primes, 2-round reverse peeling): `0.961318584788 < 1`. |
 | Theorem 1.4(b) ($53$-smooth, $e_p \le 100{,}000$) | Finite pure | `3696c5e` | Companion note `SMOOTH_53_MOD36.md` + exact rational replay on the raw 2,506-prime pool (10,503 GCD indices, rational line deletion): `0.982461579496 < 1`. |
 | Earlier $43$-smooth boundary | Pure / limited Lean bridges | `91713bf` | `binomial-hybrids/README.md`: earlier reviewed result is bounded pure exclusion; Lean 4 checks selected bridges and finite arithmetic only, not an end-to-end proof of either the pure or hybrid 43-smooth theorem. |
+
+## 4. Pinned Replay Outputs vs. Independent Recomputation (`vcmt52`)
+
+- **Pinned `3696c5e` replays (primary bounds cited in paper):** pure 1,199-prime `0.991265963770 < 1`, noncube hybrid `0.991267629940 < 1`, cube hybrid `0.948316868427 < 1` (rounded up to 6 decimals: `0.948317`), order-35,000 `0.961318584788 < 1`, 53-smooth `0.982461579496 < 1`.
+- **Independent PARI/GP recomputation (`vcmt52`):** `https://erdosproblemaday.com/submission/vcmt52` rebuilt both prime pools from scratch and obtained `0.991265963069` (pure), `0.991267629524` (noncube hybrid), and `0.948316318308` (independently renormalized cube hybrid), matching all 12 orbit fractions for order-35,000 and 53-smooth. This automated review relies on `y5pmzf` for the hybrid model, does not replace human refereeing or Lean formalization, and is separate from the Track 1 theorem at `d4597fd`.

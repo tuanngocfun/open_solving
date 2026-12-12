@@ -68,7 +68,7 @@
 \[
   2^k 3^\ell m + 1 \quad \text{is composite for all integers } k,\ell \ge 0.
 \]
-In the one-dimensional analogue ($2^k m + 1$, Sierpi\'nski numbers), classical constructions rely on a finite covering system of congruences, occasionally supplemented by algebraic factorizations when $m$ is a perfect power (see, e.g.,~\cite{filaseta2008}). Recent work on Erd\H{o}s~\#203 has ruled out small covering periods up to $65{,}520$ and selected larger periods up to $720{,}720$~\cite{epad203a,epad203b}. Here we establish unconditional infinite-family obstructions and quantitative lower bounds within two explicitly specified covering models. The versioned companion proof notes in the pinned commits~\cite{repo_cond71,repo_unitshifts,repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53} form part of the complete proof alongside the exact arithmetic replays.
+In the one-dimensional analogue ($2^k m + 1$, Sierpi\'nski numbers), classical constructions rely on a finite covering system of congruences, occasionally supplemented by algebraic factorizations when $m$ is a perfect power (see, e.g.,~\cite{filaseta2008}). Recent work on Erd\H{o}s~\#203 has ruled out small covering periods up to $65{,}520$ and selected larger periods up to $720{,}720$~\cite{epad203a,epad203b}. Here we establish unconditional infinite-family obstructions and quantitative lower bounds within two explicitly specified covering models. The mathematical reduction steps are presented in Sections~2--4 and Appendix~\ref{app:supplement}; the finite prime tables, rational base vectors, and deterministic exact arithmetic replays are archived in the pinned commits~\cite{repo_cond71,repo_unitshifts,repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53}.
 
 \begin{definition}[Finite pure cover and polynomial-coset hybrid cover]\label{def:models}
 For each prime $p>3$, let $H_p = \langle 2,3 \rangle \le \F_p^\times$, let $e_p = |H_p| = \lcm(\ord_p 2, \ord_p 3)$ be its \emph{joint order}, and let
@@ -210,39 +210,92 @@ Combining the full-order exclusion with the elimination of every single-exceptio
 
 \section{Second Proof Track: Mod-\texorpdfstring{$36$}{36} Obstructions and Minimum Cardinality}
 
-Theorems~\ref{thm:cardinality} and~\ref{thm:orders} are established by a complementary finite-geometry pipeline on the mod-$36$ base torus $(\Z/36\Z)^2$, paired with exact rational base measures and prime-level deletion bounds~\cite{repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53}.
+Theorems~\ref{thm:cardinality} and~\ref{thm:orders} are established by a complementary finite-geometry pipeline on the mod-$36$ base torus $(\Z/36\Z)^2$, paired with exact rational base measures and prime-level line deletion~\cite{repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53}. Below we give the three short structural lemmas underlying this pipeline; the explicit rational base vectors, finite prime tables, and arithmetic certificates remain in the pinned companion notes and replay scripts.
 
-\subsection{Mod-\texorpdfstring{$36$}{36} rational base measures and anchor orbits}
-On $(\Z/36\Z)^2$, the offset assignments of the \emph{four mod-$36$ anchor primes} ($p \in \{5, 7, 13, 19\}$) partition into $12$ translation orbits (any anchor absent from a candidate cover $\mathcal{P}$ is assigned a dummy offset whose event is then omitted when evaluating the cover). For each orbit, the proof fixes an explicit rational base probability vector $\mu_{36}$ (found via linear programming and then checked directly in exact rational arithmetic, without relying on a certified LP global optimum) to maximize escaping mass while controlling local inflations $\mu_2, \mu_3$. By contrast, in the polynomial-coset hybrid model of Definition~\ref{def:models}, arbitrary translations on $(\Z/36\Z)^2$ can map a valid $q$-th power residue offset to an invalid one (for instance, at $p=7, q=3$), so the $12$ pure-cover anchor orbits do not transfer directly; instead, the hybrid proof isolates the noncube and cube power-residue cases separately~\cite{repo_hybrid1200}.
+\subsection{Twelve-orbit anchor reduction, the \texorpdfstring{$g/e_p$}{g/e\_p} factor, and distinct-direction line deletion}
+
+\begin{lemma}[Twelve-orbit reduction for the four chosen mod-$36$ anchors]\label{lem:orbits}
+Let $\mathcal{A} = \{5, 7, 13, 19\}$ be the four chosen mod-$36$ anchor primes (with joint orders $e_5=4$, $e_7=6$, $e_{13}=12$, $e_{19}=18$ dividing $36$; other primes such as $37$ and $73$ also have $e_p = 36$ and are treated outside $\mathcal{A}$). Under the simultaneous translation action $(k,\ell) \mapsto (k+a, \ell+b)$ of $(\Z/36\Z)^2$ on offset tuples in $A = \prod_{p \in \mathcal{A}} (\Z/e_p\Z)$, the space $A$ partitions into exactly $12$ translation orbits.
+\end{lemma}
+
+\begin{proof}
+The translation map $\Phi : (\Z/36\Z)^2 \to A$ sending $(a,b)$ to the shifts on $(C_5, C_7, C_{13}, C_{19})$ has kernel
+\[
+  \ker\Phi = \{(a,b) \in (\Z/36\Z)^2 : 2^a 3^b \equiv 1 \pmod p \text{ for all } p \in \mathcal{A}\}.
+\]
+Direct modular verification over all $36^2$ shifts shows that $\ker\Phi = \langle (12,24) \rangle = \{(0,0), (12,24), (24,12)\}$ has order $3$ (indeed, $2^{12}3^{24} \equiv 1$ modulo $5, 7, 13$ since $4,6,12 \mid 12$, while $2^{12} \equiv 11$ and $3^{24} \equiv 3^6 \equiv 7 \pmod{19}$ give $11\cdot 7 \equiv 1 \pmod{19}$). Hence $|\operatorname{im}\Phi| = 36^2 / 3 = 432$, and the number of translation orbits is $|A|/|\operatorname{im}\Phi| = (4\cdot 6\cdot 12\cdot 18)/432 = 5{,}184/432 = 12$.
+\end{proof}
+
+In any finite pure cover $\mathcal{P}$, an anchor $p \in \mathcal{A}$ absent from $\mathcal{P}$ may be assigned an arbitrary dummy offset (whose event is omitted when evaluating the cover), so Lemma~\ref{lem:orbits} reduces every pure cover to one of $12$ canonical anchor configurations. For each orbit, the proof fixes an explicit rational base probability vector $\mu_{36}$ on $(\Z/36\Z)^2$ (found via linear programming and verified directly in exact rational arithmetic, without relying on a certified LP global optimum) to maximize escaping mass while controlling local inflations $\mu_2, \mu_3$. By contrast, in the polynomial-coset hybrid model of Definition~\ref{def:models}, arbitrary translations on $(\Z/36\Z)^2$ can map a valid $q$-th power residue offset to an invalid one (for instance, at $p=7, q=3$), so the $12$ pure-cover anchor orbits do not transfer directly; instead, the hybrid proof isolates the noncube and cube power-residue cases separately~\cite{repo_hybrid1200}.
+
+\begin{lemma}[Mod-$36$ lifting and the $g/e_p$ factor]\label{lem:gep}
+Let $\mu_{36}$ be any probability measure on $(\Z/36\Z)^2$, lifted to a measure $\mu$ on $(\Z/M\Z)^2$ (for any multiple $M$ of $36$) by taking the uniform conditional distribution on every fibre of the canonical projection $\pi_{36} : (\Z/M\Z)^2 \to (\Z/36\Z)^2$. For every prime $p>3$ with $e_p \mid M$, every nonempty coset $C_p$ of $L_p$, and $g = \gcd(e_p, 36)$, the image $\overline{C}_p = \pi_{36}(C_p)$ is a single coset of index $g$ in $(\Z/36\Z)^2$, and
+\[
+  \mu(C_p) = \mu_{36}(\overline{C}_p)\, \frac{g}{e_p}.
+\]
+(In the hybrid model, an empty hit class $C_p(m) = \varnothing$ contributes measure $0$.)
+\end{lemma}
+
+\begin{proof}
+Because the quotient $\Z^2 / L_p \cong H_p \cong \Z/e_p\Z$ is cyclic, the image of $36\Z^2$ in $\Z^2/L_p$ equals $36(\Z/e_p\Z) = g(\Z/e_p\Z)$, which has index $g = \gcd(e_p, 36)$. Therefore $L_p + 36\Z^2$ has index $g$ in $\Z^2$, so $\overline{C}_p = \pi_{36}(C_p)$ is a coset of index $g$ in $(\Z/36\Z)^2$. Moreover, $[L_p + 36\Z^2 : L_p] = e_p / g$, so over every point $x \in \overline{C}_p$, the coset $C_p$ occupies an exact fraction $g/e_p$ of the fibre $\pi_{36}^{-1}(x)$. Summing over $x \in \overline{C}_p$ under the uniform fibre lift yields $\mu(C_p) = \mu_{36}(\overline{C}_p)\,(g/e_p)$.
+\end{proof}
+
+\begin{lemma}[Distinct-direction line-deletion count and prime-power inflation]\label{lem:linedel}
+Let $q \ge 5$ be an odd prime, let $L_1, \dots, L_{k_q} \subset \F_q^2$ be $k_q$ affine lines with pairwise distinct directions ($0 \le k_q \le q$), and let $U_q = \F_q^2 \setminus \bigcup_{i=1}^{k_q} L_i$. For any $v \ge 1$, let $\widetilde{U}_q = \pi_q^{-1}(U_q) \subset (\Z/q^v\Z)^2$ and let $\nu_q$ be the uniform probability measure on $\widetilde{U}_q$. Then $U_q \ne \varnothing$, every prime-power coset $C_{p,q} \subset (\Z/q^v\Z)^2$ whose mod-$q$ reduction is one of $L_1, \dots, L_{k_q}$ satisfies $\nu_q(C_{p,q}) = 0$, and every surviving coset $C_{p,q} \subset (\Z/q^v\Z)^2$ satisfies
+\[
+  \nu_q(C_{p,q}) \le \Lambda(q, k_q)\, q^{-v}, \qquad \Lambda(q, k_q) = \begin{cases}
+    1, & k_q = 0,\\
+    \dfrac{q}{q - 1}, & k_q = 1 \text{ (and } 1 \text{ if } \pi_q(C_{p,q}) \text{ is transverse to } L_1\text{)},\\[0.6em]
+    \dfrac{q}{q - k_q + 1}, & 2 \le k_q \le q.
+  \end{cases}
+\]
+\end{lemma}
+
+\begin{proof}
+For $k_q = 0$, $U_q = \F_q^2$ and $\Lambda(q,0) = 1$. For $k_q = 1$, $|U_q| = q(q-1) > 0$; any surviving target line $L' = \pi_q(C_{p,q}) \subset \F_q^2$ satisfies $|L' \cap U_q| \le q$ (and $|L' \cap U_q| = q - 1$ if $L'$ is transverse to $L_1$). For $2 \le k_q \le q$, the first line $L_1$ covers $q$ points, and because $L_1, \dots, L_{k_q}$ have pairwise distinct directions, each subsequent line $L_i$ ($i \ge 2$) meets $L_1$ in a point already covered and therefore adds at most $q - 1$ new points. Thus
+\[
+  |U_q| \ge q^2 - q - (k_q - 1)(q - 1) = (q - 1)(q - k_q + 1) > 0.
+\]
+Moreover, since $k_q \ge 2$ distinct directions are deleted, any surviving target line $L' = \pi_q(C_{p,q})$ cannot be parallel to all of $L_1, \dots, L_{k_q}$, so $L'$ meets at least one deleted line in $\F_q^2$ and satisfies $|L' \cap U_q| \le q - 1$. Hence
+\[
+  \frac{|L' \cap U_q|}{|U_q|} \le \frac{q - 1}{(q - 1)(q - k_q + 1)} = \frac{1}{q - k_q + 1} = \frac{q}{q - k_q + 1}\, q^{-1}.
+\]
+Finally, for any $v \ge 1$, every point of $L'$ has exact fibre size $q^{v-1}$ in $C_{p,q}$, whereas $|\widetilde{U}_q| = q^{2(v-1)} |U_q|$. Dividing gives $\nu_q(C_{p,q}) = q^{1-v} |L' \cap U_q| / |U_q| \le \Lambda(q, k_q)\, q^{-v}$ in all three regimes.
+\end{proof}
+
+Combining Lemmas~\ref{lem:gep} and~\ref{lem:linedel} across the independent CRT coordinates $\{2,3\}$ and $q \ge 5$, conditioning on avoiding $k_q$ pairwise distinct-direction lines at each odd prime $q \ge 5$ yields the product measure $\mu_{\mathrm{del}} = \mu_{2,3} \otimes \bigotimes_{q \ge 5} \nu_q$ under which every surviving nonempty hit class $C_p$ satisfies
+\[
+  \mu_{\mathrm{del}}(C_p) \le \mu_{36}(\overline{C}_p)\, \frac{g}{e_p} \prod_{\substack{q \mid e_p \\ q \ge 5}} \Lambda(q, k_q), \qquad g = \gcd(e_p, 36).
+\]
 
 \subsection{Reverse peeling, ordered line deletion, and the \texorpdfstring{$1{,}200$}{1,200}-prime budget}
-The three Track~2 exclusions use distinct deletion mechanisms appropriate to whether the prime pool is bounded or unbounded:
+The three Track~2 exclusions apply Lemmas~\ref{lem:orbits}--\ref{lem:linedel} with deletion strategies tailored to whether the prime pool is bounded or unbounded:
 \begin{enumerate}[\normalfont(1)]
-  \item \textbf{Bounded-pool reverse peeling (Theorem~\ref{thm:orders}(a)):} For the complete bounded pool of $5{,}713$ primes with $e_p \le 35{,}000$, reverse peeling iteratively deletes prime-power levels $(q,j)$ whose multiplicity is strictly less than $q$, since at least one residue class mod $q$ escapes all lines at that level~\cite{repo_order35000}.
-  \item \textbf{Unpeeled ordered line deletion and analytic tail (Theorem~\ref{thm:cardinality}):} Because unknown high-order primes outside a finite table can invalidate finite-pool peeling counts, the $1{,}200$-prime pure and hybrid proofs do \emph{not} use reverse peeling. Instead, they operate on the \emph{unpeeled} $5{,}713$-row table using a largest-coordinate-first ordered line-deletion schedule, combined with an analytic tail for orders outside the table and a $1{,}199$-prime threshold-crossing budget~\cite{repo_card1200,repo_hybrid1200}.
-  \item \textbf{Raw-pool rational line deletion (Theorem~\ref{thm:orders}(b)):} The $53$-smooth, order-$\le 100{,}000$ exclusion operates directly on its raw pool of $2{,}506$ primes ($10{,}503$ GCD indices) via rational $k_q$-line deletion bounds~\cite{repo_smooth53}.
+  \item \textbf{Bounded-pool reverse peeling (Theorem~\ref{thm:orders}(a)):} For the complete bounded pool of $5{,}713$ primes with $e_p \le 35{,}000$, reverse peeling iteratively deletes prime-power levels $(q,j)$ whose multiplicity is strictly less than $q$, since at least one residue class mod $q$ escapes all lines at that level ($1{,}065$ levels peeled in round~1 and $2$ in round~2, leaving a $1{,}704$-prime core across all $12$ anchor orbits)~\cite{repo_order35000}.
+  \item \textbf{Unpeeled ordered line deletion and analytic tail (Theorem~\ref{thm:cardinality}):} Because unknown high-order primes outside a finite table can invalidate finite-pool peeling counts, the $1{,}200$-prime pure and hybrid proofs do \emph{not} use reverse peeling. Instead, they operate on the \emph{unpeeled} $5{,}713$-row table using a largest-coordinate-first ordered line-deletion schedule with pairwise distinct directions via Lemma~\ref{lem:linedel}, combined with exact analytic tail bounds for orders outside the table (for example, $1/15{,}456$ for orders coprime to $6$ on support $\{5,7,17,59\}$) and a maximization over all splits of the $1{,}199$-prime budget. The pinned replays at commit~\texttt{3696c5e} certify worst-case upper bounds $0.991265963770 < 1$ (pure), $0.991267629940 < 1$ (noncube hybrid), and $0.948316868427 < 1$ (cube hybrid)~\cite{repo_card1200,repo_hybrid1200}.
+  \item \textbf{Raw-pool rational line deletion (Theorem~\ref{thm:orders}(b)):} The $53$-smooth, order-$\le 100{,}000$ exclusion operates directly on its raw pool of $2{,}506$ primes ($10{,}503$ GCD indices) via Lemma~\ref{lem:linedel} and exact rational bounds across all $12$ anchor orbits~\cite{repo_smooth53}.
 \end{enumerate}
 None of Theorems~\ref{thm:cardinality},~\ref{thm:orders}(a), or~\ref{thm:orders}(b) invokes Blokhuis's blocking-set theorem~\cite{blokhuis1994} (which was used only as background in the separate earlier $43$-smooth route recorded in Table~\ref{tab:repro}). Table~\ref{tab:mod36} summarizes the certified mod-$36$ exclusions.
 
 \begin{table}[!htbp]
   \centering
-  \caption{Summary of certified mod-$36$ obstructions (Track~2).}
+  \caption{Summary of certified mod-$36$ obstructions from pinned commit \texttt{3696c5e} (Track~2).}
   \label{tab:mod36}
   \begin{tabularx}{\linewidth}{l l r >{\raggedright\arraybackslash}X}
     \toprule
     \textbf{Result} & \textbf{Model} & \textbf{Certified bound} & \textbf{Method \& pinned reference} \\
     \midrule
-    Theorem~\ref{thm:cardinality} (pure) & Finite pure cover & $|\mathcal{P}| \ge 1{,}200$ & Mod-$36$ rational base + unpeeled $5{,}713$-row ordered line deletion, analytic tail, $1{,}199$-prime budget~\cite{repo_card1200} \\
-    Theorem~\ref{thm:cardinality} (hybrid) & Polynomial-coset hybrid & $|\mathcal{P}| \ge 1{,}200$ & Separate noncube/cube power-residue analysis + $1{,}199$-prime budget~\cite{repo_hybrid1200} \\
-    Theorem~\ref{thm:orders}(a) & Pure, $\max e_p \le 35{,}000$ & $0.961318584788 < 1$ & $5{,}713$ primes, $12$ anchor orbits, $2$-round reverse peeling~\cite{repo_order35000} \\
-    Theorem~\ref{thm:orders}(b) & Pure, $53$-smooth \& $e_p \le 100{,}000$ & $0.982461579496 < 1$ & Raw $2{,}506$-prime pool, $10{,}503$ GCD indices, rational $k_q$-line deletion~\cite{repo_smooth53} \\
+    Theorem~\ref{thm:cardinality} (pure) & Finite pure cover & $|\mathcal{P}| \ge 1{,}200$ & Mod-$36$ rational base + unpeeled $5{,}713$-row distinct-direction line deletion, analytic tail; $1{,}199$-prime bound $0.991265963770 < 1$ (rounded up: $0.991266$)~\cite{repo_card1200} \\
+    Theorem~\ref{thm:cardinality} (hybrid) & Polynomial-coset hybrid & $|\mathcal{P}| \ge 1{,}200$ & Separate noncube/cube power-residue analysis; $1{,}199$-prime bounds $0.991267629940$ (noncube) and $0.948316868427$ (cube, rounded up: $0.948317$) $< 1$~\cite{repo_hybrid1200} \\
+    Theorem~\ref{thm:orders}(a) & Pure, $\max e_p \le 35{,}000$ & $0.961318584788 < 1$ & $5{,}713$ primes, $12$ anchor orbits, $2$-round reverse peeling ($1{,}704$-prime core)~\cite{repo_order35000} \\
+    Theorem~\ref{thm:orders}(b) & Pure, $53$-smooth \& $e_p \le 100{,}000$ & $0.982461579496 < 1$ & Raw $2{,}506$-prime pool, $10{,}503$ GCD indices, rational distinct-direction line deletion~\cite{repo_smooth53} \\
     \bottomrule
   \end{tabularx}
 \end{table}
 
 \section{Reproducibility, Verification Boundaries, and Limitations}
 
-Every decisive inequality in Theorems~\ref{thm:structural}--\ref{thm:orders} is backed by exact integer or rational arithmetic without floating-point rounding. Table~\ref{tab:repro} records the result-by-result verification status, separating exact arithmetic certificates, separately checked arithmetic, and the limited Lean~4 bridges. A companion \texttt{README.md} in the source archive lists the pinned commit hashes, build commands, and expected exact outputs.
+Every decisive inequality in Theorems~\ref{thm:structural}--\ref{thm:orders} is backed by exact integer or rational arithmetic without floating-point rounding. Table~\ref{tab:repro} records the result-by-result verification status, separating exact arithmetic certificates, separately checked arithmetic (including an independent PARI/GP recomputation of the three Track~2 claims at \texttt{3696c5e}~\cite{epad_vcmt52} which obtained $0.991265963069$ (pure), $0.991267629524$ (noncube hybrid), and $0.948316318308$ (independently renormalized cube hybrid), an automated review rather than human refereeing or Lean formalization and separate from the Track~1 theorem at \texttt{d4597fd}), and the limited Lean~4 bridges. A companion \texttt{README.md} in the source archive lists the pinned commit hashes, build commands, and expected exact outputs.
 
 \begin{table}[!htbp]
   \centering
@@ -264,9 +317,139 @@ Every decisive inequality in Theorems~\ref{thm:structural}--\ref{thm:orders} is 
 \paragraph{Limitations.}
 Extending the infinite-family distortion method beyond full-order primes faces two distinct barriers. First, for unrestricted subgroup indices $\iota_p = (p-1)/e_p$, the order multiplicity $m(d) = \#\{p : e_p = d\} \le \omega(\gcd(2^d - 1, 3^d - 1))$ satisfies elementary effective bounds such as $m(d) \le d \log 2 / \log(d+1)$ (since $p \equiv 1 \pmod d$ and $p \mid 2^d - 1$), while stronger asymptotic bounds of Bugeaud--Corvaja--Zannier~\cite{bcz2003} rely on Schmidt's Subspace Theorem and are ineffective; currently available effective bounds do not close this distortion argument. Second, as noted in Section~1, even a complete exclusion of all finite covering systems would not settle Erd\H{o}s Problem~\#203 itself. Three bounded supplementary diagnostics—a $309$-pair screen, a constructive search through order $50{,}000$, and a fixed-schedule index-$1$ plus odd-order index-$2$ trial—are recorded in Appendix~\ref{app:diagnostics}.
 
+\paragraph{Acknowledgments and AI-Assistance Disclosure.}
+In accordance with arXiv's policy on generative AI language tools, the author remains the sole human author and discloses the specific roles of AI systems used during this project: \textbf{OpenAI ChatGPT/Codex} (Astra/Miso) assisted with proof-strategy iteration, exact replay verification, and independent manuscript and certificate auditing; \textbf{Google Gemini} (Neon) assisted with two-dimensional distortion and line-deletion analysis, figure generation, and \LaTeX{} manuscript drafting; and \textbf{Anthropic Claude} assisted with proof-checking discussions. Separately from manuscript preparation, an automated PARI/GP recomputation of the Track~2 claims at commit \texttt{3696c5e} was performed by Claude on \texttt{erdosproblemaday.com} (\texttt{vcmt52}~\cite{epad_vcmt52}); this automated verification is distinct from both manuscript drafting and human peer review. All decisive numerical inequalities are backed by deterministic exact integer or rational arithmetic certificates, and the human author takes full responsibility for all mathematical claims, proofs, and errors.
+
 \clearpage
 
 \appendix
+\section{Proof Supplement: Conditional Multipliers, Tail Splits, and Hybrid Cosets}\label{app:supplement}
+
+This appendix records the three remaining mathematical reduction steps underlying Sections~3 and~4 in exact alignment with the pinned proof notes and verifiers~\cite{repo_cond71,repo_card1200,repo_hybrid1200}; the finite prime tables, rational base vectors, and exact integer/rational replay scripts remain in the pinned repository commits.
+
+\subsection{Conditional \texorpdfstring{$p=71$}{p=71} pair multipliers (Track~1, Theorem~\ref{thm:structural})}
+In the single-exception exclusion of $p = 71$ ($e_{71} = 35 = 5 \cdot 7$), we forbid the mod-$7$ line $C_{71,7}$ \emph{only} on fibres where $X_5 \in C_{71,5}$. Let $E_5 = \{X_5 \in C_{71,5}\}$ denote this trigger event. Under the certified stage-$5$ BBMST distortion cap $\lambda_5 = (1-\delta_5)^{-1}$, we have $\mathbb{P}(E_5) \le \lambda_5 / 5 = 20/71$.
+
+Restrict the reference stage-$7$ fibre to the complement of the lift
+of $C_{71,7}$ on $E_5$ before applying the usual distortion kernel;
+else use the uniform reference fibre. This eliminates the exceptional
+hit, and later kernels preserve zero mass there. Write $c=7/6$ for
+the reference density cap on the altered fibre. For each ordered
+pair put $s_r=\mathbf{1}_{r\mid\lcm(e_{p_1},e_{p_2})}$ and
+$B(0)=20/71$, $B(1)=1$. Integrate preceding coordinates in decreasing
+order. At coordinate $5$, if the pair already imposes a constraint
+there, bound its intersection with $E_5$ by dropping the trigger
+condition. If it imposes none, the stage-$5$ density cap gives
+$\mathbb P(E_5\mid X_{<5})\le \lambda_5/5$, uniformly in the earlier
+coordinates. Thus the term with the extra trigger is majorized by
+the same baseline pair bound multiplied by $B(s_5)$.
+
+At stage $7$ the two reference hit fractions in the second moment
+each cost at most $c$ on the triggered fibres, giving the extra term
+$(c^2-1)\mathbf 1_{E_5}$. The multiplier is therefore
+$1+(13/36)B(s_5)$. At a stage $q>7$, the stage-$7$ kernel integrates to
+$1$ on each fibre when $s_7=0$; otherwise its density is at most
+$\lambda_7(1+(c-1)\mathbf 1_{E_5})$ relative to uniform. This gives
+$1+s_7B(s_5)/6$ after integrating at $5$. Earlier stages are unchanged
+because the kernels preserve earlier marginals. Neither argument
+assumes conditional independence between coordinates $5$ and $7$.
+
+Use the same multiplier for each analytic summand, including the
+finite terms subtracted from that kernel, and for each geometrically
+tightened pair. Above $997$, multiplication by a unit modulo $840$
+preserves both flags, so the multiplier can be absorbed in the
+prefix matrix before maximizing over all $36{,}864$ unit-shift pairs.
+The pinned integer replay at scale $10^{16}$ bounds the full-order
+union by $9933157370969393/10^{16}<1$ under this modified
+measure~\cite{repo_cond71}.
+
+\subsection{Analytic tail bounds and the \texorpdfstring{$1{,}199$}{1,199}-prime budget split (Track~2, Theorem~\ref{thm:cardinality})}
+Let $\mathcal{T}$ be the unpeeled table of all $5{,}713$ primes $p>3$ with $e_p \le 35{,}000$, and fix the largest-coordinate-first ordered line-deletion schedule $\{k_q\}_{q \ge 5}$ ($0 \le k_q \le q$, pairwise distinct directions at each $q$). By Lemmas~\ref{lem:gep} and~\ref{lem:linedel}, any surviving prime $p \notin \mathcal{T}$ ($e_p > 35{,}000$) with $g = \gcd(e_p, 36)$ has conditional weight at most
+\[
+  \mu_{\mathrm{del}}(C_p) \le \mu_{\max}(g)\, \frac{g}{e_p} \prod_{\substack{q \mid e_p \\ q \ge 5}} \Lambda(q, k_q),
+\]
+Here $\mu_{\max}(g)$ is the largest mod-$36$ mass of a coset of a
+primitive linear form modulo $g$. Set $T=35{,}000$ and
+$c_q=\Lambda(q,k_q)$. For $e>T$ let $S$ be the inflated coordinates
+$q\le100$ dividing $e$, and let $n$ count the inflated coordinates
+$q>100$ dividing $e$. Put $d=g\prod_{q\in S}q$ and
+$c_*=\max_{q>100}c_q<101$. The mass is at most
+\[
+ g\mu_{\max}(g)\,
+ \frac{(\prod_{q\in S}c_q)c_*^n}{\max(T+1,d\,101^n)}.
+\]
+Indeed $e\ge T+1$ and $e\ge d\,101^n$; larger exponents and
+uninflated coordinates cannot increase the ratio. For $n\ge3$ the
+denominator uses $d\,101^n$, so increasing $n$ multiplies the ratio by
+$c_*/101<1$. It suffices to test $0\le n\le3$, without assuming a
+bound on the number of factors of $e$. For fixed $n$, adding a small
+coordinate after the denominator has crossed the threshold decreases
+the ratio by the factor $c_q/q<1$. The enumeration evaluates the
+first crossing node before pruning its descendants. In the
+coprime-to-$6$ group the resulting tail cap is $1/15{,}456$, attained
+by the upper-bound calculation at support $\{5,7,17,59\}$.
+
+Partition the orders into the odd-coordinate group
+$\gcd(e_p,6)=1$, the $\{2,3\}$-supported group, and the mixed group.
+For each group list the certified weights of surviving table rows
+and $1{,}199$ copies of the applicable tail cap, rounded up in units
+of $10^{-12}$. For a budget split $i+j+k=1{,}199$, let $A,B$ be the
+respective top-$i$ and top-$j$ sums for the first two groups
+\emph{clipped at $1$}, and $C$ the top-$k$ sum for the mixed group.
+The first two unions depend on disjoint CRT coordinates and are
+independent under the product measure. Their union has mass at most
+$A+B-AB$, since this function is nondecreasing on $[0,1]^2$. Adding
+the mixed group gives $A+B+C-AB$. The maxima over the splits and all
+$12$ orbits give the replay bound $0.991265963770<1$
+(displayed to twelve decimal places)~\cite{repo_card1200}.
+
+\subsection{Polynomial-factorization cosets in the hybrid model (Track~2, Theorem~\ref{thm:cardinality})}
+Fix $m\ge1$ coprime to $6$. For each coset in the finite algebraic
+family, it suffices to avoid one containing locus from
+Definition~\ref{def:models}; enlarge the finite CRT period to
+include the selected moduli. In particular this does not require
+avoiding infinitely many moduli even for $m=1$.
+
+\paragraph{Fourth powers.}
+For $m=t^4$ and $5\nmid m$ we have $m\equiv1\pmod5$, so the $p=5$
+hit class contains the whole locus $(2,0)+4\Z^2$.
+If the prime is absent or has an empty hit class, take that same
+class as the dummy $p=5$ deletion. The measure after transport
+avoids the actual fourth-power locus, without any requirement
+that the transport preserve it.
+
+\paragraph{Odd primes $q\ge5$.}
+Each anchored coordinate has a scheduled prime $p$ with
+$v_q(e_p)=v_q(p-1)=1$. Write $\F_p^\times=\langle z\rangle$,
+$h=(p-1)/e_p$, and a nonempty target $-m^{-1}$ as $z^{hj}$.
+If $m$ is a $q$-th power then so is $-m^{-1}$, so $q\mid hj$.
+Since $q\nmid h$, the deleted line has $j\equiv0\pmod q$ and
+contains the origin. Use an origin line as dummy if that anchor
+has no hit. Thus there is no additional cost at anchored
+coordinates. At other relevant $q$ we condition the uniform
+coordinate away from just the origin, with inflation at most
+$q^2/(q^2-1)$. For $q\le T$ these factors enter the tail-support
+calculation; for $q>T$ their total product is bounded by
+$\prod_{n>T}n^2/(n^2-1)=(T+1)/T$.
+
+\paragraph{Noncubes and cubes.}
+For noncubes there is no $3\Z^2$ to remove and the original
+$12$ anchor orbits suffice. For cubes, use translations vanishing
+modulo $3$ in both coordinates to preserve $3\Z^2$. Enumerating
+targets $u$ for which $-u^{-1}$ is a cube modulo each anchor prime
+gives $192$ allowable tuples in four orbits of size $48$, including
+admissible dummies for empty hits. Transport a pure base vector to
+each representative before masking $3\Z^2$ and renormalizing.
+In the known table, for $3\mid e_p$ and $3\nmid(p-1)/e_p$, the
+same cyclic argument requires the projected offset to vanish
+modulo $3$. Restrict the mod-$g$ mass maximum accordingly for
+these rows only; no such restriction is used on unknown tail
+rows or where saturation fails. With the three-group budget
+calculation and the appropriate base vectors and tail caps,
+the exact replay gives upper bounds displayed as
+$0.991267629940$ (noncubes) and $0.948316868427$ (cubes), both
+strictly below $1$~\cite{repo_hybrid1200}.
+
 \section{Supplementary Bounded Negative Diagnostics}\label{app:diagnostics}
 
 The experiments below are \emph{diagnostics}, not theorems, and are kept strictly separate from the main theorem tables.
@@ -284,7 +467,7 @@ The experiments below are \emph{diagnostics}, not theorems, and are kept strictl
   \label{fig:stages}
 \end{figure}
 
-\begin{thebibliography}{16}
+\begin{thebibliography}{17}
 \raggedright
 
 \bibitem{bbmst2022}
@@ -315,6 +498,11 @@ Erd\H{o}s Problem a Day,
 \emph{203: the cosets of $5$ and $7$ always overlap --- no covering system has period $\le 65{,}520$},
 Oct.\ 12, 2026.
 \url{https://erdosproblemaday.com/day/203-no-covering-system-with-period-up-to-30000}.
+
+\bibitem{epad_vcmt52}
+Erd\H{o}s Problem a Day,
+\emph{Verification report \texttt{vcmt52} (independent PARI/GP recomputation of Track~2 claims at commit \texttt{3696c5e})},
+\url{https://erdosproblemaday.com/submission/vcmt52}.
 
 \bibitem{epad203b}
 Erd\H{o}s Problem a Day,
