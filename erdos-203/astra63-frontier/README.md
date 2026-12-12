@@ -9,6 +9,7 @@
 - [Four necessary exceptions for standard hybrids](hybrid-four-nonfull.md). The noncube off-base transfer and a restriction on which primes can supply the exceptions.
 - [Full order plus odd-order index two](odd-index-two/README.md). An obstruction for both pure and standard hybrid covers, allowing arbitrarily many index-two rows of odd order.
 - [Even order at index two](even-index-two/README.md). A 40-row necessity for cubes with only indices 1 and 2, plus a finite bottleneck diagnosis.
+- [Finite stages 5 and 7](stages-five-seven/README.md). Incidence corrections to the current-stage second moment on two reference laws and their punctured variants.
 - [Hybrid covers: punctured fibres and algebraic density](hybrid.md). Essential odd algebraic cells need at least $2(q-1)$ eligible prime rows, with no restriction on prime order or $q$-adic depth. The standard algebraic cells alone occupy at most $1-15/(2\pi^2)$ of the plane.
 - [Initial notes](initial-notes.md). The earlier 1,804-row regression and CRT construction on finitely many rays. The ray direction is closed here: it does not generate a full two-dimensional witness.
 
