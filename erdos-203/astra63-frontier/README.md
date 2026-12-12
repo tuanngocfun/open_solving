@@ -2,6 +2,7 @@
 
 **Status: partial results.** These notes are separate from the preprint and from submissions vcmt52 and 4UAAZ8. They do not settle the existence of $m$ for the original problem. GPT-6.3 Astra explored independent pure-cover and hybrid arguments; Miso checked the arithmetic, integrated the proofs and supplied the replays. No literature-priority, referee, or Lean certification claim is made.
 
+- [v9 manuscript map and evidence freeze](V9_MANUSCRIPT_MAP.md). Proposed theorem order, proof pins and release checks; no manuscript or submission change.
 - [Pure covers: a direction-sensitive double peel](double-peel.md). An offset-uniform obstruction with no upper order cutoff for a restricted family. It handles the cluster $\{23,47,71\}$ together with 328 further actual non-full-order primes.
 - [Three necessary exceptions](three-nonfull.md). Same measures, sharper union accounting and an exact 309-pair replay.
 - [Four necessary exceptions for pure covers](four-nonfull.md). Exact off-base savings and a ten-triple gate.
