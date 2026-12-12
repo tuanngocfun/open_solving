@@ -4,6 +4,8 @@
 
 - [Pure covers: a direction-sensitive double peel](double-peel.md). An offset-uniform obstruction with no upper order cutoff for a restricted family. It handles the cluster $\{23,47,71\}$ together with 328 further actual non-full-order primes.
 - [Three necessary exceptions](three-nonfull.md). Same measures, sharper union accounting and an exact 309-pair replay.
+- [Four necessary exceptions for pure covers](four-nonfull.md). Exact off-base savings and a ten-triple gate.
+- [Saturated hybrid transport](hybrid-saturation.md). At least two non-full-order primes in general, four if m is a cube.
 - [Hybrid covers: punctured fibres and algebraic density](hybrid.md). Essential odd algebraic cells need at least $2(q-1)$ eligible prime rows, with no restriction on prime order or $q$-adic depth. The standard algebraic cells alone occupy at most $1-15/(2\pi^2)$ of the plane.
 - [Initial notes](initial-notes.md). The earlier 1,804-row regression and CRT construction on finitely many rays. The ray direction is closed here: it does not generate a full two-dimensional witness.
 
