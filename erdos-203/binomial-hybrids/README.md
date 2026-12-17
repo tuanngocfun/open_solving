@@ -2,7 +2,9 @@
 
 This directory contains self-contained Python and Lean 4.19.0 certificates for partial covering-system obstructions on [Erdős Problem #203](https://www.erdosproblems.com/203). **The general existence question remains open.**
 
-## Latest revision: mod-36 certificates
+Start with the [reader’s guide](../READING_GUIDE.md) for how this manuscript fits alongside the finite-square note and the structural preprint.
+
+## Mod-36 results
 
 - **At least 1,200 distinct primes**, unconditionally on orders and period:
   [pure](../combined-screen/notes/MOD36_CARDINALITY1200.md) and
@@ -12,7 +14,7 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
 - [Paper PDF](paper.pdf), [Typst source](paper.typ), [replay index](../combined-screen/README.md),
   and [covering-system submission draft](../SUBMISSION_COVERING.md).
   The new mod-36 proofs use exact Python replays plus written arguments;
-  no public verdict or end-to-end Lean formalization is claimed.
+  the later [vcmt52 public recomputation](https://erdosproblemaday.com/submission/vcmt52) covers these three claims. The dated PDF predates that report; the replays are not an end-to-end Lean formalization.
 
 ## Earlier certificates and review history
 
@@ -24,9 +26,9 @@ This directory contains self-contained Python and Lean 4.19.0 certificates for p
   - The **473-prime bound** and its $1/2304$ tail certificate are separate from that review.
 - The **legacy** Lean 4.19.0 certificates verify the finite arithmetic (`native_decide`, including `checkAllSlopes`, the $1/2304$ tail check on `10,001 <= d <= 11,087`, `checkOverlap345`, and `checkOverlap473`) and do not formalize the general arguments in `paper.typ`. The newer kernel-checked modules formalize the concrete 43-smooth lifts and cap bridge under explicitly stated hypotheses.
 
-## Summary of Main Results
+## Earlier product-measure results
 
-1. **Unconditional minimum cardinality $|\mathcal{S}| \ge 473$ primes $> 3$ (Theorem 3, leading result):**
+1. **Unconditional minimum cardinality $|\mathcal{S}| \ge 473$ primes $> 3$ (Theorem 3, earlier baseline):**
    - With **no** restriction on the covering period $N_0$ or prime orders $e_p$, combining the exact $e_p \le 10{,}000$ weights with the analytic tail bound $\alpha(d)/d \le 77/160{,}016$ ($d > 10{,}000$) gives a $324$-prime baseline via the union bound ($\approx 0.999821 < 1$ pure, $\approx 0.999951 < 1$ hybrid).
    - Exploiting product-measure independence across `{2, 3}` (`19` primes) and `{>= 5}` (`42` primes) against the residual group $C$ (`376` crossing primes above `77/160016`, plus residual $\le \tau$ primes charged at $\tau$) upgrades this on `strat3` to $|\mathcal{S}| \ge 345$ (`checkOverlap345`, verified in `xzjpke` at `38d0816`: `(18, 25, 301)` gives `0.9995809864` pure / `0.9997101754` hybrid at $K = 344$).
    - Freezing the upgraded deletion strategy **`strat473`** (aligned `1`-line deletions at $r \in \{5, 7\}$, aligned `2`-line deletions for every $r \ge 11$ with two non-parallel primes, zeroing the exact same `372` odd primes) and sharpening the tail bound to $\alpha(d)/d \le 1/2304$ (`1/11520` for $\ge 6$ factors, `77/(16*11088) = 1/2304` for $d \ge 11088$, and `tail_2304_certificate` on $10{,}001 \le d \le 11{,}087$, attaining $1/2304$ at `10080` and `10920`) gives `|A| = 19`, `|B| = 36`, `|C|_tab = 345` above `1/2304`. Lean (`min_primes_473_certificate`) certifies all `740` padded allocations at $K = 472$ lie strictly below `1`, while `replay/verify_order_cap_and_min_primes.py` gives `(19, 30, 423)` (`0.9996533837` pure / `0.9997825727` hybrid at $K = 472$) and `(19, 30, 424)` (`1.0000874114` pure / `1.0002166004` hybrid at $K = 473$), proving $|\mathcal{S}| \ge 473$ distinct primes $> 3$ unconditionally for both pure and hybrid covers. The newer mod-36 certificate excludes 473-prime covers in the same model.

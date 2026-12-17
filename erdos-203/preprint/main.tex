@@ -52,14 +52,14 @@
 
 \title{\vspace{-1.0em}\textbf{\Large Structural and Quantitative Obstructions to Finite Covers for Erd\H{o}s Problem \#203}}
 \author{Nguyen Tuan Ngoc\thanks{Proof notes and replay scripts: \url{https://github.com/tuanngocfun/open_solving} (\texttt{erdos-203/}).}\\[0.25em]{\small ORCID: \href{https://orcid.org/0009-0002-8306-6269}{0009-0002-8306-6269}}}
-\date{Version 9, 12 December 2026}
+\date{Version 9: readability revision, 17 December 2026}
 
 \begin{document}
 \maketitle
 \thispagestyle{plain}
 
 \begin{abstract}
-\noindent Erd\H{o}s Problem~\#203 asks whether a positive integer $m$ coprime to $6$ makes $2^k3^\ell m+1$ composite for all nonnegative $k,\ell$. We consider finite pure covers by prime-divisor classes and a specified hybrid model that also allows polynomial-factorization cosets. Both models require at least four primes at which $2$ and $3$ generate a proper subgroup, at least two outside $\{23,47,71\}$. If every subgroup index is at most two, a cover must contain an index-two prime of even joint order. In pure covers and noncube hybrids under this hypothesis, some such prime is $73$ or $97$, or has joint order with a prime factor at least $7$. Under the same index restriction, cube hybrids require at least forty even-order index-two primes, at least one with joint order divisible by a prime at least $19$. We also give a lower bound of $1{,}200$ fixed primes in both models and exclude pure covers with all joint orders at most $35{,}000$, or all $53$-smooth and at most $100{,}000$. The proofs combine two-dimensional distortion, exact arithmetic, and explicit bounds for infinite tails. These results do not resolve the original existence question.
+\noindent Erd\H{o}s Problem~\#203 asks whether one multiplier makes every number $2^k3^\ell m+1$ composite. We study one way to construct such a multiplier: cover the exponent grid with finitely many prime-divisibility classes, optionally adding specified classes from algebraic factorizations. Any cover in either model needs at least $1{,}200$ distinct fixed primes, including at least four for which $2$ and $3$ generate a proper subgroup of the nonzero residues. If every subgroup index is at most two, an index-two prime of even joint order is necessary. In the pure model, we also rule out covers with all joint orders at most $35{,}000$, or all $53$-smooth and at most $100{,}000$. Both proof tracks bound the covered mass below one, combining local geometry with exact arithmetic and, where needed, analytic tail bounds. These restrictions on finite covers leave the original existence question open.
 \end{abstract}
 
 \section{Problem, Models, and Main Statements}
@@ -68,7 +68,13 @@
 \[
   2^k 3^\ell m + 1 \quad \text{is composite for all integers } k,\ell \ge 0.
 \]
-In the one-dimensional analogue ($2^k m + 1$, Sierpi\'nski numbers), classical constructions rely on a finite covering system of congruences, occasionally supplemented by algebraic factorizations when $m$ is a perfect power (see, e.g.,~\cite{filaseta2008}). For pure covers, finite block-union bounds exclude all periods $N=\lcm_p e_p\le65{,}520$~\cite{epad203a}; a later quotient-line cut gives a second proof and excludes divisors of five specified larger periods, including $720{,}720$~\cite{epad203b}. These period restrictions are different from the prime-wise subgroup restrictions studied here. Here we establish unconditional infinite-family obstructions and quantitative lower bounds within two explicitly specified covering models. The mathematical reduction steps are presented in Sections~2--4 and Appendices~\ref{app:supplement} and~\ref{app:frontier}; the finite prime tables, rational base vectors, and deterministic exact arithmetic replays are archived in the pinned commits~\cite{repo_cond71,repo_unitshifts,repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53}.
+A way to try to answer the question is to give a fixed list of primes that certifies compositeness everywhere. For each prime on the list, mark the exponent pairs where it divides the expression. If the marks cover the grid and each divisor is proper, the list gives a certificate. The specified hybrid model also permits marks from certain polynomial factorizations. The question itself does not require a fixed list of primes, so excluding such certificates is not a negative answer.
+
+\paragraph{A first example.}
+Take $m=11$ and $p=5$. Modulo $5$ we have $3\equiv 2^3$, and $2$ has order $4$. Thus $5$ divides $2^k3^\ell m+1$ exactly when $k+3\ell\equiv2\pmod4$. For example, $(k,\ell)=(2,0)$ gives $45$. On the $4$ by $4$ grid of residues, for each $\ell$ exactly one $k$ is marked: this prime covers one quarter of the grid. Other primes produce different periodic patterns. The difficulty is to control their overlaps, not just to add their individual densities.
+
+\paragraph{What the results say.}
+First, both models need at least $1{,}200$ fixed primes, including at least four that fail to generate all nonzero residues from $2$ and $3$; at least two of those four lie outside $\{23,47,71\}$. Second, when all subgroup indices are at most two, primes of index two and even joint order cannot be avoided. Finally, in the pure model the results exclude two bounded ranges of joint orders. The precise hypotheses, including the different cube and noncube conclusions, are given below.
 
 \begin{definition}[Finite pure cover and polynomial-coset hybrid cover]\label{def:models}
 For each prime $p>3$, let $H_p = \langle 2,3 \rangle \le \F_p^\times$, let $e_p = |H_p| = \lcm(\ord_p 2, \ord_p 3)$ be its \emph{joint order}, and write $i_p=(p-1)/e_p$ for its subgroup index. Let
@@ -85,7 +91,7 @@ In the \emph{specified polynomial-coset hybrid model} (motivated by Capelli's bi
 The cardinality $|\mathcal{P}|$ counts only the \emph{distinct fixed primes} $p>3$, not the algebraic cosets; no claim is made for arbitrary algebraic factorization mechanisms outside these permitted coset families.
 \end{definition}
 
-Write $P^+(e)$ for the largest prime factor of $e>1$, and set $P^+(1)=1$. The first two results use the distortion argument in Section~3. The cardinality and order results in Section~4 use a separate mod-$36$ construction.
+Write $P^+(e)$ for the largest prime factor of $e>1$, and set $P^+(1)=1$. An order is $53$-smooth if all its prime factors are at most $53$. The first two results use the distortion argument in Section~3. The cardinality and order results in Section~4 use a separate mod-$36$ construction.
 
 \begin{theorem}[Structural obstruction]\label{thm:structural}
 Every finite pure cover and every finite hybrid cover of Definition~\ref{def:models} contains at least four distinct primes with $i_p>1$, at least two of them outside $\{23,47,71\}$. There are no order, index, smoothness, or cardinality caps.
@@ -112,10 +118,16 @@ In the finite pure-cover model:
 Neither (a) nor (b) drops its stated order cap, and neither is claimed for the hybrid model.
 \end{theorem}
 
+\paragraph{Relation to earlier work.}
+Finite covers already appear in one-dimensional constructions of Sierpi\'nski numbers~\cite{filaseta2008}. In two dimensions, finite block-union bounds exclude pure covers with period $N=\lcm_p e_p\le65{,}520$~\cite{epad203a}. A quotient-line cut gives a second proof and excludes divisors of five specified larger periods, including $720{,}720$~\cite{epad203b}. A bound on this common period is different from a bound on each individual order $e_p$, and neither is a bound on the subgroup index $i_p$.
+
 \begin{remark}[CRT implication and asymmetry]
 An identity associated with a permitted hybrid coset still requires a proper-factor check at any exceptional parameter values. The hybrid model here records the covering condition, not a compositeness certificate for those exceptional values.
 If a finite pure cover prescribes $C_p = \{(k,\ell) : 2^k 3^\ell \equiv h_p \pmod p\}$ for each $p \in \mathcal{P}$, the Chinese Remainder Theorem produces $m \ge 1$ satisfying $\gcd(m,6)=1$ and $m \equiv -h_p^{-1} \pmod p$ for all $p \in \mathcal{P}$; choosing $m > \max \mathcal{P}$ ensures that every certified prime divisor $p \mid 2^k 3^\ell m + 1$ is proper, thereby resolving Erd\H{o}s~\#203 in the affirmative. Conversely, excluding finite covers—even unconditionally—does not by itself force $2^k 3^\ell m + 1$ to be prime for some $(k,\ell)$, since composite values could in principle be witnessed by prime factors varying with $(k,\ell)$.
 \end{remark}
+
+\paragraph{How to read the proof.}
+Section~2 explains the geometry shared by both tracks. Section~3 answers which primes a cover must use: it bounds how much mass is newly covered as one prime-power coordinate is treated at a time. Section~4 answers how many primes a cover needs and which order ranges cannot work: it builds a measure adapted to four small primes and bounds the remaining mass. In either track an upper bound strictly below one leaves an exponent class uncovered. Appendix~\ref{app:supplement} gives detailed reductions; Appendix~\ref{app:frontier} links the corresponding certificates. Section~5 explains which steps are mathematical reductions, which are exact replays, and which were checked separately.
 
 \section{Shared Two-Dimensional Geometry}
 
@@ -151,6 +163,8 @@ Let $R = \Z / r^{\max(v_1,v_2)}\Z$. In case~(a), the $2\times 2$ coefficient mat
 \end{figure}
 
 \section{First Proof Track: Structural Obstructions via Distortion}
+
+The local geometry supplies bounds for intersections. To turn them into a global obstruction, start with the small-coordinate base and expose the odd coordinates in increasing order. At each step, keep the distribution on earlier coordinates fixed while reducing the mass assigned to points covered in the new coordinate. The proof then charges the base, the finite stages, and the infinite tail. An upper bound below one rules out a cover even though the underlying set of allowed prime orders may be infinite.
 
 This proof track adapts the distortion method of Balister, Bollob\'as, Morris, Sahasrabudhe, and Tiba~\cite{bbmst2022} (building on Hough~\cite{hough2015}) to two-dimensional lattices, ordered by the largest prime factor $q = P^+(e_p)$.
 
@@ -220,6 +234,8 @@ This proves the earlier pure one-exception exclusion. We use it as a dependency 
 \input{structural-v9.tex}
 
 \section{Second Proof Track: Mod-\texorpdfstring{$36$}{36} Obstructions and Minimum Cardinality}
+
+This is a separate proof, with a different measure. Start modulo $36$, where four selected primes give a small set of anchor configurations up to translation. Lift the resulting measure to higher prime powers, then avoid selected affine lines at odd coordinates. For the order exclusions, a finite prime census and reverse peeling reduce the pool to be checked. For the cardinality result, the computation instead bounds the contribution of primes outside the table and checks every allocation of a budget of $1{,}199$ fixed primes.
 
 Theorems~\ref{thm:cardinality} and~\ref{thm:orders} are established by a complementary finite-geometry pipeline on the mod-$36$ base torus $(\Z/36\Z)^2$, paired with exact rational base measures and prime-level line deletion~\cite{repo_card1200,repo_hybrid1200,repo_order35000,repo_smooth53}. Below we give the three short structural lemmas underlying this pipeline; the explicit rational base vectors, finite prime tables, and arithmetic certificates remain in the pinned companion notes and replay scripts.
 

@@ -1,5 +1,7 @@
 # Erdős problem 203 on finite exponent squares
 
+For the scope and a comparison with the covering-system results, start with the [reader’s guide](READING_GUIDE.md).
+
 The main results are the ten exact least multipliers in `square_minima` and the uniform exclusion `beyond_million`. The original existence question remains open.
 
 ## Reproduce
@@ -14,12 +16,12 @@ tectonic square.tex
 
 Lean checks that the divisor search is equivalent to factorization into two integers at least two. It uses `native_decide` for finite computations. The build prints the axiom dependencies, including `Lean.ofReduceBool`, which trusts compiled evaluation. Python provides an independent exact sieve for all ten minima and the empty radius-ten search through one million. Its last output entry, `None`, means no candidate in the searched range.
 
-The compiled paper is [square.pdf](square.pdf). [SUBMISSION.md](SUBMISSION.md) contains the form fields, author-review draft and self-contained checker.
+Read the [revised finite-square PDF](square-reading.pdf) or the [original snapshot](square.pdf). [SUBMISSION.md](SUBMISSION.md) contains the form fields, author-review draft and self-contained checker.
 
 ## Covering systems
 
-The [preprint PDF](preprint/Erdos203_Preprint_v3_ORCID.pdf) brings together the
-structural and quantitative results. See the [LaTeX source and replay guide](preprint/README.md)
+The [readability revision of the preprint](preprint/Erdos203_Preprint_v9_Reading_Revision.pdf) brings together the
+structural and quantitative results. The [submitted v9 PDF](preprint/Erdos203_Preprint_v9_ORCID.pdf) is unchanged. See the [LaTeX source and replay guide](preprint/README.md)
 for the pinned proof commits and reproduction instructions.
 
 The [updated manuscript](binomial-hybrids/paper.pdf) and [exact replays](combined-screen/README.md)

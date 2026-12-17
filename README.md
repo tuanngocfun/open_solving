@@ -1,9 +1,9 @@
-# Erdős problem 203
+# Erdős Problem #203
 
-This repository contains AI-assisted partial results on Erdős problem 203. The original existence question remains open.
+Can one positive multiplier make every number of the form $2^k3^\ell m+1$ composite? **The problem remains open.** This repository contains AI-assisted partial results.
 
-- [Covering-system manuscript and certificates](erdos-203/binomial-hybrids/README.md), including the 473-prime lower bound and the exclusion of pure covers using only 43-smooth joint orders up to 100,000
-- [Prime-pool screening report and follow-up exclusions](erdos-203/combined-screen/combined_screen_report.md)
-- [Finite-square results and reproduction instructions](erdos-203/README.md)
-- [Period 12,252,240 covering obstruction](erdos-203/period-12252240/README.md)
-- [Earlier pure-cover results using r-primary product measures](erdos-203/r-primary/README.md)
+Start with the [reader’s guide](erdos-203/READING_GUIDE.md) for a worked example, a map of the theorems, and routes into the proofs.
+
+- [Finite-square note](erdos-203/square-reading.pdf): exact least multipliers for radii 0–9; no solution to the original problem can be at most one million. [Reproduce the finite checks](erdos-203/README.md).
+- [Finite-cover preprint, readability revision](erdos-203/preprint/Erdos203_Preprint_v9_Reading_Revision.pdf): at least 1,200 fixed primes in either specified model, plus structural and bounded-order restrictions. [Submitted v9](erdos-203/preprint/Erdos203_Preprint_v9_ORCID.pdf) · [LaTeX and exact replays](erdos-203/preprint/README.md).
+- [Earlier covering manuscript and Lean bridges](erdos-203/binomial-hybrids/README.md) · [Prime-pool screens](erdos-203/combined-screen/combined_screen_report.md) · [Fixed-period note](erdos-203/period-12252240/README.md) · [Earlier product-measure methods](erdos-203/r-primary/README.md).

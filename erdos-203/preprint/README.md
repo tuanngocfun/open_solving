@@ -6,10 +6,12 @@ This directory contains the complete LaTeX source (`main.tex`), standalone figur
 
 The versioned companion proof notes in the pinned commits of `https://github.com/tuanngocfun/open_solving` (`erdos-203/`) form part of the complete proof alongside `main.tex`.
 
+For a worked example, statement boundaries, and a suggested reading order, see the [reader’s guide](../READING_GUIDE.md). The [readability revision](Erdos203_Preprint_v9_Reading_Revision.pdf) builds from the current source, while the [submitted v9 PDF](Erdos203_Preprint_v9_ORCID.pdf) remains a separate snapshot. The edits introduce no new mathematical claims or certificates.
+
 ## 1. Building Figures and PDF Locally
 
 - **Python dependencies (figures):** Python 3, `numpy`, `matplotlib`
-- **Primary LaTeX engine:** `pdfLaTeX` (TeX Live; produces the canonical v9 PDF; Tectonic also compiles cleanly with font-substitution pagination differences)
+- **Primary LaTeX engine:** `pdfLaTeX` (TeX Live; builds the current readability revision; Tectonic also compiles cleanly with font-substitution pagination differences)
 
 ```bash
 # 1. Regenerate all four vector figures (also independently verifies the 13-prime spanning tree fractions)
