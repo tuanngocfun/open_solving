@@ -1,0 +1,30 @@
+{"q":67,"D":4000000,"old":817,"ex":275,"mixed":"1699513615055","newnew":"433491047806","diag":"519818728511","lower":"2652823391372","relaxed_mixed":"1046220553449","relaxed_newnew":"266857087203","relaxed_diag":"320000409203","relaxed_lower":"1633078049855"}
+{"q":71,"D":4000000,"old":826,"ex":271,"mixed":"1000209554870","newnew":"63287643803","diag":"252771314116","lower":"1316268512789","relaxed_mixed":"613743591379","relaxed_newnew":"38813975961","relaxed_diag":"155341063369","relaxed_lower":"807898630709"}
+{"q":73,"D":4000000,"old":869,"ex":274,"mixed":"1180644032383","newnew":"157286000846","diag":"323239741545","lower":"1661169774774","relaxed_mixed":"722011793393","relaxed_newnew":"96423510653","relaxed_diag":"198407367151","relaxed_lower":"1016842671197"}
+{"q":79,"D":4000000,"old":853,"ex":294,"mixed":"941564245628","newnew":"82834782944","diag":"240350678010","lower":"1264749706582","relaxed_mixed":"597793616253","relaxed_newnew":"52253097902","relaxed_diag":"152967465795","relaxed_lower":"803014179950"}
+{"q":83,"D":4000000,"old":830,"ex":270,"mixed":"1087309362915","newnew":"88119085825","diag":"263108288888","lower":"1438536737628","relaxed_mixed":"662396238630","relaxed_newnew":"53938882053","relaxed_diag":"161440225042","relaxed_lower":"877775345725"}
+{"q":89,"D":4000000,"old":817,"ex":275,"mixed":"987819922199","newnew":"91347021025","diag":"247794398139","lower":"1326961341363","relaxed_mixed":"624357986068","relaxed_newnew":"57780651339","relaxed_diag":"157554771279","relaxed_lower":"839693408686"}
+{"q":97,"D":4000000,"old":778,"ex":249,"mixed":"520235915462","newnew":"24984603289","diag":"118861083378","lower":"664081602129","relaxed_mixed":"327842352062","relaxed_newnew":"15688412452","relaxed_diag":"75483312993","relaxed_lower":"419014077507"}
+{"q":101,"D":4000000,"old":823,"ex":242,"mixed":"470938492462","newnew":"33585252029","diag":"107523891592","lower":"612047636083","relaxed_mixed":"306975978876","relaxed_newnew":"21929370181","relaxed_diag":"70604097316","relaxed_lower":"399509446373"}
+{"q":103,"D":4000000,"old":802,"ex":263,"mixed":"392944251861","newnew":"26253034103","diag":"85918503587","lower":"505115789551","relaxed_mixed":"256182079944","relaxed_newnew":"17080579451","relaxed_diag":"56425233317","relaxed_lower":"329687892712"}
+{"q":107,"D":4000000,"old":814,"ex":241,"mixed":"375048100292","newnew":"28829711556","diag":"104976036834","lower":"508853848682","relaxed_mixed":"242480477969","relaxed_newnew":"18687895192","relaxed_diag":"68837547469","relaxed_lower":"330005920630"}
+{"q":109,"D":4000000,"old":797,"ex":258,"mixed":"424482669765","newnew":"79610187518","diag":"172527629135","lower":"676620486418","relaxed_mixed":"274394670656","relaxed_newnew":"52394169705","relaxed_diag":"113920022297","relaxed_lower":"440708862658"}
+{"q":113,"D":4000000,"old":843,"ex":245,"mixed":"524833011339","newnew":"38553932458","diag":"130533293395","lower":"693920237192","relaxed_mixed":"352427633546","relaxed_newnew":"25674474105","relaxed_diag":"88793546256","relaxed_lower":"466895653907"}
+{"q":127,"D":4000000,"old":790,"ex":231,"mixed":"314041087659","newnew":"38352428178","diag":"97514671724","lower":"449908187561","relaxed_mixed":"202494145714","relaxed_newnew":"25089755627","relaxed_diag":"64159569341","relaxed_lower":"291743470682"}
+{"q":131,"D":4000000,"old":789,"ex":226,"mixed":"430077391395","newnew":"25192418466","diag":"73239454827","lower":"528509264688","relaxed_mixed":"289685355254","relaxed_newnew":"16867771673","relaxed_diag":"49807868686","relaxed_lower":"356360995613"}
+{"q":137,"D":4000000,"old":784,"ex":204,"mixed":"245816361141","newnew":"14487251361","diag":"67257448105","lower":"327561060607","relaxed_mixed":"163410003654","relaxed_newnew":"9660487300","relaxed_diag":"45618458719","relaxed_lower":"218688949673"}
+{"q":139,"D":4000000,"old":790,"ex":198,"mixed":"275777121122","newnew":"34256047683","diag":"72857119610","lower":"382890288415","relaxed_mixed":"184601132069","relaxed_newnew":"23278966511","relaxed_diag":"49568322699","relaxed_lower":"257448421279"}
+{"q":149,"D":4000000,"old":754,"ex":201,"mixed":"157770810629","newnew":"17562420397","diag":"46133619194","lower":"221466850220","relaxed_mixed":"114449892550","relaxed_newnew":"12905575865","relaxed_diag":"34136356682","relaxed_lower":"161491825097"}
+{"q":151,"D":4000000,"old":740,"ex":185,"mixed":"124112939661","newnew":"7351974260","diag":"29231706241","lower":"160696620162","relaxed_mixed":"89530026632","relaxed_newnew":"5365342829","relaxed_diag":"21425135727","relaxed_lower":"116320505188"}
+{"q":157,"D":4000000,"old":764,"ex":199,"mixed":"153242911432","newnew":"20211748692","diag":"64170497523","lower":"237625157647","relaxed_mixed":"110531526664","relaxed_newnew":"14837354601","relaxed_diag":"47763057878","relaxed_lower":"173131939143"}
+{"q":163,"D":4000000,"old":715,"ex":183,"mixed":"133224385800","newnew":"10764185932","diag":"32401003260","lower":"176389574992","relaxed_mixed":"96827089006","relaxed_newnew":"7913926935","relaxed_diag":"23949454290","relaxed_lower":"128690470231"}
+{"q":167,"D":4000000,"old":714,"ex":201,"mixed":"106606273498","newnew":"21703486513","diag":"49997328148","lower":"178307088159","relaxed_mixed":"76237457903","relaxed_newnew":"15938269191","relaxed_diag":"37027262661","relaxed_lower":"129202989755"}
+through97_floor=10324591066637/10000000000000000
+through127_floor=13771057252124/10000000000000000
+through127_mixed_only_floor=9919584261890/10000000000000000
+through151_relaxed_floor=9766178307441/10000000000000000
+through167_relaxed_floor=10197203706570/10000000000000000
+reserve=2766551232800473339363/2834352000000000000000000
+Unchanged pair majorant with the Q61 reserve held fixed cannot close even with zero new exteriors.
+The relaxed floor replaces only future-stage multipliers 1/[4δ_q(1−δ_q)] and λ_r (r>61) by the lower limit 1.
+It does NOT rule out a new ledger with a better old-family charge, base, or pair/kernel majorant.

@@ -1,0 +1,16 @@
+q=5 old=50 new=55 ordered_pairs=8525 finite_upper_scaled=96097298493167
+{"D":32000000,"q":5,"alive":[50,55],"charged":"35537072562038","scale":"1000000000000000000","buckets":180}
+q=7 old=143 new=167 ordered_pairs=75651 finite_upper_scaled=138161746173739
+{"D":32000000,"q":7,"alive":[143,167],"charged":"272961190891040","scale":"1000000000000000000","buckets":664}
+q=11 old=264 new=247 ordered_pairs=191425 finite_upper_scaled=36776593658467
+{"D":32000000,"q":11,"alive":[264,247],"charged":"557047792405637","scale":"1000000000000000000","buckets":1612}
+q=13 old=455 new=379 ordered_pairs=488531 finite_upper_scaled=50216275825252
+{"D":32000000,"q":13,"alive":[455,379],"charged":"1245785545146570","scale":"1000000000000000000","buckets":3062}
+q=17 old=654 new=489 ordered_pairs=878733 finite_upper_scaled=22111537297260
+{"D":32000000,"q":17,"alive":[654,489],"charged":"1668319534033969","scale":"1000000000000000000","buckets":4887}
+q=19 old=933 new=637 ordered_pairs=1594411 finite_upper_scaled=19674325825949
+{"D":32000000,"q":19,"alive":[933,637],"charged":"2371055988059957","scale":"1000000000000000000","buckets":7184}
+q=23 old=1165 new=680 ordered_pairs=2046800 finite_upper_scaled=11458628924539
+{"D":32000000,"q":23,"alive":[1165,680],"charged":"3161466311100599","scale":"1000000000000000000","buckets":9571}
+q=29 old=1319 new=767 ordered_pairs=2611635 finite_upper_scaled=9347137871415
+{"D":32000000,"q":29,"alive":[1319,767],"charged":"3164040610054614","scale":"1000000000000000000","buckets":11652}

@@ -1,0 +1,3 @@
+new distinct primes with 35001 <= e <= 40000: 730
+noncube fixed-layout method floor: budget 2548 orbit (0, 3, 0, 9, 0) split (27, 171, 2350) cells 857 terms 312
+certified lower bound: 10146201293 / 10000000000 (no unseen-order contribution)

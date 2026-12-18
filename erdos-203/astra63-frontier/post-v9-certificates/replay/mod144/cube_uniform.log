@@ -1,0 +1,19 @@
+new distinct primes with 35001 <= e <= 40000: 730
+orbit (0, 0, 0, 0, 0) safe cells 860 charge at 3100 974925036521254737
+orbit (0, 0, 0, 9, 0) safe cells 838 charge at 3100 979987726360998888
+orbit (0, 0, 3, 0, 0) safe cells 866 charge at 3100 999976173618741118
+orbit (0, 0, 3, 9, 0) safe cells 842 charge at 3100 996667117164702932
+orbit (0, 0, 6, 0, 0) safe cells 864 charge at 3100 972447582873191248
+orbit (0, 0, 6, 9, 0) safe cells 844 charge at 3100 981987090514680642
+orbit (0, 0, 9, 0, 0) safe cells 866 charge at 3100 999976173618741118
+orbit (0, 0, 9, 9, 0) safe cells 842 charge at 3100 996667117164702932
+orbit (0, 3, 0, 0, 0) safe cells 842 charge at 3100 994222479182606608
+orbit (0, 3, 0, 9, 0) safe cells 820 charge at 3100 995309008013468059
+orbit (0, 3, 3, 0, 0) safe cells 848 charge at 3100 984362710833924747
+orbit (0, 3, 3, 9, 0) safe cells 824 charge at 3100 985733892073949280
+orbit (0, 3, 6, 0, 0) safe cells 846 charge at 3100 987773162448535597
+orbit (0, 3, 6, 9, 0) safe cells 826 charge at 3100 991230791557760270
+orbit (0, 3, 9, 0, 0) safe cells 848 charge at 3100 984362710833924747
+orbit (0, 3, 9, 9, 0) safe cells 824 charge at 3100 985733892073949280
+MAX 3100 (999976173618741118, (0, 0, 9, 0, 0), (24, 98, 2978))
+NEXT 3101 (1000058987618741118, (0, 0, 9, 0, 0), (24, 98, 2979)) (majorant only)

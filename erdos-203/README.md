@@ -1,5 +1,7 @@
 # Erdős problem 203 on finite exponent squares
 
+> **Post-v9:** [Additional exact certificates](astra63-frontier/post-v9-certificates/README.md) improve finite-cover lower bounds and record the limits of the current methods. [Stage-7 erratum](astra63-frontier/stage7-addendum/erratum/PUNCTURE_ERRATUM.md). Erdős #203 remains open.
+
 For the scope and a comparison with the covering-system results, start with the [reader’s guide](READING_GUIDE.md).
 
 The main results are the ten exact least multipliers in `square_minima` and the uniform exclusion `beyond_million`. The original existence question remains open.
