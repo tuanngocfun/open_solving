@@ -1,0 +1,4 @@
+new distinct primes with 35001 <= e <= 40000: 730
+six-anchor orbits 576
+budget 1731 upper numerator and witness (999972452806232896, (0, 0, 0, 0, 0), 2, (23, 62, 1646)) at scale 1000000000000000000 excludes True
+budget 1732 upper numerator and witness (1000078349806232896, (0, 0, 0, 0, 0), 2, (23, 62, 1647)) at scale 1000000000000000000 excludes False

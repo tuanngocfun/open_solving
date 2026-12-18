@@ -65,6 +65,8 @@ if [[ "${VERIFY_NEW:-0}" == 1 ]]; then
         python3 -B -S "$src/mod144/$checker.py" > "$tmp/$checker.verify"
         diff -u "$src/mod144/$checker.log" "$tmp/$checker.verify"
     done
+    python3 -B "$src/sixth-anchor/check_sixth_anchor.py" > "$tmp/sixth-anchor.verify"
+    diff -u "$src/sixth-anchor/sixth_anchor.log" "$tmp/sixth-anchor.verify"
     bash "$src/cube67/replay.sh" "$src"
     printf 'The five-anchor and stage-67 replays match.\n'
 fi
