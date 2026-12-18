@@ -1,5 +1,7 @@
 # Stage-7 Whole-Stage Replacement Addendum: Noncube $P^+(e_p) \ge 11$ Witness for Erdős Problem #203
 
+> **Erratum:** See [the fifth-power puncture correction](erratum/PUNCTURE_ERRATUM.md). The theorem is unchanged; the certified noncube-hybrid total is 0.9982954446… < 1. The original pure-cover calculation is unchanged. The text below is retained as the historical addendum.
+
 **Status:** Standalone post-`v9` addendum prepared for independent audit (separate from `v9` at commit [a199917](https://github.com/tuanngocfun/open_solving/commit/a199917f681b88b694f44e266bd4d7fb02974ae7) and pending Erdős Problem a Day submission `RRSNZQ`). This note does **not** exclude the full index-$\le 2$ family and does **not** resolve Erdős Problem #203.
 
 ## 1. Main Statement
