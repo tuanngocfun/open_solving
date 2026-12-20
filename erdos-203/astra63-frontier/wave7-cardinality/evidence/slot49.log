@@ -1,0 +1,11 @@
+new distinct primes with 35001 <= e <= 40000: 730
+{
+  "status": "PASS",
+  "analytic_types": 22,
+  "genuine_rows": 6159,
+  "max_genuine_support": 41,
+  "omitted_orders_checked": 546860,
+  "support_exceeds_49": 94,
+  "worst_large_support_order": 500714,
+  "worst_large_support_ratio": "37/207"
+}

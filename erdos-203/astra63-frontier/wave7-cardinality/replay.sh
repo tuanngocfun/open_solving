@@ -12,11 +12,15 @@ case "${1:-}" in
   evidence)
     "$python_bin" -I -B "$here/verifiers/check_shards.py" "$m" "$here"/evidence/r7_*_replay_2401_*.json
     ;;
+  bridge)
+    "$python_bin" -I -B "$here/verifiers/check_slot49.py"
+    ;;
   full)
     if [[ $# -ne 2 ]]; then printf '%s\n' "usage: $0 full OUTPUT_DIRECTORY" >&2; exit 2; fi
     mkdir -p "$2"
     "$python_bin" -I -B "$v" --manifest "$m" --expected-n-tot 2400 --end 576 --brute-top-k 5 --out-report "$2/replay.json"
     "$python_bin" -I -B "$here/verifiers/check_shards.py" "$m" "$2/replay.json"
+    "$python_bin" -I -B "$here/verifiers/check_slot49.py"
     ;;
-  *) printf '%s\n' "usage: $0 {binding|evidence|full OUTPUT_DIRECTORY}" >&2; exit 2 ;;
+  *) printf '%s\n' "usage: $0 {binding|evidence|bridge|full OUTPUT_DIRECTORY}" >&2; exit 2 ;;
 esac
