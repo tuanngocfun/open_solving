@@ -1,0 +1,3 @@
+new distinct primes with 35001 <= e <= 40000: 730
+100000: 22 guard keys, 17455 strict flagged orders, 3037 rows listed
+125000: 22 guard keys, 30917 strict flagged orders, 4951 rows listed

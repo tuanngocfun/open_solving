@@ -1,0 +1,22 @@
+MANIFEST membership/debits/modes PASS {'uniform_base': 18443, 'm4_saved': 1120, 'm4_fresh_lp': 21} worst [[0, 0, 1, 9, 0], 1, 27, 999999160996089778, [26, 137, 1869], 'uniform_base', 'uniform_base']
+INFINITE tail numeric gates 1100/1100 PASS; finite tail envelope validity separate
+new distinct primes with 35001 <= e <= 40000: 730
+LOCAL inflation inequalities PASS (fixed, variable, puncture fallback)
+CANONICAL 576 phases, monotone occupancy caps, inherited high branch frozen 2250 source
+direct 41 28 999840029818531770 (134, 149, 1973)
+direct 176 28 999619207731886748 (168, 148, 1940)
+direct 217 28 999679472958806123 (26, 150, 2080)
+direct 243 28 999635773445424570 (129, 149, 1978)
+direct 271 28 999980951146062036 (157, 148, 1951)
+direct 293 28 999842122168631374 (26, 152, 2078)
+direct 327 28 999986044350213054 (39, 150, 2067)
+direct 333 28 999254755296616401 (87, 150, 2019)
+direct 361 28 999644709393618857 (87, 150, 2019)
+direct 401 28 999681602578840780 (26, 152, 2078)
+direct 418 28 999261556548403925 (34, 150, 2072)
+pilot 243 k 28 N 2271 score 1000475604815043720 split (144, 149, 1978) fails True
+pilot 271 k 28 N 2271 score 1000831948109347956 split (172, 148, 1951) fails True
+pilot 293 k 28 N 2271 score 1000635352168631374 split (26, 152, 2093) fails True
+pilot 327 k 28 N 2271 score 1000791772106136414 split (54, 150, 2067) fails True
+pilot 552 k 28 N 2271 score 1000590308049449829 split (86, 150, 2035) fails True
+PASS all 11 direct Wave4 summaries; pilot above is single-occupancy, frozen laws

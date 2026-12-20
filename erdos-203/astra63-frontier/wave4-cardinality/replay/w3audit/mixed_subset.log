@@ -1,0 +1,3 @@
+subset/equality of listed rows PASS: 13140 shapes, 2728 rows (conditional on exact shape classification and allgroups residual)
+new distinct primes with 35001 <= e <= 40000: 730
+exact mixed100k exception flags and 22 threshold ordering PASS

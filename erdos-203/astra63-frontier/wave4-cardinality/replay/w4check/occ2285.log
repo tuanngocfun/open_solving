@@ -1,0 +1,18 @@
+MANIFEST membership/debits/modes PASS {'uniform_base': 18443, 'm4_saved': 1120, 'm4_fresh_lp': 21} worst [[0, 0, 1, 9, 0], 1, 27, 999999160996089778, [26, 137, 1869], 'uniform_base', 'uniform_base']
+INFINITE tail numeric gates 1100/1100 PASS; finite tail envelope validity separate
+new distinct primes with 35001 <= e <= 40000: 730
+LOCAL inflation inequalities PASS (fixed, variable, puncture fallback)
+CANONICAL 576 phases, monotone occupancy caps, inherited high branch frozen 2250 source
+48 phases 129 intervals (999998797090665062, 26, 29, [134, 149, 1975], 41)
+96 phases 227 intervals (999998797090665062, 26, 29, [134, 149, 1975], 41)
+144 phases 360 intervals (999998797090665062, 26, 29, [134, 149, 1975], 41)
+192 phases 461 intervals (999998797090665062, 26, 29, [134, 149, 1975], 41)
+240 phases 574 intervals (999998797090665062, 26, 29, [134, 149, 1975], 41)
+288 phases 690 intervals (999998864279010228, 17, 25, [145, 148, 1974], 243)
+336 phases 831 intervals (999998864279010228, 17, 25, [145, 148, 1974], 243)
+384 phases 966 intervals (999998864279010228, 17, 25, [145, 148, 1974], 243)
+432 phases 1099 intervals (999998864279010228, 17, 25, [145, 148, 1974], 243)
+480 phases 1233 intervals (999998864279010228, 17, 25, [145, 148, 1974], 243)
+528 phases 1368 intervals (999998864279010228, 17, 25, [145, 148, 1974], 243)
+576 phases 1489 intervals (999998864279010228, 17, 25, [145, 148, 1974], 243)
+PASS 576 phases 1489 exact bounds cover 19584 keys, interval worst (999998864279010228, 17, 25, [145, 148, 1974], 243)

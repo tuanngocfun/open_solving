@@ -1,0 +1,6 @@
+new distinct primes with 35001 <= e <= 40000: 730
+square_missing_witness_uniform_100k [0, 3, 2, 9, 0] 8 original reported phase rank 3942 reprice 3782 (1044248398066364000, [26, 7, 3749])
+125k threshold guards 22 PASS; input census reused, not recounted
+twelfth6 [0, 3, 0, 9, 0, 0] new rank 12949 at rank (999972821099001400, (28, 10, 12911)) next (1000000243099001400, (28, 10, 12912)) frozen 100k rank 11393 baseline exact at 100k rank (957304189099001400, (28, 10, 11355))
+sixth_power [0, 3, 0, 9, 0] new rank 9580 at rank (999996427124819850, (28, 10, 9542)) next (1000023712124819850, (28, 10, 9543)) frozen 100k rank 8602 baseline exact at 100k rank (973311697124819850, (28, 10, 8564))
+sixth_power [0, 3, 6, 9, 0] new rank 9688 at rank (999981167827541350, (28, 10, 9650)) next (1000008511827541350, (28, 10, 9651)) frozen 100k rank 8685 baseline exact at 100k rank (972555135827541350, (28, 10, 8647))

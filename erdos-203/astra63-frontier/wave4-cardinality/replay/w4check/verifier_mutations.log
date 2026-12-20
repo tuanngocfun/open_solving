@@ -1,0 +1,4 @@
+w4check/verifier_mut/duplicate_h.json 1 Duplicate h_offsets entry: (0,0,0,0,0)
+w4check/verifier_mut/duplicate_key.json 134   what():  duplicate JSON key: grid_modulus
+w4check/verifier_mut/trailing_garbage.json 1 Trailing non-whitespace data after root JSON at offset 608412
+w4check/verifier_mut/wrong_e.json 1 FAILED exact joint order test on real row (p=40087, e=2358)

@@ -1,0 +1,572 @@
+{
+  "extra_count": 3037,
+  "R0_count": 6469,
+  "S": 1000000000,
+  "cube_uniform": {
+    "LB": 4577,
+    "ans": [
+      4576,
+      31,
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      16
+    ],
+    "time_s": 9.35,
+    "worst_orbit": [
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "rank_lo": 4571,
+    "at_lo": [
+      999974231691437660,
+      [
+        26,
+        233,
+        4312
+      ]
+    ],
+    "at_hi": [
+      1000010536691437660,
+      [
+        26,
+        233,
+        4313
+      ]
+    ],
+    "synth_at_lo": [
+      {
+        "split": 26,
+        "real_total": 33,
+        "real_gt_far": 31,
+        "real_ge_far": 31,
+        "synth_used": 0,
+        "far": 16632
+      },
+      {
+        "split": 233,
+        "real_total": 684,
+        "real_gt_far": 598,
+        "real_ge_far": 598,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 4312,
+        "real_total": 5752,
+        "real_gt_far": 2805,
+        "real_ge_far": 2805,
+        "synth_used": 1507,
+        "far": 36305
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 26,
+        "real_total": 33,
+        "real_gt_far": 31,
+        "real_ge_far": 31,
+        "synth_used": 0,
+        "far": 16632
+      },
+      {
+        "split": 233,
+        "real_total": 684,
+        "real_gt_far": 598,
+        "real_ge_far": 598,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 4313,
+        "real_total": 5752,
+        "real_gt_far": 2805,
+        "real_ge_far": 2805,
+        "synth_used": 1508,
+        "far": 36305
+      }
+    ],
+    "binding_masks": [
+      [
+        4576,
+        "31",
+        "(0, 0, 3, 0, 0)"
+      ]
+    ]
+  },
+  "cube_reweight": {
+    "LB": 5091,
+    "ans": [
+      5090,
+      31,
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      16
+    ],
+    "time_s": 50.94,
+    "worst_orbit": [
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "rank_lo": 5085,
+    "u_rank": 4571,
+    "at_lo": [
+      999967682849267962,
+      [
+        23,
+        199,
+        4863
+      ]
+    ],
+    "at_hi": [
+      1000009956849267962,
+      [
+        23,
+        199,
+        4864
+      ]
+    ],
+    "weights_scale_10000": {
+      "1": 2512,
+      "2": 2508,
+      "3": 1267,
+      "4": 129,
+      "5": 1094,
+      "6": 1265,
+      "7": 1096,
+      "8": 128
+    },
+    "synth_at_lo": [
+      {
+        "split": 23,
+        "real_total": 33,
+        "real_gt_far": 29,
+        "real_ge_far": 29,
+        "synth_used": 0,
+        "far": 19343
+      },
+      {
+        "split": 199,
+        "real_total": 684,
+        "real_gt_far": 598,
+        "real_ge_far": 598,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 4863,
+        "real_total": 5752,
+        "real_gt_far": 2310,
+        "real_ge_far": 2310,
+        "synth_used": 2553,
+        "far": 42274
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 23,
+        "real_total": 33,
+        "real_gt_far": 29,
+        "real_ge_far": 29,
+        "synth_used": 0,
+        "far": 19343
+      },
+      {
+        "split": 199,
+        "real_total": 684,
+        "real_gt_far": 598,
+        "real_ge_far": 598,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 4864,
+        "real_total": 5752,
+        "real_gt_far": 2310,
+        "real_ge_far": 2310,
+        "synth_used": 2554,
+        "far": 42274
+      }
+    ],
+    "binding_masks": [
+      [
+        5090,
+        "31",
+        "(0, 0, 3, 0, 0)"
+      ]
+    ]
+  },
+  "square_noncube": {
+    "LB": 2913,
+    "configs": 36,
+    "time_s": 23.48,
+    "worst_rep": [
+      0,
+      3,
+      2,
+      9,
+      0
+    ],
+    "worst_t37": 8,
+    "at_lo": [
+      999997588066364000,
+      [
+        26,
+        7,
+        2879
+      ]
+    ],
+    "at_hi": [
+      1000048451066364000,
+      [
+        26,
+        7,
+        2880
+      ]
+    ],
+    "far": [
+      26094,
+      23568,
+      50863
+    ],
+    "synth_at_lo": [
+      {
+        "split": 26,
+        "real_total": 32,
+        "real_gt_far": 28,
+        "real_ge_far": 28,
+        "synth_used": 0,
+        "far": 26094
+      },
+      {
+        "split": 7,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 2879,
+        "real_total": 5752,
+        "real_gt_far": 2193,
+        "real_ge_far": 2193,
+        "synth_used": 686,
+        "far": 50863
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 26,
+        "real_total": 32,
+        "real_gt_far": 28,
+        "real_ge_far": 28,
+        "synth_used": 0,
+        "far": 26094
+      },
+      {
+        "split": 7,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 2880,
+        "real_total": 5752,
+        "real_gt_far": 2193,
+        "real_ge_far": 2193,
+        "synth_used": 687,
+        "far": 50863
+      }
+    ]
+  },
+  "fourth_noncube": {
+    "LB": 3844,
+    "configs": 9,
+    "time_s": 6.76,
+    "worst_rep": [
+      0,
+      3,
+      8,
+      9,
+      0
+    ],
+    "worst_t37": 8,
+    "at_lo": [
+      999997716777559825,
+      [
+        26,
+        7,
+        3810
+      ]
+    ],
+    "at_hi": [
+      1000048579777559825,
+      [
+        26,
+        7,
+        3811
+      ]
+    ],
+    "far": [
+      26094,
+      23568,
+      50863
+    ],
+    "synth_at_lo": [
+      {
+        "split": 26,
+        "real_total": 32,
+        "real_gt_far": 28,
+        "real_ge_far": 28,
+        "synth_used": 0,
+        "far": 26094
+      },
+      {
+        "split": 7,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 3810,
+        "real_total": 5752,
+        "real_gt_far": 2020,
+        "real_ge_far": 2020,
+        "synth_used": 1790,
+        "far": 50863
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 26,
+        "real_total": 32,
+        "real_gt_far": 28,
+        "real_ge_far": 28,
+        "synth_used": 0,
+        "far": 26094
+      },
+      {
+        "split": 7,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 3811,
+        "real_total": 5752,
+        "real_gt_far": 2020,
+        "real_ge_far": 2020,
+        "synth_used": 1791,
+        "far": 50863
+      }
+    ]
+  },
+  "sixth_power": {
+    "LB": 7439,
+    "configs": 2,
+    "time_s": 1.83,
+    "worst_rep": [
+      0,
+      3,
+      0,
+      9,
+      0
+    ],
+    "worst_t37": null,
+    "at_lo": [
+      999988766522093300,
+      [
+        26,
+        10,
+        7402
+      ]
+    ],
+    "at_hi": [
+      1000024278522093300,
+      [
+        26,
+        10,
+        7403
+      ]
+    ],
+    "far": [
+      17147,
+      23568,
+      35512
+    ],
+    "synth_at_lo": [
+      {
+        "split": 26,
+        "real_total": 33,
+        "real_gt_far": 31,
+        "real_ge_far": 31,
+        "synth_used": 0,
+        "far": 17147
+      },
+      {
+        "split": 10,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 7402,
+        "real_total": 5752,
+        "real_gt_far": 2648,
+        "real_ge_far": 2648,
+        "synth_used": 4754,
+        "far": 35512
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 26,
+        "real_total": 33,
+        "real_gt_far": 31,
+        "real_ge_far": 31,
+        "synth_used": 0,
+        "far": 17147
+      },
+      {
+        "split": 10,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 7403,
+        "real_total": 5752,
+        "real_gt_far": 2648,
+        "real_ge_far": 2648,
+        "synth_used": 4755,
+        "far": 35512
+      }
+    ]
+  },
+  "twelfth6": {
+    "LB": 9036,
+    "configs": 1,
+    "time_s": 1.64,
+    "rep": [
+      0,
+      3,
+      0,
+      9,
+      0,
+      0
+    ],
+    "at_lo": [
+      999971593745922800,
+      [
+        26,
+        10,
+        8999
+      ]
+    ],
+    "at_hi": [
+      1000007105745922800,
+      [
+        26,
+        10,
+        9000
+      ]
+    ],
+    "far": [
+      17147,
+      23568,
+      35512
+    ],
+    "synth_at_lo": [
+      {
+        "split": 26,
+        "real_total": 32,
+        "real_gt_far": 29,
+        "real_ge_far": 29,
+        "synth_used": 0,
+        "far": 17147
+      },
+      {
+        "split": 10,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 8999,
+        "real_total": 5752,
+        "real_gt_far": 2399,
+        "real_ge_far": 2399,
+        "synth_used": 6600,
+        "far": 35512
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 26,
+        "real_total": 32,
+        "real_gt_far": 29,
+        "real_ge_far": 29,
+        "synth_used": 0,
+        "far": 17147
+      },
+      {
+        "split": 10,
+        "real_total": 19,
+        "real_gt_far": 14,
+        "real_ge_far": 14,
+        "synth_used": 0,
+        "far": 23568
+      },
+      {
+        "split": 9000,
+        "real_total": 5752,
+        "real_gt_far": 2399,
+        "real_ge_far": 2399,
+        "synth_used": 6601,
+        "far": 35512
+      }
+    ]
+  }
+}

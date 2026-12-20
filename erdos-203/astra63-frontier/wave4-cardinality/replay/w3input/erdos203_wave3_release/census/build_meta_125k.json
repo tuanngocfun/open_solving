@@ -1,0 +1,38 @@
+{
+  "E_target": 125000,
+  "H_guard": 600000,
+  "guard_pass": "22/22",
+  "shapes_100k": 17455,
+  "shapes_125k": 30917,
+  "shapes_by_b": {
+    "0": 18,
+    "1": 8687,
+    "2": 22212
+  },
+  "new_orders": 13462,
+  "new_orders_by_b": {
+    "0": 3,
+    "1": 4366,
+    "2": 9093
+  },
+  "primes_100k": 3037,
+  "primes_100k_by_b": {
+    "0": 4,
+    "1": 308,
+    "2": 2725
+  },
+  "primes_new": 1914,
+  "primes_new_by_b": {
+    "0": 1,
+    "1": 309,
+    "2": 1604
+  },
+  "primes_total": 4951,
+  "primes_total_by_b": {
+    "0": 5,
+    "1": 617,
+    "2": 4329
+  },
+  "build_time_s": 234.6,
+  "factor_time_s": 214.74
+}

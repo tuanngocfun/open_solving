@@ -1,0 +1,298 @@
+{
+  "E_target": 125000,
+  "H_guard": 600000,
+  "guard_pass": "22/22",
+  "shapes_125k": 30917,
+  "shapes_by_b": {
+    "0": 18,
+    "1": 8687,
+    "2": 22212
+  },
+  "extra_count": 4951,
+  "primes_by_b": {
+    "0": 5,
+    "1": 617,
+    "2": 4329
+  },
+  "build_time_s": 234.6,
+  "R0_count": 8383,
+  "S": 1000000000,
+  "baseline_100k": {
+    "cube_uniform": 4577,
+    "sixth_power": 7439,
+    "twelfth6": 9036
+  },
+  "cube_uniform": {
+    "LB": 4824,
+    "delta_vs_100k": 247,
+    "ans": [
+      4823,
+      31,
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      16
+    ],
+    "time_s": 34.37,
+    "worst_orbit": [
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "rank_lo": 4818,
+    "at_lo": [
+      999995293127061736,
+      [
+        28,
+        315,
+        4475
+      ]
+    ],
+    "at_hi": [
+      1000024729127061736,
+      [
+        28,
+        315,
+        4476
+      ]
+    ],
+    "synth_at_lo": [
+      {
+        "split": 28,
+        "real_total": 34,
+        "real_gt_far": 33,
+        "real_ge_far": 33,
+        "synth_used": 0,
+        "far": 12474
+      },
+      {
+        "split": 315,
+        "real_total": 993,
+        "real_gt_far": 906,
+        "real_ge_far": 906,
+        "synth_used": 0,
+        "far": 18871
+      },
+      {
+        "split": 4475,
+        "real_total": 7356,
+        "real_gt_far": 3699,
+        "real_ge_far": 3699,
+        "synth_used": 776,
+        "far": 29436
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 28,
+        "real_total": 34,
+        "real_gt_far": 33,
+        "real_ge_far": 33,
+        "synth_used": 0,
+        "far": 12474
+      },
+      {
+        "split": 315,
+        "real_total": 993,
+        "real_gt_far": 906,
+        "real_ge_far": 906,
+        "synth_used": 0,
+        "far": 18871
+      },
+      {
+        "split": 4476,
+        "real_total": 7356,
+        "real_gt_far": 3699,
+        "real_ge_far": 3699,
+        "synth_used": 777,
+        "far": 29436
+      }
+    ]
+  },
+  "sixth_power": {
+    "LB": 8276,
+    "delta_vs_100k": 837,
+    "configs": 2,
+    "time_s": 7.78,
+    "worst_rep": [
+      0,
+      3,
+      0,
+      9,
+      0
+    ],
+    "at_lo": [
+      999979483664913300,
+      [
+        28,
+        10,
+        8237
+      ]
+    ],
+    "at_hi": [
+      1000009388664913300,
+      [
+        28,
+        10,
+        8238
+      ]
+    ],
+    "far": [
+      12861,
+      18871,
+      29905
+    ],
+    "synth_at_lo": [
+      {
+        "split": 28,
+        "real_total": 34,
+        "real_gt_far": 32,
+        "real_ge_far": 32,
+        "synth_used": 0,
+        "far": 12861
+      },
+      {
+        "split": 10,
+        "real_total": 24,
+        "real_gt_far": 22,
+        "real_ge_far": 22,
+        "synth_used": 0,
+        "far": 18871
+      },
+      {
+        "split": 8237,
+        "real_total": 7356,
+        "real_gt_far": 3282,
+        "real_ge_far": 3282,
+        "synth_used": 4955,
+        "far": 29905
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 28,
+        "real_total": 34,
+        "real_gt_far": 32,
+        "real_ge_far": 32,
+        "synth_used": 0,
+        "far": 12861
+      },
+      {
+        "split": 10,
+        "real_total": 24,
+        "real_gt_far": 22,
+        "real_ge_far": 22,
+        "synth_used": 0,
+        "far": 18871
+      },
+      {
+        "split": 8238,
+        "real_total": 7356,
+        "real_gt_far": 3282,
+        "real_ge_far": 3282,
+        "synth_used": 4956,
+        "far": 29905
+      }
+    ]
+  },
+  "twelfth6": {
+    "LB": 10226,
+    "delta_vs_100k": 1190,
+    "configs": 1,
+    "time_s": 6.09,
+    "rep": [
+      0,
+      3,
+      0,
+      9,
+      0,
+      0
+    ],
+    "at_lo": [
+      999982703289152450,
+      [
+        27,
+        10,
+        10188
+      ]
+    ],
+    "at_hi": [
+      1000012608289152450,
+      [
+        27,
+        10,
+        10189
+      ]
+    ],
+    "far": [
+      12861,
+      18871,
+      29905
+    ],
+    "synth_at_lo": [
+      {
+        "split": 27,
+        "real_total": 33,
+        "real_gt_far": 31,
+        "real_ge_far": 31,
+        "synth_used": 0,
+        "far": 12861
+      },
+      {
+        "split": 10,
+        "real_total": 24,
+        "real_gt_far": 22,
+        "real_ge_far": 22,
+        "synth_used": 0,
+        "far": 18871
+      },
+      {
+        "split": 10188,
+        "real_total": 7356,
+        "real_gt_far": 2961,
+        "real_ge_far": 2961,
+        "synth_used": 7227,
+        "far": 29905
+      }
+    ],
+    "synth_at_hi": [
+      {
+        "split": 27,
+        "real_total": 33,
+        "real_gt_far": 31,
+        "real_ge_far": 31,
+        "synth_used": 0,
+        "far": 12861
+      },
+      {
+        "split": 10,
+        "real_total": 24,
+        "real_gt_far": 22,
+        "real_ge_far": 22,
+        "synth_used": 0,
+        "far": 18871
+      },
+      {
+        "split": 10189,
+        "real_total": 7356,
+        "real_gt_far": 2961,
+        "real_ge_far": 2961,
+        "synth_used": 7228,
+        "far": 29905
+      }
+    ]
+  }
+}

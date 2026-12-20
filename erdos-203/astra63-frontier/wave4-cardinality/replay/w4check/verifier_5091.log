@@ -1,0 +1,37 @@
+schema=erdos203.tier1.cube.v2 mode=weighted_slice_m3 split_oracle=linear_O(N)+brute_check
+Loaded cert: real_rows=6469 synthetic_rows=1454 extra_primes=3037 (all real+extra Miller-Rabin + exact joint order + (p,e) bijection OK)
+orbits=16 H_offsets=192 K=1000000000 N=5090 (LB=5091)
+phase (0, 0, 0, 0, 0) pts=10320 full-mask (969577277170469220, (26, 207, 4852))
+phase (0, 0, 0, 9, 0) pts=10056 full-mask (976262132281754473, (26, 206, 4853))
+phase (0, 0, 3, 0, 0) pts=10392 full-mask (999967682849267962, (23, 199, 4863))
+phase (0, 0, 3, 9, 0) pts=10104 full-mask (995889070339658390, (24, 206, 4855))
+phase (0, 0, 6, 0, 0) pts=10368 full-mask (966434691393423412, (26, 210, 4849))
+phase (0, 0, 6, 9, 0) pts=10128 full-mask (977339043252204624, (26, 202, 4857))
+phase (0, 0, 9, 0, 0) pts=10392 full-mask (999979717364459860, (23, 197, 4865))
+phase (0, 0, 9, 9, 0) pts=10104 full-mask (995882068690857602, (24, 206, 4855))
+phase (0, 3, 0, 0, 0) pts=10104 full-mask (987320753320218864, (23, 196, 4866))
+phase (0, 3, 0, 9, 0) pts=9840 full-mask (988595525558273308, (23, 204, 4858))
+phase (0, 3, 3, 0, 0) pts=10176 full-mask (982959829702209206, (25, 204, 4856))
+phase (0, 3, 3, 9, 0) pts=9888 full-mask (983503056915861718, (26, 210, 4849))
+phase (0, 3, 6, 0, 0) pts=10152 full-mask (980094377790856618, (24, 196, 4865))
+phase (0, 3, 6, 9, 0) pts=9912 full-mask (981752098490918524, (24, 197, 4864))
+phase (0, 3, 9, 0, 0) pts=10176 full-mask (982880898564090965, (25, 204, 4856))
+phase (0, 3, 9, 9, 0) pts=9888 full-mask (983508753334603658, (26, 210, 4849))
+BRUTE_CHECK orbit (0, 0, 9, 0, 0) k=5 linear=(999979717364459860,(23,197,4865)) brute=(999979717364459860,(23,197,4865)) PASS
+
+=== VERIFICATION SUMMARY ===
+worst_charge = 999979717364459860 / 1000000000000000000
+margin       = 20282635540140 / 1000000000000000000
+worst_mask   = 31
+worst_split  = (23, 197, 4865)
+worst_phase  = (3, 3, 9, 15, 13)
+EXACT_MATCH  = PASS
+BRUTE_CHECK  = PASS (1 binding orbit(s))
+
+=== TIMING (wall-clock seconds) ===
+parse_json     = 0.0176445s
+verify_primes  = 0.0296116s
+orbits_16_lin  = 1.19732s
+masks_32_proj  = 0.0102091s
+brute_check    = 0.068689s
+TOTAL          = 1.32348s

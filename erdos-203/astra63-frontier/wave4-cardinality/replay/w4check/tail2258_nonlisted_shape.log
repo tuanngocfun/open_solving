@@ -1,0 +1,24 @@
+new distinct primes with 35001 <= e <= 40000: 730
+n exceeding 0
+type (0, 9) e 177147 score 1/177147 slot 0 1/177147
+type (0, 16) e 131072 score 1/131072 slot 0 1/131072
+type (0, 18) e 354294 score 1/354294 slot 0 1/354294
+type (0, 36) e 236196 score 1/236196 slot 0 1/236196
+type (0, 48) e 196608 score 1/196608 slot 0 1/98304
+type (0, 72) e 157464 score 1/157464 slot 0 1/157464
+type (0, 144) e 139968 score 1/139968 slot 0 1/46656
+type (1, 1) e 68797 score 1/52992 slot 0 11/282240
+type (2, 2) e 72802 score 1/55200 slot 0 1/44400
+type (2, 3) e 66003 score 1/55440 slot 0 1/46200
+type (2, 4) e 83692 score 1/56448 slot 0 1/45696
+type (2, 6) e 85722 score 1/58608 slot 0 1/47520
+type (2, 8) e 84152 score 1/61568 slot 0 1/50048
+type (2, 9) e 68013 score 1/59400 slot 0 1/48384
+type (2, 12) e 104052 score 1/60192 slot 0 1/50688
+type (2, 16) e 78176 score 1/65280 slot 0 3301/174345600
+type (2, 18) e 73854 score 1/65520 slot 0 1/52488
+type (2, 24) e 86664 score 1/67488 slot 0 1/54720
+type (2, 36) e 79884 score 1/66528 slot 0 1/53856
+type (2, 48) e 68928 score 1/67200 slot 0 1/55776
+type (2, 72) e 102312 score 1/72576 slot 0 1/57024
+type (2, 144) e 89856 score 1/76032 slot 0 1/63360

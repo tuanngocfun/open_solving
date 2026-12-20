@@ -1,0 +1,4 @@
+MANIFEST membership/debits/modes PASS {'uniform_base': 18443, 'm4_saved': 1120, 'm4_fresh_lp': 21} worst [[0, 0, 1, 9, 0], 1, 27, 999999160996089778, [26, 137, 1869], 'uniform_base', 'uniform_base']
+INFINITE tail numeric gates 1100/1100 PASS; finite tail envelope validity separate
+new distinct primes with 35001 <= e <= 40000: 730
+FINITE tail supplied-exclusion envelope PASS 546860 12509 all 50 slots per key

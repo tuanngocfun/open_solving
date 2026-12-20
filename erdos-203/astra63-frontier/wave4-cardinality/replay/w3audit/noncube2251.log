@@ -1,0 +1,42 @@
+new distinct primes with 35001 <= e <= 40000: 730
+========================================================================
+STANDALONE FULL-GRID (144x144 = 20,736 pts) NONCUBE MANIFEST VERIFIER
+  mod144   : ./mod3_release/publish/replay/mod144
+  census   : ./w3input/erdos203_wave3_release/census/census_mixed100k.json
+  manifest : ./w3input/erdos203_wave3_release/manifests/noncube_m12_global_manifest.json
+  N_slice  : 2250 (LB = 2251) | S = 1000000000 | S^2 = 1000000000000000000
+========================================================================
+Loaded 306 unique projected forms; verified 576/576 unique phases.
+  progress: 96/576 (95.6s) | worst=999747347436300255 at rep=(0, 0, 1, 9, 0) t37=5 (m4_reweight)
+  progress: 192/576 (147.0s) | worst=999867283152644690 at rep=(0, 0, 6, 0, 0) t37=7 (m4_reweight)
+  progress: 288/576 (180.1s) | worst=999894599069443691 at rep=(0, 0, 11, 0, 0) t37=7 (m4_reweight)
+  progress: 384/576 (255.6s) | worst=999958788139828536 at rep=(0, 3, 0, 0, 0) t37=5 (m4_reweight)
+  progress: 480/576 (332.4s) | worst=999958788139828536 at rep=(0, 3, 0, 0, 0) t37=5 (m4_reweight)
+  progress: 576/576 (447.0s) | worst=999958788139828536 at rep=(0, 3, 0, 0, 0) t37=5 (m4_reweight)
+
+[ALL 576/576 PHASES] O(N) linear-time split maximizer: PASS (charge < S^2)
+  Modes: {'m12_reweight': 325, 'm4_reweight': 225, 'uniform_base': 26}
+  Manifest exact-match check: charge_mismatches=0, split_mismatches=0
+
+[BRUTE-FORCE CROSS-CHECK] Top 5 worst-scoring pairs:
+  #1: rep=(0, 3, 0, 0, 0) t37=5 mode=m4_reweight | lin=999958788139828536 sp=(26, 151, 2073) | bf=999958788139828536 sp=(26, 151, 2073) | match=True
+  #2: rep=(0, 0, 11, 0, 0) t37=7 mode=m4_reweight | lin=999894599069443691 sp=(164, 148, 1938) | bf=999894599069443691 sp=(164, 148, 1938) | match=True
+  #3: rep=(0, 0, 6, 0, 0) t37=7 mode=m4_reweight | lin=999867283152644690 sp=(239, 138, 1873) | bf=999867283152644690 sp=(239, 138, 1873) | match=True
+  #4: rep=(0, 3, 1, 9, 0) t37=3 mode=m4_reweight | lin=999852836441507152 sp=(56, 150, 2044) | bf=999852836441507152 sp=(56, 150, 2044) | match=True
+  #5: rep=(0, 3, 7, 0, 0) t37=0 mode=m4_reweight | lin=999851145310443345 sp=(118, 149, 1983) | bf=999851145310443345 sp=(118, 149, 1983) | match=True
+  Brute-force cross-check: 5/5 EXACT MATCH (0.12s)
+
+[EXACT FRACTION CHECK] Worst pair rep=(0, 3, 0, 0, 0) t37=5 mode=m4_reweight:
+  exact_split         = (26, 151, 2073) (linear_split=(26, 151, 2073))
+  worst_int_charge    = 999958788139828536 / 1000000000000000000
+  int_margin          = 41211860171464 / 1000000000000000000 (4.121186017146e-05)
+  Z_exact (float)     = 0.999957658564028
+  Z_int/S^2 (float)   = 0.999958788139829
+  rounding_gap        = 1.129575800782e-06
+  exact_margin_float  = 4.234143597225e-05
+  exact_margin_frac   = 496330473703994889175037670959141231022294616696732798476048568864752529353583890906548771178945450517807859186469859547405294573594800837835483480104859/11722098278134197355954237401851774327498921602646187118273948242054603966830614275679118442570650915489162723957966234671061852191922397958330893214464000000 (digits: num=153, den=158)
+  exact check time    = 0.24s
+
+========================================================================
+VERDICT: PASS | N_slice=2250 -> LB=2251 | runtime=587.56s
+========================================================================

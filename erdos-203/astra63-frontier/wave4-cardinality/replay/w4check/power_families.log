@@ -1,0 +1,6 @@
+new distinct primes with 35001 <= e <= 40000: 730
+PASS fourth_noncube_125k 9 lower bound 6604 binding [999970608034103000, [27, 10, 6566]]
+PASS square_noncube_125k 36 lower bound 3884 binding [999969225297646700, [27, 10, 3846]]
+PASS square_noncube_100k 36 lower bound 3719 binding [999968410916612450, [27, 7, 3684]]
+PASS sixth_power 2 lower bound 9728 binding [999980618887393750, [29, 10, 9688]]
+PASS twelfth6 1 lower bound 13217 binding [999991448029049751, [28, 11, 13177]]
