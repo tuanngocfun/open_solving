@@ -1,0 +1,4 @@
+{"index": 3, "phase": 552, "budget": 7026, "numerator": 999983157370231022, "split": [17, 431, 6578], "passed": true, "horizon": 3140, "retained": 14958}
+{"index": 3, "phase": 552, "budget": 7027, "numerator": 1000006142370231022, "split": [17, 431, 6579], "passed": false, "horizon": 3140, "retained": 14958}
+{"index": 2, "phase": 552, "budget": 10668, "numerator": 999995354014921788, "split": [18, 910, 9740], "passed": true, "horizon": 2434, "retained": 9747}
+{"index": 2, "phase": 552, "budget": 10669, "numerator": 1000010672014921788, "split": [18, 910, 9741], "passed": false, "horizon": 2434, "retained": 9747}

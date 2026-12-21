@@ -1,0 +1,45 @@
+=== [1/3] Verifying SHA256SUMS ===
+START_HERE.md: OK
+WAVE12_SYNTHESIS_AND_AUDIT.md: OK
+evidence/packaged_phase552_replay.jsonl: OK
+inputs/dependencies/census/census_mixed100k.json: OK
+inputs/dependencies/census/odd_tails_mixed100k_M50_Q97_H600000.json: OK
+inputs/dependencies/certificates/cert_cube_5091.json: OK
+inputs/dependencies/mod144/frontier_base.py: OK
+inputs/dependencies/mod144/noncube_lift.py: OK
+inputs/dependencies/mod144/tail144.py: OK
+inputs/dependencies/mod144/verify144.py: OK
+inputs/dependencies/mod36/order35000_pool.txt: OK
+inputs/dependencies/mod36/smooth53_mod36.json: OK
+inputs/dependencies/verifiers/noncube_occ_lib.py: OK
+inputs/noncube_occ_2401_manifest.json: OK
+replay_wave12.sh: OK
+src/reconstruct.py: OK
+src/strong_sorted_tail.py: OK
+src/test_mutations_v3.py: OK
+src/wave11_gate_v3.py: OK
+src/wave11_rg_evaluator_v3.py: OK
+src/wave12_certifier.py: OK
+
+=== [2/3] Running Hardened v3 Adversarial Mutation Suite (python3 -O) ===
+=== Erdos #203 Wave-11 Hardened v3 Adversarial Mutation Suite (10/10) ===
+  [PASS] M01: Negative cell in W_grid (Gate 1 before np.where) -> rejected as expected (Gate 1 violation: negative cell in W_grid (min=-1))
+  [PASS] M02: Zero-sum W_grid -> rejected as expected (Gate 1 violation: non-positive W_grid sum (0))
+  [PASS] M03: Manifest SHA-256 tamper -> rejected as expected (Manifest SHA-256 mismatch: expected 154f35867edb9d6f09e5349f54a239982ddd33a3bb9394727a834e5e7266df0e, got 788a2095e95a87cc9af0090e14a52b469d0c7aa0d3cb73d810af16eb818b4bd0)
+  [PASS] M04: Transitive dependency SHA-256 tamper (frontier_base.py) -> rejected as expected (Dependency SHA-256 mismatch for mod144/frontier_base.py: expected f22ab269027a551b3f5ab0893c39c5cb09d7dcf5a6ab5d1b98bab9a2b020f83f, got df2488a2b101de1a13f77f60a939777c9cb04614086825891f7df8c61b8dabd4)
+  [PASS] M05: Pure-integer tail cap tightness verified (w=670869694, w-1 fails)
+  [PASS] M06: Sieve horizon violation (horizon_cap > w_last) -> rejected as expected (Sieve horizon violation mut06: horizon_cap=1001 > w_last=1000)
+  [PASS] M07: Strict < 10^18 boundary verified (10^18 FAIL, 10^18-1 PASS)
+  [PASS] M08: Euler-criterion filter 0 false negatives on 5064 primes <= 50k
+  [PASS] M09: O(N^2) brute-force vs fast solver bit-for-bit parity OK
+  [PASS] M10: AST scan confirmed 0 bare `assert`s across 3 v3 files
+=== ALL 10/10 ADVERSARIAL MUTATION TESTS PASSED (python3 -O safe) ===
+
+=== [3/3] Running Exact Slice-Weighted (R_1=1) Binding-Phase idx=552 Replay ===
+Note: This reproduces the binding phase idx=552 with O(N^2) BF parity; it does NOT replace --all-576.
+new distinct primes with 35001 <= e <= 40000: 730
+[PASS] ip2_500k idx=552 | N=10668 val=999995354014921788 split=[18, 910, 9740] | N+1=10669 val=1000010672014921788 | hor=2434 < w_last=9746 | BF=EXACT | K_exc=[5, 7, 13, 17, 31] | 42.6s
+[PASS] ip3_400k idx=552 | N=7026 val=999983157370231022 split=[17, 431, 6578] | N+1=7027 val=1000006142370231022 | hor=3140 < w_last=14958 | BF=EXACT | K_exc=[5, 7, 13, 17, 31] | 39.6s
+[PASS] path_d_500k idx=552 | N=11780 val=999997835104334199 split=[19, 1053, 10708] | N+1=11781 val=1000011093104334199 | hor=2069 < w_last=8213 | BF=EXACT | K_exc=[5, 7, 31, 41] | 28.7s
+
+=== WAVE-12 BINDING REPLAY & GATE V3 AUDIT: PASS ===
