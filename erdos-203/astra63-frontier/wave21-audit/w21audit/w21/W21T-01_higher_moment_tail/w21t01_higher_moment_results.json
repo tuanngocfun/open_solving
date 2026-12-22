@@ -1,0 +1,1112 @@
+{
+  "task": "Wave 21T-01: Higher-Moment / Bonferroni / Dawson-Sankoff Tail Bounds",
+  "constants": {
+    "DELTA": "3/20",
+    "CHARGE_DEN": "51/100",
+    "CHARGE_DEN_PENALTY_PCT": 96.0784,
+    "W20A05_TAIL_BBMST_29_500": 1.250796010374826,
+    "W20A05_TOTAL_BBMST_29_500": 1.3432270058681555,
+    "W20A05_TAIL_SHARE_PCT": 93.1187,
+    "TARGET_QS": [
+      29,
+      31,
+      37,
+      59,
+      97
+    ]
+  },
+  "rigor_summary": {
+    "method_a_continuous_prekopa_M3": "100% RIGOROUS NO-GO (0.0000% cut): For unbounded nonnegative real X >= 0 with E[X] <= mu, E[X^2] <= M_2, E[X^3] <= M_3, the Stieltjes-Hankel conditions decouple p = P(X > 0) from M_3. Cauchy-Schwarz P(X > 0) >= mu^2 / M_2 is globally sharp.",
+    "method_a_discrete_boros_prekopa_LP": "100% RIGOROUS on integer-valued N in {0..K} with exact moments (S_1, S_2, S_3). Using only an UPPER bound S_3 <= S_3_hi matches Dawson-Sankoff (0% extra cut over DS) whenever the extremal DS support {0, k, k+1} already has C(j,3) <= S_3_hi. With equality S_3 == S_3_hi (or lower bound on S_3), it beats DS by a small margin.",
+    "method_b_dawson_sankoff_kwerel": "100% RIGOROUS on integer-valued N >= 0 with S_1 = E[N], S_2 = E[C(N,2)]. NOT directly applicable to W20A-02's weighted moments (since m2/mu_rho in [0.236, 0.469] < 1 violates E[N^2] >= E[N]). On integer-valued C1/C2/C3 benchmarks, Dawson-Sankoff cuts the BBMST/Scarf bound substantially (15-90% depending on S_2/S_1), but requires switching the proof from continuous weighted X to unweighted integer count N.",
+    "method_c_generalized_scarf_paley_zygmund_M3": "100% RIGOROUS NO-GO on continuous X >= 0 (both Holder(1,3) and Holder(2,3) are analytically <= Cauchy-Schwarz mu^2 / M_2 whenever mu * M_3 >= M_2^2). Only beats BBMST via discrete integrality (Dawson-Sankoff / Boros-Prekopa).",
+    "w20a02_compatibility_warning": "CRITICAL STRUCTURAL FINDING: For ALL 5 target primes (q = 29, 31, 37, 59, 97), W20A-02 has m2 < mu_rho (ratio 0.236 to 0.457). Therefore the W20A-02 random variable is NOT integer-valued (or m2 is already a reduced residual). Applying Dawson-Sankoff directly to (mu_rho, m2) is invalid without first reframing the sieve to an integer count N."
+  },
+  "prime_results": [
+    {
+      "q": 29,
+      "w20a02_exact": {
+        "mu_unif": 0.09592095697363386,
+        "mu_rho": 0.07783776924153903,
+        "m2_d2p_d4all": 0.01839511763072015,
+        "m2_over_mu_rho": 0.236326,
+        "m2_lt_mu_rho": true,
+        "mu_star": 0.06131705876906716,
+        "bbmst_w20": 0.03606885809945127,
+        "scarf_unif_w20": 0.03606885809945127,
+        "scarf_rho_w20": 0.03606885809945127,
+        "mode_rho": "BBMST_CLAMP_MU_GE_STAR",
+        "cut_w20_scf_rho_vs_bbmst_pct": 0.0,
+        "p_cs_lower_at_mu_rho": 0.3293655654792291,
+        "holder_13_sq_vs_cs_sq_ratio": 0.5,
+        "holder_23_vs_cs_ratio": 0.25
+      },
+      "continuous_3moment_nogo": {
+        "feasible_stieltjes": true,
+        "p_cs_lower_bound": 0.3293655654792291,
+        "x_star_support": 0.23632637227356948,
+        "x_star_lt_1": true,
+        "m3_min_hankel_m2sq_over_mu": 0.004347251417213671,
+        "m3_excess_slack": 0.004347251417213671,
+        "cut_vs_cauchy_schwarz_pct": 0.0,
+        "proof_note": "100% rigorous NO-GO: Hankel matrices H1=[[p,mu],[mu,m2]]>=0 and H2=[[mu,m2],[m2,m3]]>=0 decouple p from m3. Adding mass eps->0 at x_eps = ((m3 - m2^2/mu)/eps)^(1/3) matches E[X^3]=m3 while shifting E[X] and E[X^2] by O(eps^{2/3}), O(eps^{1/3}) -> 0."
+      },
+      "discrete_integer_scenarios": [
+        {
+          "scenario": "C1_poisson_indep",
+          "s1": 0.077838,
+          "s2": 0.003029,
+          "s3_hi": 7.9e-05,
+          "m2_integer_E_N2": 0.083896,
+          "bbmst_on_int_m2": 0.16450196078431373,
+          "scarf_on_int_m2": 0.07882986374446795,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.07221743878134834,
+          "p_dawson_sankoff_lower": 0.074809,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0772322,
+          "b_dawson_sankoff": 0.0783725294117647,
+          "cut_ds_vs_bbmst_pct": 52.3577,
+          "cut_ds_vs_scarf_pct": 0.5802,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.074809,
+          "lp_s3_le_support": [
+            [
+              0,
+              "925191/1000000"
+            ],
+            [
+              1,
+              "3589/50000"
+            ],
+            [
+              2,
+              "3029/1000000"
+            ]
+          ],
+          "b_lp_s3_le": 0.0783725294117647,
+          "cut_lp_s3_le_vs_scf_pct": 0.5802,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0748327,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "9251673/10000000"
+            ],
+            [
+              1,
+              "107749/1500000"
+            ],
+            [
+              2,
+              "4799/1600000"
+            ],
+            [
+              10,
+              "79/120000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.07836834705882353,
+          "cut_lp_s3_eq_vs_scf_pct": 0.5855,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0053
+        },
+        {
+          "scenario": "C2_overdispersed_1p5x",
+          "s1": 0.077838,
+          "s2": 0.009088,
+          "s3_hi": 0.002122,
+          "m2_integer_E_N2": 0.096014,
+          "bbmst_on_int_m2": 0.18826274509803922,
+          "scarf_on_int_m2": 0.08043832572700794,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.06310282088028829,
+          "p_dawson_sankoff_lower": 0.06875,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0760204,
+          "b_dawson_sankoff": 0.07944176470588235,
+          "cut_ds_vs_bbmst_pct": 57.8027,
+          "cut_ds_vs_scarf_pct": 1.2389,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.06875,
+          "lp_s3_le_support": [
+            [
+              0,
+              "149/160"
+            ],
+            [
+              1,
+              "29831/500000"
+            ],
+            [
+              2,
+              "142/15625"
+            ]
+          ],
+          "b_lp_s3_le": 0.07944176470588235,
+          "cut_lp_s3_le_vs_scf_pct": 1.2389,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0693866,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "4653067/5000000"
+            ],
+            [
+              1,
+              "18323/300000"
+            ],
+            [
+              2,
+              "33169/4000000"
+            ],
+            [
+              10,
+              "1061/60000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.07932942352941176,
+          "cut_lp_s3_eq_vs_scf_pct": 1.3786,
+          "cut_lp_s3_eq_vs_ds_pct": 0.1414
+        },
+        {
+          "scenario": "C3_w20_m2_as_pair_collision",
+          "s1": 0.077838,
+          "s2": 0.009198,
+          "s3_hi": 0.001432,
+          "m2_integer_E_N2": 0.096234,
+          "bbmst_on_int_m2": 0.18869411764705882,
+          "scarf_on_int_m2": 0.08046378319757357,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.06295856188041649,
+          "p_dawson_sankoff_lower": 0.06864,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0759984,
+          "b_dawson_sankoff": 0.07946117647058823,
+          "cut_ds_vs_bbmst_pct": 57.8889,
+          "cut_ds_vs_scarf_pct": 1.246,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.06864,
+          "lp_s3_le_support": [
+            [
+              0,
+              "5821/6250"
+            ],
+            [
+              1,
+              "29721/500000"
+            ],
+            [
+              2,
+              "4599/500000"
+            ]
+          ],
+          "b_lp_s3_le": 0.07946117647058823,
+          "cut_lp_s3_le_vs_scf_pct": 1.246,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0690696,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "1163663/1250000"
+            ],
+            [
+              1,
+              "18119/300000"
+            ],
+            [
+              2,
+              "8661/1000000"
+            ],
+            [
+              10,
+              "179/15000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.07938536470588235,
+          "cut_lp_s3_eq_vs_scf_pct": 1.3403,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0954
+        }
+      ]
+    },
+    {
+      "q": 31,
+      "w20a02_exact": {
+        "mu_unif": 0.059369189856130634,
+        "mu_rho": 0.04755043672643,
+        "m2_d2p_d4all": 0.015748623951186917,
+        "m2_over_mu_rho": 0.331198,
+        "m2_lt_mu_rho": true,
+        "mu_star": 0.052495413170623055,
+        "bbmst_w20": 0.030879654806248855,
+        "scarf_unif_w20": 0.030879654806248855,
+        "scarf_rho_w20": 0.0306056500038265,
+        "mode_rho": "SCARF_RATIONAL_ACTIVE",
+        "cut_w20_scf_rho_vs_bbmst_pct": 0.8873,
+        "p_cs_lower_at_mu_rho": 0.14357089482118318,
+        "holder_13_sq_vs_cs_sq_ratio": 0.5,
+        "holder_23_vs_cs_ratio": 0.25
+      },
+      "continuous_3moment_nogo": {
+        "feasible_stieltjes": true,
+        "p_cs_lower_bound": 0.14357089482118318,
+        "x_star_support": 0.3311983030101876,
+        "x_star_lt_1": true,
+        "m3_min_hankel_m2sq_over_mu": 0.005215917527378703,
+        "m3_excess_slack": 0.005215917527378703,
+        "cut_vs_cauchy_schwarz_pct": 0.0,
+        "proof_note": "100% rigorous NO-GO: Hankel matrices H1=[[p,mu],[mu,m2]]>=0 and H2=[[mu,m2],[m2,m3]]>=0 decouple p from m3. Adding mass eps->0 at x_eps = ((m3 - m2^2/mu)/eps)^(1/3) matches E[X^3]=m3 while shifting E[X] and E[X^2] by O(eps^{2/3}), O(eps^{1/3}) -> 0."
+      },
+      "discrete_integer_scenarios": [
+        {
+          "scenario": "C1_poisson_indep",
+          "s1": 0.04755,
+          "s2": 0.001131,
+          "s3_hi": 1.8e-05,
+          "m2_integer_E_N2": 0.049812,
+          "bbmst_on_int_m2": 0.09767058823529412,
+          "scarf_on_int_m2": 0.04793104956991228,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.045390719103830406,
+          "p_dawson_sankoff_lower": 0.046419,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0473238,
+          "b_dawson_sankoff": 0.04774958823529412,
+          "cut_ds_vs_bbmst_pct": 51.1116,
+          "cut_ds_vs_scarf_pct": 0.3786,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.046419,
+          "lp_s3_le_support": [
+            [
+              0,
+              "953581/1000000"
+            ],
+            [
+              1,
+              "5661/125000"
+            ],
+            [
+              2,
+              "1131/1000000"
+            ]
+          ],
+          "b_lp_s3_le": 0.04774958823529412,
+          "cut_lp_s3_le_vs_scf_pct": 0.3786,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0464244,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "2383939/2500000"
+            ],
+            [
+              1,
+              "453/10000"
+            ],
+            [
+              2,
+              "4497/4000000"
+            ],
+            [
+              10,
+              "3/20000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.047748635294117645,
+          "cut_lp_s3_eq_vs_scf_pct": 0.3806,
+          "cut_lp_s3_eq_vs_ds_pct": 0.002
+        },
+        {
+          "scenario": "C2_overdispersed_1p5x",
+          "s1": 0.04755,
+          "s2": 0.003392,
+          "s3_hi": 0.000484,
+          "m2_integer_E_N2": 0.054334,
+          "bbmst_on_int_m2": 0.10653725490196078,
+          "scarf_on_int_m2": 0.04859770017257096,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.04161303235543122,
+          "p_dawson_sankoff_lower": 0.044158,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0468716,
+          "b_dawson_sankoff": 0.04814858823529412,
+          "cut_ds_vs_bbmst_pct": 54.8059,
+          "cut_ds_vs_scarf_pct": 0.9241,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.044158,
+          "lp_s3_le_support": [
+            [
+              0,
+              "477921/500000"
+            ],
+            [
+              1,
+              "20383/500000"
+            ],
+            [
+              2,
+              "53/15625"
+            ]
+          ],
+          "b_lp_s3_le": 0.04814858823529412,
+          "cut_lp_s3_le_vs_scf_pct": 0.9241,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0443032,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "1194621/1250000"
+            ],
+            [
+              1,
+              "61633/1500000"
+            ],
+            [
+              2,
+              "6421/2000000"
+            ],
+            [
+              10,
+              "121/30000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.04812296470588235,
+          "cut_lp_s3_eq_vs_scf_pct": 0.9769,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0532
+        },
+        {
+          "scenario": "C3_w20_m2_as_pair_collision",
+          "s1": 0.04755,
+          "s2": 0.007874,
+          "s3_hi": 0.000749,
+          "m2_integer_E_N2": 0.063298,
+          "bbmst_on_int_m2": 0.12411372549019607,
+          "scarf_on_int_m2": 0.04963765280196568,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.03571996745552782,
+          "p_dawson_sankoff_lower": 0.039676,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0459752,
+          "b_dawson_sankoff": 0.04893952941176471,
+          "cut_ds_vs_bbmst_pct": 60.5688,
+          "cut_ds_vs_scarf_pct": 1.4064,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.039676,
+          "lp_s3_le_support": [
+            [
+              0,
+              "240081/250000"
+            ],
+            [
+              1,
+              "15901/500000"
+            ],
+            [
+              2,
+              "3937/500000"
+            ]
+          ],
+          "b_lp_s3_le": 0.04893952941176471,
+          "cut_lp_s3_le_vs_scf_pct": 1.4064,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0399007,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "9600993/10000000"
+            ],
+            [
+              1,
+              "12113/375000"
+            ],
+            [
+              2,
+              "12149/1600000"
+            ],
+            [
+              10,
+              "749/120000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.04889987647058824,
+          "cut_lp_s3_eq_vs_scf_pct": 1.4863,
+          "cut_lp_s3_eq_vs_ds_pct": 0.081
+        }
+      ]
+    },
+    {
+      "q": 37,
+      "w20a02_exact": {
+        "mu_unif": 0.06093400493093685,
+        "mu_rho": 0.052883557593602915,
+        "m2_d2p_d4all": 0.01569934072051448,
+        "m2_over_mu_rho": 0.296866,
+        "m2_lt_mu_rho": true,
+        "mu_star": 0.052331135735048266,
+        "bbmst_w20": 0.030783021020616627,
+        "scarf_unif_w20": 0.030783021020616627,
+        "scarf_rho_w20": 0.030783021020616627,
+        "mode_rho": "BBMST_CLAMP_MU_GE_STAR",
+        "cut_w20_scf_rho_vs_bbmst_pct": 0.0,
+        "p_cs_lower_at_mu_rho": 0.17813936989732823,
+        "holder_13_sq_vs_cs_sq_ratio": 0.5,
+        "holder_23_vs_cs_ratio": 0.25
+      },
+      "continuous_3moment_nogo": {
+        "feasible_stieltjes": true,
+        "p_cs_lower_bound": 0.17813936989732823,
+        "x_star_support": 0.2968661987750529,
+        "x_star_lt_1": true,
+        "m3_min_hankel_m2sq_over_mu": 0.004660603602973533,
+        "m3_excess_slack": 0.004660603602973533,
+        "cut_vs_cauchy_schwarz_pct": 0.0,
+        "proof_note": "100% rigorous NO-GO: Hankel matrices H1=[[p,mu],[mu,m2]]>=0 and H2=[[mu,m2],[m2,m3]]>=0 decouple p from m3. Adding mass eps->0 at x_eps = ((m3 - m2^2/mu)/eps)^(1/3) matches E[X^3]=m3 while shifting E[X] and E[X^2] by O(eps^{2/3}), O(eps^{1/3}) -> 0."
+      },
+      "discrete_integer_scenarios": [
+        {
+          "scenario": "C1_poisson_indep",
+          "s1": 0.052884,
+          "s2": 0.001398,
+          "s3_hi": 2.5e-05,
+          "m2_integer_E_N2": 0.05568,
+          "bbmst_on_int_m2": 0.10917647058823529,
+          "scarf_on_int_m2": 0.053352634837728195,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.050228402586206894,
+          "p_dawson_sankoff_lower": 0.051486,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0526044,
+          "b_dawson_sankoff": 0.05313070588235294,
+          "cut_ds_vs_bbmst_pct": 51.335,
+          "cut_ds_vs_scarf_pct": 0.416,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.051486,
+          "lp_s3_le_support": [
+            [
+              0,
+              "474257/500000"
+            ],
+            [
+              1,
+              "6261/125000"
+            ],
+            [
+              2,
+              "699/500000"
+            ]
+          ],
+          "b_lp_s3_le": 0.05313070588235294,
+          "cut_lp_s3_le_vs_scf_pct": 0.416,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0514935,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "1897013/2000000"
+            ],
+            [
+              1,
+              "75157/1500000"
+            ],
+            [
+              2,
+              "11109/8000000"
+            ],
+            [
+              10,
+              "1/4800000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.05312938235294118,
+          "cut_lp_s3_eq_vs_scf_pct": 0.4184,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0025
+        },
+        {
+          "scenario": "C2_overdispersed_1p5x",
+          "s1": 0.052884,
+          "s2": 0.004195,
+          "s3_hi": 0.000666,
+          "m2_integer_E_N2": 0.061274,
+          "bbmst_on_int_m2": 0.12014509803921569,
+          "scarf_on_int_m2": 0.05416185730057274,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.0456428086300878,
+          "p_dawson_sankoff_lower": 0.048689,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.052045,
+          "b_dawson_sankoff": 0.05362429411764706,
+          "cut_ds_vs_bbmst_pct": 55.3671,
+          "cut_ds_vs_scarf_pct": 0.9925,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.048689,
+          "lp_s3_le_support": [
+            [
+              0,
+              "951311/1000000"
+            ],
+            [
+              1,
+              "22247/500000"
+            ],
+            [
+              2,
+              "839/200000"
+            ]
+          ],
+          "b_lp_s3_le": 0.05362429411764706,
+          "cut_lp_s3_le_vs_scf_pct": 0.9925,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0488888,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "1188889/1250000"
+            ],
+            [
+              1,
+              "22469/500000"
+            ],
+            [
+              2,
+              "15781/4000000"
+            ],
+            [
+              10,
+              "111/20000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.05358903529411765,
+          "cut_lp_s3_eq_vs_scf_pct": 1.0576,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0658
+        },
+        {
+          "scenario": "C3_w20_m2_as_pair_collision",
+          "s1": 0.052884,
+          "s2": 0.00785,
+          "s3_hi": 0.00083,
+          "m2_integer_E_N2": 0.068584,
+          "bbmst_on_int_m2": 0.13447843137254903,
+          "scarf_on_int_m2": 0.055020355246636156,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.04077798693572845,
+          "p_dawson_sankoff_lower": 0.045034,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.051314,
+          "b_dawson_sankoff": 0.05426929411764706,
+          "cut_ds_vs_bbmst_pct": 59.6446,
+          "cut_ds_vs_scarf_pct": 1.3651,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.045034,
+          "lp_s3_le_support": [
+            [
+              0,
+              "477483/500000"
+            ],
+            [
+              1,
+              "581/15625"
+            ],
+            [
+              2,
+              "157/20000"
+            ]
+          ],
+          "b_lp_s3_le": 0.05426929411764706,
+          "cut_lp_s3_le_vs_scf_pct": 1.3651,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.045283,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "954717/1000000"
+            ],
+            [
+              1,
+              "28303/750000"
+            ],
+            [
+              2,
+              "6031/800000"
+            ],
+            [
+              10,
+              "83/12000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.05422535294117647,
+          "cut_lp_s3_eq_vs_scf_pct": 1.4449,
+          "cut_lp_s3_eq_vs_ds_pct": 0.081
+        }
+      ]
+    },
+    {
+      "q": 59,
+      "w20a02_exact": {
+        "mu_unif": 0.033887300249761755,
+        "mu_rho": 0.029130164460161846,
+        "m2_d2p_d4all": 0.013309539423742564,
+        "m2_over_mu_rho": 0.456899,
+        "m2_lt_mu_rho": true,
+        "mu_star": 0.04436513141247521,
+        "bbmst_w20": 0.026097136124985418,
+        "scarf_unif_w20": 0.024641502435418194,
+        "scarf_rho_w20": 0.023019676673908827,
+        "mode_rho": "SCARF_RATIONAL_ACTIVE",
+        "cut_w20_scf_rho_vs_bbmst_pct": 11.7923,
+        "p_cs_lower_at_mu_rho": 0.06375626191559561,
+        "holder_13_sq_vs_cs_sq_ratio": 0.5,
+        "holder_23_vs_cs_ratio": 0.25
+      },
+      "continuous_3moment_nogo": {
+        "feasible_stieltjes": true,
+        "p_cs_lower_bound": 0.06375626191559561,
+        "x_star_support": 0.45689887683073577,
+        "x_star_lt_1": true,
+        "m3_min_hankel_m2sq_over_mu": 0.006081113613842375,
+        "m3_excess_slack": 0.006081113613842375,
+        "cut_vs_cauchy_schwarz_pct": 0.0,
+        "proof_note": "100% rigorous NO-GO: Hankel matrices H1=[[p,mu],[mu,m2]]>=0 and H2=[[mu,m2],[m2,m3]]>=0 decouple p from m3. Adding mass eps->0 at x_eps = ((m3 - m2^2/mu)/eps)^(1/3) matches E[X^3]=m3 while shifting E[X] and E[X^2] by O(eps^{2/3}), O(eps^{1/3}) -> 0."
+      },
+      "discrete_integer_scenarios": [
+        {
+          "scenario": "C1_poisson_indep",
+          "s1": 0.02913,
+          "s2": 0.000424,
+          "s3_hi": 4e-06,
+          "m2_integer_E_N2": 0.029978,
+          "bbmst_on_int_m2": 0.058780392156862746,
+          "scarf_on_int_m2": 0.02927541393100038,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.028305987724331176,
+          "p_dawson_sankoff_lower": 0.028706,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0290452,
+          "b_dawson_sankoff": 0.029204823529411766,
+          "cut_ds_vs_bbmst_pct": 50.3154,
+          "cut_ds_vs_scarf_pct": 0.2411,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.028706,
+          "lp_s3_le_support": [
+            [
+              0,
+              "485647/500000"
+            ],
+            [
+              1,
+              "14141/500000"
+            ],
+            [
+              2,
+              "53/125000"
+            ]
+          ],
+          "b_lp_s3_le": 0.029204823529411766,
+          "cut_lp_s3_le_vs_scf_pct": 0.2411,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0287072,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "303529/312500"
+            ],
+            [
+              1,
+              "42427/1500000"
+            ],
+            [
+              2,
+              "169/400000"
+            ],
+            [
+              10,
+              "1/30000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.029204611764705884,
+          "cut_lp_s3_eq_vs_scf_pct": 0.2418,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0007
+        },
+        {
+          "scenario": "C2_overdispersed_1p5x",
+          "s1": 0.02913,
+          "s2": 0.001273,
+          "s3_hi": 0.000111,
+          "m2_integer_E_N2": 0.031676,
+          "bbmst_on_int_m2": 0.062109803921568625,
+          "scarf_on_int_m2": 0.029543181514302904,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.02678863808561687,
+          "p_dawson_sankoff_lower": 0.027857,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0288754,
+          "b_dawson_sankoff": 0.02935464705882353,
+          "cut_ds_vs_bbmst_pct": 52.7375,
+          "cut_ds_vs_scarf_pct": 0.6382,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.027857,
+          "lp_s3_le_support": [
+            [
+              0,
+              "972143/1000000"
+            ],
+            [
+              1,
+              "3323/125000"
+            ],
+            [
+              2,
+              "1273/1000000"
+            ]
+          ],
+          "b_lp_s3_le": 0.02935464705882353,
+          "cut_lp_s3_le_vs_scf_pct": 0.6382,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0278903,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "9721097/10000000"
+            ],
+            [
+              1,
+              "13329/500000"
+            ],
+            [
+              2,
+              "9851/8000000"
+            ],
+            [
+              10,
+              "37/40000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.029348770588235294,
+          "cut_lp_s3_eq_vs_scf_pct": 0.6581,
+          "cut_lp_s3_eq_vs_ds_pct": 0.02
+        },
+        {
+          "scenario": "C3_w20_m2_as_pair_collision",
+          "s1": 0.02913,
+          "s2": 0.006655,
+          "s3_hi": 0.000388,
+          "m2_integer_E_N2": 0.04244,
+          "bbmst_on_int_m2": 0.0832156862745098,
+          "scarf_on_int_m2": 0.030742187309419525,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.01999427191328935,
+          "p_dawson_sankoff_lower": 0.022475,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.027799,
+          "b_dawson_sankoff": 0.030304411764705882,
+          "cut_ds_vs_bbmst_pct": 63.5833,
+          "cut_ds_vs_scarf_pct": 1.424,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.022475,
+          "lp_s3_le_support": [
+            [
+              0,
+              "39101/40000"
+            ],
+            [
+              1,
+              "791/50000"
+            ],
+            [
+              2,
+              "1331/200000"
+            ]
+          ],
+          "b_lp_s3_le": 0.030304411764705882,
+          "cut_lp_s3_le_vs_scf_pct": 1.424,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0225914,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "4887043/5000000"
+            ],
+            [
+              1,
+              "12059/750000"
+            ],
+            [
+              2,
+              "13019/2000000"
+            ],
+            [
+              10,
+              "97/30000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.030283870588235295,
+          "cut_lp_s3_eq_vs_scf_pct": 1.4908,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0678
+        }
+      ]
+    },
+    {
+      "q": 97,
+      "w20a02_exact": {
+        "mu_unif": 0.030806641401898472,
+        "mu_rho": 0.024868398942591494,
+        "m2_d2p_d4all": 0.011189248600853291,
+        "m2_over_mu_rho": 0.449938,
+        "m2_lt_mu_rho": true,
+        "mu_star": 0.037297495336177634,
+        "bbmst_w20": 0.02193970313892802,
+        "scarf_unif_w20": 0.02127523359059222,
+        "scarf_rho_w20": 0.019503292301139105,
+        "mode_rho": "SCARF_RATIONAL_ACTIVE",
+        "cut_w20_scf_rho_vs_bbmst_pct": 11.105,
+        "p_cs_lower_at_mu_rho": 0.05527066991082169,
+        "holder_13_sq_vs_cs_sq_ratio": 0.5,
+        "holder_23_vs_cs_ratio": 0.25
+      },
+      "continuous_3moment_nogo": {
+        "feasible_stieltjes": true,
+        "p_cs_lower_bound": 0.05527066991082169,
+        "x_star_support": 0.4499384390078181,
+        "x_star_lt_1": true,
+        "m3_min_hankel_m2sq_over_mu": 0.005034473049138342,
+        "m3_excess_slack": 0.005034473049138342,
+        "cut_vs_cauchy_schwarz_pct": 0.0,
+        "proof_note": "100% rigorous NO-GO: Hankel matrices H1=[[p,mu],[mu,m2]]>=0 and H2=[[mu,m2],[m2,m3]]>=0 decouple p from m3. Adding mass eps->0 at x_eps = ((m3 - m2^2/mu)/eps)^(1/3) matches E[X^3]=m3 while shifting E[X] and E[X^2] by O(eps^{2/3}), O(eps^{1/3}) -> 0."
+      },
+      "discrete_integer_scenarios": [
+        {
+          "scenario": "C1_poisson_indep",
+          "s1": 0.024868,
+          "s2": 0.000309,
+          "s3_hi": 3e-06,
+          "m2_integer_E_N2": 0.025486,
+          "bbmst_on_int_m2": 0.04997254901960784,
+          "scarf_on_int_m2": 0.024974414298969214,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.02426498563917445,
+          "p_dawson_sankoff_lower": 0.024559,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0248062,
+          "b_dawson_sankoff": 0.024922529411764704,
+          "cut_ds_vs_bbmst_pct": 50.1276,
+          "cut_ds_vs_scarf_pct": 0.2078,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.024559,
+          "lp_s3_le_support": [
+            [
+              0,
+              "975441/1000000"
+            ],
+            [
+              1,
+              "97/4000"
+            ],
+            [
+              2,
+              "309/1000000"
+            ]
+          ],
+          "b_lp_s3_le": 0.024922529411764704,
+          "cut_lp_s3_le_vs_scf_pct": 0.2078,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0245599,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "9754401/10000000"
+            ],
+            [
+              1,
+              "6063/250000"
+            ],
+            [
+              2,
+              "2463/8000000"
+            ],
+            [
+              10,
+              "1/40000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.024922370588235293,
+          "cut_lp_s3_eq_vs_scf_pct": 0.2084,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0006
+        },
+        {
+          "scenario": "C2_overdispersed_1p5x",
+          "s1": 0.024868,
+          "s2": 0.000928,
+          "s3_hi": 6.9e-05,
+          "m2_integer_E_N2": 0.026724,
+          "bbmst_on_int_m2": 0.0524,
+          "scarf_on_int_m2": 0.025172782271058403,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.023140900464002395,
+          "p_dawson_sankoff_lower": 0.02394,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.0246824,
+          "b_dawson_sankoff": 0.025031764705882354,
+          "cut_ds_vs_bbmst_pct": 52.2295,
+          "cut_ds_vs_scarf_pct": 0.5602,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.02394,
+          "lp_s3_le_support": [
+            [
+              0,
+              "48803/50000"
+            ],
+            [
+              1,
+              "5753/250000"
+            ],
+            [
+              2,
+              "29/31250"
+            ]
+          ],
+          "b_lp_s3_le": 0.025031764705882354,
+          "cut_lp_s3_le_vs_scf_pct": 0.5602,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0239607,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "9760393/10000000"
+            ],
+            [
+              1,
+              "11529/500000"
+            ],
+            [
+              2,
+              "7217/8000000"
+            ],
+            [
+              10,
+              "23/40000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.02502811176470588,
+          "cut_lp_s3_eq_vs_scf_pct": 0.5747,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0146
+        },
+        {
+          "scenario": "C3_w20_m2_as_pair_collision",
+          "s1": 0.024868,
+          "s2": 0.005595,
+          "s3_hi": 0.000278,
+          "m2_integer_E_N2": 0.036058,
+          "bbmst_on_int_m2": 0.07070196078431372,
+          "scarf_on_int_m2": 0.026229888787019606,
+          "scarf_mode": "SCARF_RATIONAL_ACTIVE",
+          "p_cs_lower": 0.017150630206888902,
+          "p_dawson_sankoff_lower": 0.019273,
+          "dawson_sankoff_k": 1,
+          "dawson_sankoff_coeffs": [
+            "1",
+            "-1"
+          ],
+          "p_kwerel_upper_m10": 0.023749,
+          "b_dawson_sankoff": 0.02585535294117647,
+          "cut_ds_vs_bbmst_pct": 63.4305,
+          "cut_ds_vs_scarf_pct": 1.4279,
+          "lp_s3_le_status": "OPTIMAL",
+          "p_lp_s3_le": 0.019273,
+          "lp_s3_le_support": [
+            [
+              0,
+              "980727/1000000"
+            ],
+            [
+              1,
+              "6839/500000"
+            ],
+            [
+              2,
+              "1119/200000"
+            ]
+          ],
+          "b_lp_s3_le": 0.02585535294117647,
+          "cut_lp_s3_le_vs_scf_pct": 1.4279,
+          "lp_s3_eq_status": "OPTIMAL",
+          "p_lp_s3_eq": 0.0193564,
+          "lp_s3_eq_support": [
+            [
+              0,
+              "2451609/2500000"
+            ],
+            [
+              1,
+              "4159/300000"
+            ],
+            [
+              2,
+              "21963/4000000"
+            ],
+            [
+              10,
+              "139/60000000"
+            ]
+          ],
+          "b_lp_s3_eq": 0.025840635294117648,
+          "cut_lp_s3_eq_vs_scf_pct": 1.484,
+          "cut_lp_s3_eq_vs_ds_pct": 0.0569
+        }
+      ]
+    }
+  ]
+}

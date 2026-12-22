@@ -1,0 +1,37 @@
+Wave 18A-03 Independent Complete GMP/Exact Cube Cofactor Census
+Timestamp (UTC): 2026-12-22T09:04:41.981184+00:00
+Compiler: g++ (Debian 12.2.0-14+deb12u1) 12.2.0 (-O3 -std=c++17 -fopenmp -lgmpxx -lgmp)
+GMP: libgmp-dev 2:6.2.1+dfsg1-1.1 / libgmp10 2:6.2.1+dfsg1-1.1
+
+--- Run 1: Newest 225k delta orders (unmodified cube_cofactor.cpp) ---
+cofactors 5000
+cofactors 10000
+PASS 12568 primitive gcd cofactors
+Wall: 80.590s | User: 59.891s | Sys: 0.013s | checked=12568 passed=12568 failed=0
+
+--- Run 2: Prior (40k, 200k] orders (cube_cofactor_fast.cpp, exact modular powm identity, 2 threads) ---
+cofactors 5000
+cofactors 10000
+cofactors 15000
+cofactors 20000
+cofactors 25000
+cofactors 30000
+cofactors 35000
+cofactors 40000
+cofactors 45000
+cofactors 50000
+cofactors 55000
+cofactors 60000
+cofactors 65000
+cofactors 70000
+PASS 70700 primitive gcd cofactors
+Wall: 412.706s | User: 184.317s | Sys: 0.030s | checked=70700 passed=70700 failed=0
+
+--- Combined Partition Check ---
+PASS exact disjoint partition: 70700 + 12568 == 83268
+Combined (40,000, 225,000]: checked=83268 passed=83268 failed=0 listed_primes=12546
+
+--- Inherited <= 40,000 Pool Check ---
+order35000_pool.txt: count=5713, unique=5713, min_order=4, max_order=34996, in_(35000,40000]=0, sha256=ce8a60108021e25ecae8a43ca11ac14851ee047398803b5147898d3ad7d96f5e
+
+Report SHA-256: a5e3ea522f66d916a1ba4c9e4df77fa132aca13eed9139f14f172e81bafcd308

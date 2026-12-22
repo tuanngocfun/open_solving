@@ -1,0 +1,32 @@
+{
+  "X": 50000000,
+  "S": "1000000000000000000000000",
+  "prime_count": 3001134,
+  "prod": "3370970502813701229545391214",
+  "raw50": "1378295643518737682767",
+  "raw60": "1191076477121806498973",
+  "rem_ceil_1e12": 87635538,
+  "cutoffs": {
+    "Codex anchor 73423/2257": {
+      "q0_prime": 45691,
+      "q0_prev_prime": 45677,
+      "total_at_q0_ceil_1e12": 99983204410,
+      "total_at_prev_ceil_1e12": 100000745118,
+      "total_at_50k_ceil_1e12": 93506967501
+    },
+    "W15A-02 exact 65500/2257": {
+      "q0_prime": 39209,
+      "q0_prev_prime": 39199,
+      "total_at_q0_ceil_1e12": 99988837744,
+      "total_at_prev_ceil_1e12": 100009036435,
+      "total_at_50k_ceil_1e12": 83416727338
+    },
+    "W15B-04 coupled exact": {
+      "q0_prime": 37321,
+      "q0_prev_prime": 37313,
+      "total_at_q0_ceil_1e12": 99990900997,
+      "total_at_prev_ceil_1e12": 100012051227,
+      "total_at_50k_ceil_1e12": 80439291744
+    }
+  }
+}

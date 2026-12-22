@@ -1,0 +1,3 @@
+cofactors 5000
+prime_square_orders 0
+PASS 5000 primitive gcd cofactors

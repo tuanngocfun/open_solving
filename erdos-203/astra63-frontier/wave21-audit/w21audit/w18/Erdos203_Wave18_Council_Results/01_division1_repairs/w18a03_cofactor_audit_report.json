@@ -1,0 +1,138 @@
+{
+  "task": "Wave 18A-03 (Division I \u2014 Independent Complete GMP/Exact Cube Cofactor Census)",
+  "timestamp_utc": "2026-12-22T09:04:41.981184+00:00",
+  "environment": {
+    "cpu_cores": 2,
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8481C",
+    "compiler": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0",
+    "compile_flags": "-O3 -std=c++17 -fopenmp -lgmpxx -lgmp",
+    "libgmp_dev": "2:6.2.1+dfsg1-1.1",
+    "libgmp10": "2:6.2.1+dfsg1-1.1",
+    "note_gmpxx_install": "libgmp10 was preinstalled; libgmp-dev (providing gmpxx.h) was installed via apt-get."
+  },
+  "verification_runs": {
+    "delta_225k_orig_binary": {
+      "binary": "/working_dir/c_7ba649e06705e4a9/cube_cofactor_orig",
+      "source": "/working_dir/c_f1747e554a7d588a/wave18_council/cube_cofactor.cpp",
+      "input": "/working_dir/c_7ba649e06705e4a9/orders_delta_12568.txt",
+      "description": "All newest 225k delta raw_exc orders (outside 200k raw_exc set, in (40,000, 225,000])",
+      "checked": 12568,
+      "passed": 12568,
+      "failed": 0,
+      "unfactored": 0,
+      "missing": 0,
+      "primes_in_subset": 1885,
+      "orders_with_primes": 1765,
+      "threads": "4 (hardcoded in original cube_cofactor.cpp pragma)",
+      "elapsed_wall_s": 80.59,
+      "elapsed_user_s": 59.891,
+      "elapsed_sys_s": 0.013,
+      "status": "PASS"
+    },
+    "prev_40k_200k_fast_binary": {
+      "binary": "/working_dir/c_7ba649e06705e4a9/cube_cofactor_fast",
+      "source": "/working_dir/c_7ba649e06705e4a9/cube_cofactor_fast.cpp",
+      "input": "/working_dir/c_7ba649e06705e4a9/orders_prev_70700.txt",
+      "description": "All prior (40,000, 200,000] universal raw_exc orders; exact identity gcd(r, 2^(e/q)-1) = gcd(r, (2^(e/q) mod r)-1) and mpz_divexact",
+      "checked": 70700,
+      "passed": 70700,
+      "failed": 0,
+      "unfactored": 0,
+      "missing": 0,
+      "threads": 2,
+      "elapsed_wall_s": 412.706,
+      "elapsed_user_s": 184.317,
+      "elapsed_sys_s": 0.03,
+      "status": "PASS"
+    },
+    "combined_universal_40k_225k": {
+      "partition_verified": "orders_delta_12568.txt (12,568) disjoint union orders_prev_70700.txt (70,700) == orders_universal_83268.txt (83,268)",
+      "checked": 83268,
+      "passed": 83268,
+      "failed": 0,
+      "unfactored": 0,
+      "missing": 0,
+      "total_listed_primes_40k_225k": 12546,
+      "orders_with_primes": 11667,
+      "max_raw_exc_order": 224595,
+      "total_wall_s": 493.296,
+      "total_user_s": 244.208,
+      "status": "PASS"
+    },
+    "equivalence_spot_check": {
+      "input": "/working_dir/c_7ba649e06705e4a9/sample_100.txt",
+      "orig_binary": "PASS 100 primitive gcd cofactors",
+      "fast_binary": "PASS 100 primitive gcd cofactors",
+      "status": "PASS"
+    }
+  },
+  "inherited_le_40k_check": {
+    "pool_file": "/working_dir/c_05ebc1c45a6b7b9d/artifacts/wave12_release/inputs/dependencies/mod36/order35000_pool.txt",
+    "pool_sha256": "ce8a60108021e25ecae8a43ca11ac14851ee047398803b5147898d3ad7d96f5e",
+    "pool_count": 5713,
+    "unique_primes": 5713,
+    "min_order": 4,
+    "max_order": 34996,
+    "orders_in_35001_40000_in_pool": 0,
+    "status": "PARTIAL_METADATA_ONLY",
+    "note": "order35000_pool.txt covers orders 4..34,996 only (5,713 primes). The (35,000, 40,000] band is NOT present in order35000_pool.txt and was NOT cofactor-checked here."
+  },
+  "checksums": {
+    "cube_cofactor_cpp_orig": {
+      "path": "/working_dir/c_f1747e554a7d588a/wave18_council/cube_cofactor.cpp",
+      "sha256": "83cf4b8f5d09a950ad3941387f1c8ce06d6de017c3ef0572d2a515e0eb321d60"
+    },
+    "check_cube_rows_py": {
+      "path": "/working_dir/c_f1747e554a7d588a/wave18_council/check_cube_rows.py",
+      "sha256": "f666b9f610f58deb10aa039a6845888e1ee3b40ad0c02d9f10ba94693db8b34f"
+    },
+    "cert_cube_universal_200k_complete": {
+      "path": "/working_dir/c_f1747e554a7d588a/wave16_pkg/02_cube_200k_8464/cert_cube_universal_200k_complete.json",
+      "sha256": "ffc405886aa29874c111a3f2a909ca27248fdd774fba6d6a7714e924763b305a"
+    },
+    "cert_cube_universal_225k_complete": {
+      "path": "/working_dir/c_f1747e554a7d588a/wave17_pkg/02_cube_225k_p37_8847/cert_cube_universal_225k_complete.json",
+      "sha256": "6e6249283baab56091ebe115667aa45e161724d99f38cbbad8cb72655631b674"
+    },
+    "new_primes_225k": {
+      "path": "/working_dir/c_f1747e554a7d588a/wave17_pkg/02_cube_225k_p37_8847/new_primes_225k.json",
+      "sha256": "5d44cec7bbca627d8cd94ebeb02e090dc94865a5a4e0a9f21ef9ec987b92f2f9"
+    },
+    "order35000_pool": {
+      "path": "/working_dir/c_05ebc1c45a6b7b9d/artifacts/wave12_release/inputs/dependencies/mod36/order35000_pool.txt",
+      "sha256": "ce8a60108021e25ecae8a43ca11ac14851ee047398803b5147898d3ad7d96f5e"
+    },
+    "cube_cofactor_fast_cpp": {
+      "path": "/working_dir/c_7ba649e06705e4a9/cube_cofactor_fast.cpp",
+      "sha256": "cc2cec097ffcb78db793cc2e91260439d80e942a294e31185025fb7b64e5e3f3"
+    },
+    "build_order_lists_py": {
+      "path": "/working_dir/c_7ba649e06705e4a9/build_order_lists.py",
+      "sha256": "43ff37370508766bb9efef5dc88893dbb005efedfac80695af404dc54cbd027b"
+    },
+    "orders_delta_12568_txt": {
+      "path": "/working_dir/c_7ba649e06705e4a9/orders_delta_12568.txt",
+      "sha256": "1d26712d1d5ce1a3881c39b0c53858efd773e1b1ffeb56d915c20f327e9ba9ae"
+    },
+    "orders_prev_70700_txt": {
+      "path": "/working_dir/c_7ba649e06705e4a9/orders_prev_70700.txt",
+      "sha256": "34ddb26fab7aebc2ce0fd1fcdaf24fc6e43fa402ff6a4a118d36e0131f4585bc"
+    },
+    "orders_universal_83268_txt": {
+      "path": "/working_dir/c_7ba649e06705e4a9/orders_universal_83268.txt",
+      "sha256": "a15b597399584bc9df3f01dac26267f185188a49419ed973b9979c5ab82ddecd"
+    },
+    "delta_12568_orig_log": {
+      "path": "/working_dir/c_7ba649e06705e4a9/delta_12568_orig.log",
+      "sha256": "7d4151d8108414a0aedeb349441baa768a01ea1b7b47ff7233285de9252cd2bd"
+    },
+    "prev_70700_fast_log": {
+      "path": "/working_dir/c_7ba649e06705e4a9/prev_70700_fast.log",
+      "sha256": "fa09b38cde6f4316305a523bdd434ec7b07dcf6718445a3ddcc82cade89828f3"
+    }
+  },
+  "unverified_or_gaps": [
+    "No independent GMP cofactor replay was performed for e <= 40,000 (order35000_pool.txt covers e <= 34,996 with 5,713 primes; (35,000, 40,000] is absent from that file).",
+    "This audit verifies the exact primitive gcd cofactor census for all 83,268 raw_exc orders in (40,000, 225,000] (cofactor == 1 after stripping lower-order divisors and the 12,546 listed primes). It does not re-prove the p37/192-orbit covering score or resolve the reserved_anchors=6 occupancy debit caveat."
+  ]
+}

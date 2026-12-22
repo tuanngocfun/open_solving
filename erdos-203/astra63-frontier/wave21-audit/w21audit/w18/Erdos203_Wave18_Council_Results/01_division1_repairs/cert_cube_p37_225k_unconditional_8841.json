@@ -1,0 +1,237 @@
+{
+  "schema_version": "erdos203.cube.p37.unconditional_occupancy_honest.v1",
+  "family": "cube",
+  "status": "REPAIRED_OCCUPANCY_HONEST",
+  "closure_type": "UNIVERSAL weight-independent COMPLETE census (conditional on full cofactor/<=40k verification) with free anchor p=37 (e=36, 36|144) on K_37 quotient (5184 cells); dummy-safe occupancy debit (reserved_anchor_credit = 0).",
+  "e_cut": 225000,
+  "tail_base": 144,
+  "tail_height": 900000,
+  "tail_exponent": 7,
+  "global_N_eff": 8840,
+  "reserved_anchor_credit": 0,
+  "unconditional_lower_bound": 8841,
+  "conditional_all6_present_lb": 8847,
+  "legacy_overclaimed_lower_bound": 8847,
+  "legacy_225k_16orbit": {
+    "global_N_eff": 8686,
+    "reserved_anchor_credit": 0,
+    "unconditional_lower_bound": 8687,
+    "conditional_all5_present_lb": 8692,
+    "legacy_overclaimed_lower_bound": 8692,
+    "worst_orbit": [
+      0,
+      0,
+      3,
+      9,
+      0
+    ],
+    "worst_z_num": "999998504306178548",
+    "worst_z_den": "1000000000000000000",
+    "worst_margin": "1495693821452",
+    "sharp_at_N_eff_plus_1": true
+  },
+  "anchors_6": [
+    5,
+    7,
+    13,
+    19,
+    17,
+    37
+  ],
+  "occupancy_debit_matrix": [
+    {
+      "k_present_anchors": 0,
+      "dummy_anchors": 6,
+      "reserved_anchor_credit": 0,
+      "residual_non_anchor_min": 8841,
+      "implied_cover_lb": 8841,
+      "proven_unconditional": true,
+      "justification": "Dummy targets placed on all 6 - k absent anchors only shrink the uncovered set; surviving Q_37 cells still require >= N_eff + 1 = 8841 non-anchor primes, so |P| = |P \\ A| + k >= 8841 + k."
+    },
+    {
+      "k_present_anchors": 1,
+      "dummy_anchors": 5,
+      "reserved_anchor_credit": 1,
+      "residual_non_anchor_min": 8841,
+      "implied_cover_lb": 8842,
+      "proven_unconditional": false,
+      "justification": "Dummy targets placed on all 6 - k absent anchors only shrink the uncovered set; surviving Q_37 cells still require >= N_eff + 1 = 8841 non-anchor primes, so |P| = |P \\ A| + k >= 8841 + k."
+    },
+    {
+      "k_present_anchors": 2,
+      "dummy_anchors": 4,
+      "reserved_anchor_credit": 2,
+      "residual_non_anchor_min": 8841,
+      "implied_cover_lb": 8843,
+      "proven_unconditional": false,
+      "justification": "Dummy targets placed on all 6 - k absent anchors only shrink the uncovered set; surviving Q_37 cells still require >= N_eff + 1 = 8841 non-anchor primes, so |P| = |P \\ A| + k >= 8841 + k."
+    },
+    {
+      "k_present_anchors": 3,
+      "dummy_anchors": 3,
+      "reserved_anchor_credit": 3,
+      "residual_non_anchor_min": 8841,
+      "implied_cover_lb": 8844,
+      "proven_unconditional": false,
+      "justification": "Dummy targets placed on all 6 - k absent anchors only shrink the uncovered set; surviving Q_37 cells still require >= N_eff + 1 = 8841 non-anchor primes, so |P| = |P \\ A| + k >= 8841 + k."
+    },
+    {
+      "k_present_anchors": 4,
+      "dummy_anchors": 2,
+      "reserved_anchor_credit": 4,
+      "residual_non_anchor_min": 8841,
+      "implied_cover_lb": 8845,
+      "proven_unconditional": false,
+      "justification": "Dummy targets placed on all 6 - k absent anchors only shrink the uncovered set; surviving Q_37 cells still require >= N_eff + 1 = 8841 non-anchor primes, so |P| = |P \\ A| + k >= 8841 + k."
+    },
+    {
+      "k_present_anchors": 5,
+      "dummy_anchors": 1,
+      "reserved_anchor_credit": 5,
+      "residual_non_anchor_min": 8841,
+      "implied_cover_lb": 8846,
+      "proven_unconditional": false,
+      "justification": "Dummy targets placed on all 6 - k absent anchors only shrink the uncovered set; surviving Q_37 cells still require >= N_eff + 1 = 8841 non-anchor primes, so |P| = |P \\ A| + k >= 8841 + k."
+    },
+    {
+      "k_present_anchors": 6,
+      "dummy_anchors": 0,
+      "reserved_anchor_credit": 6,
+      "residual_non_anchor_min": 8841,
+      "implied_cover_lb": 8847,
+      "proven_unconditional": false,
+      "justification": "Dummy targets placed on all 6 - k absent anchors only shrink the uncovered set; surviving Q_37 cells still require >= N_eff + 1 = 8841 non-anchor primes, so |P| = |P \\ A| + k >= 8841 + k."
+    }
+  ],
+  "mandatory_anchor_analysis": {
+    "anchors": [
+      5,
+      7,
+      13,
+      19,
+      17,
+      37
+    ],
+    "any_proven_mandatory_by_cert": false,
+    "reason": "The mod-144 certificate deletes all 6 anchor lines (using dummy targets when an anchor is absent) and proves that the surviving Q_37 cells cannot be covered by <= 8840 non-anchor primes. This establishes |P \\ A| >= 8841 uniformly over ALL subsets S = P \\cap A, including S = empty set (k=0). It provides zero evidence that any anchor a in {5,7,13,19,17,37} must appear in every cover. Therefore reserved_anchor_credit = 0 and the exact honest unconditional LB from this certificate is N_eff + 1 = 8841.",
+    "honest_unconditional_lb": 8841,
+    "conditional_all6_present_lb": 8847,
+    "prior_overclaimed_unconditional_lb": 8847,
+    "overclaim_delta": 6
+  },
+  "orbit_structure": {
+    "base_orbits": 16,
+    "p37_admissible_residues_per_orbit": 12,
+    "total_suborbits": 192,
+    "canonical_h_new_orbits": 64,
+    "h_new_size": 576,
+    "ker_h_new_to_h_old_on_37": [
+      0,
+      12,
+      24
+    ],
+    "allowed_tuples_partitioned": 36864,
+    "exact_partition_verified": true
+  },
+  "worst_suborbit": {
+    "rep": [
+      0,
+      0,
+      3,
+      9,
+      0
+    ],
+    "r37": 3
+  },
+  "worst_z_num": "999985700751545220",
+  "worst_z_den": "1000000000000000000",
+  "worst_margin": "14299248454780",
+  "sharp_at_8841_canonical_failures": [
+    [
+      [
+        0,
+        0,
+        3,
+        9,
+        0
+      ],
+      3,
+      "1000003878751545220"
+    ],
+    [
+      [
+        0,
+        0,
+        3,
+        9,
+        0
+      ],
+      9,
+      "1000003878751545220"
+    ],
+    [
+      [
+        0,
+        0,
+        9,
+        9,
+        0
+      ],
+      3,
+      "1000000978751545220"
+    ],
+    [
+      [
+        0,
+        0,
+        9,
+        9,
+        0
+      ],
+      9,
+      "1000000978751545220"
+    ]
+  ],
+  "scale_S": 1000000000,
+  "scale_S2": "1000000000000000000",
+  "independent_replay": {
+    "canonical_orbits_replayed": 64,
+    "suborbits_verified_via_ker37": 192,
+    "ker_37": [
+      0,
+      12,
+      24
+    ],
+    "all_canonical_scores_margins_splits_exact_match": true,
+    "translate_divmod_tiebreak_max_delta": 4000000000,
+    "translate_divmod_tiebreak_max_key": [
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      12
+    ],
+    "translate_spot_check_exact_match": true,
+    "replay_elapsed_ms": 46900,
+    "total_elapsed_ms": 58923,
+    "audit_script_path": "/working_dir/c_c86a949a7d439fbd/w18a02_cube_occupancy_audit.py",
+    "audit_script_ast_check": {
+      "bare_asserts": 0,
+      "float_literals": 0,
+      "float_calls": 0,
+      "true_divs": 0
+    }
+  },
+  "provenance": {
+    "source_p37_cert_path": "/working_dir/c_f1747e554a7d588a/wave17_pkg/02_cube_225k_p37_8847/cert_cube_p37_225k_192orbits.json",
+    "source_p37_cert_sha256": "bb0dd4cc9b82439e71c47ae41486f4a8a9bece322ae615bc6e4e484475a47ef6",
+    "source_225k_cert_path": "/working_dir/c_f1747e554a7d588a/wave17_pkg/02_cube_225k_p37_8847/cert_cube_universal_225k_complete.json",
+    "source_225k_cert_sha256": "6e6249283baab56091ebe115667aa45e161724d99f38cbbad8cb72655631b674",
+    "exact_tail_keys_verified": 22,
+    "verified_primes_40k_225k_count": 12546,
+    "excluded_p37_once": true
+  }
+}

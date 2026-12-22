@@ -1,0 +1,268 @@
+{
+  "task": "Wave 19A-08 Deeper Floating-Free M=385 Suffix Wheel (prefix=251/503/1009)",
+  "scale_S": "1000000000000000000000000",
+  "X_sieve": 50000000,
+  "C_eff_coupled": "11770945995591419762/420616723037386655",
+  "D_prior": "20/17",
+  "charge_den": "51/100",
+  "engine": {
+    "language": "C++17 (unsigned __int128 + 320-bit Garner CRT NTT, 0 floats)",
+    "compile_time_s": "24.987",
+    "py_input_prep_time_s": "0.428",
+    "cpp_prep_time_s": "19.131",
+    "cpp_wall_time_s": "29.707",
+    "ntt_primes": [
+      576460752303423061,
+      576460752303422881,
+      576460752303422281,
+      576460752303422101,
+      576460752303421861
+    ],
+    "ntt_prod3_digits": 54,
+    "ntt_prod5_digits": 89,
+    "max_W_all": "673750133138207336655597"
+  },
+  "rs_thm7": {
+    "prime_count": 3001134,
+    "prod_50M": "3370970502813701229545391214",
+    "raw50": "1378295643518737682767",
+    "raw60": "1191076477121806498973",
+    "rem_ceil_S": "87635537187738978207"
+  },
+  "w18a07_cross_check": {
+    "29": {
+      "w18a07_ratio_ceil_S": "554774322397111864266889",
+      "w19a08_ratio_ceil_S": "554774322397111864266897",
+      "diff_S": "8",
+      "same_1e12": true
+    },
+    "101": {
+      "w18a07_ratio_ceil_S": "509513958059491394227431",
+      "w19a08_ratio_ceil_S": "509513958059491394227440",
+      "diff_S": "9",
+      "same_1e12": true
+    }
+  },
+  "wheels": {
+    "M=385": {
+      "29": {
+        "M": 385,
+        "q0": 29,
+        "n_coprime_primes": 4,
+        "ratio_ceil_1e12": 554774322398,
+        "ratio_str_1e12": "0.554774322398",
+        "ratio_ceil_S": "554774322397111864266897",
+        "A_sum_excess_S": "56286",
+        "branch_bw_excess_S": "3",
+        "branch_best_ceil_1e12": {
+          "(1,1)": 535561219753,
+          "(1,2)": 561368714226,
+          "(2,1)": 561368714226,
+          "(2,2)": 579425245043
+        },
+        "time_s_incremental": "0.320"
+      },
+      "101": {
+        "M": 385,
+        "q0": 101,
+        "n_coprime_primes": 20,
+        "ratio_ceil_1e12": 509513958060,
+        "ratio_str_1e12": "0.509513958060",
+        "ratio_ceil_S": "509513958059491394227440",
+        "A_sum_excess_S": "2026113",
+        "branch_bw_excess_S": "3",
+        "branch_best_ceil_1e12": {
+          "(1,1)": 500975325126,
+          "(1,2)": 512045055992,
+          "(2,1)": 512045055992,
+          "(2,2)": 521472615170
+        },
+        "time_s_incremental": "1.051"
+      },
+      "251": {
+        "M": 385,
+        "q0": 251,
+        "n_coprime_primes": 48,
+        "ratio_ceil_1e12": 495415317610,
+        "ratio_str_1e12": "0.495415317610",
+        "ratio_ceil_S": "495415317609693971029695",
+        "A_sum_excess_S": "5626519",
+        "branch_bw_excess_S": "3",
+        "branch_best_ceil_1e12": {
+          "(1,1)": 489674958365,
+          "(1,2)": 497112726280,
+          "(2,1)": 497112726280,
+          "(2,2)": 503465440267
+        },
+        "time_s_incremental": "1.925"
+      },
+      "503": {
+        "M": 385,
+        "q0": 503,
+        "n_coprime_primes": 90,
+        "ratio_ceil_1e12": 488423695408,
+        "ratio_str_1e12": "0.488423695408",
+        "ratio_ceil_S": "488423695407019760036222",
+        "A_sum_excess_S": "11069170",
+        "branch_bw_excess_S": "3",
+        "branch_best_ceil_1e12": {
+          "(1,1)": 484007561075,
+          "(1,2)": 489710746126,
+          "(2,1)": 489710746126,
+          "(2,2)": 494663941403
+        },
+        "time_s_incremental": "2.771"
+      },
+      "1009": {
+        "M": 385,
+        "q0": 1009,
+        "n_coprime_primes": 163,
+        "ratio_ceil_1e12": 483746185420,
+        "ratio_str_1e12": "0.483746185420",
+        "ratio_ceil_S": "483746185419315208017331",
+        "A_sum_excess_S": "20562796",
+        "branch_bw_excess_S": "3",
+        "branch_best_ceil_1e12": {
+          "(1,1)": 480259815864,
+          "(1,2)": 484753008697,
+          "(2,1)": 484753008697,
+          "(2,2)": 488695860123
+        },
+        "time_s_incremental": "4.468"
+      }
+    }
+  },
+  "cutoffs": {
+    "M=385": {
+      "29": {
+        "ratio_ceil_1e12": 554774322398,
+        "ratio_str_1e12": "0.554774322398",
+        "suffix_at_50k_ceil_1e12": 44625653572,
+        "suffix_at_50k_str": "0.044625653572",
+        "cutoff_lt_0_10": {
+          "q0_prime": 17011,
+          "val_at_q0_ceil_1e12": 99961995073,
+          "val_at_q0_str": "0.099961995073",
+          "prev_prime": 16993,
+          "val_at_prev_ceil_1e12": 100005041807,
+          "val_at_prev_str": "0.100005041807"
+        },
+        "cutoff_lt_0_05": {
+          "q0_prime": 42821,
+          "val_at_q0_ceil_1e12": 49995237506,
+          "val_at_q0_str": "0.049995237506",
+          "prev_prime": 42797,
+          "val_at_prev_ceil_1e12": 50004579023,
+          "val_at_prev_str": "0.050004579023"
+        }
+      },
+      "101": {
+        "ratio_ceil_1e12": 509513958060,
+        "ratio_str_1e12": "0.509513958060",
+        "suffix_at_50k_ceil_1e12": 40984941920,
+        "suffix_at_50k_str": "0.040984941920",
+        "cutoff_lt_0_10": {
+          "q0_prime": 15187,
+          "val_at_q0_ceil_1e12": 99984806355,
+          "val_at_q0_str": "0.099984806355",
+          "prev_prime": 15173,
+          "val_at_prev_ceil_1e12": 100032384493,
+          "val_at_prev_str": "0.100032384493"
+        },
+        "cutoff_lt_0_05": {
+          "q0_prime": 38299,
+          "val_at_q0_ceil_1e12": 49996828766,
+          "val_at_q0_str": "0.049996828766",
+          "prev_prime": 38287,
+          "val_at_prev_ceil_1e12": 50007150209,
+          "val_at_prev_str": "0.050007150209"
+        }
+      },
+      "251": {
+        "ratio_ceil_1e12": 495415317610,
+        "ratio_str_1e12": "0.495415317610",
+        "suffix_at_50k_ceil_1e12": 39850857268,
+        "suffix_at_50k_str": "0.039850857268",
+        "cutoff_lt_0_10": {
+          "q0_prime": 14639,
+          "val_at_q0_ceil_1e12": 99983220091,
+          "val_at_q0_str": "0.099983220091",
+          "prev_prime": 14633,
+          "val_at_prev_ceil_1e12": 100032280083,
+          "val_at_prev_str": "0.100032280083"
+        },
+        "cutoff_lt_0_05": {
+          "q0_prime": 36871,
+          "val_at_q0_ceil_1e12": 49992490520,
+          "val_at_q0_str": "0.049992490520",
+          "prev_prime": 36857,
+          "val_at_prev_ceil_1e12": 50003185670,
+          "val_at_prev_str": "0.050003185670"
+        }
+      },
+      "503": {
+        "ratio_ceil_1e12": 488423695408,
+        "ratio_str_1e12": "0.488423695408",
+        "suffix_at_50k_ceil_1e12": 39288456130,
+        "suffix_at_50k_str": "0.039288456130",
+        "cutoff_lt_0_10": {
+          "q0_prime": 14389,
+          "val_at_q0_ceil_1e12": 99994238214,
+          "val_at_q0_str": "0.099994238214",
+          "prev_prime": 14387,
+          "val_at_prev_ceil_1e12": 100043922199,
+          "val_at_prev_str": "0.100043922199"
+        },
+        "cutoff_lt_0_05": {
+          "q0_prime": 36209,
+          "val_at_q0_ceil_1e12": 49992709476,
+          "val_at_q0_str": "0.049992709476",
+          "prev_prime": 36191,
+          "val_at_prev_ceil_1e12": 50003575840,
+          "val_at_prev_str": "0.050003575840"
+        }
+      },
+      "1009": {
+        "ratio_ceil_1e12": 483746185420,
+        "ratio_str_1e12": "0.483746185420",
+        "suffix_at_50k_ceil_1e12": 38912200539,
+        "suffix_at_50k_str": "0.038912200539",
+        "cutoff_lt_0_10": {
+          "q0_prime": 14159,
+          "val_at_q0_ceil_1e12": 99984641692,
+          "val_at_q0_str": "0.099984641692",
+          "prev_prime": 14153,
+          "val_at_prev_ceil_1e12": 100035252044,
+          "val_at_prev_str": "0.100035252044"
+        },
+        "cutoff_lt_0_05": {
+          "q0_prime": 35753,
+          "val_at_q0_ceil_1e12": 49992433846,
+          "val_at_q0_str": "0.049992433846",
+          "prev_prime": 35747,
+          "val_at_prev_ceil_1e12": 50003417619,
+          "val_at_prev_str": "0.050003417619"
+        }
+      }
+    }
+  },
+  "m5005_feasibility": {
+    "M": 5005,
+    "factors": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "group_size": 2880,
+    "GG": 8294400,
+    "M_sq": 25050025,
+    "dense_S_div_256_arrays_u128_MB": 32400,
+    "compressed_projected_S_div_u128_MB": 382,
+    "single_u64_ntt_array_MB": 63,
+    "available_ram_MB": 7000,
+    "status": "SKIPPED_MEMORY_AND_RUNTIME_BUDGET",
+    "reason": "Naive dense 256-mask S_div requires 32400 MB (> 7000 MB RAM). Even with compressed M^2=25050025 projected storage (382 MB per buffer), each of the 256 (mu, mv) mask pairs requires a full 8D NTT over GG=8,294,400 x 3 primes = 768 full 8D NTTs per branch (3,072 NTTs total across 4 branches) plus 5-prime CRT base_G, exceeding the interactive wave runtime budget."
+  },
+  "total_time_s": "70.543"
+}

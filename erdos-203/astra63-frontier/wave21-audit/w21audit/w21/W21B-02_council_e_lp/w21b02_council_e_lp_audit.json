@@ -1,0 +1,216 @@
+{
+  "audit_id": "Wave 21B-02 (Goal 2: Red-Team Council E Audit)",
+  "targets": [
+    "W20A-08_joint57_5group_lp",
+    "W20A-09_release_verifier",
+    "W20A-10_release_notes"
+  ],
+  "verification_method": "Independent pure fractions.Fraction re-enumeration, Hunter-MST, affine extra moments, dist0 constraint feasibility, dual certificate lam>=0 & post_slack>=0 over all 8,064 states, and python3 -O execution of W20A-09",
+  "enumeration_and_partition": {
+    "candidate_rows": 1089,
+    "genuine_rows": 228,
+    "tail_exact": "174867371015767/500000000000000000",
+    "head_ab": 95,
+    "rest_ab": 133,
+    "group_sizes": {
+      "p5_top_c1": 6,
+      "p7_top_d1": 8,
+      "pm_top_11": 7,
+      "p5_c2": 3,
+      "p7_d2": 3,
+      "p_tiny": 68
+    },
+    "partition_disjoint_and_exhaustive": true,
+    "lp_dims": [
+      7,
+      9,
+      8,
+      4,
+      4
+    ],
+    "num_primal_states": 8064,
+    "m_eq": 6,
+    "m_ub": 133,
+    "total_dual_vars": 139,
+    "dist0_nonzeros": 193,
+    "dist0_eq_violations": 0,
+    "dist0_ub_violations": 0
+  },
+  "hunter_mst_verification": {
+    "h5_c1_matches_json": true,
+    "h7_d1_matches_json": true,
+    "hm_11_matches_json": true,
+    "h5_c2_exact": [
+      "0",
+      "1/25",
+      "49/625",
+      "73/625"
+    ],
+    "h5_c2_matches_target": true,
+    "h5_c2_matches_json": true,
+    "h7_d2_exact": [
+      "0",
+      "1/49",
+      "97/2401",
+      "145/2401"
+    ],
+    "h7_d2_matches_target": true,
+    "h7_d2_matches_json": true
+  },
+  "extra_moments_verification": {
+    "m1_tiny_aff_exact": "79157432994452737923327331/3398489346012285762832656250",
+    "m1_tiny_aff_f": 0.023291946784336506,
+    "m1_tiny_aff_matches_json": true,
+    "m1_rest_aff_tot_exact": "127779109287510089944876616141155441/3187299767027401985203125000000000000",
+    "m1_rest_aff_tot_f": 0.04009008208433491,
+    "m1_rest_aff_tot_matches_json": true,
+    "m1_extra_aff_tot_exact": "47108668869750579168167410284272178442231/743249619972886896331501921875000000000000",
+    "m1_extra_aff_tot_f": 0.06338202886867142,
+    "m1_extra_aff_tot_matches_json": true
+  },
+  "dual_lp_pure_fraction_audits": [
+    {
+      "delta": "1/2",
+      "delta_f": 0.5,
+      "D": "2",
+      "states_checked": 8064,
+      "lam_count": 133,
+      "lam_neg_count": 0,
+      "lam_min_exact": "0",
+      "mu_count": 6,
+      "dual_cp_iterations": 5,
+      "dual_cp_final_active": 541,
+      "dual_shift_exact": "489/49000000000000",
+      "dual_shift_f": 9.979591836734694e-12,
+      "min_post_slack_exact": "0",
+      "post_slack_violations": 0,
+      "cert_lp_unif_exact": "89834167061066069/1016064000000000000",
+      "cert_lp_unif_f": 0.08841388639009558,
+      "cert_D0_lp_f": 0.20307380905904096,
+      "cert_D_extra_aff_f": 0.12676405773734284,
+      "audit_cert_total_exact": "980607476596319802430579038417107326897223/2972998479891547585326007687500000000000000",
+      "audit_cert_total_f": 0.3298378667963838,
+      "audit_cert_total_6dp": "0.329838",
+      "producer_cert_total_exact": "980607476596319802430579038417107326897223/2972998479891547585326007687500000000000000",
+      "producer_cert_total_f": 0.3298378667963838,
+      "producer_cert_total_6dp": "0.329838",
+      "exact_fraction_match": true,
+      "diff_audit_minus_producer": 0.0,
+      "seconds": 0.505
+    },
+    {
+      "delta": "11/20",
+      "delta_f": 0.55,
+      "D": "20/9",
+      "states_checked": 8064,
+      "lam_count": 133,
+      "lam_neg_count": 0,
+      "lam_min_exact": "0",
+      "mu_count": 6,
+      "dual_cp_iterations": 5,
+      "dual_cp_final_active": 437,
+      "dual_shift_exact": "529/441000000000000",
+      "dual_shift_f": 1.199546485260771e-12,
+      "min_post_slack_exact": "0",
+      "post_slack_violations": 0,
+      "cert_lp_unif_exact": "24239008405860191/338688000000000000",
+      "cert_lp_unif_f": 0.07156736703355357,
+      "cert_D0_lp_f": 0.16437980979261926,
+      "cert_D_extra_aff_f": 0.14084895304149203,
+      "audit_cert_total_exact": "1633400366264983154054234811646796658597571/5351397263804785653586813837500000000000000",
+      "audit_cert_total_f": 0.3052287628341113,
+      "audit_cert_total_6dp": "0.305229",
+      "producer_cert_total_exact": "1633400366264983154054234811646796658597571/5351397263804785653586813837500000000000000",
+      "producer_cert_total_f": 0.3052287628341113,
+      "producer_cert_total_6dp": "0.305229",
+      "exact_fraction_match": true,
+      "diff_audit_minus_producer": 0.0,
+      "seconds": 0.447
+    },
+    {
+      "delta": "3/5",
+      "delta_f": 0.6,
+      "D": "5/2",
+      "states_checked": 8064,
+      "lam_count": 133,
+      "lam_neg_count": 0,
+      "lam_min_exact": "0",
+      "mu_count": 6,
+      "dual_cp_iterations": 7,
+      "dual_cp_final_active": 432,
+      "dual_shift_exact": "7629/480200000000000",
+      "dual_shift_f": 1.588713036234902e-11,
+      "min_post_slack_exact": "0",
+      "post_slack_violations": 0,
+      "cert_lp_unif_exact": "352975485414727739/6223392000000000000",
+      "cert_lp_unif_f": 0.05671754011553952,
+      "cert_D0_lp_f": 0.13027192200219623,
+      "cert_D_extra_aff_f": 0.15845507217167856,
+      "audit_cert_total_exact": "85838491478258542599697469550384554954731/297299847989154758532600768750000000000000",
+      "audit_cert_total_f": 0.28872699417387476,
+      "audit_cert_total_6dp": "0.288727",
+      "producer_cert_total_exact": "85838491478258542599697469550384554954731/297299847989154758532600768750000000000000",
+      "producer_cert_total_f": 0.28872699417387476,
+      "producer_cert_total_6dp": "0.288727",
+      "exact_fraction_match": true,
+      "diff_audit_minus_producer": 0.0,
+      "seconds": 0.59
+    }
+  ],
+  "w20_09_10_audit": {
+    "verify_script_exit_code": 0,
+    "verify_script_stdout": [
+      "Wave 20A-09 Clean Release Bundle Verification Harness",
+      "Manifest : /working_dir/c_f1747e554a7d588a/wave20_pkg/W20A-09_release_verifier/release_manifest_v20.json",
+      "Root     : /working_dir/c_f1747e554a7d588a",
+      "Artifacts: 5",
+      "--------------------------------------------------------------------------------",
+      "[PASS] a_pure_ip2_path_i_16652 (PURE_NONCUBE) :: files=2/2 | phases=576, min(max_pass_N)=16651, LB=16652",
+      "[PASS] b_pure_ip3_path_g_10169 (PURE_NONCUBE) :: files=2/2 | phases=576, min(max_pass_N)=10168, LB=10169",
+      "[PASS] c_cube_225k_p37_8841 (CUBE_ONLY) :: files=9/9 | W19A-06=40000/40000, W18A-03=83268/83268, W18A-02=64 canonical/192 suborbits, LB=8841",
+      "[PASS] d_global_b0b_integer_ball_3_068630 (PURE_NONCUBE) :: files=17/17 | primes=1763/1763 (gaps=0, overlaps=0, extras=0), suffix_q0(p=1009)=14159/35753, exact=3.068629246, ceil_6dp=3.068630",
+      "[PASS] e_w19a05_joint_q57_dual_lp (PURE_NONCUBE) :: files=2/2 | num_vars=2016, deltas=9, delta=0.50:0.341916, best=0.308850@3/5",
+      "--------------------------------------------------------------------------------",
+      "OVERALL: PASS (32 files verified across 5 artifacts)"
+    ],
+    "verify_script_stderr": "",
+    "w20_09_bare_asserts": 0,
+    "w20_08_bare_asserts": 0,
+    "m09_artifact_count": 5,
+    "m09_all_release_status": true,
+    "m10_pure_path_g_paths_empty_note": true,
+    "m10_notes_w20a08_included": false,
+    "sha256": {
+      "w20a08_py": "43049c9803f2d78ffe1c3b23ed00616d8f35ff5dc123a04ca6477c0d1e919709",
+      "w20a08_json": "74289d572356f58280db84b51dffb6f3824c4f9f46b09858d2958fe5d233534c",
+      "w20a09_py": "cece48c0dc95248f07a6759aa433872f557dde25e2f94e28acb030816f5592a5",
+      "w20a09_json": "273efe209a2bcde48f053f51fa1c85003fd67499e85e73eeba7e480ef5416024",
+      "w20a10_md": "938a4cf640be1469fe626c3ff37bd91d518fc9c402fc9af0c51d2991fe1712ea",
+      "w20a10_json": "328be0fcb3326a340bc4c607f648eed669067e92d8c0766579db04964c237f67"
+    }
+  },
+  "findings_and_caveats": [
+    "w20a08_joint57_5group_results.json does not persist the raw dual vector (mu, lam) itself; this audit independently re-solved the dual LP and verified the exact rounded Fraction certificate (mu, lam) reproduces the producer's exact Fraction objective values with 0 violations across all 8,064 states at delta = 0.50, 0.55, 0.60.",
+    "Minor metadata hygiene note in W20A-10 MANIFEST_TABLE_V20.json: entry PURE-PATH-G has \"paths\": [] (empty list), whereas W20A-09 release_manifest_v20.json properly lists both Wave 16 Path G files (certifier + 576-phase ledger).",
+    "W20A-08 is a standalone dual-LP package (NOT yet bundled inside W20A-09 release_manifest_v20.json or W20A-10 RELEASE_NOTES_V20.md, which cover Wave 16-19 release artifacts)."
+  ],
+  "verdicts": {
+    "W20A-08": {
+      "verdict": "RELEASE",
+      "certified_values_6dp": {
+        "delta_0.50": "0.329838",
+        "delta_0.55": "0.305229",
+        "delta_0.60": "0.288727"
+      }
+    },
+    "W20A-09": {
+      "verdict": "RELEASE",
+      "exit_code_under_python3_O": 0
+    },
+    "W20A-10": {
+      "verdict": "RELEASE",
+      "note": "Minor hygiene note: PURE-PATH-G has empty paths[] in MANIFEST_TABLE_V20.json (files are listed and hashed in W20A-09)."
+    }
+  },
+  "runtime_seconds": 2.57
+}

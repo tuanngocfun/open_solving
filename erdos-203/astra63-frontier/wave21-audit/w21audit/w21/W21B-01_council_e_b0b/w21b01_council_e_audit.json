@@ -1,0 +1,168 @@
+{
+  "audit_id": "W21B-01",
+  "title": "Red-Team Council E Independent Audit of Wave 20A (W20A-01..04) Zero-New-Assumption B0b = 2.839099",
+  "problem_status": "OPEN",
+  "package_path": "/working_dir/c_f1747e554a7d588a/wave20_pkg",
+  "overall_verdict": "RELEASE",
+  "overall_certified_bound": {
+    "scale_S": "1000000000000000000000000",
+    "exact_sum_S": "2839098056212535176474457",
+    "expected_sum_S": "2839098056212535176474457",
+    "diff_S": 0,
+    "ceil6": "2.839099",
+    "components_S": {
+      "q_5_7_W18A_05": "563918123605296027201127",
+      "q_11_23_W20A_01_d2d4_all": "353001332979044961275204",
+      "q_29_97_W20A_02_unif": "444847672695821471880237",
+      "q_101_250_W20A_03_max_rho": "399519891762688037904022",
+      "q_251_500_W20A_04": "272846797643922109048716",
+      "q_501_2000_W19A_03": "436653585968857420074266",
+      "q_2001_10000_W19A_04": "237830419966146656780363",
+      "q_10001_15186_W19A_04": "30495425235758492310522",
+      "suffix_ge_15187_W19A_08": "99984806355000000000000"
+    }
+  },
+  "diagnostic_stratified_rho_sensitivity": {
+    "verdict": "HOLD",
+    "reason": "Requires single-prime rho orbit certification before promotion from diagnostic sensitivity.",
+    "exact_sum_S": "2791020933853001343636634",
+    "diff_vs_readme_S": 0,
+    "ceil6": "2.791021",
+    "substituted_components_S": {
+      "q_29_97_W20A_02_rho": "425799547765208147443772",
+      "q_101_250_W20A_03_rho": "370490894333767529502664"
+    }
+  },
+  "sha256_integrity": {
+    "manifest": "/working_dir/c_f1747e554a7d588a/wave20_pkg/SHA256SUMS.txt",
+    "files_checked": 8,
+    "files_ok": 8,
+    "mismatches": 0,
+    "entries": {
+      "W20A-01_head_q11_23/w20a01_head_q11_23.py": "OK",
+      "W20A-01_head_q11_23/w20a01_head_q11_23_results.json": "OK",
+      "W20A-02_heavy16/w20a02_heavy16_d6_scarf.py": "OK",
+      "W20A-02_heavy16/w20a02_heavy16_d6_scarf_results.json": "OK",
+      "W20A-03_mid_101_250/w20a03_midband_101_250.py": "OK",
+      "W20A-03_mid_101_250/w20a03_midband_101_250_results.json": "OK",
+      "W20A-04_mid_250_500/w20a04_midband_250_500.py": "OK",
+      "W20A-04_mid_250_500/w20a04_midband_250_500_results.json": "OK"
+    }
+  },
+  "prime_coverage_audit": {
+    "range": "[11, 500]",
+    "expected_count": 91,
+    "actual_count": 91,
+    "unique_count": 91,
+    "gaps": [],
+    "extras": [],
+    "overlaps": [],
+    "breakdown": {
+      "W20A-01": { "count": 5, "primes": [11, 13, 17, 19, 23] },
+      "W20A-02": { "count": 16, "primes": [29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97] },
+      "W20A-03": { "count": 28, "first": 101, "last": 241 },
+      "W20A-04": { "count": 42, "first": 251, "last": 499 }
+    }
+  },
+  "constants_and_lambda_consistency": {
+    "S": "1000000000000000000000000",
+    "B": "10000000000000000000000000000000000000000",
+    "DELTA": "3/20",
+    "D_PRIOR": "20/17",
+    "CHARGE_DEN": "51/100",
+    "D0": "5184/2257",
+    "MAX_RHO": "756/383",
+    "all_4_tracks_match": true,
+    "all_15_base_lambda_nonnegative": true,
+    "telescoping_cases_passed_per_track": 45,
+    "w20a02_extended_grid_size": 187,
+    "w20a02_all_extended_nonnegative": true
+  },
+  "tracks": {
+    "W20A-01": {
+      "verdict": "RELEASE",
+      "script": "W20A-01_head_q11_23/w20a01_head_q11_23.py",
+      "lines": 1156,
+      "bare_asserts": 0,
+      "float_calls": 0,
+      "float_lits": 0,
+      "truediv_count": 8,
+      "truediv_all_fraction": true,
+      "optimize_1_and_2_compile_ok": true,
+      "row_sum_diff_S": 0,
+      "certified_sum_S": "353001332979044961275204",
+      "ball_width_check": "max dft_rad_rho_B = 449227 at B=10^40 (rad/B*S ~ 4.49e-11 << 1); explicit lo_S/width_S fields omitted in JSON",
+      "advisory_notes": [
+        "Transitively calls w15b03_affine_intersections.py:get_gradient which has 3 legacy bare assert statements (lines 92, 95, 105; stripped under python3 -O). Zero floats in any called function."
+      ]
+    },
+    "W20A-02": {
+      "verdict": "RELEASE",
+      "script": "W20A-02_heavy16/w20a02_heavy16_d6_scarf.py",
+      "lines": 1077,
+      "bare_asserts": 0,
+      "float_calls": 0,
+      "float_lits": 0,
+      "truediv_count": 7,
+      "truediv_all_fraction": true,
+      "optimize_1_and_2_compile_ok": true,
+      "row_sum_diff_S": 0,
+      "certified_sum_S": "444847672695821471880237",
+      "diagnostic_rho_sum_S": "425799547765208147443772",
+      "ball_width_check": "max dft_rad_rho_B = 451346 at B=10^40 (rad/B*S ~ 4.51e-11 << 1); explicit lo_S/width_S fields omitted in JSON",
+      "advisory_notes": [
+        "Transitively calls w15b03_affine_intersections.py:get_gradient which has 3 legacy bare assert statements (lines 92, 95, 105; stripped under python3 -O). Zero floats in any called function.",
+        "Stratified-rho figure 425799547765208147443772 (0.425800) is NOT promoted; kept HOLD/diagnostic only."
+      ]
+    },
+    "W20A-03": {
+      "verdict": "RELEASE",
+      "script": "W20A-03_mid_101_250/w20a03_midband_101_250.py",
+      "lines": 506,
+      "bare_asserts": 0,
+      "float_calls": 0,
+      "float_lits": 0,
+      "truediv_count": 2,
+      "truediv_all_fraction": true,
+      "optimize_1_and_2_compile_ok": true,
+      "row_sum_diff_S": 0,
+      "certified_sum_S": "399519891762688037904022",
+      "diagnostic_rho_sum_S": "370490894333767529502664",
+      "max_ball_interval_width_S": 1,
+      "ball_width_matches_hi_minus_lo": true,
+      "transitive_called_bare_asserts": 0,
+      "transitive_called_floats": 0,
+      "advisory_notes": [
+        "Uses w19.check() imported from w19a02_midband_101_500_d2d4.py (0 bare asserts, 0 floats).",
+        "Stratified-rho figure 370490894333767529502664 (0.370490) is NOT promoted; kept HOLD/diagnostic only."
+      ]
+    },
+    "W20A-04": {
+      "verdict": "RELEASE",
+      "script": "W20A-04_mid_250_500/w20a04_midband_250_500.py",
+      "lines": 468,
+      "bare_asserts": 0,
+      "float_calls": 0,
+      "float_lits": 0,
+      "truediv_count": 2,
+      "truediv_all_fraction": true,
+      "optimize_1_and_2_compile_ok": true,
+      "row_sum_diff_S": 0,
+      "certified_sum_S": "272846797643922109048716",
+      "max_ball_interval_width_S": 1,
+      "ball_width_matches_hi_minus_lo": true,
+      "transitive_called_bare_asserts": 0,
+      "transitive_called_floats": 0,
+      "advisory_notes": []
+    }
+  },
+  "mathematical_spot_checks": {
+    "scarf_rational_monotone_in_mu_and_m2": true,
+    "scarf_rational_breakpoint_continuous": true,
+    "scarf_formula": "mu <= m2/(2*delta): (mu - delta*mu^2/m2)/(1-delta); mu > m2/(2*delta): m2/(4*delta*(1-delta))"
+  },
+  "unverified_gaps": [
+    "Full end-to-end re-execution of W20A-01..04 (~18 minutes combined runtime) was not repeated; audit verified SHA-256, AST, transitive imports, constants/lambda certificates, ball radii/widths, per-prime row sums, prime coverage, and global S=10^24 sum.",
+    "Upstream W18A-05, W19A-03, W19A-04, W19A-08 JSONs were reconciled by exact integer value as referenced in README_WAVE20_MASTER.md rather than re-audited in this track."
+  ]
+}

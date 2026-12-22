@@ -1,0 +1,18 @@
+{
+  "top15_w15a_decoupled_float": "0.072259253283",
+  "top15_per_prime_coupled_float": "0.067156219892",
+  "top15_simultaneous_coupled_float": "0.063907970555",
+  "sim_witness_targets": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    5,
+    4,
+    33
+  ],
+  "rest_tail_ub_float": "0.000088653754",
+  "total_per_prime_coupled_ceil_1e12": 67244873647,
+  "total_simultaneous_coupled_ceil_1e12": 63996624310
+}

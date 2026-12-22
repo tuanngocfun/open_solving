@@ -1,0 +1,168 @@
+{
+  "manifest_version": "20.0",
+  "audit_id": "Wave 20A-10",
+  "problem": "Erdos Problem #203",
+  "problem_status": "OPEN",
+  "cumulative_subagents_after_wave20a": 105,
+  "wave19_cumulative_subagents": 95,
+  "wave20a_subagents": 10,
+  "external_push_or_submission": false,
+  "record_separation_enforced": true,
+  "checksum_verification": {
+    "wave19_pkg_sha256_ok": "24/24",
+    "wave18_pkg_sha256_ok": "19/19",
+    "unlisted_bytecode_found_in_wave18_pkg": [
+      "wave18_pkg/01_division1_repairs/__pycache__/w18a04_repaired_rational_scarf.cpython-311.pyc",
+      "wave18_pkg/02_division2_explorations/__pycache__/w18a05_joint_q57_block.cpython-311.pyc",
+      "wave18_pkg/02_division2_explorations/__pycache__/w18a06_pos_gcd_dir_buckets.cpython-311.opt-1.pyc",
+      "wave18_pkg/02_division2_explorations/__pycache__/w18a06_pos_gcd_dir_buckets.cpython-311.pyc"
+    ]
+  },
+  "release_bundle_include": [
+    {
+      "id": "PURE-PATH-I",
+      "track": "Pure/Noncube",
+      "status": "RELEASE",
+      "claim": "F(i_p <= 2) >= 16,652 (repaired exact integer ledger, 576/576 PASS)",
+      "paths": [
+        "wave18_pkg/01_division1_repairs/path_i_repaired.py",
+        "wave18_pkg/01_division1_repairs/path_i_repaired_576.jsonl"
+      ]
+    },
+    {
+      "id": "PURE-PATH-G",
+      "track": "Pure/Noncube",
+      "status": "RELEASE",
+      "claim": "F(i_p <= 3) >= 10,169 (Wave 16, 576/576 PASS, unchanged)",
+      "paths": []
+    },
+    {
+      "id": "CUBE-P37-225K",
+      "track": "Cube",
+      "status": "RELEASE",
+      "claim": "Unconditional Cube 225k + p=37 LB = 8,841 (N_eff = 8,840; conditional all-6-present = 8,847; e <= 40,000 GMP sealed + 83,268/83,268 in (40k, 225k])",
+      "paths": [
+        "wave18_pkg/01_division1_repairs/cert_cube_p37_225k_unconditional_8841.json",
+        "wave18_pkg/01_division1_repairs/w18a02_cube_occupancy_audit.py",
+        "wave18_pkg/01_division1_repairs/w18a03_cofactor_audit_report.json",
+        "wave18_pkg/01_division1_repairs/w18a03_cofactor_audit.log",
+        "wave19_pkg/W19A-06/w19a06_cube_le40k_audit.py",
+        "wave19_pkg/W19A-06/cube_cofactor_le40k.cpp",
+        "wave19_pkg/W19A-06/w19a06_cube_le40k_report.json",
+        "wave19_pkg/W19A-06/gmp_le35k.log",
+        "wave19_pkg/W19A-06/gmp_35k_40k.log"
+      ]
+    },
+    {
+      "id": "B0B-GLOBAL-BUDGET",
+      "track": "Pure/Noncube",
+      "status": "RELEASE",
+      "claim": "Unified pure-integer-ball B0b budget = 3.133872 (D2+D4) / 3.068630 (D2+D4+RatScarf); gap to <1.0 is +2.068630 (67.41% cut needed)",
+      "paths": [
+        "wave19_pkg/W19A-01/w19a01_heavy16_d2d4.py",
+        "wave19_pkg/W19A-01/w19a01_heavy16_d2d4_results.json",
+        "wave19_pkg/W19A-02/w19a02_midband_101_500_d2d4.py",
+        "wave19_pkg/W19A-02/w19a02_midband_101_500_results.json",
+        "wave19_pkg/W19A-02/w19a02_dft_cache.json",
+        "wave19_pkg/W19A-03/w19a03_midband_500_2000_d2d4.py",
+        "wave19_pkg/W19A-03/w19a03_ball_kernel.c",
+        "wave19_pkg/W19A-03/w19a03_midband_500_2000_results.json",
+        "wave19_pkg/W19A-04/w19a04_upper_mid_ball_closure.py",
+        "wave19_pkg/W19A-04/w19a04_stage_b.py",
+        "wave19_pkg/W19A-04/w19a04_upper_mid_results.json",
+        "wave19_pkg/W19A-08/w19a08_deep_suffix_wheel.py",
+        "wave19_pkg/W19A-08/w19a08_engine.cpp",
+        "wave19_pkg/W19A-08/w19a08_deep_suffix_results.json"
+      ]
+    },
+    {
+      "id": "B0B-RHO-REPLAY",
+      "track": "Pure/Noncube",
+      "status": "RELEASE",
+      "claim": "248,832-orbit B0b rho_table.json replay (UNCONDITIONAL)",
+      "paths": [
+        "wave18_pkg/02_division2_explorations/w18a08_b0b_kernel.cpp",
+        "wave18_pkg/02_division2_explorations/w18a08_ball_midband_verify.py",
+        "wave18_pkg/02_division2_explorations/w18a08_replay_rho_table.py",
+        "wave18_pkg/02_division2_explorations/w18a08_rho_and_ball_results.json"
+      ]
+    },
+    {
+      "id": "JOINT-Q57-DUAL-LP",
+      "track": "Pure/Noncube",
+      "status": "RELEASE",
+      "claim": "Exact Fraction dual-LP all-offset certificate (0.341916 @ delta=0.50; 0.319135 @ delta=0.55; 0.308850 @ delta=0.60)",
+      "paths": [
+        "wave19_pkg/W19A-05/w19a05_joint_q57_all_offsets.py",
+        "wave19_pkg/W19A-05/w19a05_joint_q57_all_offsets_results.json"
+      ]
+    },
+    {
+      "id": "SUFFIX-WHEEL-M385-P1009",
+      "track": "Pure/Noncube",
+      "status": "RELEASE",
+      "claim": "Floating-free C++17 320-bit Garner CRT NTT suffix wheel M=385 prefix=1009: q_0=14,159 (<0.10), q_0=35,753 (<0.05), 0.038912200539 (>=50k)",
+      "paths": [
+        "wave19_pkg/W19A-08/w19a08_deep_suffix_wheel.py",
+        "wave19_pkg/W19A-08/w19a08_engine.cpp",
+        "wave19_pkg/W19A-08/w19a08_deep_suffix_results.json"
+      ]
+    },
+    {
+      "id": "METADATA-README",
+      "track": "Meta",
+      "status": "RELEASE",
+      "claim": "Council summaries and verified checksum manifests",
+      "paths": [
+        "wave19_pkg/README_WAVE19_COUNCIL.md",
+        "wave19_pkg/SHA256SUMS.txt",
+        "wave18_pkg/README_WAVE18_COUNCIL.md",
+        "wave18_pkg/SHA256SUMS.txt"
+      ]
+    }
+  ],
+  "excluded_nogo_or_superseded": [
+    {
+      "id": "W17-PATH-I-16654",
+      "status": "SUPERSEDED",
+      "reason": "Held Wave 17 16,654 conflated physical orders with conditioning denominators.",
+      "replacement": "PURE-PATH-I (16,652)"
+    },
+    {
+      "id": "W16B-01-COMPLEX128-MIDBAND",
+      "status": "EXCLUDED_SUPERSEDED",
+      "reason": "69/70 primes in [101, 500] fell below pure-integer ball bounds (max shortfall 6.690511e-17 at q=109).",
+      "replacement": "wave19_pkg/W19A-02/"
+    },
+    {
+      "id": "W18A-05-T2T3-ZERO-PILOT",
+      "status": "DISPROVED_EXCLUDED",
+      "reason": "t_2=t_3=0 global extremality disproved by W19A-05 adversarial search on head_ab top-9028 mean at delta=0.15, 0.40, 0.50.",
+      "replacement": "JOINT-Q57-DUAL-LP (wave19_pkg/W19A-05/)"
+    },
+    {
+      "id": "W19A-07-JOINT-Q5711",
+      "status": "NO-GO_CONFIRMED",
+      "reason": "438 genuine rows, 2,185 branches (e<=1M); best all-offset Scarf 0.773035 @ delta=0.50 (+31.24% worse than Joint(5,7)+Sep(11) 0.589040 / 0.584406). any_cert_strict_win_both_charge_and_F=false.",
+      "replacement": "Joint(5,7)+Sep(11)"
+    },
+    {
+      "id": "W19A-08-M5005",
+      "status": "SKIPPED_NO-GO",
+      "reason": "SKIPPED_MEMORY_AND_RUNTIME_BUDGET: naive dense 256-mask S_div needs 32,400 MB > 7,000 MB RAM; compressed requires 3,072 full 8D NTTs over GG=8,294,400.",
+      "replacement": "M=385, prefix=1009"
+    },
+    {
+      "id": "W18A-04-HEAVY16",
+      "status": "SUPERSEDED",
+      "reason": "Best-bound Heavy-16 total 0.572544 superseded by W19A-01 (0.535279 / 0.509040).",
+      "replacement": "wave19_pkg/W19A-01/"
+    },
+    {
+      "id": "W18-PYCACHE-BYTECODE",
+      "status": "EXCLUDED_HYGIENE",
+      "reason": "4 unlisted Python .pyc/.opt-1.pyc bytecode files inside wave18_pkg/ not covered by SHA256SUMS.txt.",
+      "replacement": "Strip __pycache__ during bundle assembly"
+    }
+  ]
+}

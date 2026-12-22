@@ -1,0 +1,256 @@
+{
+  "task": "Wave 21T-02 (Goal 3): Chen-Stein / Negative Dependence / LLL / Janson Probe",
+  "reconciliation_with_w20a05": {
+    "n_primes": 86,
+    "sum_m1_net": 1.0044865000606495,
+    "sum_m1_net_sq_b1": 0.016429246852891183,
+    "sum_mu_hi": 1.9827461985531376,
+    "sum_mu_hi_sq": 0.064012339230031,
+    "sum_q_d2d4": 0.6850457729927595,
+    "sum_stg_bbmst": 1.343227005868156,
+    "sum_stg_ratscarf": 1.277984839208013,
+    "max_m1_net_q": 29,
+    "max_m1_net_val": 0.04859487635039916,
+    "max_mu_hi_val": 0.09592095697363386,
+    "w20a05_ref_sum_m1_net_sq": 0.016429246852891186,
+    "w20a05_ref_stg_ratscarf": 1.2779848392080129
+  },
+  "pairwise_correlation_probe": {
+    "m_samples": 200000,
+    "n_sub_primes": 20,
+    "sub_primes": [
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97,
+      101,
+      199,
+      311,
+      499
+    ],
+    "model1b_crt_exact_max_abs_cov": 0.0,
+    "model1b_mc_mean_cov": 5.202684078947446e-06,
+    "model1b_mc_min_corr": -0.00519780605082859,
+    "model1b_mc_max_corr": 0.005974149417757787,
+    "model1b_mc_mean_corr": 0.00011999362860603474,
+    "model1b_mc_frac_negative": 0.5105263157894737,
+    "model1b_mc_expected_noise_std": 0.00223606797749979,
+    "model3_first_hit_mean_cov": -0.0013019733888157902,
+    "model3_first_hit_min_corr": -0.14113164430591027,
+    "model3_first_hit_max_corr": -0.002688227379747752,
+    "model3_first_hit_sum_cov": -0.24737494387500014,
+    "dr_prior_coupling_per_r": [
+      {
+        "r": 5,
+        "E_w": 1.0441176470588236,
+        "E_w2": 1.0960207612456747,
+        "Var_w": 0.0058391003460205315,
+        "cov_over_mean_sq": 0.005356080142828592,
+        "E_w2_over_Ew_sq": 1.0053560801428285
+      },
+      {
+        "r": 7,
+        "E_w": 1.0294117647058825,
+        "E_w2": 1.0640138408304498,
+        "Var_w": 0.004325259515570723,
+        "cov_over_mean_sq": 0.0040816326530610245,
+        "E_w2_over_Ew_sq": 1.004081632653061
+      },
+      {
+        "r": 11,
+        "E_w": 1.0176470588235293,
+        "E_w2": 1.03840830449827,
+        "Var_w": 0.0028027681660900416,
+        "cov_over_mean_sq": 0.00270640515887608,
+        "E_w2_over_Ew_sq": 1.002706405158876
+      },
+      {
+        "r": 13,
+        "E_w": 1.0147058823529411,
+        "E_w2": 1.032006920415225,
+        "Var_w": 0.002378892733564175,
+        "cov_over_mean_sq": 0.0023104389834070044,
+        "E_w2_over_Ew_sq": 1.002310438983407
+      },
+      {
+        "r": 17,
+        "E_w": 1.0110294117647058,
+        "E_w2": 1.0240051903114187,
+        "Var_w": 0.0018247188581315132,
+        "cov_over_mean_sq": 0.0017851239669421737,
+        "E_w2_over_Ew_sq": 1.0017851239669422
+      },
+      {
+        "r": 19,
+        "E_w": 1.0098039215686274,
+        "E_w2": 1.0213379469434833,
+        "Var_w": 0.0016339869281047914,
+        "cov_over_mean_sq": 0.0016024130455275947,
+        "E_w2_over_Ew_sq": 1.0016024130455277
+      },
+      {
+        "r": 23,
+        "E_w": 1.0080213903743316,
+        "E_w2": 1.0174583202264864,
+        "Var_w": 0.0013511967742858566,
+        "cov_over_mean_sq": 0.0013297778778434272,
+        "E_w2_over_Ew_sq": 1.0013297778778434
+      }
+    ],
+    "wheel_M385_E_w_prod": 1.0937945247303076,
+    "wheel_M385_E_w2_prod": 1.2109723047296106,
+    "wheel_M385_relative_variance_E_w2_over_Ew_sq_minus_1": 0.012191580947183978
+  },
+  "dependency_graph_analysis": {
+    "n_vertices": 86,
+    "crt_residue_degree": {
+      "max": 0,
+      "avg": 0.0,
+      "note": "Exact CRT independence on Z/(pq)Z for fixed (a,b)"
+    },
+    "order_resonance_gcd_gt_1": {
+      "max": 78,
+      "avg": 66.65116279069767,
+      "note": "Always includes factor 2 since |H_q| is even for almost all q"
+    },
+    "order_resonance_gcd_gt_2": {
+      "max": 67,
+      "avg": 38.18604651162791,
+      "note": "Non-trivial odd-order resonance between subgroups <2,3> mod p and mod q"
+    },
+    "shared_wheel_M385_and_b0b": {
+      "max": 85,
+      "avg": 85.0,
+      "note": "Complete graph K_86 if coupled via shared D_r (r in {5,7,11}) and B0b rho(A,B)"
+    }
+  },
+  "theorem_thresholds": {
+    "lovasz_local_lemma": {
+      "symmetric_max_degree_for_m1net": 6.5703339281862485,
+      "symmetric_max_degree_for_muhi": 2.8352353101790126,
+      "k86_sum_m1net": 1.0044865000606495,
+      "k86_sum_muhi": 1.9827461985531376,
+      "verdict": "BLOCKED",
+      "reason": "LLL proves P(Z=0) > 0 only (not < 1.0 charge), and for shared-wheel K_86 (d=85) reduces to sum p_q < 1 which fails since sum m1_net = 1.004487 > 1 and sum mu_hi = 1.982746 > 1. Even for d<=6, LLL needs e*p_max*(d+1)<=1 (d_max = 6.57 for m1_net, 2.83 for mu_hi)."
+    },
+    "janson_inequality": {
+      "p0_upper_indep_m1net": 0.6015747016044305,
+      "log_exponent_wheel_m1net": -0.5021540976290189,
+      "verdict": "NO-GO (wrong direction)",
+      "reason": "Janson's inequality UPPER-bounds P(Z=0) <= exp(-mu + Delta/2), which LOWER-bounds P(Z>=1). The Erd\u0151s #203 charge needs an UPPER bound on P(Z>=1) (i.e., a LOWER bound on P(Z=0))."
+    },
+    "fkg_negative_association_union_bound": {
+      "p_union_indep_m1net": 0.6368109509113887,
+      "p_poisson_m1net": 0.6337673530302266,
+      "p_union_indep_muhi": 0.8667837154495827,
+      "p_poisson_muhi": 0.862309408073174,
+      "verdict": "BLOCKED (insufficient alone)",
+      "reason": "Even under exact independence (or negative association) AND MAX_RHO=1 (no B0b inflation), 1 - prod(1-m1_net) = 0.6352 (Poisson: 0.6338). Adding Head(d=0.60) = 0.7306 gives 1.3658 > 1.0."
+    },
+    "chen_stein_poisson_approximation": {
+      "cs_factor_m1net": 0.6309366556862243,
+      "b1_m1net_indep": 0.016429246852891183,
+      "b2_m1net_wheel_M385_approx": 0.01210092291205924,
+      "err_bound_indep_m1net": 0.010365814064806588,
+      "err_bound_wheel_m1net": 0.018000729897658052,
+      "p_union_cs_indep_m1net": 0.6441331670950332,
+      "verdict": "BLOCKED (insufficient alone)",
+      "reason": "Chen-Stein bounds |P(Z=0)-exp(-lambda)| <= ((1-e^-lam)/lam)*(b1+b2). With lam=m1_net=1.0045 and b1=0.01643, it gives P(Z>=1) <= 0.6441, still yielding Head+Band >= 1.3747 > 1.0. Moreover, the wheel M=385 D_r prior adds positive covariance b2_wheel > 0."
+    },
+    "hunter_worsley_spanning_tree": {
+      "star_saving_m1net_indep": 0.046451435258581905,
+      "upper_bound_m1net_indep": 0.9580350648020677,
+      "verdict": "NO-GO",
+      "reason": "Hunter-Worsley removes only O(p_29 * sum p_q) = 0.0465 from sum p_q = 1.0045, leaving 0.9580 for [29, 500]."
+    }
+  },
+  "budget_to_break_1_0": {
+    "head_w18": 0.9856801689851253,
+    "head_d60_q11_23": 0.7306124501806945,
+    "remaining_budget_if_head_d60": 0.26938754981930546,
+    "required_max_lambda_poisson_if_head_d60": 0.31387212373043516,
+    "required_cut_on_m1net_pct_if_head_d60": 68.7529773957655,
+    "required_max_head_if_band_is_poisson_m1net": 0.36318904908861127,
+    "scenarios": [
+      {
+        "scenario": "B1_current_head_w18_plus_ideal_b1",
+        "head": 0.9856801689851253,
+        "band_29_500_model": "sum(m1_net^2) (Chen-Stein diagonal ONLY \u2014 invalid for P(Z>=1)!)",
+        "band_29_500": 0.016429246852891183,
+        "total": 1.0021094158380166,
+        "below_1_0": false
+      },
+      {
+        "scenario": "B2_head_d60_plus_exact_indep_union_m1net",
+        "head": 0.7306124501806945,
+        "band_29_500_model": "1 - prod(1 - m1_net(q)) (exact independence / neg. assoc.)",
+        "band_29_500": 0.6368109509113887,
+        "total": 1.3674234010920832,
+        "below_1_0": false
+      },
+      {
+        "scenario": "B3_head_d60_plus_exact_indep_union_muhi",
+        "head": 0.7306124501806945,
+        "band_29_500_model": "1 - prod(1 - mu_hi(q)) (exact independence + B0b MAX_RHO)",
+        "band_29_500": 0.8667837154495827,
+        "total": 1.5973961656302773,
+        "below_1_0": false
+      },
+      {
+        "scenario": "B4_head_d60_plus_chen_stein_m1net_indep",
+        "head": 0.7306124501806945,
+        "band_29_500_model": "1 - exp(-lam) + ((1-exp(-lam))/lam)*b1",
+        "band_29_500": 0.6441331670950332,
+        "total": 1.3747456172757277,
+        "below_1_0": false
+      },
+      {
+        "scenario": "B5_head_d60_plus_hunter_worsley_m1net_indep",
+        "head": 0.7306124501806945,
+        "band_29_500_model": "sum(m1_net) - p_29*(sum - p_29) (spanning tree)",
+        "band_29_500": 0.9580350648020677,
+        "total": 1.6886475149827622,
+        "below_1_0": false
+      },
+      {
+        "scenario": "B6_head_d60_plus_ideal_b1_only",
+        "head": 0.7306124501806945,
+        "band_29_500_model": "sum(m1_net^2) (pair/collision event ONLY, requires 2nd-moment replacement)",
+        "band_29_500": 0.016429246852891183,
+        "total": 0.7470416970335857,
+        "below_1_0": true
+      },
+      {
+        "scenario": "B7_head_w18_plus_current_w19_scarf",
+        "head": 0.9856801689851253,
+        "band_29_500_model": "W19 certified D2+D4+RatScarf",
+        "band_29_500": 1.277984839208013,
+        "total": 2.263665008193138,
+        "below_1_0": false
+      }
+    ]
+  },
+  "overall_feasibility_verdict": "BLOCKED",
+  "key_structural_diagnosis": "Breaking 1.0 via Chen-Stein / Negative Dependence / LLL / Janson on the CURRENT single-prime bad-event indicator I_q is BLOCKED for three independent mathematical reasons: (1) Direction mismatch: Janson upper-bounds P(Z=0) (wrong direction for bounding P(Z>=1)). (2) Conceptual mismatch of b1=0.016429: sum(m1_net^2) is the Chen-Stein diagonal error term b1, NOT P(Z>=1). For single-prime hitting events with sum m1_net = 1.004487, even exact independence gives P(Z>=1) = 1 - prod(1-m1_net) = 0.6352 (Poisson 0.6338), so Head(d=0.60) + Band = 1.3658 > 1.0. You can ONLY reduce [29,500] to O(b1) = 0.0164 by replacing single-prime covering events with a 2-hit / collision bad event (requiring Z >= 2, where P(Z>=2) <= 1 - (1+lam)e^-lam = 0.2659 or pairwise E[Z(Z-1)]/2) OR cutting Head <= 0.365 (not feasible with q=11..23 at 0.4218). (3) Dependency graph & D_r coupling: raw CRT residues mod (pq) have Cov=0 (exact independence), and mutually-exclusive first-hit indicators J_q have Cov < 0 (negative correlation), BUT the D_r-weighted wheel prior M=385 injects positive relative variance Cov(w,w)/E[w]^2 = 0.012192 across shared primes r in {5,7,11}, turning the dependency graph into K_86 (d=85), violating LLL (d_max = 6.57 for m1_net, 2.83 for mu_hi).",
+  "concrete_theorem_required_to_break_1_0": {
+    "name": "Multi-Prime Pair/Tail-Variance Replacement + Head Compression",
+    "status": "PROMISING ONLY IF problem formulation admits Z>=2 / tail-variance reformulation; BLOCKED for single-prime Z>=1 union bound",
+    "requirements": [
+      "Either (a) Reformulate the bad event so a single prime q in [29, 500] does NOT suffice (Z>=2): under Poisson(1.0045), P(Z>=2) = 1 - (1+lam)*e^-lam = 0.2659, and head_d60 + 0.2659 = 0.9965 < 1.0!",
+      "Or (b) Simultaneously cut [29, 500] effective 1st-moment mass m1_net by >= 68.8% (from 1.0045 to <= 0.3139) so that 1 - exp(-lam) <= 0.2694, PLUS remove the B0b MAX_RHO=756/383 and charge_den=51/100 penalties via a direct multi-prime sieve / negative-association bound on J_q (first-hit mutually exclusive indicators).",
+      "Note: Mutually-exclusive first-hit indicators J_q = 1{q = min prime hitting window} satisfy exact negative correlation (Cov(J_p, J_q) = -p_p*p_q <= 0), eliminating all positive cross-prime covariance b2, but still cannot push P(U I_q) below 1 - prod(1 - m1_net) = 0.6352 when m1_net sums to 1.0045."
+    ]
+  }
+}
