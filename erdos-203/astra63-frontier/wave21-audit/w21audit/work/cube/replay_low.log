@@ -1,0 +1,16 @@
+new distinct primes with 35001 <= e <= 40000: 730
+PASS exact trial division + minimal order 6443
+input 35001 40000 868c185d10604d53c678f2e066c4f93c1ce23555ae440a7bc4a994e16a308bba
+cofactors 5000
+prime_square_orders 0
+PASS 5000 primitive gcd cofactors
+input 1 35000 fe0120182946a50df04f13e1b93338d89459cbbf90ed6af1041640bd08eb5d0f
+cofactors 5000
+cofactors 10000
+cofactors 15000
+cofactors 20000
+cofactors 25000
+cofactors 30000
+cofactors 35000
+prime_square_orders 0
+PASS 35000 primitive gcd cofactors

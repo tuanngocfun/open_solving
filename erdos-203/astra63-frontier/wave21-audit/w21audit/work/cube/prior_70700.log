@@ -1,0 +1,17 @@
+Fresh exact old exceptions 70700 10661 34ddb26fab7aebc2ce0fd1fcdaf24fc6e43fa402ff6a4a118d36e0131f4585bc
+cofactors 5000
+cofactors 10000
+cofactors 15000
+cofactors 20000
+cofactors 25000
+cofactors 30000
+cofactors 35000
+cofactors 40000
+cofactors 45000
+cofactors 50000
+cofactors 55000
+cofactors 60000
+cofactors 65000
+cofactors 70000
+prime_square_orders 0
+PASS 70700 primitive gcd cofactors
