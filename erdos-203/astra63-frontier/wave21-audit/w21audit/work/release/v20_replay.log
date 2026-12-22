@@ -1,0 +1,12 @@
+Wave 20A-09 Clean Release Bundle Verification Harness
+Manifest : w21audit/w20/W20A-09_release_verifier/release_manifest_v20.json
+Root     : /workspace/scratch/2aa8c3dfb316/w21audit/work/release/pkgs
+Artifacts: 5
+--------------------------------------------------------------------------------
+[PASS] a_pure_ip2_path_i_16652 (PURE_NONCUBE) :: files=2/2 | phases=576, min(max_pass_N)=16651, LB=16652
+[PASS] b_pure_ip3_path_g_10169 (PURE_NONCUBE) :: files=2/2 | phases=576, min(max_pass_N)=10168, LB=10169
+[PASS] c_cube_225k_p37_8841 (CUBE_ONLY) :: files=9/9 | W19A-06=40000/40000, W18A-03=83268/83268, W18A-02=64 canonical/192 suborbits, LB=8841
+[PASS] d_global_b0b_integer_ball_3_068630 (PURE_NONCUBE) :: files=17/17 | primes=1763/1763 (gaps=0, overlaps=0, extras=0), suffix_q0(p=1009)=14159/35753, exact=3.068629246, ceil_6dp=3.068630
+[PASS] e_w19a05_joint_q57_dual_lp (PURE_NONCUBE) :: files=2/2 | num_vars=2016, deltas=9, delta=0.50:0.341916, best=0.308850@3/5
+--------------------------------------------------------------------------------
+OVERALL: PASS (32 files verified across 5 artifacts)

@@ -1,0 +1,20 @@
+DENIED omitted_artifact FAIL CLOSED: manifest hash (release pin) changed
+DENIED unhashed_ledger FAIL CLOSED: manifest hash (release pin) changed
+DENIED status_solved FAIL CLOSED: manifest hash (release pin) changed
+DENIED duplicate_artifact FAIL CLOSED: manifest hash (release pin) changed
+DENIED absolute_path FAIL CLOSED: manifest hash (release pin) changed
+DENIED parent_path FAIL CLOSED: manifest hash (release pin) changed
+DENIED I val_N adjacent score threshold
+DENIED I val_N1 adjacent score threshold
+DENIED I split_N split budget split_N
+DENIED I horizon_gap horizon gap
+DENIED I phase phase coverage
+DENIED G val_N adjacent score threshold
+DENIED G val_N1 adjacent score threshold
+DENIED G split_N split budget split_N
+DENIED G horizon_gap horizon gap
+DENIED G phase phase coverage
+DENIED path /tmp/foo path escape/noncanonical
+DENIED path ../foo path escape/noncanonical
+DENIED path s resolved path not within staging root
+PASS 19 negative tests
