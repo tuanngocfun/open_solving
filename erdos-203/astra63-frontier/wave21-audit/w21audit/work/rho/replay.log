@@ -1,0 +1,23 @@
+=== Wave 18A-08 Task 1: Independent Exact 248,832-Orbit B0b Replay ===
+Setup + g++ compile: 4.46s. Running parallel exact C++17 OpenMP sweep...
+Sweep completed in 76.63s (2 OpenMP threads): seen=248832, p1_eval=512, p2_eval=240469, min_surv=9028
+  (0,1): 350/269  ref=350/269  MATCH=True  (hit=4200, |L|=6912, |S|=9684)
+  (0,2): 5913/4514  ref=5913/4514  MATCH=True  (hit=1314, |L|=2304, |S|=9028)
+  (1,0): 7596/5135  ref=7596/5135  MATCH=True  (hit=7596, |L|=10368, |S|=10270)
+  (1,1): 17712/9467  ref=17712/9467  MATCH=True  (hit=2952, |L|=3456, |S|=9467)
+  (1,2): 17712/9467  ref=17712/9467  MATCH=True  (hit=984, |L|=1152, |S|=9467)
+  (2,0): 7704/4759  ref=7704/4759  MATCH=True  (hit=3852, |L|=5184, |S|=9518)
+  (2,1): 756/383  ref=756/383  MATCH=True  (hit=1512, |L|=1728, |S|=9192)
+  (2,2): 756/383  ref=756/383  MATCH=True  (hit=504, |L|=576, |S|=9192)
+  (3,0): 7704/4747  ref=7704/4747  MATCH=True  (hit=1926, |L|=2592, |S|=9494)
+  (3,1): 756/383  ref=756/383  MATCH=True  (hit=756, |L|=864, |S|=9192)
+  (3,2): 756/383  ref=756/383  MATCH=True  (hit=252, |L|=288, |S|=9192)
+  (4,0): 7704/4747  ref=7704/4747  MATCH=True  (hit=963, |L|=1296, |S|=9494)
+  (4,1): 756/383  ref=756/383  MATCH=True  (hit=378, |L|=432, |S|=9192)
+  (4,2): 756/383  ref=756/383  MATCH=True  (hit=126, |L|=144, |S|=9192)
+
+C_eff_coupled = 11770945995591419762/420616723037386655  (match=True)
+max_rho       = 756/383  (match=True)
+all_buckets_match = True
+Total runtime = 81.35s
+Wrote /workspace/scratch/2aa8c3dfb316/w21audit/work/rho/w18a08_rho_replay_results.json

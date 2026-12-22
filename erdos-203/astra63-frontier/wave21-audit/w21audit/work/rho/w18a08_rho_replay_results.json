@@ -1,0 +1,420 @@
+{
+  "script": "/workspace/scratch/2aa8c3dfb316/w21audit/work/rho/w18_replay_portable.py",
+  "cpp_kernel": "/workspace/scratch/2aa8c3dfb316/w21audit/work/rho/w18a08_b0b_kernel.cpp",
+  "reference_rho_table": "/workspace/scratch/2aa8c3dfb316/w17audit/deliver/rho_table.json",
+  "orbits_swept": 248832,
+  "pass1_eval": 512,
+  "pass2_eval": 240469,
+  "min_survivors": 9028,
+  "openmp_threads": 2,
+  "all_buckets_exact_match": true,
+  "C_eff_coupled_replayed": "11770945995591419762/420616723037386655",
+  "C_eff_coupled_expected": "11770945995591419762/420616723037386655",
+  "C_eff_coupled_exact_match": true,
+  "max_rho_replayed": "756/383",
+  "max_rho_expected": "756/383",
+  "max_rho_exact_match": true,
+  "D2_D3_unconditional_status": "UNCONDITIONAL",
+  "setup_compile_s": 4.465,
+  "sweep_s": 76.633,
+  "total_s": 81.346,
+  "buckets": {
+    "(0,0)": {
+      "replayed_rho_exact": "1",
+      "ref_rho_exact": "1",
+      "exact_match": true
+    },
+    "(0,1)": {
+      "replayed_rho_exact": "350/269",
+      "ref_rho_exact": "350/269",
+      "exact_match": true,
+      "hit": 4200,
+      "L_size": 6912,
+      "S_t": 9684,
+      "targets": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        2,
+        25,
+        33
+      ],
+      "d2": [
+        0,
+        0
+      ],
+      "c2": 0,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 2
+    },
+    "(0,2)": {
+      "replayed_rho_exact": "5913/4514",
+      "ref_rho_exact": "5913/4514",
+      "exact_match": true,
+      "hit": 1314,
+      "L_size": 2304,
+      "S_t": 9028,
+      "targets": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        2,
+        25,
+        24
+      ],
+      "d2": [
+        0,
+        0
+      ],
+      "c2": 0,
+      "d3": [
+        1,
+        8
+      ],
+      "c3": 4
+    },
+    "(1,0)": {
+      "replayed_rho_exact": "7596/5135",
+      "ref_rho_exact": "7596/5135",
+      "exact_match": true,
+      "hit": 7596,
+      "L_size": 10368,
+      "S_t": 10270,
+      "targets": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        14,
+        9,
+        4
+      ],
+      "d2": [
+        1,
+        1
+      ],
+      "c2": 1,
+      "d3": [
+        0,
+        0
+      ],
+      "c3": 0
+    },
+    "(1,1)": {
+      "replayed_rho_exact": "17712/9467",
+      "ref_rho_exact": "17712/9467",
+      "exact_match": true,
+      "hit": 2952,
+      "L_size": 3456,
+      "S_t": 9467,
+      "targets": [
+        1,
+        1,
+        1,
+        3,
+        5,
+        2,
+        6,
+        4
+      ],
+      "d2": [
+        1,
+        1
+      ],
+      "c2": 1,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 2
+    },
+    "(1,2)": {
+      "replayed_rho_exact": "17712/9467",
+      "ref_rho_exact": "17712/9467",
+      "exact_match": true,
+      "hit": 984,
+      "L_size": 1152,
+      "S_t": 9467,
+      "targets": [
+        1,
+        1,
+        1,
+        3,
+        5,
+        2,
+        6,
+        4
+      ],
+      "d2": [
+        1,
+        1
+      ],
+      "c2": 1,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 2
+    },
+    "(2,0)": {
+      "replayed_rho_exact": "7704/4759",
+      "ref_rho_exact": "7704/4759",
+      "exact_match": true,
+      "hit": 3852,
+      "L_size": 5184,
+      "S_t": 9518,
+      "targets": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        36,
+        11
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 2,
+      "d3": [
+        0,
+        0
+      ],
+      "c3": 0
+    },
+    "(2,1)": {
+      "replayed_rho_exact": "756/383",
+      "ref_rho_exact": "756/383",
+      "exact_match": true,
+      "hit": 1512,
+      "L_size": 1728,
+      "S_t": 9192,
+      "targets": [
+        1,
+        1,
+        2,
+        3,
+        8,
+        3,
+        67,
+        11
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 2,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 1
+    },
+    "(2,2)": {
+      "replayed_rho_exact": "756/383",
+      "ref_rho_exact": "756/383",
+      "exact_match": true,
+      "hit": 504,
+      "L_size": 576,
+      "S_t": 9192,
+      "targets": [
+        1,
+        1,
+        2,
+        3,
+        8,
+        3,
+        67,
+        11
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 2,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 1
+    },
+    "(3,0)": {
+      "replayed_rho_exact": "7704/4747",
+      "ref_rho_exact": "7704/4747",
+      "exact_match": true,
+      "hit": 1926,
+      "L_size": 2592,
+      "S_t": 9494,
+      "targets": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        36,
+        24
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 2,
+      "d3": [
+        0,
+        0
+      ],
+      "c3": 0
+    },
+    "(3,1)": {
+      "replayed_rho_exact": "756/383",
+      "ref_rho_exact": "756/383",
+      "exact_match": true,
+      "hit": 756,
+      "L_size": 864,
+      "S_t": 9192,
+      "targets": [
+        1,
+        1,
+        2,
+        3,
+        8,
+        3,
+        67,
+        4
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 6,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 1
+    },
+    "(3,2)": {
+      "replayed_rho_exact": "756/383",
+      "ref_rho_exact": "756/383",
+      "exact_match": true,
+      "hit": 252,
+      "L_size": 288,
+      "S_t": 9192,
+      "targets": [
+        1,
+        1,
+        2,
+        3,
+        8,
+        3,
+        67,
+        4
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 6,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 1
+    },
+    "(4,0)": {
+      "replayed_rho_exact": "7704/4747",
+      "ref_rho_exact": "7704/4747",
+      "exact_match": true,
+      "hit": 963,
+      "L_size": 1296,
+      "S_t": 9494,
+      "targets": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        36,
+        24
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 2,
+      "d3": [
+        0,
+        0
+      ],
+      "c3": 0
+    },
+    "(4,1)": {
+      "replayed_rho_exact": "756/383",
+      "ref_rho_exact": "756/383",
+      "exact_match": true,
+      "hit": 378,
+      "L_size": 432,
+      "S_t": 9192,
+      "targets": [
+        1,
+        1,
+        2,
+        3,
+        8,
+        3,
+        67,
+        4
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 6,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 1
+    },
+    "(4,2)": {
+      "replayed_rho_exact": "756/383",
+      "ref_rho_exact": "756/383",
+      "exact_match": true,
+      "hit": 126,
+      "L_size": 144,
+      "S_t": 9192,
+      "targets": [
+        1,
+        1,
+        2,
+        3,
+        8,
+        3,
+        67,
+        4
+      ],
+      "d2": [
+        1,
+        3
+      ],
+      "c2": 6,
+      "d3": [
+        1,
+        2
+      ],
+      "c3": 1
+    }
+  }
+}
