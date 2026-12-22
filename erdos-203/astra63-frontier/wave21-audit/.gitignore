@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.so
+/w21audit/work/cube/cof
+/w21audit/work/release/staging/
+/w21audit/work/release/pkgs/

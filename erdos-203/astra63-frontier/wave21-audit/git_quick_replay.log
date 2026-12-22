@@ -1,0 +1,76 @@
+PASS: 30 physical full-order primes, 841/841 points, L= 392352256296000
+mu 195929/8136675 0.024079737730706954
+M2 7763839/6842943675 0.0011345759031108787
+M3 404070701/5754915630675 7.021314071855579e-05
+M3/M2 404070701/6529388599 0.06188492151652376
+threshold 3/10 0.3
+fixed_offset_charge 297/30738550 9.662134355719446e-06
+Scarf 31055356/13959605097 0.0022246586335507427
+cubic 517210497280/950942258812737 0.000543892641731732
+all_offset_cap 891/64536658 1.3806106910587159e-05
+PASS q29 finite five rows; all-offset only under fixed uniform B0b base law
+5 3/5 2 1/10
+7 3/7 3 1/16
+11 3/20 2 9/187
+29 3/20 2 73/13804
+29 3/20 3 33/9860
+29 3/20 5 13/493
+PASS 24576 exact fractional vector checks
+2 172047476681
+3 1152044810884
+4 5142276327960384
+W20A_new_head 2768997499022973359713095 / 1000000000000000000000000 ceil6 2.768998
+Model_A_strat_direction_head 2703575968196257434658833 / 1000000000000000000000000 ceil6 2.703576
+Model_B_head_suffix 2716192230234441876565133 / 1000000000000000000000000 ceil6 2.716193
+3/20 minslack 0 exact producer match True 6721169416103983109538729159842558567697571/10108194831631261790108426137500000000000000
+1/4 minslack 0 exact producer match True 5054478078659208722745449827624549691528821/8918995439674642755978023062500000000000000
+3/10 minslack 0 exact producer match True 1066312072806212965328835309239218912065799/2081098935924083309728205381250000000000000
+7/20 minslack 0 exact producer match True 870642541980780315299541355080064841490799/1932449011929505930461904996875000000000000
+2/5 minslack 0 exact producer match True 696621464235278374574420934659536603384549/1783799087934928551195604612500000000000000
+9/20 minslack 0 exact producer match True 1155282318015778621653330139842068381722223/3270298327880702343858608456250000000000000
+1/2 minslack 0 exact producer match True 980607476596319802430579038417107326897223/2972998479891547585326007687500000000000000
+11/20 minslack 0 exact producer match True 1633400366264983154054234811646796658597571/5351397263804785653586813837500000000000000
+3/5 minslack 0 exact producer match True 85838491478258542599697469550384554954731/297299847989154758532600768750000000000000
+3/20 PASS 16128 min_slack 0 bound 487510572404618631002368736981/987228088994700000000000000000 0.4938175664157342
+1/4 PASS 16128 min_slack 0 bound 1551796090711057501298867251049/3484334431746000000000000000000 0.4453637046353936
+3/10 PASS 16128 min_slack 0 bound 685588862530134432547474008337/1626022734814800000000000000000 0.42163547154106756
+2/5 PASS 16128 min_slack 0 bound 253467112303214840435702955731/696866886349200000000000000000 0.3637238578390457
+1/2 PASS 16128 min_slack 1/1000000000000 bound 46453866125117356644901092839/145180601322750000000000000000 0.3199729557659434
+3/5 PASS 16128 min_slack 0 bound 66921576519810652230960095053/232288962116400000000000000000 0.28809623974416937
+PASS: staged 32 SHA-pinned files without duplicate tracking
+Wave 20A-09 Clean Release Bundle Verification Harness
+Manifest : w21audit/w20/W20A-09_release_verifier/release_manifest_v20.json
+Root     : /tmp/tmp.QuucX2riOE
+Artifacts: 5
+--------------------------------------------------------------------------------
+[PASS] a_pure_ip2_path_i_16652 (PURE_NONCUBE) :: files=2/2 | phases=576, min(max_pass_N)=16651, LB=16652
+[PASS] b_pure_ip3_path_g_10169 (PURE_NONCUBE) :: files=2/2 | phases=576, min(max_pass_N)=10168, LB=10169
+[PASS] c_cube_225k_p37_8841 (CUBE_ONLY) :: files=9/9 | W19A-06=40000/40000, W18A-03=83268/83268, W18A-02=64 canonical/192 suborbits, LB=8841
+[PASS] d_global_b0b_integer_ball_3_068630 (PURE_NONCUBE) :: files=17/17 | primes=1763/1763 (gaps=0, overlaps=0, extras=0), suffix_q0(p=1009)=14159/35753, exact=3.068629246, ceil_6dp=3.068630
+[PASS] e_w19a05_joint_q57_dual_lp (PURE_NONCUBE) :: files=2/2 | num_vars=2016, deltas=9, delta=0.50:0.341916, best=0.308850@3/5
+--------------------------------------------------------------------------------
+OVERALL: PASS (32 files verified across 5 artifacts)
+STRICT ledger PASS path_i_repaired_576.jsonl 576 rows; LB=16652, binding=358, structural only
+STRICT ledger PASS ledger_path_g_ip3_750k_10m_576.jsonl 576 rows; LB=10169, binding=358, structural only
+PASS: pinned manifest + 32 verified paths + 1152 strict ledger rows. No model score regeneration.
+DENIED omitted_artifact FAIL CLOSED: manifest hash (release pin) changed
+DENIED unhashed_ledger FAIL CLOSED: manifest hash (release pin) changed
+DENIED status_solved FAIL CLOSED: manifest hash (release pin) changed
+DENIED duplicate_artifact FAIL CLOSED: manifest hash (release pin) changed
+DENIED absolute_path FAIL CLOSED: manifest hash (release pin) changed
+DENIED parent_path FAIL CLOSED: manifest hash (release pin) changed
+DENIED I val_N adjacent score threshold
+DENIED I val_N1 adjacent score threshold
+DENIED I split_N split budget split_N
+DENIED I horizon_gap horizon gap
+DENIED I phase phase coverage
+DENIED G val_N adjacent score threshold
+DENIED G val_N1 adjacent score threshold
+DENIED G split_N split budget split_N
+DENIED G horizon_gap horizon gap
+DENIED G phase phase coverage
+DENIED path /tmp/foo path escape/noncanonical
+DENIED path ../foo path escape/noncanonical
+DENIED path s resolved path not within staging root
+PASS 19 negative tests
+QUICK_REPLAY_PASS
