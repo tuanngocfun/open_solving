@@ -1,0 +1,20 @@
+positive byte map PASS accepted
+real CLI positive PASS
+root ancestor symlink PASS rejected
+dotdot disallowed PASS rejected
+escaped duplicate key PASS rejected
+BOM PASS rejected
+unicode-key ambiguity PASS rejected
+numeric exponent PASS rejected
+negative zero PASS rejected
+malformed UTF8 PASS rejected
+V3 accepts intermediate symlink inserted after inventory (known race) PASS accepted
+V4 rejects intermediate symlink introduced during read PASS rejected
+V4 rejects file inserted after manifest PASS rejected
+FIFO rejected without blocking PASS rejected
+hard-linked leaf PASS rejected
+policy ancestor symlink PASS rejected
+policy inside snapshot PASS rejected
+later mutation invalidates fresh path verification PASS rejected
+authenticated map remains immutable bytes PASS
+TOTAL 19 independent checks

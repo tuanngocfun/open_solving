@@ -1,0 +1,68 @@
+{
+  "scale_S": "1000000000000000000000000",
+  "status": "OPEN (finite periodic covering model; CONDITIONAL / HOLD GLOBAL)",
+  "release_baselines_untouched": {
+    "pure_ip_le_2_W18B01": 16652,
+    "pure_ip_le_3_W16": 10169,
+    "cube_225k_p37_W19B01_LB": 8841,
+    "global_B0b_W21B01_S": "2839098056212535176474457"
+  },
+  "w29_30_audited_baseline": {
+    "prefix_q_le_97_S": "988474967898664818109913",
+    "global_S": "2323833265210098180870209"
+  },
+  "q101_131_discrepancy_resolved": {
+    "row_floors_S": [
+      "15579768016055388339",
+      "13433772763981407970",
+      "8560672222007661989",
+      "7796798148459493466",
+      "13321735763284402752",
+      "6160325062360370713",
+      "13132463905520710835"
+    ],
+    "w32_s3_exact_sum_S": "77985535881669436064",
+    "retired_w31_role4_typo_S": "77985535881669836061",
+    "exact_diff_S": "399997"
+  },
+  "tiers": [
+    {
+      "name": "Baseline_W29_30_Audited",
+      "prefix_S": "988474967898664818109913",
+      "global_S": "2323833265210098180870209",
+      "status": "AUDITED_CONDITIONAL"
+    },
+    {
+      "name": "Tier_1a_Bundle_Verified_q29_4ell",
+      "delta_prefix_S": "-10521218496025748999",
+      "delta_global_S": "-10521218496025748999",
+      "prefix_S": "988464446680168792360914",
+      "global_S": "2323822743991602155121210",
+      "status": "PASS_CONDITIONAL"
+    },
+    {
+      "name": "Tier_1b_40p_4ell_plus_21stage_q101_199_u256",
+      "delta_prefix_from_1a_S": "-60735114308277383186",
+      "delta_global_from_1a_S": "-184487875387085547802",
+      "prefix_S": "988403711565860514977728",
+      "global_S": "2323638256116215069573408",
+      "status": "CONDITIONAL_HOLD"
+    },
+    {
+      "name": "Tier_2_plus_q11_q23_lambda_split_LP",
+      "delta_prefix_from_1b_S": "-17066873862766643344599",
+      "delta_global_from_1b_S": "-17066873862766643344599",
+      "prefix_S": "971336837703093871633129",
+      "global_S": "2306571382253448426228809",
+      "status": "CONDITIONAL_HOLD"
+    },
+    {
+      "name": "Tier_3_plus_disjoint_step_Q0_211_d_1_4",
+      "delta_prefix_from_2_S": "0",
+      "delta_global_from_2_S": "-171945751473260959921391",
+      "prefix_S": "971336837703093871633129",
+      "global_S": "2134625630780187466307418",
+      "status": "CONDITIONAL_HOLD"
+    }
+  ]
+}

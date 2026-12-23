@@ -1,0 +1,3 @@
+objective exact all 8064 via independent Prim tree and fresh groups
+16128 exact dual column inequalities PASS; min slack 0
+ceiling 485627270384987044179557 gain floor 7319199035983679842631

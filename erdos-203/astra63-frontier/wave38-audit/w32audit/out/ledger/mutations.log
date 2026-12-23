@@ -1,0 +1,7 @@
+negative_global optimized_accept True normal_accept False
+false_scope optimized_accept True normal_accept True
+wrong_floor optimized_accept True normal_accept False
+fake_scale optimized_accept True normal_accept True
+wrong_delta optimized_accept True normal_accept False
+missing_baseline optimized_accept True normal_accept True
+wrong_release optimized_accept True normal_accept True

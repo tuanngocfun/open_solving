@@ -1,0 +1,8 @@
+exact_q29_p59_ell13.json PASS
+exact_q29_p59_ell23.json PASS
+exact_q29_p59_ell13_17_w5.json PASS
+cap1 29 59 13 1 385 PASS
+cap1 31 311 17 19 5 PASS
+cap1 37 149 23 1 385 PASS
+cap1 41 83 13 17 5 PASS
+native random fixtures 100/100, overflow rejection PASS

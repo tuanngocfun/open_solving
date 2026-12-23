@@ -1,0 +1,9 @@
+{
+  "source": "kernel_hardened_u256.cpp",
+  "high_q_cases": 220,
+  "unordered_pairs": 13703,
+  "parity": "exact",
+  "valid_baseline": "2200210621962 0 0 2200210621962 2200210621962 0",
+  "mutations": 26,
+  "accepted": {}
+}

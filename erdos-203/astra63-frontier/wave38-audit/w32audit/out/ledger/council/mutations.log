@@ -1,0 +1,11 @@
+claim_solved scope_accept True pinned_accept False
+tier_solved scope_accept True pinned_accept False
+rename_tier scope_accept True pinned_accept False
+wrong_delta scope_accept True pinned_accept False
+wrong_release scope_accept True pinned_accept False
+floor_reorder scope_accept True pinned_accept False
+wrong_diff scope_accept True pinned_accept False
+extra_field scope_accept True pinned_accept False
+wrong_total scope_accept False pinned_accept False
+wrong_scale scope_accept False pinned_accept False
+PINNED_REJECT 10/10

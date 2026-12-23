@@ -1,0 +1,8 @@
+independent census 1089 228 tail 174867371015767/500000000000000000
+6/6 equality bounds rebuilt
+133/133 signed moment bounds rebuilt
+55/55 conditional bounds rebuilt with inherited anchor-orbit alpha routine
+201/201 extra per-row cap and tail replay PASS 47108668869750579168167410284272178442231/743249619972886896331501921875000000000000
+8064/8064 objective states rebuilt via Kruskal
+exact refinement improves 4670 of 8064 states; max gap 21752/300125
+new total ceil24 485627270384987044179557 gain floor24 7319199035983679842631 verified 16128

@@ -1,0 +1,505 @@
+{
+  "lambda_": "57/100",
+  "core_exact": "4678066072289/864000000000000",
+  "core_S": 5414428324408564814815,
+  "residual_exact": "55368288889767434627541827337810474380458407/1291792255979814687826880000000000000000000000",
+  "residual_S": 42861604591189474893753,
+  "total_exact": "1683790347684496927754515750070799318272376989/34878390911454996571325760000000000000000000000",
+  "total_S": 48276032915598039708568,
+  "saving_S": 4674443192675792359762,
+  "min_slack": "0",
+  "dual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "11120574901/100000000000",
+    "0",
+    "0",
+    "0",
+    "11120574901/100000000000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "11120574901/100000000000",
+    "0",
+    "0",
+    "0",
+    "11120574901/100000000000",
+    "0",
+    "0",
+    "11120574901/100000000000",
+    "0",
+    "0",
+    "0",
+    "1172307453/1000000000000",
+    "0",
+    "0",
+    "1172307453/1000000000000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "11120574901/100000000000",
+    "0",
+    "0",
+    "11120574901/100000000000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1172307453/1000000000000",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "m1_S": 44629616321601498109725,
+  "m2_S": 15672479576225692903782,
+  "alpha": [
+    "1/23",
+    "45/529",
+    "45/529",
+    "67/529",
+    "45/529",
+    "67/529",
+    "67/529",
+    "89/529",
+    "45/529",
+    "67/529",
+    "67/529",
+    "89/529",
+    "67/529",
+    "89/529",
+    "89/529",
+    "111/529",
+    "45/529",
+    "67/529",
+    "67/529",
+    "89/529",
+    "67/529",
+    "89/529",
+    "89/529",
+    "111/529",
+    "67/529",
+    "89/529",
+    "89/529",
+    "111/529",
+    "89/529",
+    "111/529",
+    "111/529",
+    "133/529"
+  ],
+  "moments": [
+    {
+      "mask": 1,
+      "indices": [
+        1
+      ],
+      "kernel2": 128,
+      "kernel3": 27,
+      "uncond": "1/6",
+      "independent": true,
+      "alpha": "41/48"
+    },
+    {
+      "mask": 2,
+      "indices": [
+        2
+      ],
+      "kernel2": 64,
+      "kernel3": 27,
+      "uncond": "1/12",
+      "independent": true,
+      "alpha": "2/3"
+    },
+    {
+      "mask": 3,
+      "indices": [
+        1,
+        2
+      ],
+      "kernel2": 32,
+      "kernel3": 9,
+      "uncond": "1/72",
+      "independent": true,
+      "alpha": "1"
+    },
+    {
+      "mask": 4,
+      "indices": [
+        3
+      ],
+      "kernel2": 64,
+      "kernel3": 9,
+      "uncond": "1/36",
+      "independent": true,
+      "alpha": "2/3"
+    },
+    {
+      "mask": 5,
+      "indices": [
+        1,
+        3
+      ],
+      "kernel2": 32,
+      "kernel3": 3,
+      "uncond": "1/216",
+      "independent": true,
+      "alpha": "1"
+    },
+    {
+      "mask": 6,
+      "indices": [
+        2,
+        3
+      ],
+      "kernel2": 64,
+      "kernel3": 3,
+      "uncond": "1/108",
+      "independent": false,
+      "alpha": "3/4"
+    },
+    {
+      "mask": 7,
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "kernel2": 32,
+      "kernel3": 3,
+      "uncond": "1/216",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 8,
+      "indices": [
+        4
+      ],
+      "kernel2": 64,
+      "kernel3": 9,
+      "uncond": "1/36",
+      "independent": true,
+      "alpha": "2/3"
+    },
+    {
+      "mask": 9,
+      "indices": [
+        1,
+        4
+      ],
+      "kernel2": 32,
+      "kernel3": 3,
+      "uncond": "1/216",
+      "independent": true,
+      "alpha": "1"
+    },
+    {
+      "mask": 10,
+      "indices": [
+        2,
+        4
+      ],
+      "kernel2": 64,
+      "kernel3": 9,
+      "uncond": "1/36",
+      "independent": false,
+      "alpha": "2/3"
+    },
+    {
+      "mask": 11,
+      "indices": [
+        1,
+        2,
+        4
+      ],
+      "kernel2": 32,
+      "kernel3": 3,
+      "uncond": "1/216",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 12,
+      "indices": [
+        3,
+        4
+      ],
+      "kernel2": 64,
+      "kernel3": 1,
+      "uncond": "1/324",
+      "independent": false,
+      "alpha": "3/4"
+    },
+    {
+      "mask": 13,
+      "indices": [
+        1,
+        3,
+        4
+      ],
+      "kernel2": 32,
+      "kernel3": 1,
+      "uncond": "1/648",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 14,
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "kernel2": 64,
+      "kernel3": 1,
+      "uncond": "1/324",
+      "independent": false,
+      "alpha": "3/4"
+    },
+    {
+      "mask": 15,
+      "indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kernel2": 32,
+      "kernel3": 1,
+      "uncond": "1/648",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 16,
+      "indices": [
+        5
+      ],
+      "kernel2": 32,
+      "kernel3": 9,
+      "uncond": "1/72",
+      "independent": true,
+      "alpha": "3/4"
+    },
+    {
+      "mask": 17,
+      "indices": [
+        1,
+        5
+      ],
+      "kernel2": 16,
+      "kernel3": 3,
+      "uncond": "1/432",
+      "independent": true,
+      "alpha": "1"
+    },
+    {
+      "mask": 18,
+      "indices": [
+        2,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 3,
+      "uncond": "1/864",
+      "independent": true,
+      "alpha": "1"
+    },
+    {
+      "mask": 19,
+      "indices": [
+        1,
+        2,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 3,
+      "uncond": "1/864",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 20,
+      "indices": [
+        3,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 3,
+      "uncond": "1/864",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 21,
+      "indices": [
+        1,
+        3,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 3,
+      "uncond": "1/864",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 22,
+      "indices": [
+        2,
+        3,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 3,
+      "uncond": "1/864",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 23,
+      "indices": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 3,
+      "uncond": "1/864",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 24,
+      "indices": [
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": true,
+      "alpha": "1"
+    },
+    {
+      "mask": 25,
+      "indices": [
+        1,
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 26,
+      "indices": [
+        2,
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 27,
+      "indices": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 28,
+      "indices": [
+        3,
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 29,
+      "indices": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 30,
+      "indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": false,
+      "alpha": "1"
+    },
+    {
+      "mask": 31,
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kernel2": 8,
+      "kernel3": 1,
+      "uncond": "1/2592",
+      "independent": false,
+      "alpha": "1"
+    }
+  ]
+}

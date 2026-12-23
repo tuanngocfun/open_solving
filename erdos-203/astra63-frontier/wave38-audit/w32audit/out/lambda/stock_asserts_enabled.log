@@ -1,0 +1,4 @@
+Convex lambda-split exact checks: 720/720 PASS
+Counterexample to naive LP+Scarf: H(3/10)=3/17 >> H(3/20)+Scarf(3/20)=3/68 PASS
+SCARF_QUAD (4716) + BBMST_CLAMP (284) adversarial checks: 0 violations PASS
+VERIFY_LAMBDA_SPLIT_AND_SCARF: PASS

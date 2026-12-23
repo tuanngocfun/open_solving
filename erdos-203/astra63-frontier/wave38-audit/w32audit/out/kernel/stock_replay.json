@@ -1,0 +1,98 @@
+{
+  "source": "kernel_hardened_u256.cpp",
+  "high_q_cases": 220,
+  "unordered_pairs": 13703,
+  "parity": "exact",
+  "valid_baseline": "2200210621962 0 0 2200210621962 2200210621962 0",
+  "mutations": 26,
+  "accepted": {
+    "omitted_group_item": {
+      "stdout": "0 0 0 0 0 0",
+      "value_changed": true
+    },
+    "zero_group_length": {
+      "stdout": "0 0 0 0 0 0",
+      "value_changed": true
+    },
+    "mask_missing_list": {
+      "stdout": "2588483084661 0 0 2588483084661 2588483084661 0",
+      "value_changed": true
+    },
+    "phantom_mask_bit": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "odd_count_mismatch": {
+      "stdout": "2588483084661 0 0 2588483084661 2588483084661 0",
+      "value_changed": true
+    },
+    "dodd_mismatch": {
+      "stdout": "552252866112371 0 0 552252866112371 552252866112371 0",
+      "value_changed": true
+    },
+    "rp_mismatch": {
+      "stdout": "2191444842782 0 0 2191444842782 2191444842782 0",
+      "value_changed": true
+    },
+    "m_a_mismatch": {
+      "stdout": "2209011464450 0 0 2209011464450 2209011464450 0",
+      "value_changed": true
+    },
+    "composite_r": {
+      "stdout": "2588483084661 0 0 2588483084661 2588483084661 0",
+      "value_changed": true
+    },
+    "nonprimitive_gradient": {
+      "stdout": "552252866112371 0 0 552252866112371 552252866112371 0",
+      "value_changed": true
+    },
+    "zero_vq": {
+      "stdout": "565454129844141 0 0 0 0 0",
+      "value_changed": true
+    },
+    "q_nonprime": {
+      "stdout": "2252387381751 0 0 2252387381751 2252387381751 0",
+      "value_changed": true
+    },
+    "q_unsupported": {
+      "stdout": "2053035133603 0 0 2053035133603 2053035133603 0",
+      "value_changed": true
+    },
+    "scale_changed": {
+      "stdout": "1 0 0 1 1 0",
+      "value_changed": true
+    },
+    "scale_token_junk": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "mask_token_junk": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "mask_overflow": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "gp_ratio_too_large": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "ab_den_overflow": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "gp_trailing_junk": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "trailing_token": {
+      "stdout": "2200210621962 0 0 2200210621962 2200210621962 0",
+      "value_changed": false
+    },
+    "overlap_partition": {
+      "stdout": "141928986590879332 0 0 0 0 0",
+      "value_changed": true
+    }
+  }
+}

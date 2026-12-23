@@ -1,0 +1,34 @@
+moment 1 mu 1/6 alpha 41/48
+moment 2 mu 1/12 alpha 2/3
+moment 3 mu 1/72 alpha 1
+moment 4 mu 1/36 alpha 2/3
+moment 5 mu 1/216 alpha 1
+moment 6 mu 1/108 alpha 3/4
+moment 7 mu 1/216 alpha 1
+moment 8 mu 1/36 alpha 2/3
+moment 9 mu 1/216 alpha 1
+moment 10 mu 1/36 alpha 2/3
+moment 11 mu 1/216 alpha 1
+moment 12 mu 1/324 alpha 3/4
+moment 13 mu 1/648 alpha 1
+moment 14 mu 1/324 alpha 3/4
+moment 15 mu 1/648 alpha 1
+moment 16 mu 1/72 alpha 3/4
+moment 17 mu 1/432 alpha 1
+moment 18 mu 1/864 alpha 1
+moment 19 mu 1/864 alpha 1
+moment 20 mu 1/864 alpha 1
+moment 21 mu 1/864 alpha 1
+moment 22 mu 1/864 alpha 1
+moment 23 mu 1/864 alpha 1
+moment 24 mu 1/2592 alpha 1
+moment 25 mu 1/2592 alpha 1
+moment 26 mu 1/2592 alpha 1
+moment 27 mu 1/2592 alpha 1
+moment 28 mu 1/2592 alpha 1
+moment 29 mu 1/2592 alpha 1
+moment 30 mu 1/2592 alpha 1
+moment 31 mu 1/2592 alpha 1
+exact 4678066072289/864000000000000 ceil 5414428324408564814815 residual 42861604591189474893753 saving 4674443192675792359762 min_slack 0 rows 13 51
+numerical primal 0.005414428324378322 dual 0.005414428324408565 gap 3.0243169080179655e-14
+PASS independent direct group-map replay

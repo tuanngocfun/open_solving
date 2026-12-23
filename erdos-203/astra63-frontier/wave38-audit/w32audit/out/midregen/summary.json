@@ -1,0 +1,15 @@
+{
+  "stages": 21,
+  "census_matches": 21,
+  "survivor_hash_matches": 21,
+  "separate_D_floors": 122786680388034269643,
+  "separate_mix_deep_floors": 966080690773894965,
+  "combined_row_floors": 123752761078808164616,
+  "rounding_extra": 8,
+  "scope": "local coefficient inequality and canonical W27 30M head-head regeneration only; inherited previous-layer law and correction terms not regenerated",
+  "fresh_finite_coefficient_checks": 10902,
+  "number_of_survivors": 75846,
+  "gradient_audit_stages": 12,
+  "gradient_audit_checks": 240295,
+  "gradient_audit_scope": "partial at handoff; no failures on completed stages, not part of 21/21 primary pricing replay"
+}

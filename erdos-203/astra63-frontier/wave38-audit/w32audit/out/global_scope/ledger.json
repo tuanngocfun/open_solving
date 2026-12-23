@@ -1,0 +1,29 @@
+{
+  "scale": 1000000000000000000000000,
+  "scope": "CONDITIONAL inherited positive envelope; arithmetic only, no global theorem or solution",
+  "baseline_global_S": 2323833265210098180870209,
+  "baseline_prefix_through97_S": 988474967898664818109913,
+  "schedule_debit_S": 209654704954064648869453,
+  "schedule_global_S": 2114178560256033532000756,
+  "q11_replacement_debit_S": 15906732463888242252593,
+  "sieve_net_replacement_debit_S": 71256332804303132185,
+  "mid_replacement_debit_S": 123752761078808164616,
+  "combined_without_q23_global_S": 2098076818698262178451362,
+  "combined_without_q23_prefix_S": 972496979101972272725135,
+  "q23_candidate_debit_S": 4674443192675792359762,
+  "combined_global_S": 2093402375505586386091600,
+  "combined_prefix_S": 967822535909296480365373,
+  "remaining_q_ge_101_S": 1125579839596289905726227,
+  "q23_status": "CONDITIONAL PASS per independent q23 council; arithmetic checker does not establish the theorem",
+  "source_sha256": {
+    "w29audit/release_bundle/Erdos203_Wave29_30_Independent_Audit.md": "e8b9d1dcd9c7cbd6efa2c2d871aebb2343a2791dba758e343308e12c2cf8e1ee",
+    "w32audit/out/delta/ledger_grid.json": "a9684b4e84cd975788fa52284702c163caf64926acc762feae4b4a88467618e4",
+    "w32audit/out/core_lp/certificate.json": "425498a51cdb55549d4edf504083928e96afbade4ea9c15bc94f68c1d4042051",
+    "w32audit/out/sieve_release/summary_exact_floors.json": "db6d92c856d718022c062c45c0ecfe7a950ac9a08c604d3b11f40bc6328209a4",
+    "w29audit/release_bundle/w29audit/out/analytic_sieve/pilot_q29_ell13_batch10.json": "a19f654f001924de11b53e7707876e451424e10477b96ca032fe2b9f06f6b0f2",
+    "w32audit/out/midregen/replay.jsonl": "0a3d440360fe61229d5aa2baf3919cfabf03242de0f1072b916c31ee6392b203",
+    "w32audit/out/midregen/summary.json": "b6a0d80d34b71ec88b9d839518bd3f1ed604433fec8b4e0b051e628722d6d064",
+    "w32audit/out/q23lp/best_certificate.json": "3d2968199552da2736b1f9f2718a77e7a549464ddcc3f5d0839939f4e1e2dc8a",
+    "w32audit/out/q23lp/council/REVIEW.md": "a736c69ce3a339c3b8b62d8f1b61cd5eb5b1847f6ee988b52cd621b7ab3c52ba"
+  }
+}

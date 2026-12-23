@@ -1,0 +1,12 @@
+{"q": 101, "n_gen": 32373, "n_adm": 21997, "n_bad": 18353, "n_surv": 3644, "sha256_survivors": "b2ea8e9108e3082dedb324af839c6c3ff86d9d3590d892d6e4f96a9b611fbdf0", "verified_gradient_count": 19911}
+{"q": 103, "n_gen": 33316, "n_adm": 22576, "n_bad": 18867, "n_surv": 3709, "sha256_survivors": "bf39897b406a4bdea2b70d29ada02481c7f03d8422ddf6670f091412c07b185f", "verified_gradient_count": 20216}
+{"q": 107, "n_gen": 33825, "n_adm": 22883, "n_bad": 19138, "n_surv": 3745, "sha256_survivors": "65c2de6a1566bb76e8507ab54f9fdfceed0293d489733513eea4f379ab00c04d", "verified_gradient_count": 20412}
+{"q": 109, "n_gen": 34704, "n_adm": 23442, "n_bad": 19699, "n_surv": 3743, "sha256_survivors": "8f02b444ba03d55e0e37670f97041e3f08babeaace0b29dd3dc0e99449ff3a37", "verified_gradient_count": 20300}
+{"q": 113, "n_gen": 35136, "n_adm": 23684, "n_bad": 19832, "n_surv": 3852, "sha256_survivors": "ed002f9b8643738b336838e956fefa03a2921f6fbf2dbbd55de9a13282811410", "verified_gradient_count": 20954}
+{"q": 127, "n_gen": 33603, "n_adm": 22601, "n_bad": 18948, "n_surv": 3653, "sha256_survivors": "db960b0d4c0ca845c6304f8d06abe037f7af8adc5465e319040aedae0bca9410", "verified_gradient_count": 19774}
+{"q": 131, "n_gen": 33917, "n_adm": 22798, "n_bad": 19121, "n_surv": 3677, "sha256_survivors": "c11df035a3cb0a8802778f0a147e6daa9a22e965e42ac63941c6cfd8f733111e", "verified_gradient_count": 19818}
+{"q": 137, "n_gen": 33868, "n_adm": 22724, "n_bad": 19046, "n_surv": 3678, "sha256_survivors": "bd4007641b7266f5abf921e7b116647f5677db4d587e4bdeb33d60f2499cb24f", "verified_gradient_count": 19840}
+{"q": 139, "n_gen": 34479, "n_adm": 23083, "n_bad": 19368, "n_surv": 3715, "sha256_survivors": "f578d11a68af21461324e867b813c5d84ab2516d91aa961169d147c7efc8fb84", "verified_gradient_count": 20072}
+{"q": 149, "n_gen": 33731, "n_adm": 22577, "n_bad": 18948, "n_surv": 3629, "sha256_survivors": "93f7a048c21b4fdedb046a09151fcd03a9bff53b226ba881f356bfb3b9bfba09", "verified_gradient_count": 19479}
+{"q": 151, "n_gen": 34251, "n_adm": 22900, "n_bad": 19193, "n_surv": 3707, "sha256_survivors": "0a8c9b54006b76d6fb8159130fbdf17462c21f8df0c0a738f0f771867fb22f5f", "verified_gradient_count": 19974}
+{"q": 157, "n_gen": 34129, "n_adm": 22783, "n_bad": 19130, "n_surv": 3653, "sha256_survivors": "83a73d45d62da38e57058874850c4aa034c88b3b1b8df1eee8a3b4966a2a83a2", "verified_gradient_count": 19545}

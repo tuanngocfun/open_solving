@@ -1,0 +1,8 @@
+PASS real results CLI exact summary
+PASS real results CLI wrong outside pin
+PASS real CLI rejects leaf policy symlink
+PASS real results CLI noncanonical uppercase policy pin
+PASS manifest file/dir conflict rejected
+PASS descriptor bytes remain pinned despite root rename; path not a lease
+PASS changed root rejected on fresh verify
+7/7 new checks pass

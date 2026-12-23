@@ -1,0 +1,8 @@
+pair 57344 40960 gcd 8192 difference -25440 k divisor 256
+pair 57344 139264 gcd 8192 difference -37878 k divisor 4096
+pair 40960 139264 gcd 8192 difference -12438 k divisor 4096
+CRT index 19964887040 k period 4096 l period 4874240
+activation cases {(2, 'fibre'): 6000, (2, 'hit'): 11, (2, 'constructed'): 4, (3, 'fibre'): 13500, (3, 'constructed'): 9, (5, 'fibre'): 37500, (5, 'constructed'): 25}
+OR branch essential q 2
+OR branch essential q 3
+OR branch essential q 5

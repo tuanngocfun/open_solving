@@ -1,0 +1,13 @@
+{
+  "scale": 1000000000000000000000000,
+  "status": "CONDITIONAL ONLY; source arithmetic, not theorem",
+  "schedule": 2114178560256033532000756,
+  "q11_debit": 15906732463888242252593,
+  "sieve_net": 71256332804303132185,
+  "mid_debit": 123752761078808164616,
+  "prefix_without_q23": 972496979101972272725135,
+  "global_without_q23": 2098076818698262178451362,
+  "q23_candidate_debit": 4674443192675792359762,
+  "prefix_if_q23_council_passes": 967822535909296480365373,
+  "global_if_q23_council_passes": 2093402375505586386091600
+}

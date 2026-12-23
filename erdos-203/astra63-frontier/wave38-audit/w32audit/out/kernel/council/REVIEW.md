@@ -1,0 +1,9 @@
+# Independent council scope: W32 kernel ingress
+
+Six new independently priced boundary fixtures pass exact six-output comparison under `python3 -B -O`: full unsigned 64-/128-bit input bounds and near-boundary rational division, high-q mixed-depth and common-prime cases, common determinant at differing lifts, huge tail denominator, and zero or near-zero source ratio.
+
+The width reasoning is sound under the declared bounded ingress domain. In particular `mb_hi` is dominated by `2 S (20/17)^23 + 2 < 2^89`; multiplying by a u128 affine numerator stays below 217 bits; multiplying a u128 affine denominator by a u64 tail denominator stays below 192 bits; long division's shift remains below 193 bits. The q-adic denominator and combined odd-order factors are at most `10^18`, and the <= 2^39 unordered pair count cannot overflow any u256 sum or the u64 cross count. Precalculated q powers beyond the represented cutoff may wrap as unsigned u128 but are unused by validated input. Group-pair table uniqueness plus triangular cardinality and contiguous partition ensure exact pair coverage. No additional arithmetic structural bypass was found in this review.
+
+However, *semantic* mutations to the affine or rho numerical inputs are still permitted: a source coefficient of zero can change a positive pair charge to zero; this is arithmetically intentional, not proof that the zero coefficient is a valid mathematical upper bound. There is no prime identity/order or source table provenance in the payload. Thus the wrapper must be used on authenticated canonical host-generated data and must not be described as proof/certification of arbitrary input or as a global theorem. This is already explicitly scoped in ARITHMETIC_SCOPE.md.
+
+Replay: `python3 -B -O w32audit/out/kernel/council/council_boundary.py` from the working tree (preserves the source layout).

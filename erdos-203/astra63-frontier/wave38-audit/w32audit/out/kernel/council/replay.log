@@ -1,0 +1,6 @@
+wide_den_and_aff_ceil (2, 2, 2, 0, 0, 0) PASS
+max_numerators_and_affine_branch (6600631865885, 0, 0, 6600631865885, 6600631865885, 0) PASS
+near_billion_order_common_exponent_det (6034089067633064, 0, 0, 6034089067633064, 6034089067633064, 0) PASS
+zero_source_ratio (0, 0, 2, 0, 0, 0) PASS
+small_rho_big_aff (1, 1, 2, 0, 0, 0) PASS
+max_common_modulus (481884924112593, 481884924112593, 2, 0, 0, 0) PASS

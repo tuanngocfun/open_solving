@@ -1,0 +1,10 @@
+{
+  "n": 21,
+  "finite_checks": 10902,
+  "baseline": 261083749135717188761086,
+  "saving": 123752761078808164616,
+  "conservative_replacement": 260959996374638380596470,
+  "direct_replacement": 260959996374638380596460,
+  "rounding_extra": 10,
+  "scope": "conditional inherited positive-envelope and actual stage reference law"
+}

@@ -1,0 +1,3 @@
+q=223; genuine primes 470531 e=470530, 2677 e=2676; actual envelope ratio=17/15, Euler Pi=573019/571755; restricted singleton sum violates transfer
+q=2011; genuine primes 8056067 e=8056066, 24133 e=24132; actual envelope ratio=17/14, Euler Pi=39831153/39816133; restricted singleton sum violates transfer
+W32 supplied verifier: 6 bare assertions and 1 float literal(s); no global result reconstruction

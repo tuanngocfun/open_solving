@@ -1,0 +1,10 @@
+2 (15, 3, 3)
+3 (715, 49, 17)
+5 (8625006, 27781, 454)
+layer 31 60 coefficient 30 30 10
+layer 163 293 coefficient 131 162 91
+layer 167 300 coefficient 134 166 122
+pool witness check PASS
+layer 79 151 coefficient 73 78 73
+layer 73 142 coefficient 70 72 21
+pool witness check PASS
