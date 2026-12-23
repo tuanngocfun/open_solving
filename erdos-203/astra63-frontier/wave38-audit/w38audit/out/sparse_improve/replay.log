@@ -1,0 +1,9 @@
+L0 6 old threshold first prime 11 min wheel-power (7, True, True, 6, 46, 211) min gcd-wheel (5, False, True, 9, 26, 71)
+all scanned gcd successes 3 / 3
+L0 12 old threshold first prime 79 min wheel-power (43, True, True, 27, 518, 10837) min gcd-wheel (5, False, True, 15, 26, 71)
+all scanned gcd successes 20 / 20
+L0 18 old threshold first prime 631 min wheel-power (349, True, True, 1, 6286, 711961) min gcd-wheel (5, False, True, 9, 26, 71)
+all scanned gcd successes 113 / 113
+L0 24 old threshold first prime 5021 min wheel-power (2791, True, True, 30, 66992, 45543539) min gcd-wheel (7, False, True, 19, 46, 211)
+all scanned gcd successes 427 / 428
+uniform q>=1000: q^2 >= (33/40)*2^L0 suffices; checked power ratio

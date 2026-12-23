@@ -1,0 +1,13 @@
+base 6 [7] [6] 1/6
+base 12 [5, 7, 13] [4, 6, 12] 1/2
+base 18 [7, 19] [6, 18] 2/9
+base 24 [5, 7, 13] [4, 6, 12] 1/2
+extension 6 7 power True gcd True residue_bits 6 product_bits 46
+extension 12 43 power True gcd True residue_bits 27 product_bits 518
+extension 18 349 power True gcd True residue_bits 1 product_bits 6286
+extension 24 2791 power True gcd True residue_bits 30 product_bits 66992
+extension 6 5 power False gcd True residue_bits 9 product_bits 26
+extension 12 5 power False gcd True residue_bits 15 product_bits 26
+extension 18 5 power False gcd True residue_bits 9 product_bits 26
+extension 24 7 power False gcd True residue_bits 19 product_bits 46
+all exact checks PASS

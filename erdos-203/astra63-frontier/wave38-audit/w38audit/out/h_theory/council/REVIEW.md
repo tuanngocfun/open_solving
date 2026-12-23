@@ -1,0 +1,9 @@
+# Independent q=11 leading-homogeneous incompleteness council
+
+**PASS** for the counterexample: q=11, direction normals X, Y, X+Y, X+8Y have multiplicity (7,5,5,3), so N=20=2q−2. The central coefficient [X^10 Y^10] of H=X^7Y^5(X+Y)^5(X+8Y)^3 is 7161≡0 mod11. It is the only admissible central coefficient at N=20. Yet no offsets cover the plane.
+
+Independent exhaustive argument: if the first two direction classes contain duplicates or missing lines, augment them to 7 and 5 distinct offsets. What remains is the Cartesian rectangle A×B with |A|=4, |B|=6. Every A and B can be independently translated to contain 0; this translates all the line offsets and preserves every direction. The same augmentation lets us assume 3 distinct X+8Y offsets D. For a rectangle and each choice of D, count the distinct x+y values occurring at points with x+8y not in D. Those values are forced offsets for the X+Y lines. Thus a cover with five such lines exists only if this count is at most 5.
+
+The standalone C++17 checker enumerates every pair A,B containing 0, not using the original affine symmetry quotient: C(10,3)C(10,5)=30,240 rectangles, each with C(11,3)=165 choices of D. Across exactly 4,989,600 cases, **zero** have forced count ≤5; the actual minimum is **7**. All masks and counts are finite exact integers. This proves the impossibility for arbitrary offsets and even would defeat six offsets in the X+Y direction on these same rectangles, although the latter N would exceed 2q−2.
+
+Replay: `g++ -O3 -std=c++17 -Wall -Wextra -Werror check.cpp -o /tmp/h11check && /tmp/h11check`. The coefficient formula is \(\sum_{j=0}^3 \binom5j\binom3{3-j}8^j=7161\). No imported producer code or optimizer. This is a counterexample to the general *completeness* of the leading-degree polynomial obstruction, not to its soundness, nor to the bounded q≤7 experiments; not a result on the original Erdős question.

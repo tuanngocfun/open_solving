@@ -1,0 +1,14 @@
+0 {'histograms': 1, 'proved_no_cover': 1}
+1 {'histograms': 8, 'proved_no_cover': 8}
+2 {'histograms': 36, 'proved_no_cover': 36}
+3 {'histograms': 120, 'proved_no_cover': 120}
+4 {'histograms': 330, 'proved_no_cover': 330}
+5 {'histograms': 792, 'proved_no_cover': 792}
+6 {'histograms': 1716, 'proved_no_cover': 1716}
+7 {'histograms': 3432, 'exact_positive_candidates': 8, 'search_nodes': 0, 'proved_no_cover': 3424}
+8 {'histograms': 6435, 'exact_positive_candidates': 65, 'search_nodes': 0, 'proved_no_cover': 6370}
+9 {'histograms': 11440, 'exact_positive_candidates': 296, 'search_nodes': 0, 'proved_no_cover': 11144}
+10 {'histograms': 19448, 'exact_positive_candidates': 996, 'search_nodes': 0, 'proved_no_cover': 18452}
+11 {'histograms': 31824, 'exact_positive_candidates': 2984, 'search_nodes': 59407, 'proved_no_cover': 28840}
+12 {'histograms': 50388, 'exact_positive_candidates': 11496, 'search_nodes': 587416, 'proved_no_cover': 38892}
+SUMMARY {'histograms': 125970, 'proved_no_cover': 110125, 'exact_positive_candidates': 15845, 'search_nodes': 646823} elapsed 18.43767827000005
