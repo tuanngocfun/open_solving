@@ -1,0 +1,310 @@
+{
+  "delta": "3/20",
+  "n": 16,
+  "results": [
+    {
+      "A": "73/13804",
+      "B": "839/179214",
+      "C_mix": "5/986",
+      "C_mix_transverse": "70/14297",
+      "D": "5/14297",
+      "E_mixed": "5/28594",
+      "E_over_Cmix": "1/29",
+      "binding": [
+        0,
+        8,
+        1
+      ],
+      "cutoff": 8,
+      "cutoff_transverse": 8,
+      "ordinary_checks": 39,
+      "q": 29,
+      "transverse_checks": 39
+    },
+    {
+      "A": "29/6324",
+      "B": "137/33456",
+      "C_mix": "216539/49782528",
+      "C_mix_transverse": "6476549/1543258368",
+      "D": "40/147033",
+      "E_mixed": "5/32674",
+      "E_over_Cmix": "236160/6712709",
+      "binding": [
+        0,
+        8,
+        24
+      ],
+      "cutoff": 9,
+      "cutoff_transverse": 9,
+      "ordinary_checks": 45,
+      "q": 31,
+      "transverse_checks": 45
+    },
+    {
+      "A": "109/34595",
+      "B": "4093/1425365",
+      "C_mix": "150626321/49310502175",
+      "C_mix_transverse": "5416383727/1824488580475",
+      "D": "40/256003",
+      "E_mixed": "2/23273",
+      "E_over_Cmix": "156790150/5573173877",
+      "binding": [
+        0,
+        10,
+        17
+      ],
+      "cutoff": 11,
+      "cutoff_transverse": 11,
+      "ordinary_checks": 57,
+      "q": 37,
+      "transverse_checks": 57
+    },
+    {
+      "A": "39/15334",
+      "B": "1679/718284",
+      "C_mix": "12671165/5183137344",
+      "C_mix_transverse": "505997125/212508631104",
+      "D": "10/85731",
+      "E_mixed": "20/314347",
+      "E_over_Cmix": "2704128/103903553",
+      "binding": [
+        0,
+        11,
+        32
+      ],
+      "cutoff": 12,
+      "cutoff_transverse": 12,
+      "ordinary_checks": 63,
+      "q": 41,
+      "transverse_checks": 63
+    },
+    {
+      "A": "37/16082",
+      "B": "5533/2604077",
+      "C_mix": "5/2193",
+      "C_mix_transverse": "70/31433",
+      "D": "1363/13484757",
+      "E_mixed": "5/94299",
+      "E_over_Cmix": "1/43",
+      "binding": [
+        0,
+        12,
+        1
+      ],
+      "cutoff": 12,
+      "cutoff_transverse": 12,
+      "ordinary_checks": 63,
+      "q": 43,
+      "transverse_checks": 63
+    },
+    {
+      "A": "139/72709",
+      "B": "389/218791",
+      "C_mix": "623241253/334069571199",
+      "C_mix_transverse": "28649093351/15701269846353",
+      "D": "20/262871",
+      "E_mixed": "20/488189",
+      "E_over_Cmix": "643245540/29292338891",
+      "binding": [
+        0,
+        13,
+        21
+      ],
+      "cutoff": 14,
+      "cutoff_transverse": 14,
+      "ordinary_checks": 75,
+      "q": 47,
+      "transverse_checks": 75
+    },
+    {
+      "A": "47/31535",
+      "B": "8413/6019037",
+      "C_mix": "4/2703",
+      "C_mix_transverse": "208/143259",
+      "D": "2153/40112520",
+      "E_mixed": "4/143259",
+      "E_over_Cmix": "1/53",
+      "binding": [
+        0,
+        15,
+        1
+      ],
+      "cutoff": 15,
+      "cutoff_transverse": 15,
+      "ordinary_checks": 81,
+      "q": 53,
+      "transverse_checks": 81
+    },
+    {
+      "A": "163/136408",
+      "B": "497/440742",
+      "C_mix": "20/17051",
+      "C_mix_transverse": "1160/1006009",
+      "D": "40/1006009",
+      "E_mixed": "20/1006009",
+      "E_over_Cmix": "1/59",
+      "binding": [
+        0,
+        17,
+        1
+      ],
+      "cutoff": 17,
+      "cutoff_transverse": 17,
+      "ordinary_checks": 93,
+      "q": 59,
+      "transverse_checks": 93
+    },
+    {
+      "A": "59/52887",
+      "B": "3719/3525630",
+      "C_mix": "5608307/5161522320",
+      "C_mix_transverse": "5716267159/5352498645840",
+      "D": "20/569313",
+      "E_mixed": "20/1075369",
+      "E_over_Cmix": "99547200/5815814359",
+      "binding": [
+        0,
+        17,
+        48
+      ],
+      "cutoff": 18,
+      "cutoff_transverse": 18,
+      "ordinary_checks": 99,
+      "q": 61,
+      "transverse_checks": 99
+    },
+    {
+      "A": "199/216410",
+      "B": "13453/15388145",
+      "C_mix": "1062388411/1175346515100",
+      "C_mix_transverse": "70093801537/78748216511700",
+      "D": "2/76313",
+      "E_mixed": "20/1449947",
+      "E_over_Cmix": "1086222000/71180023537",
+      "binding": [
+        0,
+        19,
+        30
+      ],
+      "cutoff": 20,
+      "cutoff_transverse": 20,
+      "ordinary_checks": 111,
+      "q": 67,
+      "transverse_checks": 111
+    },
+    {
+      "A": "69/84490",
+      "B": "5039/6473124",
+      "C_mix": "44849117/56172331600",
+      "C_mix_transverse": "3137748507/3988235543600",
+      "D": "40/1799637",
+      "E_mixed": "1/85697",
+      "E_over_Cmix": "46538800/3184287307",
+      "binding": [
+        0,
+        20,
+        55
+      ],
+      "cutoff": 21,
+      "cutoff_transverse": 21,
+      "ordinary_checks": 117,
+      "q": 71,
+      "transverse_checks": 117
+    },
+    {
+      "A": "67/86870",
+      "B": "15973/21692051",
+      "C_mix": "20/26061",
+      "C_mix_transverse": "480/634151",
+      "D": "4273/209269830",
+      "E_mixed": "20/1902453",
+      "E_over_Cmix": "1/73",
+      "binding": [
+        0,
+        21,
+        1
+      ],
+      "cutoff": 21,
+      "cutoff_transverse": 21,
+      "ordinary_checks": 117,
+      "q": 73,
+      "transverse_checks": 117
+    },
+    {
+      "A": "223/339779",
+      "B": "367/583752",
+      "C_mix": "20/30889",
+      "C_mix_transverse": "1560/2440231",
+      "D": "40/2440231",
+      "E_mixed": "20/2440231",
+      "E_over_Cmix": "1/79",
+      "binding": [
+        0,
+        23,
+        1
+      ],
+      "cutoff": 23,
+      "cutoff_transverse": 23,
+      "ordinary_checks": 129,
+      "q": 79,
+      "transverse_checks": 129
+    },
+    {
+      "A": "77/129812",
+      "B": "20653/36263465",
+      "C_mix": "5/8466",
+      "C_mix_transverse": "205/351339",
+      "D": "5603/404039850",
+      "E_mixed": "5/702678",
+      "E_over_Cmix": "1/83",
+      "binding": [
+        0,
+        24,
+        1
+      ],
+      "cutoff": 24,
+      "cutoff_transverse": 24,
+      "ordinary_checks": 135,
+      "q": 83,
+      "transverse_checks": 135
+    },
+    {
+      "A": "253/491725",
+      "B": "7919/15988500",
+      "C_mix": "10/19669",
+      "C_mix_transverse": "880/1750541",
+      "D": "20/1750541",
+      "E_mixed": "10/1750541",
+      "E_over_Cmix": "1/89",
+      "binding": [
+        0,
+        26,
+        1
+      ],
+      "cutoff": 26,
+      "cutoff_transverse": 26,
+      "ordinary_checks": 147,
+      "q": 89,
+      "transverse_checks": 147
+    },
+    {
+      "A": "17/39382",
+      "B": "28213/67667327",
+      "C_mix": "1995121055/4677126975196",
+      "C_mix_transverse": "1340505489325/3175769216158084",
+      "D": "40/4638637",
+      "E_mixed": "5/1119671",
+      "E_over_Cmix": "2836341404/270937439269",
+      "binding": [
+        0,
+        28,
+        43
+      ],
+      "cutoff": 29,
+      "cutoff_transverse": 29,
+      "ordinary_checks": 165,
+      "q": 97,
+      "transverse_checks": 165
+    }
+  ]
+}

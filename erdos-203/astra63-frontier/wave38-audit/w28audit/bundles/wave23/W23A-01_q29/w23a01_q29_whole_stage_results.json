@@ -1,0 +1,235 @@
+{
+  "wave": "23A-01",
+  "title": "Whole-Stage q=29 Weighted e_2 / e_3 Certification",
+  "arithmetic": "Exact int / fractions.Fraction only (0 floats, verified under python3 -O)",
+  "scale_S": "1000000000000000000000000",
+  "parameters": {
+    "q": 29,
+    "delta": "3/20",
+    "eta": "2257/5184",
+    "D0": "5184/2257",
+    "D_prior": "20/17",
+    "M_wheel": 385,
+    "cutoff": 5000000,
+    "dmax": 5000,
+    "a_threshold": "87/20",
+    "k_threshold": 5,
+    "C2": {
+      "exact": "73/13804",
+      "n_star": 8,
+      "dec": "0.005288322225"
+    },
+    "C3": {
+      "exact": "33/9860",
+      "n_star": 6,
+      "dec": "0.003346855984"
+    }
+  },
+  "w20a02_baseline": {
+    "Q_hi_S": "18395117630720147109321",
+    "Q_hi_dec": "0.018395117631",
+    "q2_Q_hi_dec": "15.470293927436",
+    "mu_unif_hi_S": "95920956973633862602061",
+    "mu_rho_hi_S": "77837769241539023362414",
+    "q_mu_rho_hi_dec": "2.257295308005",
+    "W20A02_Scarf_S": "36068858099451268841806",
+    "W20A02_Scarf_dec": "0.036068858099",
+    "breakeven_e2_dec": "6.820472838422",
+    "breakeven_e3_dec": "10.776937601836",
+    "stats_verified": {
+      "n_gen": 6132,
+      "n_adm": 4409,
+      "n_bad": 3460,
+      "n_surv": 949,
+      "tail_d_odd_orders": 2618,
+      "max_a_bad": 17,
+      "max_b_bad": 10
+    }
+  },
+  "diagonal_subtraction_949_survivors": {
+    "soundness_note": "Disjoint from corr_pos_gcd_w20_lo (only removes bad rows) and uses post-aff_hi lower bound used_lo = aff_lo if aff_hi < gen_lo else gen_lo (so comb_all_save_lo diagonal share is never double-subtracted).",
+    "diag_gen_lo_S_diagnostic_only": "2573758478792961394631",
+    "diag_gen_lo_dec_diagnostic_only": "0.002573758479",
+    "diag_after_save_lo_S": "2425642767519528265454",
+    "diag_after_save_lo_dec": "0.002425642768",
+    "q2_diag_after_save_lo_dec": "2.039965567484",
+    "diag_after_save_hi_S": "2425642767519528266530",
+    "n_aff_improved_diag": 645,
+    "n_vq_gt_1_among_survivors": 126,
+    "top_10_diagonal_contributors": [
+      {
+        "p": 59,
+        "e": 58,
+        "a": 1,
+        "b": 0,
+        "vq": 1,
+        "odd_factors": [],
+        "diag_after_save_lo_S": "851887930112526124299",
+        "q2_diag_dec": "0.71643775",
+        "diag_gen_lo_S": "879464911133057854110"
+      },
+      {
+        "p": 233,
+        "e": 232,
+        "a": 3,
+        "b": 0,
+        "vq": 1,
+        "odd_factors": [],
+        "diag_after_save_lo_S": "241218748332697514444",
+        "q2_diag_dec": "0.20286497",
+        "diag_gen_lo_S": "241218748332697514444"
+      },
+      {
+        "p": 349,
+        "e": 348,
+        "a": 2,
+        "b": 1,
+        "vq": 1,
+        "odd_factors": [],
+        "diag_after_save_lo_S": "164371697090357545319",
+        "q2_diag_dec": "0.13823660",
+        "diag_gen_lo_S": "195589609534838234974"
+      },
+      {
+        "p": 523,
+        "e": 522,
+        "a": 1,
+        "b": 2,
+        "vq": 1,
+        "odd_factors": [],
+        "diag_after_save_lo_S": "120117778642953590810",
+        "q2_diag_dec": "0.10101905",
+        "diag_gen_lo_S": "123590965651131592099"
+      },
+      {
+        "p": 1103,
+        "e": 551,
+        "a": 0,
+        "b": 0,
+        "vq": 1,
+        "odd_factors": [
+          [
+            19,
+            1
+          ]
+        ],
+        "diag_after_save_lo_S": "73626045950015277404",
+        "q2_diag_dec": "0.06191950",
+        "diag_gen_lo_S": "73626045950015277404"
+      },
+      {
+        "p": 929,
+        "e": 928,
+        "a": 5,
+        "b": 0,
+        "vq": 1,
+        "odd_factors": [],
+        "diag_after_save_lo_S": "60304687083174378611",
+        "q2_diag_dec": "0.05071624",
+        "diag_gen_lo_S": "60304687083174378611"
+      },
+      {
+        "p": 2089,
+        "e": 1044,
+        "a": 2,
+        "b": 2,
+        "vq": 1,
+        "odd_factors": [],
+        "diag_after_save_lo_S": "54790565696785848439",
+        "q2_diag_dec": "0.04607887",
+        "diag_gen_lo_S": "65196536511612744991"
+      },
+      {
+        "p": 1277,
+        "e": 1276,
+        "a": 2,
+        "b": 0,
+        "vq": 1,
+        "odd_factors": [
+          [
+            11,
+            1
+          ]
+        ],
+        "diag_after_save_lo_S": "51467487927082829878",
+        "q2_diag_dec": "0.04328416",
+        "diag_gen_lo_S": "51467487927082829878"
+      },
+      {
+        "p": 1451,
+        "e": 1450,
+        "a": 1,
+        "b": 0,
+        "vq": 1,
+        "odd_factors": [
+          [
+            5,
+            2
+          ]
+        ],
+        "diag_after_save_lo_S": "40088843770001229378",
+        "q2_diag_dec": "0.03371472",
+        "diag_gen_lo_S": "41386584053320369604"
+      },
+      {
+        "p": 1741,
+        "e": 1740,
+        "a": 2,
+        "b": 1,
+        "vq": 1,
+        "odd_factors": [
+          [
+            5,
+            1
+          ]
+        ],
+        "diag_after_save_lo_S": "38675693433025304781",
+        "q2_diag_dec": "0.03252626",
+        "diag_gen_lo_S": "46021084596432525876"
+      }
+    ]
+  },
+  "whole_stage_e2_bounds": {
+    "uncorrected_q2_Qhi_over_2": {
+      "e2_upper_dec": "7.735146963718",
+      "C2_e2_upper_dec": "0.040905949605",
+      "beats_W20A02_Scarf": false
+    },
+    "certified_diag_subtracted": {
+      "formula": "E[e_2(w)] <= (q^2 / 2) * (Q_hi - diag_surv_after_save_lo)",
+      "e2_upper_exact_S_ceil": "6715164179975860223846074",
+      "e2_upper_dec": "6.715164179976",
+      "C2_e2_upper_ceil_S": "35511951980457678668558",
+      "C2_e2_upper_dec": "0.035511951980",
+      "beats_W20A02_Scarf": true,
+      "saving_vs_W20A02_Scarf_dec": "0.000556906119",
+      "saving_vs_W20A02_Scarf_pct": "1.544008%",
+      "margin_below_breakeven_e2_dec": "0.105308658446"
+    },
+    "proof_md_crude_euler_no_wheel_diagnostic": {
+      "e2_upper_dec": "925.879658",
+      "C2_e2_upper_dec": "4.896350",
+      "beats_W20A02_Scarf": false
+    }
+  },
+  "whole_stage_e3_audit": {
+    "proof_md_crude_euler_no_wheel": {
+      "e3_upper_dec": "96697.099677",
+      "C3_e3_upper_dec": "323.631267",
+      "beats_W20A02_Scarf": false
+    },
+    "w22b01_top12_exact_crt_head": {
+      "e2_unif_over_eta_dec": "0.869182274243",
+      "e3_unif_over_eta_dec": "0.283589253232",
+      "C3_e3_head12_dec": "0.000949132389"
+    },
+    "conclusion": "C_3 * E[e_3] cannot yet beat W20A-02 Scarf without a 3D wheel-filtered M_3^(385) plus bad-row subtraction for the residual e_3(R), since the crude Eulerian 3-way envelope is ~96,697 vs breakeven 10.776938."
+  },
+  "verdict": {
+    "status": "RELEASE_BEAT_W20A02_SCARF_VIA_C2_E2",
+    "best_certified_stage_q29_ceil_S": "35511951980457678668558",
+    "best_certified_stage_q29_dec": "0.035511951980",
+    "W20A02_Scarf_dec": "0.036068858099",
+    "delta_vs_W20A02_Scarf_dec": "-0.000556906119"
+  }
+}

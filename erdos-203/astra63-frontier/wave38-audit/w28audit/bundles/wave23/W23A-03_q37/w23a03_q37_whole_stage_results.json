@@ -1,0 +1,195 @@
+{
+  "wave": "23A-03",
+  "title": "Whole-Stage q=37 Weighted e_2 / e_3 Certification",
+  "arithmetic": "Exact int and fractions.Fraction only (0 floats, python3 -O compatible)",
+  "scale_S": "1000000000000000000000000",
+  "parameters": {
+    "q": 37,
+    "delta": {
+      "exact": "3/20",
+      "ceil_S": "150000000000000000000000",
+      "floor_S": "150000000000000000000000",
+      "dec6_ceil": "0.150000",
+      "dec6_floor": "0.150000"
+    },
+    "eta": {
+      "exact": "2257/5184",
+      "ceil_S": "435378086419753086419754",
+      "floor_S": "435378086419753086419753",
+      "dec6_ceil": "0.435378",
+      "dec6_floor": "0.435378"
+    },
+    "D0": {
+      "exact": "5184/2257",
+      "ceil_S": "2296854231280460788657510",
+      "floor_S": "2296854231280460788657509",
+      "dec6_ceil": "2.296854",
+      "dec6_floor": "2.296854"
+    },
+    "M_wheel": 385,
+    "cutoff": 5000000,
+    "n_surv": 1102,
+    "pairs_SxS": 606651,
+    "C_2": {
+      "exact": "109/34595",
+      "ceil_S": "3150744327214915450210",
+      "floor_S": "3150744327214915450209",
+      "dec6_ceil": "0.003151",
+      "dec6_floor": "0.003151"
+    },
+    "n2_star": 11,
+    "C_3": {
+      "exact": "7/5032",
+      "ceil_S": "1391096979332273449921",
+      "floor_S": "1391096979332273449920",
+      "dec6_ceil": "0.001391",
+      "dec6_floor": "0.001391"
+    },
+    "n3_star": 8,
+    "breakeven_e2_vs_scarf": {
+      "exact": "106493861220823221856872469/10900000000000000000000000",
+      "ceil_S": "9770079011084699252924080",
+      "floor_S": "9770079011084699252924079",
+      "dec6_ceil": "9.770079",
+      "dec6_floor": "9.770079"
+    },
+    "breakeven_e3_vs_scarf": {
+      "exact": "1383037158711989894245097/62500000000000000000000",
+      "ceil_S": "22128594539391838307921552",
+      "floor_S": "22128594539391838307921552",
+      "dec6_ceil": "22.128595",
+      "dec6_floor": "22.128595"
+    },
+    "W20A02_Scarf_ceil_S": "30783021020616627216902",
+    "W20A02_Scarf_dec6": "0.030783",
+    "W20A02_BBMST_ceil_S": "30783021020616627216902"
+  },
+  "w20a02_q37_exact_parity": {
+    "gen_head_lo_S_verified": "11149487306430088251605",
+    "matches_w19a01_gen_head_lo_S": true,
+    "q2_M2_hi_S": "21492397446384322956568780",
+    "q2_M2_hi_dec6": "21.492397",
+    "q2_SxS_rem_S": "5309751875652553371767860",
+    "q2_SxS_rem_dec6": "5.309752",
+    "q2_diag_rem_lo_S": "1684631913107907583714159",
+    "q2_diag_rem_lo_dec6": "1.684632",
+    "diag_aff_improved_count": 733,
+    "q2_SxS_offdiag_rem_S": "3625119962544645788053701",
+    "q2_SxS_offdiag_rem_dec6": "3.625120",
+    "q2_non_SxS_residual_S": "16182645570731769584800920",
+    "q2_non_SxS_residual_dec6": "16.182646",
+    "sum_1_over_d_S": {
+      "exact": "546929544155120915441825718043864470516899/558222821932931035039006650032399769600000",
+      "ceil_S": "979769229536862295407000",
+      "floor_S": "979769229536862295406999",
+      "dec6_ceil": "0.979769",
+      "dec6_floor": "0.979769"
+    },
+    "sum_1_over_d_over_eta": {
+      "exact": "546929544155120915441825718043864470516899/243037984008994086821573690031467260800000",
+      "ceil_S": "2250387100540139184488209",
+      "floor_S": "2250387100540139184488208",
+      "dec6_ceil": "2.250387",
+      "dec6_floor": "2.250387"
+    }
+  },
+  "exact_crt_sxs_offdiag": {
+    "pairs_count": 606651,
+    "e2_SxS_unif_ceil_S": "752600477648307478957468",
+    "e2_SxS_unif_dec6": "0.752600",
+    "e2_SxS_surv_hi_S": "1728613591550210886133338",
+    "e2_SxS_surv_hi_dec6": "1.728614",
+    "e2_SxS_dprior1_rho23_surv_hi_S": "3574604902817494827297959",
+    "e2_SxS_dprior1_rho23_surv_hi_dec6": "3.574605",
+    "e2_SxS_min_crt_dprior1_surv_hi_S": "1589152786267613378324476",
+    "e2_SxS_min_crt_dprior1_surv_hi_dec6": "1.589153",
+    "w20_SxS_offdiag_half_S": "1812559981272322894026851",
+    "w20_SxS_offdiag_half_dec6": "1.812560"
+  },
+  "whole_stage_e2_bounds": {
+    "bound_1_w20_m2_minus_diag_div_2": {
+      "e2_hi_S": "9903882766638207686427311",
+      "e2_hi_dec6": "9.903883",
+      "charge_C2_e2_ceil_S": "31204602444386895153074",
+      "charge_C2_e2_dec6": "0.031205",
+      "beats_W20A02_Scarf": false,
+      "pct_vs_W20A02_Scarf": "+1.3695%"
+    },
+    "bound_2_exact_crt_sxs_plus_half_non_sxs_residual": {
+      "e2_hi_S": "9819936376916095678533798",
+      "e2_hi_dec6": "9.819936",
+      "charge_C2_e2_ceil_S": "30940108833179778261604",
+      "charge_C2_e2_dec6": "0.030940",
+      "beats_W20A02_Scarf": false,
+      "pct_vs_W20A02_Scarf": "+0.5103%"
+    },
+    "bound_3_exact_dprior1_rho23_min_crt_sxs_plus_half_non_sxs_residual": {
+      "e2_hi_S": "9680475571633498170724936",
+      "e2_hi_dec6": "9.680476",
+      "charge_C2_e2_ceil_S": "30500703492066810250297",
+      "charge_C2_e2_dec6": "0.030501",
+      "beats_W20A02_Scarf": true,
+      "pct_vs_W20A02_Scarf": "-0.9171%"
+    },
+    "best_certified": {
+      "method": "EXACT_DPRIOR1_RHO23_MIN_CRT_SXS_PLUS_HALF_W20_NON_SXS_RESIDUAL",
+      "e2_hi_S": "9680475571633498170724936",
+      "e2_hi_dec6": "9.680476",
+      "charge_C2_e2_ceil_S": "30500703492066810250297",
+      "charge_C2_e2_dec6": "0.030501",
+      "beats_W20A02_Scarf": true,
+      "pct_vs_W20A02_Scarf": "-0.9171%"
+    }
+  },
+  "e3_head_pilot_and_gap": {
+    "head_m10_primes": [
+      149,
+      223,
+      593,
+      1777,
+      1259,
+      2591,
+      1481,
+      1999,
+      2221,
+      4441
+    ],
+    "head_m10_ds": [
+      4,
+      6,
+      16,
+      24,
+      34,
+      35,
+      40,
+      54,
+      60,
+      60
+    ],
+    "num_triples": 120,
+    "e3_h10_unif": {
+      "exact": "50393/440640",
+      "ceil_S": "114363198983297022512709",
+      "floor_S": "114363198983297022512708",
+      "dec6_ceil": "0.114363",
+      "dec6_floor": "0.114363"
+    },
+    "e3_h10_surv_hi": {
+      "exact": "50393/191845",
+      "ceil_S": "262675597487555057468269",
+      "floor_S": "262675597487555057468268",
+      "dec6_ceil": "0.262676",
+      "dec6_floor": "0.262676"
+    },
+    "charge_C3_e3_h10_surv_hi": {
+      "exact": "352751/965364040",
+      "ceil_S": "365407230209237957528",
+      "floor_S": "365407230209237957527",
+      "dec6_ceil": "0.000365",
+      "dec6_floor": "0.000365"
+    },
+    "whole_stage_e3_certified": false,
+    "whole_stage_e3_gap": "W20A-02 certifies M_1 and M_2 (with M=385 wheel), not a 3-way M_3 tail envelope. Bounding E_surv[e_3(W)] rigorously across e > 5,000,000 requires a 3-way M=385 wheel/tail moment bound on W_T."
+  },
+  "elapsed_ms": 8552
+}

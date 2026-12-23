@@ -1,0 +1,132 @@
+{
+  "task": "Wave 24C-03: Independent Soundness Proof & Formula Verifier for (5|e, 7|e) 1D Head DFT Split + aff^{(35)} Check",
+  "zero_floats": true,
+  "zero_bare_asserts": true,
+  "exact_identities": {
+    "hit_event_definition": "H_35(e1, e2) := 1[5 | e1*e2 and 7 | e1*e2] = 1[(s5|t5) & (s7|t7)] for s,t in {(0,0),(1,0),(0,1),(1,1)}",
+    "modelb_exact_algebraic_identity": "Q_surv^(B) = (Q_{w,rho} - delta * Q_{w,rho}^{(35)}) - (C_rho - delta * C_rho^{(35)}) - aff^(B)",
+    "positive_4state_head_form": "C_rho - delta * C_rho^{(35)} = sum_{d} h(d) sum_{u,v} rho(u,v) sum_{s,t in {0,1}^2} lam(s,t) * (M_{d,u}^{(s)} * M_{d,v}^{(t)} - (M_{d,u}^{(s)} - Delta_{d,u}^{(s)})*(M_{d,v}^{(t)} - Delta_{d,v}^{(t)})), where lam(s,t) = 17/20 if H_35(s,t)=1 else 1.",
+    "inclusion_exclusion_equivalent_form": "C_rho - delta * C_rho^{(35)} = (1 - delta)*C_rho + delta*C_rho^{(5 nmid)} + delta*C_rho^{(7 nmid)} - delta*C_rho^{(35 nmid)} (algebraically identical in exact arithmetic, but MUST use positive 4-state form for directed-rounding lower bounds).",
+    "w23b04_conservativity": "W23B-04 uses (Q_hi - delta*H_lo) - (1-delta)*C_lo - (1-delta)*aff_lo, which is 100% sound because 1 - delta = 17/20 <= lam(s,t) in {17/20, 1} for all (s,t)."
+  },
+  "local_factor_identity_test": {
+    "local_F_r_minus_1_marks": "r | lcm(e1, e2) (equivalently r | e1 or r | e2)",
+    "product_F5m1_F7m1_marks": "35 | lcm(e1, e2) (equivalently 35 | e1*e2)",
+    "cross_term_e1_5_e2_7": {
+      "hit_35_lcm": true,
+      "divides_35_gcd": false
+    },
+    "divisor_weight_checked_pairs": 80,
+    "status": "PASS"
+  },
+  "boundary_and_random_tests": {
+    "boundary_cases": {
+      "all_bad_35": {
+        "n_bad": 7,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      },
+      "no_bad_5_or_7": {
+        "n_bad": 6,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      },
+      "cross_term_only_10_and_01": {
+        "n_bad": 6,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      },
+      "mixed_all_4_statuses": {
+        "n_bad": 12,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      },
+      "single_order_35": {
+        "n_bad": 1,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      },
+      "single_order_1": {
+        "n_bad": 1,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      },
+      "empty_bad": {
+        "n_bad": 0,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      },
+      "all_bad": {
+        "n_bad": 38,
+        "exact_identity_ok": true,
+        "w23_conservative_ok": true,
+        "dmax50_trunc_sound_ok": true
+      }
+    },
+    "random_trials_passed": 200,
+    "counterexample_mixed_lo_on_negative_term": {
+      "true_C_full_minus_delta_C35": "272/5",
+      "unsafe_C_full_minus_delta_C35_lo": "308/5",
+      "unsafe_exceeds_true_by": "36/5",
+      "safe_positive_4state_lo": "68/5",
+      "conclusion": "UNSAFE to subtract delta * C_35_lo from a tighter C_full. MUST use the positive-coefficient 4-state form sum_{s,t} lam(s,t) * f(s,t) where lam(s,t) in {17/20, 1} > 0."
+    },
+    "status": "PASS"
+  },
+  "w23b04_and_aff35_audit": {
+    "w23b04_json_sha256": "95019a369cb71bf59a3c6ab0344f722d9a264eba0dff0ad68b2adaeff3c3da87",
+    "all_1469_rows_exact_arithmetic_verified": true,
+    "w23b04_modelb_stg_hi_S": "261735300083955623096953",
+    "w23b04_modelb_stg_hi": "0.261735300083955623096953",
+    "w23b04_saving_vs_w19a04_stg": "0.006590545117949525993932",
+    "aff35_split_max_extra_saving": {
+      "2000_10000": {
+        "n_primes": 926,
+        "sum_aff_lo_pre_S": "81760862957825876774",
+        "sum_aff_lo_pre": "0.000081760862957825876774",
+        "max_extra_pre_saving_per_prime_S": "12264129443673881533",
+        "max_extra_pre_saving_per_prime": "0.000012264129443673881533",
+        "max_extra_stg_saving_per_prime_S": "24047312634654669687",
+        "max_extra_stg_saving_per_prime": "0.000024047312634654669687",
+        "exact_analytic_pre_cap_3_20_S": "12264129443673881516",
+        "exact_analytic_pre_cap_3_20": "0.000012264129443673881516",
+        "exact_analytic_stg_cap_5_17_S": "24047312634654669640",
+        "exact_analytic_stg_cap_5_17": "0.000024047312634654669640"
+      },
+      "10000_15187": {
+        "n_primes": 543,
+        "sum_aff_lo_pre_S": "2847397921533774838",
+        "sum_aff_lo_pre": "0.000002847397921533774838",
+        "max_extra_pre_saving_per_prime_S": "427109688230066245",
+        "max_extra_pre_saving_per_prime": "0.000000427109688230066245",
+        "max_extra_stg_saving_per_prime_S": "837469976921698515",
+        "max_extra_stg_saving_per_prime": "0.000000837469976921698515",
+        "exact_analytic_pre_cap_3_20_S": "427109688230066225",
+        "exact_analytic_pre_cap_3_20": "0.000000427109688230066225",
+        "exact_analytic_stg_cap_5_17_S": "837469976921698482",
+        "exact_analytic_stg_cap_5_17": "0.000000837469976921698482"
+      },
+      "2000_15187": {
+        "n_primes": 1469,
+        "sum_aff_lo_pre_S": "84608260879359651612",
+        "sum_aff_lo_pre": "0.000084608260879359651612",
+        "max_extra_pre_saving_per_prime_S": "12691239131903947778",
+        "max_extra_pre_saving_per_prime": "0.000012691239131903947778",
+        "max_extra_stg_saving_per_prime_S": "24884782611576368202",
+        "max_extra_stg_saving_per_prime": "0.000024884782611576368202",
+        "exact_analytic_pre_cap_3_20_S": "12691239131903947741",
+        "exact_analytic_pre_cap_3_20": "0.000012691239131903947741",
+        "exact_analytic_stg_cap_5_17_S": "24884782611576368122",
+        "exact_analytic_stg_cap_5_17": "0.000024884782611576368122"
+      }
+    },
+    "recommendation": "SKIP splitting aff^{(35)}: even if aff^{(35)} = 0 identically, the maximum possible extra post-charge saving across all 1,469 primes is <= 0.000024885 (pre-charge <= 0.000012691)."
+  }
+}

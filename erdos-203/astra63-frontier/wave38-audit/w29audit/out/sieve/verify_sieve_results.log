@@ -1,0 +1,13 @@
+{
+  "verified_w30_stages": 16,
+  "verified_new_stages": 16,
+  "W30_total16_charge": 6488658072566371388263,
+  "new_gain_M2_S": 2387215220507311192244,
+  "new_charge_S": 5004238319692025788237,
+  "conditional_prefix_if_W30_S3_S4_correct": 989540614768609642008072
+}
+{
+  "optional_q29_q31_replacement_charge_S": 5972870572218900884038,
+  "conditional_prefix_S5_only": 990732496873208413052579,
+  "conditional_prefix_if_S3_S4_correct": 988571982516082766912271
+}

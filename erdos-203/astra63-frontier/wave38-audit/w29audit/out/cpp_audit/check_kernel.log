@@ -1,0 +1,6 @@
+{
+  "cases": 300,
+  "unordered_pairs": 31795,
+  "cpp_python_exact_match": true,
+  "accepted_value_changing_absent_gpair_mutants": 177
+}

@@ -1,0 +1,77 @@
+{
+  "wave": "22A-02",
+  "audit_scope": "Cross-audit of directional rho finite-row extension (rho_p = min(rho_bucket, D0 * alpha_proj)), exact 44-prime saving & Model A synthesis, and M3 < M2^2/m* moment gate",
+  "status": "PASS",
+  "sources_checked": [
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/rho/RHO_AUDIT.md",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/rho/directional_rho_pilot.py",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/rho/directional_rho_pilot.json",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/rho/independent_rho.py",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/schedule/moment_gate.py",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/schedule/moment_gate_results.json",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/synthesis.py",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/w21/W21T-04_exact_single_prime_rho/w21t04_exact_single_prime_rho_results.json",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w17audit/w14w15/03_cardinality_free_b0b_bbmst/w15a02_all8_anchors_b0b/trackA_exact_alpha.py",
+    "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w17audit/deliver/rho_table.json"
+  ],
+  "check_1_directional_rho_soundness": {
+    "verdict": "PASS",
+    "inequality": "For every orbit t, target t_p, and primitive direction (g, h) with exponents (A, B) = (min(a,4), min(b,2)): P(L_p(t_p) | S_t) <= |L_p(t_p) cap S_t| / 9028 = (|L_p(t_p) cap S_t| / |L_p(t_p)|) * (20736 / (2^A * 3^B * 9028)) <= (D0 * alpha_proj(g, h)) / (2^A * 3^B), where D0 = 5184/2257. Combining with universal bucket bound rho_bucket / (2^A * 3^B) yields valid upper bound min(rho_bucket, D0 * alpha_proj(g, h)) / (2^A * 3^B).",
+    "shift_and_non_surjective_anchors": "Translating (k,l) maps any affine coset L_p(t_p) to the homogeneous line L_0 while shifting anchor phases t -> t'; taking max over all t covers all t_p shifts. Non-surjective anchors can miss L_0 for some t_p and are validly omitted when taking the maximum over all anchor phases t.",
+    "surjectivity_exhaustive_check": {
+      "cases_checked": 6256,
+      "mismatches": 0,
+      "fiber_uniformity_verified": true
+    },
+    "bad_order_deduction_soundness": "directional_rho_pilot.py does NOT modify rho inside m1 or bad_sum; bad orders cancel identically under rho_bucket. Only genuine surviving physical rows (p, e, a, b) in rs (disjoint subset of positive remaining generic terms) have their upper-bound coefficient replaced from rho_bucket to min(rho_bucket, D0 * alpha_proj), deducting w_p * (rho_bucket - rd) >= 0 rounded down via floor(ded). Scarf bound is nondecreasing in mu_hi (clamped at M2/(2*delta)).",
+    "geometric_progression_safety": "rho(3, b) == rho(4, b) verified for all b in {0, 1, 2}.",
+    "caveat_worst_case_direction": "For worst-case directions (e.g. 1/12 of pairs in (1,1)..(4,2)), D0 * alpha_proj can exceed rho_bucket (up to 2.009747 vs 1.973890) because D0 uses global min |S_t|=9028 rather than orbit-specific |S_t|. The min(rho_bucket, D0 * alpha_proj) cap prevents regression."
+  },
+  "check_2_exact_savings_and_model_a": {
+    "verdict": "PASS",
+    "scale_S": "1000000000000000000000000",
+    "primes_audited": 44,
+    "total_genuine_rows": 66879,
+    "improved_rows": 41287,
+    "scarf_recomputation_pass": "44/44",
+    "published_old_subtotal_S": "796290442098975676946436",
+    "recomputed_old_subtotal_S": "796290442098975676946438",
+    "ulp_diff_old_subtotal": 2,
+    "ulp_diff_breakdown": [
+      {"q": 83, "recomputed_minus_published_S": 1, "recomputed_S": "24359905766424836362058", "published_S": "24359905766424836362057"},
+      {"q": 97, "recomputed_minus_published_S": 1, "recomputed_S": "19503292301139105228720", "published_S": "19503292301139105228719"}
+    ],
+    "new_subtotal_S": "778946033631793584729997",
+    "conservative_saving_S": "17344408467182092216439",
+    "pilot_sum_savings_S": "17344408467182092216441",
+    "note_on_2_ulp": "Published synthesis deliberately uses published_old_subtotal_S - new_subtotal_S = 17344408467182092216439 (2 ULP smaller/more conservative than directional_rho_pilot.json sum_savings_S = 17344408467182092216441).",
+    "model_a_synthesis": {
+      "w20_model_a_S": "2839098056212535176474457",
+      "old_head_S": "563918123605296027201127",
+      "new_joint_head_ceil_S": "493817566415734210439765",
+      "stratified_rho_saving_S": "48077122359533832837823",
+      "directional_rho_saving_S": "17344408467182092216439",
+      "combined_model_a_S": "2703575968196257434658833",
+      "combined_model_a_ceil6": 2.703576,
+      "matches_expected": true
+    }
+  },
+  "check_3_moment_gate_targets": {
+    "verdict": "PASS",
+    "heavy16_recomputed": "16/16",
+    "all_two_moment_extremizers_feasible": true,
+    "delta": "3/20",
+    "simple_cubic_threshold": "81/320",
+    "key_targets": {
+      "29": {"m3_over_m2_exact": "3/10", "m3_over_m2_dec": 0.3, "m3_threshold_dec": 0.005519, "clamped_at_mu_star": true},
+      "31": {"m3_over_m2_exact": "3/10", "m3_over_m2_dec": 0.3, "m3_threshold_dec": 0.004725, "clamped_at_mu_star": true},
+      "37": {"m3_over_m2_exact": "3/10", "m3_over_m2_dec": 0.3, "m3_threshold_dec": 0.004710, "clamped_at_mu_star": true},
+      "59": {"m3_over_m2_exact": "13309539423742563395917/33887300249761754228914", "m3_over_m2_dec": 0.392759, "m3_threshold_dec": 0.005227, "clamped_at_mu_star": false},
+      "97": {"m3_over_m2_exact": "11189248600853290818706/30806641401898472562243", "m3_over_m2_dec": 0.363209, "m3_threshold_dec": 0.004064, "clamped_at_mu_star": false}
+    }
+  },
+  "unverified_gaps": [
+    "No full independent regeneration of inherited DFT pair-moment M2 envelopes.",
+    "No fresh re-execution of the 81s C++ 248,832-orbit W18A08 replay or full 66,879-row bad_sum sieve enumeration in this wave (pilot JSON and independent Scarf/surjectivity/exact-alpha checks were re-executed)."
+  ]
+}

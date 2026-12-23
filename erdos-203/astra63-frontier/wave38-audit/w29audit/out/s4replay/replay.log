@@ -1,0 +1,9 @@
+59 {'n_gen': 48717, 'n_adm': 34372, 'n_bad': 28533, 'n_surv': 5839, 'off_mb_hi_S': '736395453983259654939', 'cross_unit_hi_S': '706761851779862299717', 'cross_unit_count_ordered': 28099992} PASS
+61 {'n_gen': 52750, 'n_adm': 37061, 'n_bad': 30936, 'n_surv': 6125, 'off_mb_hi_S': '904815879082660982887', 'cross_unit_hi_S': '883301268205455914332', 'cross_unit_count_ordered': 31726382} PASS
+67 {'n_gen': 54720, 'n_adm': 38277, 'n_bad': 31839, 'n_surv': 6438, 'off_mb_hi_S': '836515415793918178869', 'cross_unit_hi_S': '807792048946606608419', 'cross_unit_count_ordered': 35393884} PASS
+71 {'n_gen': 57425, 'n_adm': 40026, 'n_bad': 33478, 'n_surv': 6548, 'off_mb_hi_S': '680077631562676266725', 'cross_unit_hi_S': '652676015128430347278', 'cross_unit_count_ordered': 37072726} PASS
+73 {'n_gen': 60977, 'n_adm': 42353, 'n_bad': 35428, 'n_surv': 6925, 'off_mb_hi_S': '712039921235312600308', 'cross_unit_hi_S': '686341394840102742750', 'cross_unit_count_ordered': 41699760} PASS
+79 {'n_gen': 62452, 'n_adm': 43258, 'n_bad': 36225, 'n_surv': 7033, 'off_mb_hi_S': '583308354529892681147', 'cross_unit_hi_S': '566560255651664526089', 'cross_unit_count_ordered': 43465548} PASS
+83 {'n_gen': 64711, 'n_adm': 44703, 'n_bad': 37524, 'n_surv': 7179, 'off_mb_hi_S': '663031831599656437939', 'cross_unit_hi_S': '649360313356174842112', 'cross_unit_count_ordered': 45817774} PASS
+89 {'n_gen': 65875, 'n_adm': 45382, 'n_bad': 38191, 'n_surv': 7191, 'off_mb_hi_S': '561434348894308274746', 'cross_unit_hi_S': '549017287099498950069', 'cross_unit_count_ordered': 46393604} PASS
+97 {'n_gen': 66045, 'n_adm': 45374, 'n_bad': 38222, 'n_surv': 7152, 'off_mb_hi_S': '401794066998259420017', 'cross_unit_hi_S': '389072130305984768450', 'cross_unit_count_ordered': 46285114} PASS

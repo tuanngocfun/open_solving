@@ -1,0 +1,123 @@
+{
+  "task": "Wave 22A-01 (Cross-Audit Survivor-Complement LP q=5,7, delta=0.15)",
+  "audit_date": "2026-12-22",
+  "verdict": "PASS — mathematically sound, exact Fraction dual feasible across all 6 settings (96,768 column checks), exact numerator/denominator and extra_safe tail independently verified",
+  "root_pkg": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/lp/",
+  "files_audited": [
+    "PROOF.md",
+    "survivor_lp.py",
+    "verify_survivor.py",
+    "extra.py",
+    "survivor_lp_replay.json",
+    "extra_safe.json",
+    "conditional_moments.json",
+    "w20a08_joint57_5group_lp.py (referenced)",
+    "w15b03_affine_intersections.py (referenced)",
+    "w18a05_joint_q57_block.py (referenced)"
+  ],
+  "item_1_mathematical_soundness": {
+    "status": "PASS",
+    "decomposition": {
+      "eta": "2257/5184 (= 9028/20736)",
+      "D0": "5184/2257",
+      "u_s": "eta * mu(T=s | S) >= 0, sum_s u_s = eta",
+      "v_s": "p_s - u_s >= 0 since p_s = U(T=s) >= U(T=s, S) = U(S)*mu(T=s|S) >= eta*mu(T=s|S) = u_s",
+      "sum_u_plus_v": "p_s, satisfies unconditional uniform moment constraints U0 (6 equalities + 133 inequalities)",
+      "hidden_independence_check": "NO independence assumed between survival S and occupancy T. Pure-5 (a5) and pure-7 (a7) blocks use independence in the uniform block reference on distinct CRT coordinates (5^a vs 7^b) conditional on the (Z/144Z)^2 base; mixed (1,1) block hm is added by union bound only. Conditional moments on u use D0 * alpha_B0b(H) * |H|/20736 where alpha_B0b(H) = max_{t_B} |S(t_B) intersect H| / |H| is shift-invariant and drops non-surjective anchors (conservative upper bound).",
+      "sign_check": "PASS. Equalities (E=7: eta + 6 from U0) have free dual variables y[:7]; upper-bound inequalities (133 unconditional + 20 conditional) have nonnegative dual variables y[7:]. Live column dual is y[0] + both + cond >= (A(s)-delta)_+ / (1-delta) / eta; dead column dual is both >= 0. Shift is added to equality multiplier y[1] (sum u+v = 1), which applies equally to live and dead columns. Column alignment in verify_survivor.py matches survivor_lp.py (zip(y[1:], U) covers y[1:140], y[1+len(U):] covers y[140:160]).",
+      "objective_check": "PASS. E_S[g(T)] = sum_s c_s g(s) = sum_s (u_s/eta) g(s) with g(s) = (A(s)-delta)_+/(1-delta).",
+      "higher_depth_rows_check": "PASS. For rows with a>4 or b>2, base projection H has size 20736/(2^{min(a,4)}*3^{min(b,2)}); conditional probability given base-supported survival S is bounded by D0 * alpha_B0b(H) * (|H|/20736) * 2^{-max(0,a-4)} * 3^{-max(0,b-2)} * 5^{-c} * 7^{-d} = D0 * alpha_B0b(H) / e."
+    }
+  },
+  "item_2_verify_survivor_python_O": {
+    "status": "PASS",
+    "command": "python3 -O verify_survivor.py",
+    "exit_code": 0,
+    "settings_verified": 6,
+    "columns_per_setting": 16128,
+    "total_column_checks": 96768,
+    "results": [
+      {"delta": "3/20", "checks": 16128, "min_slack": "0", "bound_exact": "487510572404618631002368736981/987228088994700000000000000000", "bound_float": 0.4938175664157342},
+      {"delta": "1/4", "checks": 16128, "min_slack": "0", "bound_exact": "1551796090711057501298867251049/3484334431746000000000000000000", "bound_float": 0.4453637046353936},
+      {"delta": "3/10", "checks": 16128, "min_slack": "0", "bound_exact": "685588862530134432547474008337/1626022734814800000000000000000", "bound_float": 0.42163547154106756},
+      {"delta": "2/5", "checks": 16128, "min_slack": "0", "bound_exact": "253467112303214840435702955731/696866886349200000000000000000", "bound_float": 0.3637238578390457},
+      {"delta": "1/2", "checks": 16128, "min_slack": "1/1000000000000", "bound_exact": "46453866125117356644901092839/145180601322750000000000000000", "bound_float": 0.3199729557659434},
+      {"delta": "3/5", "checks": 16128, "min_slack": "0", "bound_exact": "66921576519810652230960095053/232288962116400000000000000000", "bound_float": 0.28809623974416937}
+    ]
+  },
+  "item_3_delta_015_exact_and_tail_audit": {
+    "status": "PASS",
+    "delta": "3/20",
+    "D": "20/17",
+    "raw_lp_exact": "2039014863179896594771/4873169952000000000000",
+    "raw_lp_float": 0.4184165303619389,
+    "extra_safe_m1_exact": "290773518482846745258036851/4536893791335937500000000000",
+    "extra_safe_m1_float": 0.06409088064572596,
+    "extra_safe_charge_exact": "290773518482846745258036851/3856359722635546875000000000",
+    "extra_safe_charge_float": 0.07540103605379525,
+    "total_exact": "487510572404618631002368736981/987228088994700000000000000000",
+    "total_float": 0.4938175664157342,
+    "vs_w18_scarf": {
+      "w18_scarf_ref": 0.563918123605296,
+      "diff_float": -0.0701005571895618,
+      "pct_change": -12.431
+    },
+    "vs_w20_5g_lp": {
+      "w20_5g_lp_float": 0.6649228203508341,
+      "diff_float": -0.1711052539350999,
+      "pct_change": -25.7331
+    },
+    "shape_tail_verification": {
+      "s_i1": "11/8",
+      "s_i2": "5/4",
+      "s_57": "11/24",
+      "raw_shape": "77/64",
+      "raw_shape_exact_match": true,
+      "note": "PROOF.md writes (11/8 + 1/4 + 1) where 1/4 + 1 = 5/4 is the i=2 sum; (11/8 + 5/4)*(11/24) = (21/8)*(11/24) = 77/64 exact.",
+      "tail_exact": "174867371015767/500000000000000000",
+      "tail_float": 0.000349734742031534,
+      "extra_safe_breakdown_m1": {
+        "tail_times_D0": 0.000803289722,
+        "p_tiny_68_rows": 0.023520759503,
+        "rest_ab_133_rows": 0.039766831420,
+        "sum_exact_matches_extra_safe_json": true
+      },
+      "extra_safe_breakdown_charge_D": {
+        "tail_times_D0_times_D": 0.000945046732,
+        "p_tiny_68_rows_times_D": 0.027671481769,
+        "rest_ab_133_rows_times_D": 0.046784507553
+      }
+    },
+    "lp_optimality_check": {
+      "direct_dense_highs_dual_opt": 0.418416530356077,
+      "certified_json_raw": 0.418416530361939,
+      "rounding_optimality_gap": 5.862421659230677e-12
+    },
+    "active_dual_constraints_delta_015": {
+      "y0_eta_eq": "0",
+      "y1_mass_eq": "12184817/1880081000000000000 (shift only)",
+      "other_eq_y2_to_y6": "all 0",
+      "uncond_ub_active": "index 37: [0,3,0,0,0] (RHS 751/10368, dual ~0.021358049285)",
+      "cond_ub_active_count": 16,
+      "note": "Nearly all dual weight sits on the 20 conditional degree-1 and degree-2 moments y[140:]."
+    },
+    "immediate_tightening_options_at_delta_015": [
+      {
+        "option": "Apply rho_map cap min(D0*alpha(H), rho(a,b)) in extra_safe",
+        "saving_charge_approx": 0.0008339433,
+        "breakdown": {"p_tiny": 0.0002691914, "rest_ab": 0.0005647518},
+        "caveat": "PROOF.md intentionally omits rho_map so the bound does not depend on inherited rho buckets; minor saving only."
+      },
+      {
+        "option": "Tighter rational dual quantization",
+        "saving_charge_approx": 5.86e-12,
+        "caveat": "Negligible."
+      },
+      {
+        "option": "Add conditional degree-3/4 moments on u",
+        "saving_charge_approx": null,
+        "caveat": "Not immediately computed without extending conditional_moments.json; promising since unconditional [0,3,0,0,0] is already active in the dual (weight 0.021358)."
+      }
+    ]
+  }
+}

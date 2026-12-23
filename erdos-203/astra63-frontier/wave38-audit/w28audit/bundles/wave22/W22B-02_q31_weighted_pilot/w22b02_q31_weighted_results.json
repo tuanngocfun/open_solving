@@ -1,0 +1,1398 @@
+{
+  "task": "Wave 22B-02 Genuine q=31 Weighted 3-Way Factorial Moment Pilot",
+  "parameters": {
+    "q": 31,
+    "delta": "3/20",
+    "eta": "2257/5184",
+    "anchors": [
+      5,
+      7,
+      13,
+      17,
+      19,
+      37,
+      73,
+      97
+    ],
+    "wheel_coprime": 385,
+    "anchor_period_mod": 144,
+    "zero_floats": true,
+    "fractional_vector_checks_passed": 8192
+  },
+  "weighted_factorial_lemma": {
+    "t=2": {
+      "t": 2,
+      "a": "93/20",
+      "k": 5,
+      "t_a_over_t_minus_1": "93/10",
+      "n_star": 9,
+      "binom_n_star_t": 36,
+      "C_t": "29/6324",
+      "C_t_dec": "0.004585705249"
+    },
+    "t=3": {
+      "t": 3,
+      "a": "93/20",
+      "k": 5,
+      "t_a_over_t_minus_1": "279/40",
+      "n_star": 6,
+      "binom_n_star_t": 20,
+      "C_t": "27/10540",
+      "C_t_dec": "0.002561669829"
+    },
+    "t=4": {
+      "t": 4,
+      "a": "93/20",
+      "k": 5,
+      "t_a_over_t_minus_1": "31/5",
+      "n_star": 6,
+      "binom_n_star_t": 15,
+      "C_t": "9/2635",
+      "C_t_dec": "0.003415559772"
+    },
+    "t=5": {
+      "t": 5,
+      "a": "93/20",
+      "k": 5,
+      "t_a_over_t_minus_1": "93/16",
+      "n_star": 5,
+      "binom_n_star_t": 1,
+      "C_t": "7/527",
+      "C_t_dec": "0.013282732447"
+    }
+  },
+  "q29_crt_regression_check": {
+    "status": "PASS",
+    "fixed_charge": "297/30738550",
+    "all_offset_cap": "891/64536658",
+    "M3_over_M2": "404070701/6529388599"
+  },
+  "skipped_smaller_candidates": [
+    {
+      "p": 311,
+      "e": 155,
+      "reason": "e odd: -1 not in <2,3> mod p"
+    },
+    {
+      "p": 1489,
+      "e": 744,
+      "reason": "e divisible by 24 (B0b wheel filter)"
+    }
+  ],
+  "pilots": {
+    "q31_top5": {
+      "label": "q31_top5_distinct_dirs",
+      "q": 31,
+      "num_rows": 5,
+      "primes": [
+        373,
+        683,
+        1117,
+        1303,
+        1427
+      ],
+      "all_directions_distinct": true,
+      "alpha_model": "Hunter (d*(q-1)+1)/q^2",
+      "M_period": 255024,
+      "M_squared": 65037240576,
+      "anchor_survivors_mod_144": 9675,
+      "row_metadata": [
+        {
+          "p": 373,
+          "e": 372,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 12,
+          "dir": "21",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 10*l == 0 (mod 12)"
+        },
+        {
+          "p": 683,
+          "e": 682,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 22,
+          "dir": "inf",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "19*k + 0*l == 0 (mod 22)"
+        },
+        {
+          "p": 1117,
+          "e": 1116,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 36,
+          "dir": "19",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 24*l == 0 (mod 36)"
+        },
+        {
+          "p": 1303,
+          "e": 1302,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 42,
+          "dir": "26",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "40*k + 3*l == 0 (mod 42)"
+        },
+        {
+          "p": 1427,
+          "e": 1426,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 46,
+          "dir": "6",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 34*l == 0 (mod 46)"
+        }
+      ],
+      "fixed_offset_histogram_probs": {
+        "0": "454736/519225",
+        "1": "3848/34615",
+        "2": "22608/1903825",
+        "3": "6242/5711475",
+        "4": "128/1903825",
+        "5": "3/1903825"
+      },
+      "fixed_offset_histogram_dec": {
+        "0": "0.8757975829",
+        "1": "0.1111656796",
+        "2": "0.0118750410",
+        "3": "0.0010928875",
+        "4": "0.0000672330",
+        "5": "0.0000015757"
+      },
+      "moments_fixed_offset": {
+        "mu": "24435629/5488727475",
+        "mu_dec": "0.0044519661",
+        "M2": "920048579/5274667103475",
+        "M2_dec": "0.0001744278",
+        "M3": "39724717229/5068955086439475",
+        "M3_dec": "0.0000078368",
+        "M3_over_M2": "39724717229/884166684419",
+        "M3_over_M2_dec": "0.0449289912",
+        "scarf_improvement_threshold": "3/10",
+        "scarf_improvement_threshold_dec": "0.3000000000",
+        "beats_0_3_threshold": true,
+        "exact_fixed_charge": "411/31102789025",
+        "exact_fixed_charge_dec": "0.0000000132",
+        "Scarf_bound": "3680194316/10760320891089",
+        "Scarf_bound_dec": "0.0003420152",
+        "cubic_bound": "50847638053120/837594138483258849",
+        "cubic_bound_dec": "0.0000607067"
+      },
+      "weighted_factorial_moments": {
+        "e2_fixed": "29648/1903825",
+        "e2_fixed_dec": "0.0155728599",
+        "e3_fixed": "1124/815925",
+        "e3_fixed_dec": "0.0013775775",
+        "C2_times_e2_fixed": "12644/177055725",
+        "C2_times_e2_fixed_dec": "0.0000714125",
+        "C3_times_e3_fixed": "2529/716654125",
+        "C3_times_e3_fixed_dec": "0.0000035288",
+        "e2_all_offset_cap": "248856/3997147",
+        "e2_all_offset_cap_dec": "0.0622584058",
+        "e3_all_offset_cap": "21144/3997147",
+        "e3_all_offset_cap_dec": "0.0052897729",
+        "C2_times_e2_all_offset_cap": "601402/2106496469",
+        "C2_times_e2_all_offset_cap_dec": "0.0002854986",
+        "C3_times_e3_all_offset_cap": "142722/10532482345",
+        "C3_times_e3_all_offset_cap_dec": "0.0000135506"
+      },
+      "all_offset_charge_bounds": {
+        "direct_subset_cap": "3288/65301390539",
+        "direct_subset_cap_dec": "0.0000000503",
+        "union_subset_cap": "24/300928067",
+        "union_subset_cap_dec": "0.0000000797",
+        "note": "All-offset cap for this finite subset of rows ONLY under fixed uniform B0b base law; NOT a cap for the entire q=31 stage."
+      },
+      "three_way_intersections": {
+        "num_triples": 10,
+        "max_fixed_cond_prob_dec": "0.0003986710",
+        "max_hom_all_offset_cond_cap_dec": "0.0015190834",
+        "triples": [
+          {
+            "primes": [
+              373,
+              683,
+              1117
+            ],
+            "fixed_cond_prob": "3/11825",
+            "fixed_cond_prob_dec": "0.0002536997",
+            "fixed_exact_count_on_surv": "7698537",
+            "hom_uncond_prob": "1/2376",
+            "hom_uncond_prob_dec": "0.0004208754",
+            "hom_all_offset_cond_cap": "24/24827",
+            "hom_all_offset_cond_cap_dec": "0.0009666894",
+            "hom_exact_count_on_M2": "27372576"
+          },
+          {
+            "primes": [
+              373,
+              683,
+              1303
+            ],
+            "fixed_cond_prob": "9/82775",
+            "fixed_cond_prob_dec": "0.0001087284",
+            "fixed_exact_count_on_surv": "3299373",
+            "hom_uncond_prob": "1/5544",
+            "hom_uncond_prob_dec": "0.0001803751",
+            "hom_all_offset_cond_cap": "72/173789",
+            "hom_all_offset_cond_cap_dec": "0.0004142954",
+            "hom_exact_count_on_M2": "11731104"
+          },
+          {
+            "primes": [
+              373,
+              683,
+              1427
+            ],
+            "fixed_cond_prob": "27/271975",
+            "fixed_cond_prob_dec": "0.0000992738",
+            "fixed_exact_count_on_surv": "3012471",
+            "hom_uncond_prob": "1/3036",
+            "hom_uncond_prob_dec": "0.0003293807",
+            "hom_all_offset_cond_cap": "432/571021",
+            "hom_all_offset_cond_cap_dec": "0.0007565396",
+            "hom_exact_count_on_M2": "21422016"
+          },
+          {
+            "primes": [
+              373,
+              1117,
+              1303
+            ],
+            "fixed_cond_prob": "3/7525",
+            "fixed_cond_prob_dec": "0.0003986710",
+            "fixed_exact_count_on_surv": "12097701",
+            "hom_uncond_prob": "1/1512",
+            "hom_uncond_prob_dec": "0.0006613756",
+            "hom_all_offset_cond_cap": "24/15799",
+            "hom_all_offset_cond_cap_dec": "0.0015190834",
+            "hom_exact_count_on_M2": "43014048"
+          },
+          {
+            "primes": [
+              373,
+              1117,
+              1427
+            ],
+            "fixed_cond_prob": "3/24725",
+            "fixed_cond_prob_dec": "0.0001213346",
+            "fixed_exact_count_on_surv": "3681909",
+            "hom_uncond_prob": "1/4968",
+            "hom_uncond_prob_dec": "0.0002012882",
+            "hom_all_offset_cond_cap": "24/51911",
+            "hom_all_offset_cond_cap_dec": "0.0004623297",
+            "hom_exact_count_on_M2": "13091232"
+          },
+          {
+            "primes": [
+              373,
+              1303,
+              1427
+            ],
+            "fixed_cond_prob": "9/173075",
+            "fixed_cond_prob_dec": "0.0000520005",
+            "fixed_exact_count_on_surv": "1577961",
+            "hom_uncond_prob": "1/11592",
+            "hom_uncond_prob_dec": "0.0000862663",
+            "hom_all_offset_cond_cap": "72/363377",
+            "hom_all_offset_cond_cap_dec": "0.0001981413",
+            "hom_exact_count_on_M2": "5610528"
+          },
+          {
+            "primes": [
+              683,
+              1117,
+              1303
+            ],
+            "fixed_cond_prob": "1/7525",
+            "fixed_cond_prob_dec": "0.0001328903",
+            "fixed_exact_count_on_surv": "4032567",
+            "hom_uncond_prob": "1/5544",
+            "hom_uncond_prob_dec": "0.0001803751",
+            "hom_all_offset_cond_cap": "72/173789",
+            "hom_all_offset_cond_cap_dec": "0.0004142954",
+            "hom_exact_count_on_M2": "11731104"
+          },
+          {
+            "primes": [
+              683,
+              1117,
+              1427
+            ],
+            "fixed_cond_prob": "97/815925",
+            "fixed_cond_prob_dec": "0.0001188834",
+            "fixed_exact_count_on_surv": "3607527",
+            "hom_uncond_prob": "1/9108",
+            "hom_uncond_prob_dec": "0.0001097935",
+            "hom_all_offset_cond_cap": "144/571021",
+            "hom_all_offset_cond_cap_dec": "0.0002521798",
+            "hom_exact_count_on_M2": "7140672"
+          },
+          {
+            "primes": [
+              683,
+              1303,
+              1427
+            ],
+            "fixed_cond_prob": "163/5711475",
+            "fixed_cond_prob_dec": "0.0000285390",
+            "fixed_exact_count_on_surv": "866019",
+            "hom_uncond_prob": "1/21252",
+            "hom_uncond_prob_dec": "0.0000470543",
+            "hom_all_offset_cond_cap": "432/3997147",
+            "hom_all_offset_cond_cap_dec": "0.0001080770",
+            "hom_exact_count_on_M2": "3060288"
+          },
+          {
+            "primes": [
+              1117,
+              1303,
+              1427
+            ],
+            "fixed_cond_prob": "11/173075",
+            "fixed_cond_prob_dec": "0.0000635562",
+            "fixed_exact_count_on_surv": "1928619",
+            "hom_uncond_prob": "1/11592",
+            "hom_uncond_prob_dec": "0.0000862663",
+            "hom_all_offset_cond_cap": "72/363377",
+            "hom_all_offset_cond_cap_dec": "0.0001981413",
+            "hom_exact_count_on_M2": "5610528"
+          }
+        ]
+      }
+    },
+    "q31_top8": {
+      "label": "q31_top8_smallest_genuine",
+      "q": 31,
+      "num_rows": 8,
+      "primes": [
+        373,
+        683,
+        1117,
+        1303,
+        1427,
+        1613,
+        1861,
+        2357
+      ],
+      "all_directions_distinct": false,
+      "alpha_model": "Union min(1, n/q)",
+      "M_period": 314954640,
+      "M_squared": 99196425257529600,
+      "anchor_survivors_mod_144": 9675,
+      "row_metadata": [
+        {
+          "p": 373,
+          "e": 372,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 12,
+          "dir": "21",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 10*l == 0 (mod 12)"
+        },
+        {
+          "p": 683,
+          "e": 682,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 22,
+          "dir": "inf",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "19*k + 0*l == 0 (mod 22)"
+        },
+        {
+          "p": 1117,
+          "e": 1116,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 36,
+          "dir": "19",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 24*l == 0 (mod 36)"
+        },
+        {
+          "p": 1303,
+          "e": 1302,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 42,
+          "dir": "26",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "40*k + 3*l == 0 (mod 42)"
+        },
+        {
+          "p": 1427,
+          "e": 1426,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 46,
+          "dir": "6",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 34*l == 0 (mod 46)"
+        },
+        {
+          "p": 1613,
+          "e": 1612,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 52,
+          "dir": "inf",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "17*k + 1*l == 0 (mod 52)"
+        },
+        {
+          "p": 1861,
+          "e": 1860,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 60,
+          "dir": "19",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 6*l == 0 (mod 60)"
+        },
+        {
+          "p": 2357,
+          "e": 2356,
+          "idx": 1,
+          "v_q": 1,
+          "w_if_hit": "1",
+          "d": 76,
+          "dir": "21",
+          "neg_one_in_prior_coset": true,
+          "linear_cong": "1*k + 65*l == 0 (mod 76)"
+        }
+      ],
+      "fixed_offset_histogram_probs": {
+        "0": "36335696/42749525",
+        "1": "298428096/2351223875",
+        "2": "19543088/1007667375",
+        "3": "22412648/7053671625",
+        "4": "1136372/2351223875",
+        "5": "351986/7053671625",
+        "6": "376/123748625",
+        "7": "2/20445425",
+        "8": "3/2351223875"
+      },
+      "fixed_offset_histogram_dec": {
+        "0": "0.8499672452",
+        "1": "0.1269245770",
+        "2": "0.0193943839",
+        "3": "0.0031774442",
+        "4": "0.0004833108",
+        "5": "0.0000499011",
+        "6": "0.0000030384",
+        "7": "0.0000000978",
+        "8": "0.0000000012"
+      },
+      "moments_fixed_offset": {
+        "mu": "29108264/5085205125",
+        "mu_dec": "0.0057241081",
+        "M2": "1708356028/6778578431625",
+        "M2_dec": "0.0002520227",
+        "M3": "408841568/30019418768625",
+        "M3_dec": "0.0000136192",
+        "M3_over_M2": "715472744/13239759217",
+        "M3_over_M2_dec": "0.0540397096",
+        "scarf_improvement_threshold": "3/10",
+        "scarf_improvement_threshold_dec": "0.3000000000",
+        "beats_0_3_threshold": true,
+        "exact_fixed_charge": "3075599/3717284946375",
+        "exact_fixed_charge_dec": "0.0000008273",
+        "Scarf_bound": "6833424112/13828300000515",
+        "Scarf_bound_dec": "0.0004941622",
+        "cubic_bound": "6156673024/58357750086207",
+        "cubic_bound_dec": "0.0001054988"
+      },
+      "weighted_factorial_moments": {
+        "e2_fixed": "228350338/7053671625",
+        "e2_fixed_dec": "0.0323732589",
+        "e3_fixed": "40022266/7053671625",
+        "e3_fixed_dec": "0.0056739621",
+        "C2_times_e2_fixed": "3311079901/22303709678250",
+        "C2_times_e2_fixed_dec": "0.0001484542",
+        "C3_times_e3_fixed": "180100197/12390949821250",
+        "C3_times_e3_fixed_dec": "0.0000145348",
+        "e2_all_offset_cap": "532537176/4936476545",
+        "e2_all_offset_cap_dec": "0.1078779917",
+        "e3_all_offset_cap": "82855932/4936476545",
+        "e3_all_offset_cap_dec": "0.0167844273",
+        "C2_times_e2_all_offset_cap": "1286964842/2601523139215",
+        "C2_times_e2_all_offset_cap_dec": "0.0004946966",
+        "C3_times_e3_all_offset_cap": "18041211/419600506325",
+        "C3_times_e3_all_offset_cap_dec": "0.0000429961"
+      },
+      "all_offset_charge_bounds": {
+        "direct_subset_cap": "1324380/520304627843",
+        "direct_subset_cap_dec": "0.0000025453",
+        "union_subset_cap": "1324380/520304627843",
+        "union_subset_cap_dec": "0.0000025453",
+        "note": "All-offset cap for this finite subset of rows ONLY under fixed uniform B0b base law; NOT a cap for the entire q=31 stage."
+      },
+      "three_way_intersections": {
+        "num_triples": 56,
+        "max_fixed_cond_prob_dec": "0.0005581395",
+        "max_hom_all_offset_cond_cap_dec": "0.0021267168",
+        "triples": [
+          {
+            "primes": [
+              373,
+              683,
+              1117
+            ],
+            "fixed_cond_prob": "3/11825",
+            "fixed_cond_prob_dec": "0.0002536997",
+            "fixed_exact_count_on_surv": "11742001095825",
+            "hom_uncond_prob": "1/2376",
+            "hom_uncond_prob_dec": "0.0004208754",
+            "hom_all_offset_cond_cap": "24/24827",
+            "hom_all_offset_cond_cap_dec": "0.0009666894",
+            "hom_exact_count_on_M2": "41749337229600"
+          },
+          {
+            "primes": [
+              373,
+              683,
+              1303
+            ],
+            "fixed_cond_prob": "9/82775",
+            "fixed_cond_prob_dec": "0.0001087284",
+            "fixed_exact_count_on_surv": "5032286183925",
+            "hom_uncond_prob": "1/5544",
+            "hom_uncond_prob_dec": "0.0001803751",
+            "hom_all_offset_cond_cap": "72/173789",
+            "hom_all_offset_cond_cap_dec": "0.0004142954",
+            "hom_exact_count_on_M2": "17892573098400"
+          },
+          {
+            "primes": [
+              373,
+              683,
+              1427
+            ],
+            "fixed_cond_prob": "27/271975",
+            "fixed_cond_prob_dec": "0.0000992738",
+            "fixed_exact_count_on_surv": "4594696080975",
+            "hom_uncond_prob": "1/3036",
+            "hom_uncond_prob_dec": "0.0003293807",
+            "hom_all_offset_cond_cap": "432/571021",
+            "hom_all_offset_cond_cap_dec": "0.0007565396",
+            "hom_exact_count_on_M2": "32673394353600"
+          },
+          {
+            "primes": [
+              373,
+              683,
+              1613
+            ],
+            "fixed_cond_prob": "27/153725",
+            "fixed_cond_prob_dec": "0.0001756383",
+            "fixed_exact_count_on_surv": "8129077681725",
+            "hom_uncond_prob": "1/6864",
+            "hom_uncond_prob_dec": "0.0001456876",
+            "hom_all_offset_cond_cap": "108/322751",
+            "hom_all_offset_cond_cap_dec": "0.0003346232",
+            "hom_exact_count_on_M2": "14451693656400"
+          },
+          {
+            "primes": [
+              373,
+              683,
+              1861
+            ],
+            "fixed_cond_prob": "9/59125",
+            "fixed_cond_prob_dec": "0.0001522198",
+            "fixed_exact_count_on_surv": "7045200657495",
+            "hom_uncond_prob": "1/1980",
+            "hom_uncond_prob_dec": "0.0005050505",
+            "hom_all_offset_cond_cap": "144/124135",
+            "hom_all_offset_cond_cap_dec": "0.0011600273",
+            "hom_exact_count_on_M2": "50099204675520"
+          },
+          {
+            "primes": [
+              373,
+              683,
+              2357
+            ],
+            "fixed_cond_prob": "27/224675",
+            "fixed_cond_prob_dec": "0.0001201735",
+            "fixed_exact_count_on_surv": "5562000519075",
+            "hom_uncond_prob": "1/10032",
+            "hom_uncond_prob_dec": "0.0000996810",
+            "hom_all_offset_cond_cap": "108/471713",
+            "hom_all_offset_cond_cap_dec": "0.0002289527",
+            "hom_exact_count_on_M2": "9888000922800"
+          },
+          {
+            "primes": [
+              373,
+              1117,
+              1303
+            ],
+            "fixed_cond_prob": "3/7525",
+            "fixed_cond_prob_dec": "0.0003986710",
+            "fixed_exact_count_on_surv": "18451716007725",
+            "hom_uncond_prob": "1/1512",
+            "hom_uncond_prob_dec": "0.0006613756",
+            "hom_all_offset_cond_cap": "24/15799",
+            "hom_all_offset_cond_cap_dec": "0.0015190834",
+            "hom_exact_count_on_M2": "65606101360800"
+          },
+          {
+            "primes": [
+              373,
+              1117,
+              1427
+            ],
+            "fixed_cond_prob": "3/24725",
+            "fixed_cond_prob_dec": "0.0001213346",
+            "fixed_exact_count_on_surv": "5615739654525",
+            "hom_uncond_prob": "1/4968",
+            "hom_uncond_prob_dec": "0.0002012882",
+            "hom_all_offset_cond_cap": "24/51911",
+            "hom_all_offset_cond_cap_dec": "0.0004623297",
+            "hom_exact_count_on_M2": "19967074327200"
+          },
+          {
+            "primes": [
+              373,
+              1117,
+              1613
+            ],
+            "fixed_cond_prob": "3/13975",
+            "fixed_cond_prob_dec": "0.0002146690",
+            "fixed_exact_count_on_surv": "9935539388775",
+            "hom_uncond_prob": "1/5616",
+            "hom_uncond_prob_dec": "0.0001780626",
+            "hom_all_offset_cond_cap": "12/29341",
+            "hom_all_offset_cond_cap_dec": "0.0004089840",
+            "hom_exact_count_on_M2": "17663181135600"
+          },
+          {
+            "primes": [
+              373,
+              1117,
+              1861
+            ],
+            "fixed_cond_prob": "3/5375",
+            "fixed_cond_prob_dec": "0.0005581395",
+            "fixed_exact_count_on_surv": "25832402410815",
+            "hom_uncond_prob": "1/1080",
+            "hom_uncond_prob_dec": "0.0009259259",
+            "hom_all_offset_cond_cap": "24/11285",
+            "hom_all_offset_cond_cap_dec": "0.0021267168",
+            "hom_exact_count_on_M2": "91848541905120"
+          },
+          {
+            "primes": [
+              373,
+              1117,
+              2357
+            ],
+            "fixed_cond_prob": "3/20425",
+            "fixed_cond_prob_dec": "0.0001468788",
+            "fixed_exact_count_on_surv": "6798000634425",
+            "hom_uncond_prob": "1/8208",
+            "hom_uncond_prob_dec": "0.0001218323",
+            "hom_all_offset_cond_cap": "12/42883",
+            "hom_all_offset_cond_cap_dec": "0.0002798311",
+            "hom_exact_count_on_M2": "12085334461200"
+          },
+          {
+            "primes": [
+              373,
+              1303,
+              1427
+            ],
+            "fixed_cond_prob": "9/173075",
+            "fixed_cond_prob_dec": "0.0000520005",
+            "fixed_exact_count_on_surv": "2406745566225",
+            "hom_uncond_prob": "1/11592",
+            "hom_uncond_prob_dec": "0.0000862663",
+            "hom_all_offset_cond_cap": "72/363377",
+            "hom_all_offset_cond_cap_dec": "0.0001981413",
+            "hom_exact_count_on_M2": "8557317568800"
+          },
+          {
+            "primes": [
+              373,
+              1303,
+              1613
+            ],
+            "fixed_cond_prob": "9/97825",
+            "fixed_cond_prob_dec": "0.0000920010",
+            "fixed_exact_count_on_surv": "4258088309475",
+            "hom_uncond_prob": "1/13104",
+            "hom_uncond_prob_dec": "0.0000763125",
+            "hom_all_offset_cond_cap": "36/205387",
+            "hom_all_offset_cond_cap_dec": "0.0001752788",
+            "hom_exact_count_on_M2": "7569934772400"
+          },
+          {
+            "primes": [
+              373,
+              1303,
+              1861
+            ],
+            "fixed_cond_prob": "9/37625",
+            "fixed_cond_prob_dec": "0.0002392026",
+            "fixed_exact_count_on_surv": "11071029604635",
+            "hom_uncond_prob": "1/2520",
+            "hom_uncond_prob_dec": "0.0003968253",
+            "hom_all_offset_cond_cap": "72/78995",
+            "hom_all_offset_cond_cap_dec": "0.0009114500",
+            "hom_exact_count_on_M2": "39363660816480"
+          },
+          {
+            "primes": [
+              373,
+              1303,
+              2357
+            ],
+            "fixed_cond_prob": "9/142975",
+            "fixed_cond_prob_dec": "0.0000629480",
+            "fixed_exact_count_on_surv": "2913428843325",
+            "hom_uncond_prob": "1/19152",
+            "hom_uncond_prob_dec": "0.0000522138",
+            "hom_all_offset_cond_cap": "36/300181",
+            "hom_all_offset_cond_cap_dec": "0.0001199276",
+            "hom_exact_count_on_M2": "5179429054800"
+          },
+          {
+            "primes": [
+              373,
+              1427,
+              1613
+            ],
+            "fixed_cond_prob": "27/321425",
+            "fixed_cond_prob_dec": "0.0000840009",
+            "fixed_exact_count_on_surv": "3887819760825",
+            "hom_uncond_prob": "1/14352",
+            "hom_uncond_prob_dec": "0.0000696767",
+            "hom_all_offset_cond_cap": "108/674843",
+            "hom_all_offset_cond_cap_dec": "0.0001600372",
+            "hom_exact_count_on_M2": "6911679574800"
+          },
+          {
+            "primes": [
+              373,
+              1427,
+              1861
+            ],
+            "fixed_cond_prob": "9/123625",
+            "fixed_cond_prob_dec": "0.0000728008",
+            "fixed_exact_count_on_surv": "3369443792715",
+            "hom_uncond_prob": "1/4140",
+            "hom_uncond_prob_dec": "0.0002415458",
+            "hom_all_offset_cond_cap": "144/259555",
+            "hom_all_offset_cond_cap_dec": "0.0005547957",
+            "hom_exact_count_on_M2": "23960489192640"
+          },
+          {
+            "primes": [
+              373,
+              1427,
+              2357
+            ],
+            "fixed_cond_prob": "27/469775",
+            "fixed_cond_prob_dec": "0.0000574743",
+            "fixed_exact_count_on_surv": "2660087204775",
+            "hom_uncond_prob": "1/20976",
+            "hom_uncond_prob_dec": "0.0000476735",
+            "hom_all_offset_cond_cap": "108/986309",
+            "hom_all_offset_cond_cap_dec": "0.0001094991",
+            "hom_exact_count_on_M2": "4729043919600"
+          },
+          {
+            "primes": [
+              373,
+              1613,
+              1861
+            ],
+            "fixed_cond_prob": "9/69875",
+            "fixed_cond_prob_dec": "0.0001288014",
+            "fixed_exact_count_on_surv": "5961323633265",
+            "hom_uncond_prob": "1/9360",
+            "hom_uncond_prob_dec": "0.0001068376",
+            "hom_all_offset_cond_cap": "36/146705",
+            "hom_all_offset_cond_cap_dec": "0.0002453904",
+            "hom_exact_count_on_M2": "10597908681360"
+          },
+          {
+            "primes": [
+              373,
+              1613,
+              2357
+            ],
+            "fixed_cond_prob": "27/265525",
+            "fixed_cond_prob_dec": "0.0001016853",
+            "fixed_exact_count_on_surv": "4706308131525",
+            "hom_uncond_prob": "1/11856",
+            "hom_uncond_prob_dec": "0.0000843454",
+            "hom_all_offset_cond_cap": "108/557479",
+            "hom_all_offset_cond_cap_dec": "0.0001937292",
+            "hom_exact_count_on_M2": "8366770011600"
+          },
+          {
+            "primes": [
+              373,
+              1861,
+              2357
+            ],
+            "fixed_cond_prob": "9/102125",
+            "fixed_cond_prob_dec": "0.0000881272",
+            "fixed_exact_count_on_surv": "4078800380655",
+            "hom_uncond_prob": "1/13680",
+            "hom_uncond_prob_dec": "0.0000730994",
+            "hom_all_offset_cond_cap": "36/214415",
+            "hom_all_offset_cond_cap_dec": "0.0001678987",
+            "hom_exact_count_on_M2": "7251200676720"
+          },
+          {
+            "primes": [
+              683,
+              1117,
+              1303
+            ],
+            "fixed_cond_prob": "1/7525",
+            "fixed_cond_prob_dec": "0.0001328903",
+            "fixed_exact_count_on_surv": "6150572002575",
+            "hom_uncond_prob": "1/5544",
+            "hom_uncond_prob_dec": "0.0001803751",
+            "hom_all_offset_cond_cap": "72/173789",
+            "hom_all_offset_cond_cap_dec": "0.0004142954",
+            "hom_exact_count_on_M2": "17892573098400"
+          },
+          {
+            "primes": [
+              683,
+              1117,
+              1427
+            ],
+            "fixed_cond_prob": "97/815925",
+            "fixed_cond_prob_dec": "0.0001188834",
+            "fixed_exact_count_on_surv": "5502290368575",
+            "hom_uncond_prob": "1/9108",
+            "hom_uncond_prob_dec": "0.0001097935",
+            "hom_all_offset_cond_cap": "144/571021",
+            "hom_all_offset_cond_cap_dec": "0.0002521798",
+            "hom_exact_count_on_M2": "10891131451200"
+          },
+          {
+            "primes": [
+              683,
+              1117,
+              1613
+            ],
+            "fixed_cond_prob": "1/13975",
+            "fixed_cond_prob_dec": "0.0000715563",
+            "fixed_exact_count_on_surv": "3311846462925",
+            "hom_uncond_prob": "1/20592",
+            "hom_uncond_prob_dec": "0.0000485625",
+            "hom_all_offset_cond_cap": "36/322751",
+            "hom_all_offset_cond_cap_dec": "0.0001115410",
+            "hom_exact_count_on_M2": "4817231218800"
+          },
+          {
+            "primes": [
+              683,
+              1117,
+              1861
+            ],
+            "fixed_cond_prob": "1/5375",
+            "fixed_cond_prob_dec": "0.0001860465",
+            "fixed_exact_count_on_surv": "8610800803605",
+            "hom_uncond_prob": "1/3960",
+            "hom_uncond_prob_dec": "0.0002525252",
+            "hom_all_offset_cond_cap": "72/124135",
+            "hom_all_offset_cond_cap_dec": "0.0005800136",
+            "hom_exact_count_on_M2": "25049602337760"
+          },
+          {
+            "primes": [
+              683,
+              1117,
+              2357
+            ],
+            "fixed_cond_prob": "1/20425",
+            "fixed_cond_prob_dec": "0.0000489596",
+            "fixed_exact_count_on_surv": "2266000211475",
+            "hom_uncond_prob": "1/30096",
+            "hom_uncond_prob_dec": "0.0000332270",
+            "hom_all_offset_cond_cap": "36/471713",
+            "hom_all_offset_cond_cap_dec": "0.0000763175",
+            "hom_exact_count_on_M2": "3296000307600"
+          },
+          {
+            "primes": [
+              683,
+              1303,
+              1427
+            ],
+            "fixed_cond_prob": "163/5711475",
+            "fixed_cond_prob_dec": "0.0000285390",
+            "fixed_exact_count_on_surv": "1320873829275",
+            "hom_uncond_prob": "1/21252",
+            "hom_uncond_prob_dec": "0.0000470543",
+            "hom_all_offset_cond_cap": "432/3997147",
+            "hom_all_offset_cond_cap_dec": "0.0001080770",
+            "hom_exact_count_on_M2": "4667627764800"
+          },
+          {
+            "primes": [
+              683,
+              1303,
+              1613
+            ],
+            "fixed_cond_prob": "163/3228225",
+            "fixed_cond_prob_dec": "0.0000504921",
+            "fixed_exact_count_on_surv": "2336930621025",
+            "hom_uncond_prob": "1/24024",
+            "hom_uncond_prob_dec": "0.0000416250",
+            "hom_all_offset_cond_cap": "216/2259257",
+            "hom_all_offset_cond_cap_dec": "0.0000956066",
+            "hom_exact_count_on_M2": "4129055330400"
+          },
+          {
+            "primes": [
+              683,
+              1303,
+              1861
+            ],
+            "fixed_cond_prob": "3/37625",
+            "fixed_cond_prob_dec": "0.0000797342",
+            "fixed_exact_count_on_surv": "3690343201545",
+            "hom_uncond_prob": "1/9240",
+            "hom_uncond_prob_dec": "0.0001082251",
+            "hom_all_offset_cond_cap": "216/868945",
+            "hom_all_offset_cond_cap_dec": "0.0002485772",
+            "hom_exact_count_on_M2": "10735543859040"
+          },
+          {
+            "primes": [
+              683,
+              1303,
+              2357
+            ],
+            "fixed_cond_prob": "163/4718175",
+            "fixed_cond_prob_dec": "0.0000345472",
+            "fixed_exact_count_on_surv": "1598952530175",
+            "hom_uncond_prob": "1/35112",
+            "hom_uncond_prob_dec": "0.0000284802",
+            "hom_all_offset_cond_cap": "216/3301991",
+            "hom_all_offset_cond_cap_dec": "0.0000654150",
+            "hom_exact_count_on_M2": "2825143120800"
+          },
+          {
+            "primes": [
+              683,
+              1427,
+              1613
+            ],
+            "fixed_cond_prob": "521/10607025",
+            "fixed_cond_prob_dec": "0.0000491183",
+            "fixed_exact_count_on_surv": "2273349153075",
+            "hom_uncond_prob": "1/26312",
+            "hom_uncond_prob_dec": "0.0000380054",
+            "hom_all_offset_cond_cap": "648/7423273",
+            "hom_all_offset_cond_cap_dec": "0.0000872930",
+            "hom_exact_count_on_M2": "3770007040800"
+          },
+          {
+            "primes": [
+              683,
+              1427,
+              1861
+            ],
+            "fixed_cond_prob": "97/1359875",
+            "fixed_cond_prob_dec": "0.0000713300",
+            "fixed_exact_count_on_surv": "3301374221145",
+            "hom_uncond_prob": "1/15180",
+            "hom_uncond_prob_dec": "0.0000658761",
+            "hom_all_offset_cond_cap": "432/2855105",
+            "hom_all_offset_cond_cap_dec": "0.0001513079",
+            "hom_exact_count_on_M2": "6534678870720"
+          },
+          {
+            "primes": [
+              683,
+              1427,
+              2357
+            ],
+            "fixed_cond_prob": "521/15502575",
+            "fixed_cond_prob_dec": "0.0000336073",
+            "fixed_exact_count_on_surv": "1555449420525",
+            "hom_uncond_prob": "1/38456",
+            "hom_uncond_prob_dec": "0.0000260037",
+            "hom_all_offset_cond_cap": "648/10849399",
+            "hom_all_offset_cond_cap_dec": "0.0000597268",
+            "hom_exact_count_on_M2": "2579478501600"
+          },
+          {
+            "primes": [
+              683,
+              1613,
+              1861
+            ],
+            "fixed_cond_prob": "3/69875",
+            "fixed_cond_prob_dec": "0.0000429338",
+            "fixed_exact_count_on_surv": "1987107877755",
+            "hom_uncond_prob": "1/34320",
+            "hom_uncond_prob_dec": "0.0000291375",
+            "hom_all_offset_cond_cap": "108/1613755",
+            "hom_all_offset_cond_cap_dec": "0.0000669246",
+            "hom_exact_count_on_M2": "2890338731280"
+          },
+          {
+            "primes": [
+              683,
+              1613,
+              2357
+            ],
+            "fixed_cond_prob": "521/8762325",
+            "fixed_cond_prob_dec": "0.0000594591",
+            "fixed_exact_count_on_surv": "2751948974775",
+            "hom_uncond_prob": "1/21736",
+            "hom_uncond_prob_dec": "0.0000460066",
+            "hom_all_offset_cond_cap": "648/6132269",
+            "hom_all_offset_cond_cap_dec": "0.0001056705",
+            "hom_exact_count_on_M2": "4563692733600"
+          },
+          {
+            "primes": [
+              683,
+              1861,
+              2357
+            ],
+            "fixed_cond_prob": "3/102125",
+            "fixed_cond_prob_dec": "0.0000293757",
+            "fixed_exact_count_on_surv": "1359600126885",
+            "hom_uncond_prob": "1/50160",
+            "hom_uncond_prob_dec": "0.0000199362",
+            "hom_all_offset_cond_cap": "108/2358565",
+            "hom_all_offset_cond_cap_dec": "0.0000457905",
+            "hom_exact_count_on_M2": "1977600184560"
+          },
+          {
+            "primes": [
+              1117,
+              1303,
+              1427
+            ],
+            "fixed_cond_prob": "11/173075",
+            "fixed_cond_prob_dec": "0.0000635562",
+            "fixed_exact_count_on_surv": "2941577914275",
+            "hom_uncond_prob": "1/11592",
+            "hom_uncond_prob_dec": "0.0000862663",
+            "hom_all_offset_cond_cap": "72/363377",
+            "hom_all_offset_cond_cap_dec": "0.0001981413",
+            "hom_exact_count_on_M2": "8557317568800"
+          },
+          {
+            "primes": [
+              1117,
+              1303,
+              1613
+            ],
+            "fixed_cond_prob": "11/97825",
+            "fixed_cond_prob_dec": "0.0001124456",
+            "fixed_exact_count_on_surv": "5204330156025",
+            "hom_uncond_prob": "1/13104",
+            "hom_uncond_prob_dec": "0.0000763125",
+            "hom_all_offset_cond_cap": "36/205387",
+            "hom_all_offset_cond_cap_dec": "0.0001752788",
+            "hom_exact_count_on_M2": "7569934772400"
+          },
+          {
+            "primes": [
+              1117,
+              1303,
+              1861
+            ],
+            "fixed_cond_prob": "11/37625",
+            "fixed_cond_prob_dec": "0.0002923588",
+            "fixed_exact_count_on_surv": "13531258405665",
+            "hom_uncond_prob": "1/2520",
+            "hom_uncond_prob_dec": "0.0003968253",
+            "hom_all_offset_cond_cap": "72/78995",
+            "hom_all_offset_cond_cap_dec": "0.0009114500",
+            "hom_exact_count_on_M2": "39363660816480"
+          },
+          {
+            "primes": [
+              1117,
+              1303,
+              2357
+            ],
+            "fixed_cond_prob": "11/142975",
+            "fixed_cond_prob_dec": "0.0000769365",
+            "fixed_exact_count_on_surv": "3560857475175",
+            "hom_uncond_prob": "1/19152",
+            "hom_uncond_prob_dec": "0.0000522138",
+            "hom_all_offset_cond_cap": "36/300181",
+            "hom_all_offset_cond_cap_dec": "0.0001199276",
+            "hom_exact_count_on_M2": "5179429054800"
+          },
+          {
+            "primes": [
+              1117,
+              1427,
+              1613
+            ],
+            "fixed_cond_prob": "11/321425",
+            "fixed_cond_prob_dec": "0.0000342226",
+            "fixed_exact_count_on_surv": "1583926569225",
+            "hom_uncond_prob": "1/43056",
+            "hom_uncond_prob_dec": "0.0000232255",
+            "hom_all_offset_cond_cap": "36/674843",
+            "hom_all_offset_cond_cap_dec": "0.0000533457",
+            "hom_exact_count_on_M2": "2303893191600"
+          },
+          {
+            "primes": [
+              1117,
+              1427,
+              1861
+            ],
+            "fixed_cond_prob": "11/123625",
+            "fixed_cond_prob_dec": "0.0000889787",
+            "fixed_exact_count_on_surv": "4118209079985",
+            "hom_uncond_prob": "1/8280",
+            "hom_uncond_prob_dec": "0.0001207729",
+            "hom_all_offset_cond_cap": "72/259555",
+            "hom_all_offset_cond_cap_dec": "0.0002773978",
+            "hom_exact_count_on_M2": "11980244596320"
+          },
+          {
+            "primes": [
+              1117,
+              1427,
+              2357
+            ],
+            "fixed_cond_prob": "11/469775",
+            "fixed_cond_prob_dec": "0.0000234154",
+            "fixed_exact_count_on_surv": "1083739231575",
+            "hom_uncond_prob": "1/62928",
+            "hom_uncond_prob_dec": "0.0000158911",
+            "hom_all_offset_cond_cap": "36/986309",
+            "hom_all_offset_cond_cap_dec": "0.0000364997",
+            "hom_exact_count_on_M2": "1576347973200"
+          },
+          {
+            "primes": [
+              1117,
+              1613,
+              1861
+            ],
+            "fixed_cond_prob": "11/69875",
+            "fixed_cond_prob_dec": "0.0001574239",
+            "fixed_exact_count_on_surv": "7286062218435",
+            "hom_uncond_prob": "1/9360",
+            "hom_uncond_prob_dec": "0.0001068376",
+            "hom_all_offset_cond_cap": "36/146705",
+            "hom_all_offset_cond_cap_dec": "0.0002453904",
+            "hom_exact_count_on_M2": "10597908681360"
+          },
+          {
+            "primes": [
+              1117,
+              1613,
+              2357
+            ],
+            "fixed_cond_prob": "11/265525",
+            "fixed_cond_prob_dec": "0.0000414273",
+            "fixed_exact_count_on_surv": "1917384794325",
+            "hom_uncond_prob": "1/35568",
+            "hom_uncond_prob_dec": "0.0000281151",
+            "hom_all_offset_cond_cap": "36/557479",
+            "hom_all_offset_cond_cap_dec": "0.0000645764",
+            "hom_exact_count_on_M2": "2788923337200"
+          },
+          {
+            "primes": [
+              1117,
+              1861,
+              2357
+            ],
+            "fixed_cond_prob": "11/102125",
+            "fixed_cond_prob_dec": "0.0001077111",
+            "fixed_exact_count_on_surv": "4985200465245",
+            "hom_uncond_prob": "1/13680",
+            "hom_uncond_prob_dec": "0.0000730994",
+            "hom_all_offset_cond_cap": "36/214415",
+            "hom_all_offset_cond_cap_dec": "0.0001678987",
+            "hom_exact_count_on_M2": "7251200676720"
+          },
+          {
+            "primes": [
+              1303,
+              1427,
+              1613
+            ],
+            "fixed_cond_prob": "163/6749925",
+            "fixed_cond_prob_dec": "0.0000241484",
+            "fixed_exact_count_on_surv": "1117662470925",
+            "hom_uncond_prob": "1/50232",
+            "hom_uncond_prob_dec": "0.0000199076",
+            "hom_all_offset_cond_cap": "216/4723901",
+            "hom_all_offset_cond_cap_dec": "0.0000457249",
+            "hom_exact_count_on_M2": "1974765592800"
+          },
+          {
+            "primes": [
+              1303,
+              1427,
+              1861
+            ],
+            "fixed_cond_prob": "33/865375",
+            "fixed_cond_prob_dec": "0.0000381337",
+            "fixed_exact_count_on_surv": "1764946748565",
+            "hom_uncond_prob": "1/19320",
+            "hom_uncond_prob_dec": "0.0000517598",
+            "hom_all_offset_cond_cap": "216/1816885",
+            "hom_all_offset_cond_cap_dec": "0.0001188847",
+            "hom_exact_count_on_M2": "5134390541280"
+          },
+          {
+            "primes": [
+              1303,
+              1427,
+              2357
+            ],
+            "fixed_cond_prob": "163/9865275",
+            "fixed_cond_prob_dec": "0.0000165226",
+            "fixed_exact_count_on_surv": "764716427475",
+            "hom_uncond_prob": "1/73416",
+            "hom_uncond_prob_dec": "0.0000136210",
+            "hom_all_offset_cond_cap": "216/6904163",
+            "hom_all_offset_cond_cap_dec": "0.0000312854",
+            "hom_exact_count_on_M2": "1351155405600"
+          },
+          {
+            "primes": [
+              1303,
+              1613,
+              1861
+            ],
+            "fixed_cond_prob": "33/489125",
+            "fixed_cond_prob_dec": "0.0000674674",
+            "fixed_exact_count_on_surv": "3122598093615",
+            "hom_uncond_prob": "1/21840",
+            "hom_uncond_prob_dec": "0.0000457875",
+            "hom_all_offset_cond_cap": "108/1026935",
+            "hom_all_offset_cond_cap_dec": "0.0001051673",
+            "hom_exact_count_on_M2": "4541960863440"
+          },
+          {
+            "primes": [
+              1303,
+              1613,
+              2357
+            ],
+            "fixed_cond_prob": "163/5576025",
+            "fixed_cond_prob_dec": "0.0000292322",
+            "fixed_exact_count_on_surv": "1352959833225",
+            "hom_uncond_prob": "1/41496",
+            "hom_uncond_prob_dec": "0.0000240987",
+            "hom_all_offset_cond_cap": "216/3902353",
+            "hom_all_offset_cond_cap_dec": "0.0000553512",
+            "hom_exact_count_on_M2": "2390505717600"
+          },
+          {
+            "primes": [
+              1303,
+              1861,
+              2357
+            ],
+            "fixed_cond_prob": "33/714875",
+            "fixed_cond_prob_dec": "0.0000461619",
+            "fixed_exact_count_on_surv": "2136514485105",
+            "hom_uncond_prob": "1/31920",
+            "hom_uncond_prob_dec": "0.0000313283",
+            "hom_all_offset_cond_cap": "108/1500905",
+            "hom_all_offset_cond_cap_dec": "0.0000719565",
+            "hom_exact_count_on_M2": "3107657432880"
+          },
+          {
+            "primes": [
+              1427,
+              1613,
+              1861
+            ],
+            "fixed_cond_prob": "33/1607125",
+            "fixed_cond_prob_dec": "0.0000205335",
+            "fixed_exact_count_on_surv": "950355941535",
+            "hom_uncond_prob": "1/71760",
+            "hom_uncond_prob_dec": "0.0000139353",
+            "hom_all_offset_cond_cap": "108/3374215",
+            "hom_all_offset_cond_cap_dec": "0.0000320074",
+            "hom_exact_count_on_M2": "1382335914960"
+          },
+          {
+            "primes": [
+              1427,
+              1613,
+              2357
+            ],
+            "fixed_cond_prob": "521/18321225",
+            "fixed_cond_prob_dec": "0.0000284369",
+            "fixed_exact_count_on_surv": "1316149509675",
+            "hom_uncond_prob": "1/45448",
+            "hom_uncond_prob_dec": "0.0000220031",
+            "hom_all_offset_cond_cap": "648/12822017",
+            "hom_all_offset_cond_cap_dec": "0.0000505380",
+            "hom_exact_count_on_M2": "2182635655200"
+          },
+          {
+            "primes": [
+              1427,
+              1861,
+              2357
+            ],
+            "fixed_cond_prob": "33/2348875",
+            "fixed_cond_prob_dec": "0.0000140492",
+            "fixed_exact_count_on_surv": "650243538945",
+            "hom_uncond_prob": "1/104880",
+            "hom_uncond_prob_dec": "0.0000095347",
+            "hom_all_offset_cond_cap": "108/4931545",
+            "hom_all_offset_cond_cap_dec": "0.0000218998",
+            "hom_exact_count_on_M2": "945808783920"
+          },
+          {
+            "primes": [
+              1613,
+              1861,
+              2357
+            ],
+            "fixed_cond_prob": "33/1327625",
+            "fixed_cond_prob_dec": "0.0000248564",
+            "fixed_exact_count_on_surv": "1150430876595",
+            "hom_uncond_prob": "1/59280",
+            "hom_uncond_prob_dec": "0.0000168690",
+            "hom_all_offset_cond_cap": "108/2787395",
+            "hom_all_offset_cond_cap_dec": "0.0000387458",
+            "hom_exact_count_on_M2": "1673354002320"
+          }
+        ]
+      }
+    }
+  }
+}

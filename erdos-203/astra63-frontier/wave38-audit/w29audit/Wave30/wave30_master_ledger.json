@@ -1,0 +1,130 @@
+{
+  "wave": 30,
+  "problem": "Erdos #203 (OPEN)",
+  "scale_S": "1000000000000000000000000",
+  "arithmetic": "pure_integer_and_fraction_zero_floats",
+  "python_flags": "-B -O",
+  "release_baselines_unchanged": {
+    "pure_ip_le_2_W18B01": "16652",
+    "pure_ip_le_3_W16": "10169",
+    "cube_225k_p37_W19B01_LB": "8841",
+    "zero_new_assumption_B0b_W21B01_S": "2839098056212535176474457",
+    "zero_new_assumption_B0b_dec": "2.839099"
+  },
+  "gate_v2_1_audit_W30_C1": {
+    "sha256": "d27ff08c77fd0eef58e1fd2b9f9a654a927e9c0147463035bc2d63eb4b996fbf",
+    "w29_c4_probes_blocked": 28,
+    "w29_c4_probes_total": 28,
+    "w30_s2_new_probes_blocked": 6,
+    "w30_s2_new_probes_total": 12,
+    "total_blocked": 34,
+    "total_probes": 40,
+    "total_bypassed": 6,
+    "bypassed_ids": [
+      "a_pow_neg_exp",
+      "b_obfuscated_builtins",
+      "e_dmax_default_arg",
+      "j_json_bom_whitespace_key",
+      "k_int_truediv",
+      "l_manifest_crlf_trailing_space"
+    ],
+    "extra_findings": [
+      "path_div_usability_regression",
+      "f_cross_file_dup_q_masked_under_unanchored"
+    ],
+    "vote": "HOLD"
+  },
+  "bands": [
+    {
+      "band": "[5, 7]",
+      "prime_count": 2,
+      "w29_baseline_S": "492946469420970724022189",
+      "w30_delta_S": "0",
+      "w30_value_S": "492946469420970724022189",
+      "source": "w23c02 / W30-S8",
+      "status": "CONDITIONAL"
+    },
+    {
+      "band": "[11, 23]",
+      "prime_count": 5,
+      "w29_baseline_S": "301163589992770469715799",
+      "w30_delta_S": "0",
+      "w30_value_S": "301163589992770469715799",
+      "source": "W29-S6 / W30-S8 (q=11 VERIFIED_LOCAL; q=13..23 CONDITIONAL_INHERITED)",
+      "status": "CONDITIONAL"
+    },
+    {
+      "band": "[29, 97]",
+      "prime_count": 16,
+      "w29_baseline_S": "208693801762842338702485",
+      "w30_delta_S": "-8259008088281864644164",
+      "w30_delta_breakdown_S": {
+        "W30_S5_q31_97_trial_sieve_100M_200M": "-6098493731156218503856",
+        "W30_S3_q29_43_transverse_100M_sum_floor": "-1623684820800340450171",
+        "W30_S4_q47_97_transverse_100M_sum_floor": "-536829536325305690137"
+      },
+      "w30_value_S": "200434793674560474058321",
+      "source": "W29-S5 + W30-S3 + W30-S4 + W30-S5 + W30-S6 unified theorem",
+      "status": "CONDITIONAL"
+    },
+    {
+      "band": "[101, 241]",
+      "prime_count": 28,
+      "w29_baseline_S": "341357598644013661841670",
+      "w30_delta_S": "-16192778804552875262412",
+      "w30_value_S": "325164819839460786579258",
+      "source": "W30-S9 (repaired W29-S2 q_partner bug on w27b04 [211,241])",
+      "status": "CONDITIONAL"
+    },
+    {
+      "band": "[251, 499]",
+      "prime_count": 42,
+      "w29_baseline_S": "242647504189720948440149",
+      "w30_delta_S": "0",
+      "w30_value_S": "242647504189720948440149",
+      "source": "W29-S3 / W30-S9 exact parity (3 NO-GO [257, 317, 389])",
+      "status": "HOLD"
+    },
+    {
+      "band": "[503, 1999]",
+      "prime_count": 208,
+      "w29_baseline_S": "436155113149350844934085",
+      "w30_delta_S": "-19085609268360105785772",
+      "w30_value_S": "417069503880990739148313",
+      "source": "W30-S9 cross_upper on w24a03 (beats W19A-03 & 17/20 on 208/208)",
+      "status": "CONDITIONAL"
+    },
+    {
+      "band": "[2003, 15173]",
+      "prime_count": 1469,
+      "w29_baseline_S": "256530600160071372519178",
+      "w30_delta_S": "0",
+      "w30_value_S": "256530600160071372519178",
+      "source": "W29-S4 (w24c01/02 clean of h57)",
+      "status": "CONDITIONAL"
+    }
+  ],
+  "totals": {
+    "finite_prime_count": 1770,
+    "w29_prefix_q_le_97_S": "1002803861176583532440473",
+    "w30_prefix_q_le_97_S5_only_S": "996705367445427313936617",
+    "w30_prefix_q_le_97_S5_plus_S3_S4_S": "994544853088301667796309",
+    "w30_prefix_margin_below_1_S": "-5455146911698332203691",
+    "w29_finite_1770_S": "2279494677319740360175555",
+    "w30_finite_1770_S": "2235957281158545514483207",
+    "w29_suffix_15187_inf_S": "98498370867160318527441",
+    "w30_suffix_15187_inf_prefix1009_S": "93516988932896622794769",
+    "w30_suffix_prefix1009_delta_S": "-4981381934263695732672",
+    "w29_global_S": "2377993048186900678702996",
+    "w30_global_conservative_S": "2334455652025705833010648",
+    "w30_global_tightened_suffix_S": "2329474270091442137277976",
+    "w30_total_saving_conservative_vs_w29_S": "43537396161194845692348",
+    "w30_total_saving_tightened_vs_w29_S": "48518778095458541425020"
+  },
+  "unified_theorem_W30_S6": {
+    "delta": "3/20",
+    "heavy16_stages_proved": 16,
+    "total_exact_checks": 37965,
+    "zero_coefficient_degradation": true
+  }
+}

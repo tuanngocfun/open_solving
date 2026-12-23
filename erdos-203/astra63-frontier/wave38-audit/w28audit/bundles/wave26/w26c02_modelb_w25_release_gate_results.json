@@ -1,0 +1,323 @@
+{
+  "wave": "26C-02",
+  "title": "Hardened Release Gate & Negative-Mutation Adversarial Suite for Wave 25 Model B",
+  "w24_bundle_dir": "/working_dir/c_f1747e554a7d588a/artifacts/file_generation/ttl=63d/intermediate/wave24_bundle",
+  "w25_bundle_dir": "/working_dir/c_f1747e554a7d588a/artifacts/file_generation/ttl=63d/intermediate/wave25_bundle",
+  "arithmetic": "Exact int / fractions.Fraction only (0 floats in gate logic, 0 float literals, 0 bare asserts)",
+  "python_optimize_flag": 1,
+  "overall_verdict": "PASS",
+  "baseline": {
+    "verdict": "PASS",
+    "wave24_sha256_files_verified": 23,
+    "wave25_sha256_files_verified": 21,
+    "total_primes_verified": 1768,
+    "wave24_model_b_S": "2602613924459467024566275",
+    "wave24_model_b_dec6_ceil": "2.602614",
+    "wave25_delta_Ip_S": "-34462667841143515849859",
+    "wave25_delta_Ip_dec12": "-0.034462667841",
+    "wave25_delta_wp_strictest_S": "-34045529939476496657778",
+    "wave25_delta_wp_strictest_dec12": "-0.034045529939",
+    "wave25_model_b_Ip_S": "2568151256618323508716416",
+    "wave25_model_b_Ip_dec6_ceil": "2.568152",
+    "wave25_model_b_Ip_dec12": "2.568151256618",
+    "wave25_model_b_wp_strictest_S": "2568568394519990527908497",
+    "wave25_model_b_wp_strictest_dec6_ceil": "2.568569",
+    "wave25_model_b_wp_strictest_dec12": "2.568568394520"
+  },
+  "negative_mutations_summary": {
+    "total": 36,
+    "rejected": 36,
+    "failed_to_reject": 0,
+    "score": "36/36"
+  },
+  "negative_mutations": [
+    {
+      "id": "MUT-01",
+      "category": "cross_model_double_count",
+      "description": "Inject W23A-01 - W20A-02 delta onto Wave 24 Model B total",
+      "status": "REJECTED",
+      "error_code": "CROSS_MODEL_DOUBLE_COUNT",
+      "error_message": "clean_blk.S != mb_plus_w23c + tot_m1_sav"
+    },
+    {
+      "id": "MUT-02",
+      "category": "cross_model_double_count",
+      "description": "Flip excludes_unsound_w23a01_model_a_delta to False",
+      "status": "REJECTED",
+      "error_code": "CROSS_MODEL_DOUBLE_COUNT",
+      "error_message": "excludes_unsound_w23a01_model_a_delta is not True"
+    },
+    {
+      "id": "MUT-03",
+      "category": "cross_model_double_count",
+      "description": "Flip w23a01_q29_stacked_on_model_b verdict to PASS",
+      "status": "REJECTED",
+      "error_code": "CROSS_MODEL_DOUBLE_COUNT",
+      "error_message": "Unexpected w23a01 verdict: PASS"
+    },
+    {
+      "id": "MUT-04",
+      "category": "sign_flip_c35",
+      "description": "Sign-flip -delta*C_rho^(35) to +delta*C_rho^(35) on w24c02 q=6007",
+      "status": "REJECTED",
+      "error_code": "SIGN_OR_BOUND_ERROR",
+      "error_message": "c2 q=6007: net_35_lo_new_S mismatch"
+    },
+    {
+      "id": "MUT-05",
+      "category": "lower_bound_sub_c35",
+      "description": "Substitute C_rho_35_lo for C_rho_35_hi on w24c02 q=6007",
+      "status": "REJECTED",
+      "error_code": "SIGN_OR_BOUND_ERROR",
+      "error_message": "c2 q=6007: net_35_lo_new_S mismatch"
+    },
+    {
+      "id": "MUT-06",
+      "category": "sign_flip_c35",
+      "description": "Sign-flip -delta*C_rho^(35) to +delta*C_rho^(35) on w24c01 q=2003",
+      "status": "REJECTED",
+      "error_code": "SIGN_OR_BOUND_ERROR",
+      "error_message": "c1 q=2003: net_35_lo_S mismatch"
+    },
+    {
+      "id": "MUT-07",
+      "category": "m1_rho_drop",
+      "description": "Drop M_1 exact (A,B)-rho saving to 0",
+      "status": "REJECTED",
+      "error_code": "M1_RHO_DROPPED",
+      "error_message": "total M1 saving mismatch"
+    },
+    {
+      "id": "MUT-08",
+      "category": "m1_rho_revert",
+      "description": "Revert q=31 from SCARF_RATIONAL_ACTIVE to BBMST clamp",
+      "status": "REJECTED",
+      "error_code": "M1_RHO_REVERTED",
+      "error_message": "q=31 reverted or lost M1 exact (A,B)-rho saving"
+    },
+    {
+      "id": "MUT-09",
+      "category": "m1_rho_revert",
+      "description": "Revert q=53 from SCARF_RATIONAL_ACTIVE to BBMST clamp",
+      "status": "REJECTED",
+      "error_code": "M1_RHO_REVERTED",
+      "error_message": "q=53 reverted or lost M1 exact (A,B)-rho saving"
+    },
+    {
+      "id": "MUT-10",
+      "category": "m1_rho_revert",
+      "description": "Revert q=83 from SCARF_RATIONAL_ACTIVE to BBMST clamp",
+      "status": "REJECTED",
+      "error_code": "M1_RHO_REVERTED",
+      "error_message": "q=83 reverted or lost M1 exact (A,B)-rho saving"
+    },
+    {
+      "id": "MUT-11",
+      "category": "boundary_prime",
+      "description": "Omit boundary prime q=29 from w24a04",
+      "status": "REJECTED",
+      "error_code": "PRIME_OMISSION",
+      "error_message": "a4_q29_97: missing prime(s) [29]"
+    },
+    {
+      "id": "MUT-12",
+      "category": "boundary_prime",
+      "description": "Duplicate boundary prime q=97 in w24a04",
+      "status": "REJECTED",
+      "error_code": "PRIME_DUPLICATION",
+      "error_message": "a4_q29_97: duplicate prime(s) detected"
+    },
+    {
+      "id": "MUT-13",
+      "category": "boundary_prime",
+      "description": "Omit boundary prime q=101 from w24a01",
+      "status": "REJECTED",
+      "error_code": "PRIME_OMISSION",
+      "error_message": "a1_101_250: missing prime(s) [101]"
+    },
+    {
+      "id": "MUT-14",
+      "category": "boundary_prime",
+      "description": "Duplicate boundary prime q=251 in w24a02",
+      "status": "REJECTED",
+      "error_code": "PRIME_DUPLICATION",
+      "error_message": "a2_251_500: duplicate prime(s) detected"
+    },
+    {
+      "id": "MUT-15",
+      "category": "boundary_prime",
+      "description": "Omit boundary prime q=503 from w24a03 (500,1000]",
+      "status": "REJECTED",
+      "error_code": "PRIME_OMISSION",
+      "error_message": "a3_501_1000: missing prime(s) [503]"
+    },
+    {
+      "id": "MUT-16",
+      "category": "boundary_prime",
+      "description": "Omit boundary prime q=1009 from w24a03 (1000,2000]",
+      "status": "REJECTED",
+      "error_code": "PRIME_OMISSION",
+      "error_message": "a3_1001_2000: missing prime(s) [1009]"
+    },
+    {
+      "id": "MUT-17",
+      "category": "boundary_prime",
+      "description": "Duplicate boundary prime q=2003 in w24c01",
+      "status": "REJECTED",
+      "error_code": "PRIME_DUPLICATION",
+      "error_message": "c1_2001_6000: duplicate prime(s) detected"
+    },
+    {
+      "id": "MUT-18",
+      "category": "boundary_prime",
+      "description": "Omit boundary prime q=6007 from w24c02",
+      "status": "REJECTED",
+      "error_code": "PRIME_OMISSION",
+      "error_message": "c2_6001_15187: missing prime(s) [6007]"
+    },
+    {
+      "id": "MUT-19",
+      "category": "scale_factor",
+      "description": "Corrupt scale_S from 10^24 to 10^23 in w24a04",
+      "status": "REJECTED",
+      "error_code": "SCALE_MISMATCH",
+      "error_message": "a4 scale_S=100000000000000000000000 != 1000000000000000000000000"
+    },
+    {
+      "id": "MUT-20",
+      "category": "float_contamination",
+      "description": "Inject float value into serialized w24a01 payload",
+      "status": "REJECTED",
+      "error_code": "FLOAT_CONTAMINATION",
+      "error_message": "w24.a1.summary.injected_float: Python float detected (0.030193)"
+    },
+    {
+      "id": "MUT-21",
+      "category": "sha256_tamper",
+      "description": "Flip 1 bit in Wave 24 w24c02 raw JSON bytes",
+      "status": "REJECTED",
+      "error_code": "SHA256_TAMPER",
+      "error_message": "Wave24: SHA-256 mismatch on w24c02_head_dft_6000_15187_results.json: expected 322ede6e35ce..., got 373fdebd86ec..."
+    },
+    {
+      "id": "MUT-22",
+      "category": "pure_cube_mix",
+      "description": "Inject cube_225k_p37 record into w24a04 Model B ledger",
+      "status": "REJECTED",
+      "error_code": "PURE_CUBE_MIX",
+      "error_message": "w24.a4.cube_225k_p37: forbidden Pure/Cube record key injected into Model B"
+    },
+    {
+      "id": "MUT-23",
+      "category": "interval_inversion",
+      "description": "Invert C_rho^(35) interval (lo > hi) on w24c02 q=6007",
+      "status": "REJECTED",
+      "error_code": "INTERVAL_INVERSION",
+      "error_message": "c2 q=6007: C_rho_35_lo > C_rho_35_hi"
+    },
+    {
+      "id": "MUT-24",
+      "category": "interval_inversion",
+      "description": "Invert full C_rho interval (lo > hi) on w24c02 q=6007",
+      "status": "REJECTED",
+      "error_code": "INTERVAL_INVERSION",
+      "error_message": "c2 q=6007: C_rho_lo > C_rho_hi"
+    },
+    {
+      "id": "MUT-25",
+      "category": "w25c_model_a_injection",
+      "description": "Inject Model A W25C-01 (q=41) delta directly onto Model B",
+      "status": "REJECTED",
+      "error_code": "MODEL_A_W25C_INJECTION",
+      "error_message": "Forbidden Model A W25C delta(s) injected onto Model B: ['41']"
+    },
+    {
+      "id": "MUT-26",
+      "category": "w25c_model_a_injection",
+      "description": "Inject Model A W25C-02 (q=43) delta directly onto Model B",
+      "status": "REJECTED",
+      "error_code": "MODEL_A_W25C_INJECTION",
+      "error_message": "Forbidden Model A W25C delta(s) injected onto Model B: ['43']"
+    },
+    {
+      "id": "MUT-27",
+      "category": "w25c_model_a_injection",
+      "description": "Inject Model A W25C-03 (q=47) delta directly onto Model B",
+      "status": "REJECTED",
+      "error_code": "MODEL_A_W25C_INJECTION",
+      "error_message": "Forbidden Model A W25C delta(s) injected onto Model B: ['47']"
+    },
+    {
+      "id": "MUT-28",
+      "category": "w25c_model_a_injection",
+      "description": "Inject Model A W25C-04 (q=53) delta directly onto Model B",
+      "status": "REJECTED",
+      "error_code": "MODEL_A_W25C_INJECTION",
+      "error_message": "Forbidden Model A W25C delta(s) injected onto Model B: ['53']"
+    },
+    {
+      "id": "MUT-29",
+      "category": "double_subtraction",
+      "description": "Double-subtract q=29 (apply W25A-01 saving while keeping W24A-04)",
+      "status": "REJECTED",
+      "error_code": "DOUBLE_SUBTRACTION",
+      "error_message": "I_p q=29: delta_S != new - old"
+    },
+    {
+      "id": "MUT-30",
+      "category": "double_subtraction",
+      "description": "Double-subtract q=31 (apply W25A-02 saving while keeping W24A-04)",
+      "status": "REJECTED",
+      "error_code": "DOUBLE_SUBTRACTION",
+      "error_message": "I_p q=31: delta_S != new - old"
+    },
+    {
+      "id": "MUT-31",
+      "category": "double_subtraction",
+      "description": "Double-subtract q=37 (apply W25A-03 saving while keeping W24A-04)",
+      "status": "REJECTED",
+      "error_code": "DOUBLE_SUBTRACTION",
+      "error_message": "I_p q=37: delta_S != new - old"
+    },
+    {
+      "id": "MUT-32",
+      "category": "model_a_plugin_q31",
+      "description": "Plug Model A W24B-03 (0.018819) directly for q=31 instead of W25A-02",
+      "status": "REJECTED",
+      "error_code": "MODEL_A_PLUGIN_FOR_Q31",
+      "error_message": "I_p q=31: origin MODEL_A_W24B03 != MODEL_B_NATIVE_W25A02"
+    },
+    {
+      "id": "MUT-33",
+      "category": "vq_excess_omitted",
+      "description": "Omit v_q excess on w_p strictest D0 mode for q=37 (w25a03)",
+      "status": "REJECTED",
+      "error_code": "VQ_EXCESS_OMITTED",
+      "error_message": "q=37 w_p D0 full-head multiset must strictly exceed I_p bound"
+    },
+    {
+      "id": "MUT-34",
+      "category": "vq_excess_omitted",
+      "description": "Omit v_q excess on w_p strictest 1D wholetail mode for q=29 (w25a01)",
+      "status": "REJECTED",
+      "error_code": "VQ_EXCESS_OMITTED",
+      "error_message": "q=29 w_p strictest (1D wholetail) must strictly exceed I_p bound"
+    },
+    {
+      "id": "MUT-35",
+      "category": "parity_5m_regression",
+      "description": "5M parity regression against W21A-02 on q=31 (n_surv + 1)",
+      "status": "REJECTED",
+      "error_code": "PARITY_5M_REGRESSION",
+      "error_message": "w25a02 5M parity regression on n_surv: got 1035, expected 1034"
+    },
+    {
+      "id": "MUT-36",
+      "category": "sha256_tamper",
+      "description": "Flip 1 bit in Wave 25 w25a02 raw JSON bytes",
+      "status": "REJECTED",
+      "error_code": "SHA256_TAMPER",
+      "error_message": "Wave25: SHA-256 mismatch on w25a02_q31_modelb_30m_results.json: expected 2b45bb3c1637..., got 6974d30f0cf1..."
+    }
+  ]
+}

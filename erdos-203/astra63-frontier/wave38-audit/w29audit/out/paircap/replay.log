@@ -1,0 +1,4 @@
+PASS 388512 exact local and predecessor-integrated cap checks
+q=11 DP1 point: 1/121 actual: 1/110 old D cap: 20/2057
+mod9 transverse-but-slope-grouping defect: 2/243
+All-transverse concurrent F_r bound attained on r=5,7,11; parallel union exact.

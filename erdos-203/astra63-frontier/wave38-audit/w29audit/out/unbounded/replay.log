@@ -1,0 +1,4 @@
+5 integer-certificate gates PASS; diagonal constant certified
+independently generated p<=20000: rows=2260 q_layers=480 analytical_peelable=179 exact_peelable=465
+archived order 40k..225k (identity diagnostic): rows=12546 q_layers=2262 analytical_peelable=790 exact_peelable=2233
+PASS

@@ -1,0 +1,7257 @@
+{
+  "wave": "22B-03",
+  "title": "Genuine q=37 Weighted 3-Way Factorial Moment Pilot",
+  "parameters": {
+    "q": 37,
+    "delta": {
+      "num": "3",
+      "den": "20",
+      "exact": "3/20",
+      "dec6_floor": "0.150000",
+      "dec6_ceil": "0.150000"
+    },
+    "eta": {
+      "num": "2257",
+      "den": "5184",
+      "exact": "2257/5184",
+      "dec6_floor": "0.435378",
+      "dec6_ceil": "0.435379"
+    },
+    "anchors": [
+      5,
+      7,
+      13,
+      17,
+      19,
+      37,
+      73,
+      97
+    ],
+    "scarf_m3_over_m2_threshold": {
+      "num": "3",
+      "den": "10",
+      "exact": "3/10",
+      "dec6_floor": "0.300000",
+      "dec6_ceil": "0.300000"
+    },
+    "a": {
+      "num": "111",
+      "den": "20",
+      "exact": "111/20",
+      "dec6_floor": "5.550000",
+      "dec6_ceil": "5.550000"
+    },
+    "k": 6,
+    "t2": {
+      "n_star": 11,
+      "C_2": {
+        "num": "109",
+        "den": "34595",
+        "exact": "109/34595",
+        "dec6_floor": "0.003150",
+        "dec6_ceil": "0.003151"
+      }
+    },
+    "t3": {
+      "n_star": 8,
+      "C_3": {
+        "num": "7",
+        "den": "5032",
+        "exact": "7/5032",
+        "dec6_floor": "0.001391",
+        "dec6_ceil": "0.001392"
+      }
+    }
+  },
+  "genuine_rows_8": [
+    {
+      "p": 149,
+      "e": 148,
+      "d": 4,
+      "v_q": 1,
+      "index": 1,
+      "direction": 13,
+      "d_factors": {
+        "2": 2
+      }
+    },
+    {
+      "p": 223,
+      "e": 222,
+      "d": 6,
+      "v_q": 1,
+      "index": 1,
+      "direction": 22,
+      "d_factors": {
+        "2": 1,
+        "3": 1
+      }
+    },
+    {
+      "p": 593,
+      "e": 592,
+      "d": 16,
+      "v_q": 1,
+      "index": 1,
+      "direction": 30,
+      "d_factors": {
+        "2": 4
+      }
+    },
+    {
+      "p": 1259,
+      "e": 1258,
+      "d": 34,
+      "v_q": 1,
+      "index": 1,
+      "direction": 23,
+      "d_factors": {
+        "2": 1,
+        "17": 1
+      }
+    },
+    {
+      "p": 1481,
+      "e": 1480,
+      "d": 40,
+      "v_q": 1,
+      "index": 1,
+      "direction": 26,
+      "d_factors": {
+        "2": 3,
+        "5": 1
+      }
+    },
+    {
+      "p": 1999,
+      "e": 1998,
+      "d": 54,
+      "v_q": 1,
+      "index": 1,
+      "direction": 23,
+      "d_factors": {
+        "2": 1,
+        "3": 3
+      }
+    },
+    {
+      "p": 2221,
+      "e": 2220,
+      "d": 60,
+      "v_q": 1,
+      "index": 1,
+      "direction": 10,
+      "d_factors": {
+        "2": 2,
+        "3": 1,
+        "5": 1
+      }
+    },
+    {
+      "p": 2591,
+      "e": 1295,
+      "d": 35,
+      "v_q": 1,
+      "index": 2,
+      "direction": 8,
+      "d_factors": {
+        "5": 1,
+        "7": 1
+      }
+    }
+  ],
+  "prefixes": {
+    "5": {
+      "n_rows": 5,
+      "primes": [
+        149,
+        223,
+        593,
+        1259,
+        1481
+      ],
+      "ds": [
+        4,
+        6,
+        16,
+        34,
+        40
+      ],
+      "indices": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "directions": [
+        13,
+        22,
+        30,
+        23,
+        26
+      ],
+      "distinct_directions": 5,
+      "M": 12240,
+      "M_factors": {
+        "2": 4,
+        "3": 2,
+        "5": 1,
+        "17": 1
+      },
+      "M_squared": 149817600,
+      "surv_23_total": 9675,
+      "M23_squared": 20736,
+      "surv_frac": {
+        "num": "1075",
+        "den": "2304",
+        "exact": "1075/2304",
+        "dec6_floor": "0.466579",
+        "dec6_ceil": "0.466580"
+      },
+      "fixed_offset_histogram": [
+        33329520,
+        28951680,
+        6545340,
+        982770,
+        88740,
+        3825
+      ],
+      "mu": {
+        "num": "2182619",
+        "den": "125092375",
+        "exact": "2182619/125092375",
+        "dec6_floor": "0.017448",
+        "dec6_ceil": "0.017449"
+      },
+      "M2": {
+        "num": "23054203",
+        "den": "34250292275",
+        "exact": "23054203/34250292275",
+        "dec6_floor": "0.000673",
+        "dec6_ceil": "0.000674"
+      },
+      "M3": {
+        "num": "1458475783",
+        "den": "46888650124475",
+        "exact": "1458475783/46888650124475",
+        "dec6_floor": "0.000031",
+        "dec6_ceil": "0.000032"
+      },
+      "M3_over_M2": {
+        "num": "1458475783",
+        "den": "31561203907",
+        "exact": "1458475783/31561203907",
+        "dec6_floor": "0.046211",
+        "dec6_ceil": "0.046212"
+      },
+      "beats_0p3_scarf_threshold": true,
+      "fixed_offset_charge": {
+        "num": "0",
+        "den": "1",
+        "exact": "0/1",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000000"
+      },
+      "scarf_bound": {
+        "num": "92216812",
+        "den": "69870596241",
+        "exact": "92216812/69870596241",
+        "dec6_floor": "0.001319",
+        "dec6_ceil": "0.001320"
+      },
+      "cubic_bound": {
+        "num": "1866849002240",
+        "den": "7747880546568249",
+        "exact": "1866849002240/7747880546568249",
+        "dec6_floor": "0.000240",
+        "dec6_ceil": "0.000241"
+      },
+      "e2_surv": {
+        "num": "13156",
+        "den": "91375",
+        "exact": "13156/91375",
+        "dec6_floor": "0.143978",
+        "dec6_ceil": "0.143979"
+      },
+      "e3_surv": {
+        "num": "5396",
+        "den": "274125",
+        "exact": "5396/274125",
+        "dec6_floor": "0.019684",
+        "dec6_ceil": "0.019685"
+      },
+      "e2_unif": {
+        "num": "653",
+        "den": "5440",
+        "exact": "653/5440",
+        "dec6_floor": "0.120036",
+        "dec6_ceil": "0.120037"
+      },
+      "e3_unif": {
+        "num": "319",
+        "den": "16320",
+        "exact": "319/16320",
+        "dec6_floor": "0.019546",
+        "dec6_ceil": "0.019547"
+      },
+      "e2_all_offset_cap": {
+        "num": "52893",
+        "den": "191845",
+        "exact": "52893/191845",
+        "dec6_floor": "0.275706",
+        "dec6_ceil": "0.275707"
+      },
+      "e3_all_offset_cap": {
+        "num": "8613",
+        "den": "191845",
+        "exact": "8613/191845",
+        "dec6_floor": "0.044895",
+        "dec6_ceil": "0.044896"
+      },
+      "charge_C2_e2_surv": {
+        "num": "130364",
+        "den": "287374375",
+        "exact": "130364/287374375",
+        "dec6_floor": "0.000453",
+        "dec6_ceil": "0.000454"
+      },
+      "charge_C3_e3_surv": {
+        "num": "9443",
+        "den": "344849250",
+        "exact": "9443/344849250",
+        "dec6_floor": "0.000027",
+        "dec6_ceil": "0.000028"
+      },
+      "charge_C2_e2_all_offset": {
+        "num": "5765337",
+        "den": "6636877775",
+        "exact": "5765337/6636877775",
+        "dec6_floor": "0.000868",
+        "dec6_ceil": "0.000869"
+      },
+      "charge_C3_e3_all_offset": {
+        "num": "60291",
+        "den": "965364040",
+        "exact": "60291/965364040",
+        "dec6_floor": "0.000062",
+        "dec6_ceil": "0.000063"
+      },
+      "direct_all_offset_sup_cap": {
+        "num": "0",
+        "den": "1",
+        "exact": "0/1",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000000"
+      },
+      "direct_all_offset_exact_unif_note": "For |P|>=6 with heterogeneous offsets, distinct maximal subsets cannot all be translated simultaneously, so the superset-sum cap is universally valid while the homogeneous exact-subset sum is shown for fixed-offset reference only.",
+      "direct_fixed_offset_unif_over_eta": {
+        "num": "0",
+        "den": "1",
+        "exact": "0/1",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000000"
+      },
+      "num_pairs": 10,
+      "num_triples": 10,
+      "triple_min_unif_frac": {
+        "num": "1",
+        "den": "4080",
+        "exact": "1/4080",
+        "dec6_floor": "0.000245",
+        "dec6_ceil": "0.000246"
+      },
+      "triple_max_unif_frac": {
+        "num": "1",
+        "den": "192",
+        "exact": "1/192",
+        "dec6_floor": "0.005208",
+        "dec6_ceil": "0.005209"
+      },
+      "top_5_triples_by_unif_count": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 780300,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 624240,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 468180,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 367200,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1481
+          ],
+          "dirs": [
+            13,
+            22,
+            26
+          ],
+          "unif_count": 312120,
+          "unif_frac": {
+            "num": "1",
+            "den": "480",
+            "exact": "1/480",
+            "dec6_floor": "0.002083",
+            "dec6_ceil": "0.002084"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "5375",
+            "exact": "11/5375",
+            "dec6_floor": "0.002046",
+            "dec6_ceil": "0.002047"
+          }
+        }
+      ],
+      "bottom_5_triples_by_unif_count": [
+        {
+          "primes": [
+            149,
+            593,
+            1259
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 137700,
+          "unif_frac": {
+            "num": "1",
+            "den": "1088",
+            "exact": "1/1088",
+            "dec6_floor": "0.000919",
+            "dec6_ceil": "0.000920"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1259
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 91800,
+          "unif_frac": {
+            "num": "1",
+            "den": "1632",
+            "exact": "1/1632",
+            "dec6_floor": "0.000612",
+            "dec6_ceil": "0.000613"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "3655",
+            "exact": "1/3655",
+            "dec6_floor": "0.000273",
+            "dec6_ceil": "0.000274"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1481
+          ],
+          "dirs": [
+            13,
+            23,
+            26
+          ],
+          "unif_count": 55080,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1481
+          ],
+          "dirs": [
+            30,
+            23,
+            26
+          ],
+          "unif_count": 55080,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "18275",
+            "exact": "3/18275",
+            "dec6_floor": "0.000164",
+            "dec6_ceil": "0.000165"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1481
+          ],
+          "dirs": [
+            22,
+            23,
+            26
+          ],
+          "unif_count": 36720,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "91375",
+            "exact": "11/91375",
+            "dec6_floor": "0.000120",
+            "dec6_ceil": "0.000121"
+          }
+        }
+      ],
+      "all_pairs": [
+        {
+          "primes": [
+            149,
+            223
+          ],
+          "dirs": [
+            13,
+            22
+          ],
+          "unif_count": 6242400,
+          "unif_frac": {
+            "num": "1",
+            "den": "24",
+            "exact": "1/24",
+            "dec6_floor": "0.041666",
+            "dec6_ceil": "0.041667"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "215",
+            "exact": "13/215",
+            "dec6_floor": "0.060465",
+            "dec6_ceil": "0.060466"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593
+          ],
+          "dirs": [
+            13,
+            30
+          ],
+          "unif_count": 2340900,
+          "unif_frac": {
+            "num": "1",
+            "den": "64",
+            "exact": "1/64",
+            "dec6_floor": "0.015625",
+            "dec6_ceil": "0.015625"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "215",
+            "exact": "3/215",
+            "dec6_floor": "0.013953",
+            "dec6_ceil": "0.013954"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593
+          ],
+          "dirs": [
+            22,
+            30
+          ],
+          "unif_count": 3121200,
+          "unif_frac": {
+            "num": "1",
+            "den": "48",
+            "exact": "1/48",
+            "dec6_floor": "0.020833",
+            "dec6_ceil": "0.020834"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "3225",
+            "exact": "79/3225",
+            "dec6_floor": "0.024496",
+            "dec6_ceil": "0.024497"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259
+          ],
+          "dirs": [
+            13,
+            23
+          ],
+          "unif_count": 1101600,
+          "unif_frac": {
+            "num": "1",
+            "den": "136",
+            "exact": "1/136",
+            "dec6_floor": "0.007352",
+            "dec6_ceil": "0.007353"
+          },
+          "surv_frac": {
+            "num": "521",
+            "den": "54825",
+            "exact": "521/54825",
+            "dec6_floor": "0.009502",
+            "dec6_ceil": "0.009503"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259
+          ],
+          "dirs": [
+            22,
+            23
+          ],
+          "unif_count": 734400,
+          "unif_frac": {
+            "num": "1",
+            "den": "204",
+            "exact": "1/204",
+            "dec6_floor": "0.004901",
+            "dec6_ceil": "0.004902"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259
+          ],
+          "dirs": [
+            30,
+            23
+          ],
+          "unif_count": 275400,
+          "unif_frac": {
+            "num": "1",
+            "den": "544",
+            "exact": "1/544",
+            "dec6_floor": "0.001838",
+            "dec6_ceil": "0.001839"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481
+          ],
+          "dirs": [
+            13,
+            26
+          ],
+          "unif_count": 936360,
+          "unif_frac": {
+            "num": "1",
+            "den": "160",
+            "exact": "1/160",
+            "dec6_floor": "0.006250",
+            "dec6_ceil": "0.006250"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "5375",
+            "exact": "33/5375",
+            "dec6_floor": "0.006139",
+            "dec6_ceil": "0.006140"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481
+          ],
+          "dirs": [
+            22,
+            26
+          ],
+          "unif_count": 1248480,
+          "unif_frac": {
+            "num": "1",
+            "den": "120",
+            "exact": "1/120",
+            "dec6_floor": "0.008333",
+            "dec6_ceil": "0.008334"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "16125",
+            "exact": "161/16125",
+            "dec6_floor": "0.009984",
+            "dec6_ceil": "0.009985"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481
+          ],
+          "dirs": [
+            30,
+            26
+          ],
+          "unif_count": 1872720,
+          "unif_frac": {
+            "num": "1",
+            "den": "80",
+            "exact": "1/80",
+            "dec6_floor": "0.012500",
+            "dec6_ceil": "0.012500"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "5375",
+            "exact": "79/5375",
+            "dec6_floor": "0.014697",
+            "dec6_ceil": "0.014698"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481
+          ],
+          "dirs": [
+            23,
+            26
+          ],
+          "unif_count": 110160,
+          "unif_frac": {
+            "num": "1",
+            "den": "1360",
+            "exact": "1/1360",
+            "dec6_floor": "0.000735",
+            "dec6_ceil": "0.000736"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        }
+      ],
+      "all_triples": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 780300,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 624240,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 468180,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 367200,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1481
+          ],
+          "dirs": [
+            13,
+            22,
+            26
+          ],
+          "unif_count": 312120,
+          "unif_frac": {
+            "num": "1",
+            "den": "480",
+            "exact": "1/480",
+            "dec6_floor": "0.002083",
+            "dec6_ceil": "0.002084"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "5375",
+            "exact": "11/5375",
+            "dec6_floor": "0.002046",
+            "dec6_ceil": "0.002047"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1259
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 137700,
+          "unif_frac": {
+            "num": "1",
+            "den": "1088",
+            "exact": "1/1088",
+            "dec6_floor": "0.000919",
+            "dec6_ceil": "0.000920"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1259
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 91800,
+          "unif_frac": {
+            "num": "1",
+            "den": "1632",
+            "exact": "1/1632",
+            "dec6_floor": "0.000612",
+            "dec6_ceil": "0.000613"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "3655",
+            "exact": "1/3655",
+            "dec6_floor": "0.000273",
+            "dec6_ceil": "0.000274"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1481
+          ],
+          "dirs": [
+            13,
+            23,
+            26
+          ],
+          "unif_count": 55080,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1481
+          ],
+          "dirs": [
+            30,
+            23,
+            26
+          ],
+          "unif_count": 55080,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "18275",
+            "exact": "3/18275",
+            "dec6_floor": "0.000164",
+            "dec6_ceil": "0.000165"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1481
+          ],
+          "dirs": [
+            22,
+            23,
+            26
+          ],
+          "unif_count": 36720,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "91375",
+            "exact": "11/91375",
+            "dec6_floor": "0.000120",
+            "dec6_ceil": "0.000121"
+          }
+        }
+      ]
+    },
+    "6": {
+      "n_rows": 6,
+      "primes": [
+        149,
+        223,
+        593,
+        1259,
+        1481,
+        1999
+      ],
+      "ds": [
+        4,
+        6,
+        16,
+        34,
+        40,
+        54
+      ],
+      "indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "directions": [
+        13,
+        22,
+        30,
+        23,
+        26,
+        23
+      ],
+      "distinct_directions": 5,
+      "M": 36720,
+      "M_factors": {
+        "2": 4,
+        "3": 3,
+        "5": 1,
+        "17": 1
+      },
+      "M_squared": 1348358400,
+      "surv_23_total": 87075,
+      "M23_squared": 186624,
+      "surv_frac": {
+        "num": "1075",
+        "den": "2304",
+        "exact": "1075/2304",
+        "dec6_floor": "0.466579",
+        "dec6_ceil": "0.466580"
+      },
+      "fixed_offset_histogram": [
+        299965680,
+        252519360,
+        61968060,
+        13010100,
+        1538160,
+        111690,
+        3825
+      ],
+      "mu": {
+        "num": "6766814",
+        "den": "375277125",
+        "exact": "6766814/375277125",
+        "dec6_floor": "0.018031",
+        "dec6_ceil": "0.018032"
+      },
+      "M2": {
+        "num": "1133220928",
+        "den": "1541263152375",
+        "exact": "1133220928/1541263152375",
+        "dec6_floor": "0.000735",
+        "dec6_ceil": "0.000736"
+      },
+      "M3": {
+        "num": "25791199436",
+        "den": "703329751867125",
+        "exact": "25791199436/703329751867125",
+        "dec6_floor": "0.000036",
+        "dec6_ceil": "0.000037"
+      },
+      "M3_over_M2": {
+        "num": "19343399577",
+        "den": "387844862608",
+        "exact": "19343399577/387844862608",
+        "dec6_floor": "0.049874",
+        "dec6_ceil": "0.049875"
+      },
+      "beats_0p3_scarf_threshold": true,
+      "fixed_offset_charge": {
+        "num": "1",
+        "den": "11494975",
+        "exact": "1/11494975",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000001"
+      },
+      "scarf_bound": {
+        "num": "4532883712",
+        "den": "3144176830845",
+        "exact": "4532883712/3144176830845",
+        "dec6_floor": "0.001441",
+        "dec6_ceil": "0.001442"
+      },
+      "cubic_bound": {
+        "num": "6602547055616",
+        "den": "23243641639704747",
+        "exact": "6602547055616/23243641639704747",
+        "dec6_floor": "0.000284",
+        "dec6_ceil": "0.000285"
+      },
+      "e2_surv": {
+        "num": "48541",
+        "den": "274125",
+        "exact": "48541/274125",
+        "dec6_floor": "0.177076",
+        "dec6_ceil": "0.177077"
+      },
+      "e3_surv": {
+        "num": "79828",
+        "den": "2467125",
+        "exact": "79828/2467125",
+        "dec6_floor": "0.032356",
+        "dec6_ceil": "0.032357"
+      },
+      "e2_unif": {
+        "num": "21587",
+        "den": "146880",
+        "exact": "21587/146880",
+        "dec6_floor": "0.146970",
+        "dec6_ceil": "0.146971"
+      },
+      "e3_unif": {
+        "num": "1087",
+        "den": "36720",
+        "exact": "1087/36720",
+        "dec6_floor": "0.029602",
+        "dec6_ceil": "0.029603"
+      },
+      "e2_all_offset_cap": {
+        "num": "64761",
+        "den": "191845",
+        "exact": "64761/191845",
+        "dec6_floor": "0.337569",
+        "dec6_ceil": "0.337570"
+      },
+      "e3_all_offset_cap": {
+        "num": "13044",
+        "den": "191845",
+        "exact": "13044/191845",
+        "dec6_floor": "0.067992",
+        "dec6_ceil": "0.067993"
+      },
+      "charge_C2_e2_surv": {
+        "num": "5290969",
+        "den": "9483354375",
+        "exact": "5290969/9483354375",
+        "dec6_floor": "0.000557",
+        "dec6_ceil": "0.000558"
+      },
+      "charge_C3_e3_surv": {
+        "num": "139699",
+        "den": "3103643250",
+        "exact": "139699/3103643250",
+        "dec6_floor": "0.000045",
+        "dec6_ceil": "0.000046"
+      },
+      "charge_C2_e2_all_offset": {
+        "num": "7058949",
+        "den": "6636877775",
+        "exact": "7058949/6636877775",
+        "dec6_floor": "0.001063",
+        "dec6_ceil": "0.001064"
+      },
+      "charge_C3_e3_all_offset": {
+        "num": "22827",
+        "den": "241341010",
+        "exact": "22827/241341010",
+        "dec6_floor": "0.000094",
+        "dec6_ceil": "0.000095"
+      },
+      "direct_all_offset_sup_cap": {
+        "num": "27",
+        "den": "120670505",
+        "exact": "27/120670505",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000001"
+      },
+      "direct_all_offset_exact_unif_note": "For |P|>=6 with heterogeneous offsets, distinct maximal subsets cannot all be translated simultaneously, so the superset-sum cap is universally valid while the homogeneous exact-subset sum is shown for fixed-offset reference only.",
+      "direct_fixed_offset_unif_over_eta": {
+        "num": "27",
+        "den": "120670505",
+        "exact": "27/120670505",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000001"
+      },
+      "num_pairs": 15,
+      "num_triples": 20,
+      "triple_min_unif_frac": {
+        "num": "1",
+        "den": "36720",
+        "exact": "1/36720",
+        "dec6_floor": "0.000027",
+        "dec6_ceil": "0.000028"
+      },
+      "triple_max_unif_frac": {
+        "num": "1",
+        "den": "192",
+        "exact": "1/192",
+        "dec6_floor": "0.005208",
+        "dec6_ceil": "0.005209"
+      },
+      "top_5_triples_by_unif_count": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 7022700,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1999
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 6242400,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 5618160,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 4213620,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 3304800,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        }
+      ],
+      "bottom_5_triples_by_unif_count": [
+        {
+          "primes": [
+            149,
+            1259,
+            1999
+          ],
+          "dirs": [
+            13,
+            23,
+            23
+          ],
+          "unif_count": 367200,
+          "unif_frac": {
+            "num": "1",
+            "den": "3672",
+            "exact": "1/3672",
+            "dec6_floor": "0.000272",
+            "dec6_ceil": "0.000273"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1481
+          ],
+          "dirs": [
+            22,
+            23,
+            26
+          ],
+          "unif_count": 330480,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "91375",
+            "exact": "11/91375",
+            "dec6_floor": "0.000120",
+            "dec6_ceil": "0.000121"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481,
+            1999
+          ],
+          "dirs": [
+            13,
+            26,
+            23
+          ],
+          "unif_count": 312120,
+          "unif_frac": {
+            "num": "1",
+            "den": "4320",
+            "exact": "1/4320",
+            "dec6_floor": "0.000231",
+            "dec6_ceil": "0.000232"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "48375",
+            "exact": "11/48375",
+            "dec6_floor": "0.000227",
+            "dec6_ceil": "0.000228"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1999
+          ],
+          "dirs": [
+            30,
+            23,
+            23
+          ],
+          "unif_count": 91800,
+          "unif_frac": {
+            "num": "1",
+            "den": "14688",
+            "exact": "1/14688",
+            "dec6_floor": "0.000068",
+            "dec6_ceil": "0.000069"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "32895",
+            "exact": "1/32895",
+            "dec6_floor": "0.000030",
+            "dec6_ceil": "0.000031"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            1999
+          ],
+          "dirs": [
+            23,
+            26,
+            23
+          ],
+          "unif_count": 36720,
+          "unif_frac": {
+            "num": "1",
+            "den": "36720",
+            "exact": "1/36720",
+            "dec6_floor": "0.000027",
+            "dec6_ceil": "0.000028"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "822375",
+            "exact": "11/822375",
+            "dec6_floor": "0.000013",
+            "dec6_ceil": "0.000014"
+          }
+        }
+      ],
+      "all_pairs": [
+        {
+          "primes": [
+            149,
+            223
+          ],
+          "dirs": [
+            13,
+            22
+          ],
+          "unif_count": 56181600,
+          "unif_frac": {
+            "num": "1",
+            "den": "24",
+            "exact": "1/24",
+            "dec6_floor": "0.041666",
+            "dec6_ceil": "0.041667"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "215",
+            "exact": "13/215",
+            "dec6_floor": "0.060465",
+            "dec6_ceil": "0.060466"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593
+          ],
+          "dirs": [
+            13,
+            30
+          ],
+          "unif_count": 21068100,
+          "unif_frac": {
+            "num": "1",
+            "den": "64",
+            "exact": "1/64",
+            "dec6_floor": "0.015625",
+            "dec6_ceil": "0.015625"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "215",
+            "exact": "3/215",
+            "dec6_floor": "0.013953",
+            "dec6_ceil": "0.013954"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593
+          ],
+          "dirs": [
+            22,
+            30
+          ],
+          "unif_count": 28090800,
+          "unif_frac": {
+            "num": "1",
+            "den": "48",
+            "exact": "1/48",
+            "dec6_floor": "0.020833",
+            "dec6_ceil": "0.020834"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "3225",
+            "exact": "79/3225",
+            "dec6_floor": "0.024496",
+            "dec6_ceil": "0.024497"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259
+          ],
+          "dirs": [
+            13,
+            23
+          ],
+          "unif_count": 9914400,
+          "unif_frac": {
+            "num": "1",
+            "den": "136",
+            "exact": "1/136",
+            "dec6_floor": "0.007352",
+            "dec6_ceil": "0.007353"
+          },
+          "surv_frac": {
+            "num": "521",
+            "den": "54825",
+            "exact": "521/54825",
+            "dec6_floor": "0.009502",
+            "dec6_ceil": "0.009503"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259
+          ],
+          "dirs": [
+            22,
+            23
+          ],
+          "unif_count": 6609600,
+          "unif_frac": {
+            "num": "1",
+            "den": "204",
+            "exact": "1/204",
+            "dec6_floor": "0.004901",
+            "dec6_ceil": "0.004902"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259
+          ],
+          "dirs": [
+            30,
+            23
+          ],
+          "unif_count": 2478600,
+          "unif_frac": {
+            "num": "1",
+            "den": "544",
+            "exact": "1/544",
+            "dec6_floor": "0.001838",
+            "dec6_ceil": "0.001839"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481
+          ],
+          "dirs": [
+            13,
+            26
+          ],
+          "unif_count": 8427240,
+          "unif_frac": {
+            "num": "1",
+            "den": "160",
+            "exact": "1/160",
+            "dec6_floor": "0.006250",
+            "dec6_ceil": "0.006250"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "5375",
+            "exact": "33/5375",
+            "dec6_floor": "0.006139",
+            "dec6_ceil": "0.006140"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481
+          ],
+          "dirs": [
+            22,
+            26
+          ],
+          "unif_count": 11236320,
+          "unif_frac": {
+            "num": "1",
+            "den": "120",
+            "exact": "1/120",
+            "dec6_floor": "0.008333",
+            "dec6_ceil": "0.008334"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "16125",
+            "exact": "161/16125",
+            "dec6_floor": "0.009984",
+            "dec6_ceil": "0.009985"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481
+          ],
+          "dirs": [
+            30,
+            26
+          ],
+          "unif_count": 16854480,
+          "unif_frac": {
+            "num": "1",
+            "den": "80",
+            "exact": "1/80",
+            "dec6_floor": "0.012500",
+            "dec6_ceil": "0.012500"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "5375",
+            "exact": "79/5375",
+            "dec6_floor": "0.014697",
+            "dec6_ceil": "0.014698"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481
+          ],
+          "dirs": [
+            23,
+            26
+          ],
+          "unif_count": 991440,
+          "unif_frac": {
+            "num": "1",
+            "den": "1360",
+            "exact": "1/1360",
+            "dec6_floor": "0.000735",
+            "dec6_ceil": "0.000736"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1999
+          ],
+          "dirs": [
+            13,
+            23
+          ],
+          "unif_count": 6242400,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1999
+          ],
+          "dirs": [
+            22,
+            23
+          ],
+          "unif_count": 24969600,
+          "unif_frac": {
+            "num": "1",
+            "den": "54",
+            "exact": "1/54",
+            "dec6_floor": "0.018518",
+            "dec6_ceil": "0.018519"
+          },
+          "surv_frac": {
+            "num": "643",
+            "den": "29025",
+            "exact": "643/29025",
+            "dec6_floor": "0.022153",
+            "dec6_ceil": "0.022154"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1999
+          ],
+          "dirs": [
+            30,
+            23
+          ],
+          "unif_count": 3121200,
+          "unif_frac": {
+            "num": "1",
+            "den": "432",
+            "exact": "1/432",
+            "dec6_floor": "0.002314",
+            "dec6_ceil": "0.002315"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "29025",
+            "exact": "79/29025",
+            "dec6_floor": "0.002721",
+            "dec6_ceil": "0.002722"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999
+          ],
+          "dirs": [
+            23,
+            23
+          ],
+          "unif_count": 734400,
+          "unif_frac": {
+            "num": "1",
+            "den": "1836",
+            "exact": "1/1836",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999
+          ],
+          "dirs": [
+            26,
+            23
+          ],
+          "unif_count": 1248480,
+          "unif_frac": {
+            "num": "1",
+            "den": "1080",
+            "exact": "1/1080",
+            "dec6_floor": "0.000925",
+            "dec6_ceil": "0.000926"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "145125",
+            "exact": "161/145125",
+            "dec6_floor": "0.001109",
+            "dec6_ceil": "0.001110"
+          }
+        }
+      ],
+      "all_triples": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 7022700,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1999
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 6242400,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 5618160,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 4213620,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 3304800,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1999
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 3121200,
+          "unif_frac": {
+            "num": "1",
+            "den": "432",
+            "exact": "1/432",
+            "dec6_floor": "0.002314",
+            "dec6_ceil": "0.002315"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "29025",
+            "exact": "79/29025",
+            "dec6_floor": "0.002721",
+            "dec6_ceil": "0.002722"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1481
+          ],
+          "dirs": [
+            13,
+            22,
+            26
+          ],
+          "unif_count": 2809080,
+          "unif_frac": {
+            "num": "1",
+            "den": "480",
+            "exact": "1/480",
+            "dec6_floor": "0.002083",
+            "dec6_ceil": "0.002084"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "5375",
+            "exact": "11/5375",
+            "dec6_floor": "0.002046",
+            "dec6_ceil": "0.002047"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481,
+            1999
+          ],
+          "dirs": [
+            22,
+            26,
+            23
+          ],
+          "unif_count": 1248480,
+          "unif_frac": {
+            "num": "1",
+            "den": "1080",
+            "exact": "1/1080",
+            "dec6_floor": "0.000925",
+            "dec6_ceil": "0.000926"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "145125",
+            "exact": "161/145125",
+            "dec6_floor": "0.001109",
+            "dec6_ceil": "0.001110"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1259
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 1239300,
+          "unif_frac": {
+            "num": "1",
+            "den": "1088",
+            "exact": "1/1088",
+            "dec6_floor": "0.000919",
+            "dec6_ceil": "0.000920"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1259
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 826200,
+          "unif_frac": {
+            "num": "1",
+            "den": "1632",
+            "exact": "1/1632",
+            "dec6_floor": "0.000612",
+            "dec6_ceil": "0.000613"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "3655",
+            "exact": "1/3655",
+            "dec6_floor": "0.000273",
+            "dec6_ceil": "0.000274"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1999
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 780300,
+          "unif_frac": {
+            "num": "1",
+            "den": "1728",
+            "exact": "1/1728",
+            "dec6_floor": "0.000578",
+            "dec6_ceil": "0.000579"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "1935",
+            "exact": "1/1935",
+            "dec6_floor": "0.000516",
+            "dec6_ceil": "0.000517"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1999
+          ],
+          "dirs": [
+            22,
+            23,
+            23
+          ],
+          "unif_count": 734400,
+          "unif_frac": {
+            "num": "1",
+            "den": "1836",
+            "exact": "1/1836",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481,
+            1999
+          ],
+          "dirs": [
+            30,
+            26,
+            23
+          ],
+          "unif_count": 624240,
+          "unif_frac": {
+            "num": "1",
+            "den": "2160",
+            "exact": "1/2160",
+            "dec6_floor": "0.000462",
+            "dec6_ceil": "0.000463"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "145125",
+            "exact": "79/145125",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1481
+          ],
+          "dirs": [
+            13,
+            23,
+            26
+          ],
+          "unif_count": 495720,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1481
+          ],
+          "dirs": [
+            30,
+            23,
+            26
+          ],
+          "unif_count": 495720,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "18275",
+            "exact": "3/18275",
+            "dec6_floor": "0.000164",
+            "dec6_ceil": "0.000165"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1999
+          ],
+          "dirs": [
+            13,
+            23,
+            23
+          ],
+          "unif_count": 367200,
+          "unif_frac": {
+            "num": "1",
+            "den": "3672",
+            "exact": "1/3672",
+            "dec6_floor": "0.000272",
+            "dec6_ceil": "0.000273"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1481
+          ],
+          "dirs": [
+            22,
+            23,
+            26
+          ],
+          "unif_count": 330480,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "91375",
+            "exact": "11/91375",
+            "dec6_floor": "0.000120",
+            "dec6_ceil": "0.000121"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481,
+            1999
+          ],
+          "dirs": [
+            13,
+            26,
+            23
+          ],
+          "unif_count": 312120,
+          "unif_frac": {
+            "num": "1",
+            "den": "4320",
+            "exact": "1/4320",
+            "dec6_floor": "0.000231",
+            "dec6_ceil": "0.000232"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "48375",
+            "exact": "11/48375",
+            "dec6_floor": "0.000227",
+            "dec6_ceil": "0.000228"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1999
+          ],
+          "dirs": [
+            30,
+            23,
+            23
+          ],
+          "unif_count": 91800,
+          "unif_frac": {
+            "num": "1",
+            "den": "14688",
+            "exact": "1/14688",
+            "dec6_floor": "0.000068",
+            "dec6_ceil": "0.000069"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "32895",
+            "exact": "1/32895",
+            "dec6_floor": "0.000030",
+            "dec6_ceil": "0.000031"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            1999
+          ],
+          "dirs": [
+            23,
+            26,
+            23
+          ],
+          "unif_count": 36720,
+          "unif_frac": {
+            "num": "1",
+            "den": "36720",
+            "exact": "1/36720",
+            "dec6_floor": "0.000027",
+            "dec6_ceil": "0.000028"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "822375",
+            "exact": "11/822375",
+            "dec6_floor": "0.000013",
+            "dec6_ceil": "0.000014"
+          }
+        }
+      ]
+    },
+    "7": {
+      "n_rows": 7,
+      "primes": [
+        149,
+        223,
+        593,
+        1259,
+        1481,
+        1999,
+        2221
+      ],
+      "ds": [
+        4,
+        6,
+        16,
+        34,
+        40,
+        54,
+        60
+      ],
+      "indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "directions": [
+        13,
+        22,
+        30,
+        23,
+        26,
+        23,
+        10
+      ],
+      "distinct_directions": 6,
+      "M": 36720,
+      "M_factors": {
+        "2": 4,
+        "3": 3,
+        "5": 1,
+        "17": 1
+      },
+      "M_squared": 1348358400,
+      "surv_23_total": 87075,
+      "M23_squared": 186624,
+      "surv_frac": {
+        "num": "1075",
+        "den": "2304",
+        "exact": "1075/2304",
+        "dec6_floor": "0.466579",
+        "dec6_ceil": "0.466580"
+      },
+      "fixed_offset_histogram": [
+        292915440,
+        257013888,
+        63206748,
+        13954416,
+        1857930,
+        160038,
+        8262,
+        153
+      ],
+      "mu": {
+        "num": "6947981",
+        "den": "375277125",
+        "exact": "6947981/375277125",
+        "dec6_floor": "0.018514",
+        "dec6_ceil": "0.018515"
+      },
+      "M2": {
+        "num": "653171701",
+        "den": "856257306875",
+        "exact": "653171701/856257306875",
+        "dec6_floor": "0.000762",
+        "dec6_ceil": "0.000763"
+      },
+      "M3": {
+        "num": "136022212589",
+        "den": "3516648759335625",
+        "exact": "136022212589/3516648759335625",
+        "dec6_floor": "0.000038",
+        "dec6_ceil": "0.000039"
+      },
+      "M3_over_M2": {
+        "num": "136022212589",
+        "den": "2682576176007",
+        "exact": "136022212589/2682576176007",
+        "dec6_floor": "0.050705",
+        "dec6_ceil": "0.050706"
+      },
+      "beats_0p3_scarf_threshold": true,
+      "fixed_offset_charge": {
+        "num": "3331",
+        "den": "19139133375",
+        "exact": "3331/19139133375",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000001"
+      },
+      "scarf_bound": {
+        "num": "2612686804",
+        "den": "1746764906025",
+        "exact": "2612686804/1746764906025",
+        "dec6_floor": "0.001495",
+        "dec6_ceil": "0.001496"
+      },
+      "cubic_bound": {
+        "num": "34821686422784",
+        "den": "116218208198523735",
+        "exact": "34821686422784/116218208198523735",
+        "dec6_floor": "0.000299",
+        "dec6_ceil": "0.000300"
+      },
+      "e2_surv": {
+        "num": "256961",
+        "den": "1370625",
+        "exact": "256961/1370625",
+        "dec6_floor": "0.187477",
+        "dec6_ceil": "0.187478"
+      },
+      "e3_surv": {
+        "num": "454061",
+        "den": "12335625",
+        "exact": "454061/12335625",
+        "dec6_floor": "0.036808",
+        "dec6_ceil": "0.036809"
+      },
+      "e2_unif": {
+        "num": "172579",
+        "den": "1101600",
+        "exact": "172579/1101600",
+        "dec6_floor": "0.156662",
+        "dec6_ceil": "0.156663"
+      },
+      "e3_unif": {
+        "num": "25097",
+        "den": "734400",
+        "exact": "25097/734400",
+        "dec6_floor": "0.034173",
+        "dec6_ceil": "0.034174"
+      },
+      "e2_all_offset_cap": {
+        "num": "345158",
+        "den": "959225",
+        "exact": "345158/959225",
+        "dec6_floor": "0.359830",
+        "dec6_ceil": "0.359831"
+      },
+      "e3_all_offset_cap": {
+        "num": "75291",
+        "den": "959225",
+        "exact": "75291/959225",
+        "dec6_floor": "0.078491",
+        "dec6_ceil": "0.078492"
+      },
+      "charge_C2_e2_surv": {
+        "num": "28008749",
+        "den": "47416771875",
+        "exact": "28008749/47416771875",
+        "dec6_floor": "0.000590",
+        "dec6_ceil": "0.000591"
+      },
+      "charge_C3_e3_surv": {
+        "num": "3178427",
+        "den": "62072865000",
+        "exact": "3178427/62072865000",
+        "dec6_floor": "0.000051",
+        "dec6_ceil": "0.000052"
+      },
+      "charge_C2_e2_all_offset": {
+        "num": "3420202",
+        "den": "3016762625",
+        "exact": "3420202/3016762625",
+        "dec6_floor": "0.001133",
+        "dec6_ceil": "0.001134"
+      },
+      "charge_C3_e3_all_offset": {
+        "num": "527037",
+        "den": "4826820200",
+        "exact": "527037/4826820200",
+        "dec6_floor": "0.000109",
+        "dec6_ceil": "0.000110"
+      },
+      "direct_all_offset_sup_cap": {
+        "num": "15123",
+        "den": "22324043425",
+        "exact": "15123/22324043425",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000001"
+      },
+      "direct_all_offset_exact_unif_note": "For |P|>=6 with heterogeneous offsets, distinct maximal subsets cannot all be translated simultaneously, so the superset-sum cap is universally valid while the homogeneous exact-subset sum is shown for fixed-offset reference only.",
+      "direct_fixed_offset_unif_over_eta": {
+        "num": "12992",
+        "den": "22324043425",
+        "exact": "12992/22324043425",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000001"
+      },
+      "num_pairs": 21,
+      "num_triples": 35,
+      "triple_min_unif_frac": {
+        "num": "1",
+        "den": "64800",
+        "exact": "1/64800",
+        "dec6_floor": "0.000015",
+        "dec6_ceil": "0.000016"
+      },
+      "triple_max_unif_frac": {
+        "num": "1",
+        "den": "192",
+        "exact": "1/192",
+        "dec6_floor": "0.005208",
+        "dec6_ceil": "0.005209"
+      },
+      "top_5_triples_by_unif_count": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 7022700,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1999
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 6242400,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 5618160,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 4213620,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 3304800,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        }
+      ],
+      "bottom_5_triples_by_unif_count": [
+        {
+          "primes": [
+            593,
+            1999,
+            2221
+          ],
+          "dirs": [
+            30,
+            23,
+            10
+          ],
+          "unif_count": 52020,
+          "unif_frac": {
+            "num": "1",
+            "den": "25920",
+            "exact": "1/25920",
+            "dec6_floor": "0.000038",
+            "dec6_ceil": "0.000039"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "48375",
+            "exact": "1/48375",
+            "dec6_floor": "0.000020",
+            "dec6_ceil": "0.000021"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            1999
+          ],
+          "dirs": [
+            23,
+            26,
+            23
+          ],
+          "unif_count": 36720,
+          "unif_frac": {
+            "num": "1",
+            "den": "36720",
+            "exact": "1/36720",
+            "dec6_floor": "0.000027",
+            "dec6_ceil": "0.000028"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "822375",
+            "exact": "11/822375",
+            "dec6_floor": "0.000013",
+            "dec6_ceil": "0.000014"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            2221
+          ],
+          "dirs": [
+            23,
+            26,
+            10
+          ],
+          "unif_count": 33048,
+          "unif_frac": {
+            "num": "1",
+            "den": "40800",
+            "exact": "1/40800",
+            "dec6_floor": "0.000024",
+            "dec6_ceil": "0.000025"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "456875",
+            "exact": "11/456875",
+            "dec6_floor": "0.000024",
+            "dec6_ceil": "0.000025"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999,
+            2221
+          ],
+          "dirs": [
+            23,
+            23,
+            10
+          ],
+          "unif_count": 24480,
+          "unif_frac": {
+            "num": "1",
+            "den": "55080",
+            "exact": "1/55080",
+            "dec6_floor": "0.000018",
+            "dec6_ceil": "0.000019"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "91375",
+            "exact": "1/91375",
+            "dec6_floor": "0.000010",
+            "dec6_ceil": "0.000011"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999,
+            2221
+          ],
+          "dirs": [
+            26,
+            23,
+            10
+          ],
+          "unif_count": 20808,
+          "unif_frac": {
+            "num": "1",
+            "den": "64800",
+            "exact": "1/64800",
+            "dec6_floor": "0.000015",
+            "dec6_ceil": "0.000016"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "80625",
+            "exact": "1/80625",
+            "dec6_floor": "0.000012",
+            "dec6_ceil": "0.000013"
+          }
+        }
+      ],
+      "all_pairs": [
+        {
+          "primes": [
+            149,
+            223
+          ],
+          "dirs": [
+            13,
+            22
+          ],
+          "unif_count": 56181600,
+          "unif_frac": {
+            "num": "1",
+            "den": "24",
+            "exact": "1/24",
+            "dec6_floor": "0.041666",
+            "dec6_ceil": "0.041667"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "215",
+            "exact": "13/215",
+            "dec6_floor": "0.060465",
+            "dec6_ceil": "0.060466"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593
+          ],
+          "dirs": [
+            13,
+            30
+          ],
+          "unif_count": 21068100,
+          "unif_frac": {
+            "num": "1",
+            "den": "64",
+            "exact": "1/64",
+            "dec6_floor": "0.015625",
+            "dec6_ceil": "0.015625"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "215",
+            "exact": "3/215",
+            "dec6_floor": "0.013953",
+            "dec6_ceil": "0.013954"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593
+          ],
+          "dirs": [
+            22,
+            30
+          ],
+          "unif_count": 28090800,
+          "unif_frac": {
+            "num": "1",
+            "den": "48",
+            "exact": "1/48",
+            "dec6_floor": "0.020833",
+            "dec6_ceil": "0.020834"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "3225",
+            "exact": "79/3225",
+            "dec6_floor": "0.024496",
+            "dec6_ceil": "0.024497"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259
+          ],
+          "dirs": [
+            13,
+            23
+          ],
+          "unif_count": 9914400,
+          "unif_frac": {
+            "num": "1",
+            "den": "136",
+            "exact": "1/136",
+            "dec6_floor": "0.007352",
+            "dec6_ceil": "0.007353"
+          },
+          "surv_frac": {
+            "num": "521",
+            "den": "54825",
+            "exact": "521/54825",
+            "dec6_floor": "0.009502",
+            "dec6_ceil": "0.009503"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259
+          ],
+          "dirs": [
+            22,
+            23
+          ],
+          "unif_count": 6609600,
+          "unif_frac": {
+            "num": "1",
+            "den": "204",
+            "exact": "1/204",
+            "dec6_floor": "0.004901",
+            "dec6_ceil": "0.004902"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259
+          ],
+          "dirs": [
+            30,
+            23
+          ],
+          "unif_count": 2478600,
+          "unif_frac": {
+            "num": "1",
+            "den": "544",
+            "exact": "1/544",
+            "dec6_floor": "0.001838",
+            "dec6_ceil": "0.001839"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481
+          ],
+          "dirs": [
+            13,
+            26
+          ],
+          "unif_count": 8427240,
+          "unif_frac": {
+            "num": "1",
+            "den": "160",
+            "exact": "1/160",
+            "dec6_floor": "0.006250",
+            "dec6_ceil": "0.006250"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "5375",
+            "exact": "33/5375",
+            "dec6_floor": "0.006139",
+            "dec6_ceil": "0.006140"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481
+          ],
+          "dirs": [
+            22,
+            26
+          ],
+          "unif_count": 11236320,
+          "unif_frac": {
+            "num": "1",
+            "den": "120",
+            "exact": "1/120",
+            "dec6_floor": "0.008333",
+            "dec6_ceil": "0.008334"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "16125",
+            "exact": "161/16125",
+            "dec6_floor": "0.009984",
+            "dec6_ceil": "0.009985"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481
+          ],
+          "dirs": [
+            30,
+            26
+          ],
+          "unif_count": 16854480,
+          "unif_frac": {
+            "num": "1",
+            "den": "80",
+            "exact": "1/80",
+            "dec6_floor": "0.012500",
+            "dec6_ceil": "0.012500"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "5375",
+            "exact": "79/5375",
+            "dec6_floor": "0.014697",
+            "dec6_ceil": "0.014698"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481
+          ],
+          "dirs": [
+            23,
+            26
+          ],
+          "unif_count": 991440,
+          "unif_frac": {
+            "num": "1",
+            "den": "1360",
+            "exact": "1/1360",
+            "dec6_floor": "0.000735",
+            "dec6_ceil": "0.000736"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1999
+          ],
+          "dirs": [
+            13,
+            23
+          ],
+          "unif_count": 6242400,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1999
+          ],
+          "dirs": [
+            22,
+            23
+          ],
+          "unif_count": 24969600,
+          "unif_frac": {
+            "num": "1",
+            "den": "54",
+            "exact": "1/54",
+            "dec6_floor": "0.018518",
+            "dec6_ceil": "0.018519"
+          },
+          "surv_frac": {
+            "num": "643",
+            "den": "29025",
+            "exact": "643/29025",
+            "dec6_floor": "0.022153",
+            "dec6_ceil": "0.022154"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1999
+          ],
+          "dirs": [
+            30,
+            23
+          ],
+          "unif_count": 3121200,
+          "unif_frac": {
+            "num": "1",
+            "den": "432",
+            "exact": "1/432",
+            "dec6_floor": "0.002314",
+            "dec6_ceil": "0.002315"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "29025",
+            "exact": "79/29025",
+            "dec6_floor": "0.002721",
+            "dec6_ceil": "0.002722"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999
+          ],
+          "dirs": [
+            23,
+            23
+          ],
+          "unif_count": 734400,
+          "unif_frac": {
+            "num": "1",
+            "den": "1836",
+            "exact": "1/1836",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999
+          ],
+          "dirs": [
+            26,
+            23
+          ],
+          "unif_count": 1248480,
+          "unif_frac": {
+            "num": "1",
+            "den": "1080",
+            "exact": "1/1080",
+            "dec6_floor": "0.000925",
+            "dec6_ceil": "0.000926"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "145125",
+            "exact": "161/145125",
+            "dec6_floor": "0.001109",
+            "dec6_ceil": "0.001110"
+          }
+        },
+        {
+          "primes": [
+            149,
+            2221
+          ],
+          "dirs": [
+            13,
+            10
+          ],
+          "unif_count": 5618160,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "5375",
+            "exact": "33/5375",
+            "dec6_floor": "0.006139",
+            "dec6_ceil": "0.006140"
+          }
+        },
+        {
+          "primes": [
+            223,
+            2221
+          ],
+          "dirs": [
+            22,
+            10
+          ],
+          "unif_count": 3745440,
+          "unif_frac": {
+            "num": "1",
+            "den": "360",
+            "exact": "1/360",
+            "dec6_floor": "0.002777",
+            "dec6_ceil": "0.002778"
+          },
+          "surv_frac": {
+            "num": "9",
+            "den": "5375",
+            "exact": "9/5375",
+            "dec6_floor": "0.001674",
+            "dec6_ceil": "0.001675"
+          }
+        },
+        {
+          "primes": [
+            593,
+            2221
+          ],
+          "dirs": [
+            30,
+            10
+          ],
+          "unif_count": 1404540,
+          "unif_frac": {
+            "num": "1",
+            "den": "960",
+            "exact": "1/960",
+            "dec6_floor": "0.001041",
+            "dec6_ceil": "0.001042"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "1075",
+            "exact": "1/1075",
+            "dec6_floor": "0.000930",
+            "dec6_ceil": "0.000931"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            2221
+          ],
+          "dirs": [
+            23,
+            10
+          ],
+          "unif_count": 1321920,
+          "unif_frac": {
+            "num": "1",
+            "den": "1020",
+            "exact": "1/1020",
+            "dec6_floor": "0.000980",
+            "dec6_ceil": "0.000981"
+          },
+          "surv_frac": {
+            "num": "97",
+            "den": "91375",
+            "exact": "97/91375",
+            "dec6_floor": "0.001061",
+            "dec6_ceil": "0.001062"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            2221
+          ],
+          "dirs": [
+            26,
+            10
+          ],
+          "unif_count": 561816,
+          "unif_frac": {
+            "num": "1",
+            "den": "2400",
+            "exact": "1/2400",
+            "dec6_floor": "0.000416",
+            "dec6_ceil": "0.000417"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "26875",
+            "exact": "11/26875",
+            "dec6_floor": "0.000409",
+            "dec6_ceil": "0.000410"
+          }
+        },
+        {
+          "primes": [
+            1999,
+            2221
+          ],
+          "dirs": [
+            23,
+            10
+          ],
+          "unif_count": 416160,
+          "unif_frac": {
+            "num": "1",
+            "den": "3240",
+            "exact": "1/3240",
+            "dec6_floor": "0.000308",
+            "dec6_ceil": "0.000309"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        }
+      ],
+      "all_triples": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 7022700,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1999
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 6242400,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 5618160,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 4213620,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 3304800,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1999
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 3121200,
+          "unif_frac": {
+            "num": "1",
+            "den": "432",
+            "exact": "1/432",
+            "dec6_floor": "0.002314",
+            "dec6_ceil": "0.002315"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "29025",
+            "exact": "79/29025",
+            "dec6_floor": "0.002721",
+            "dec6_ceil": "0.002722"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1481
+          ],
+          "dirs": [
+            13,
+            22,
+            26
+          ],
+          "unif_count": 2809080,
+          "unif_frac": {
+            "num": "1",
+            "den": "480",
+            "exact": "1/480",
+            "dec6_floor": "0.002083",
+            "dec6_ceil": "0.002084"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "5375",
+            "exact": "11/5375",
+            "dec6_floor": "0.002046",
+            "dec6_ceil": "0.002047"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            2221
+          ],
+          "dirs": [
+            13,
+            22,
+            10
+          ],
+          "unif_count": 1872720,
+          "unif_frac": {
+            "num": "1",
+            "den": "720",
+            "exact": "1/720",
+            "dec6_floor": "0.001388",
+            "dec6_ceil": "0.001389"
+          },
+          "surv_frac": {
+            "num": "9",
+            "den": "5375",
+            "exact": "9/5375",
+            "dec6_floor": "0.001674",
+            "dec6_ceil": "0.001675"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            2221
+          ],
+          "dirs": [
+            13,
+            30,
+            10
+          ],
+          "unif_count": 1404540,
+          "unif_frac": {
+            "num": "1",
+            "den": "960",
+            "exact": "1/960",
+            "dec6_floor": "0.001041",
+            "dec6_ceil": "0.001042"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "1075",
+            "exact": "1/1075",
+            "dec6_floor": "0.000930",
+            "dec6_ceil": "0.000931"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481,
+            1999
+          ],
+          "dirs": [
+            22,
+            26,
+            23
+          ],
+          "unif_count": 1248480,
+          "unif_frac": {
+            "num": "1",
+            "den": "1080",
+            "exact": "1/1080",
+            "dec6_floor": "0.000925",
+            "dec6_ceil": "0.000926"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "145125",
+            "exact": "161/145125",
+            "dec6_floor": "0.001109",
+            "dec6_ceil": "0.001110"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1259
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 1239300,
+          "unif_frac": {
+            "num": "1",
+            "den": "1088",
+            "exact": "1/1088",
+            "dec6_floor": "0.000919",
+            "dec6_ceil": "0.000920"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1259
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 826200,
+          "unif_frac": {
+            "num": "1",
+            "den": "1632",
+            "exact": "1/1632",
+            "dec6_floor": "0.000612",
+            "dec6_ceil": "0.000613"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "3655",
+            "exact": "1/3655",
+            "dec6_floor": "0.000273",
+            "dec6_ceil": "0.000274"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1999
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 780300,
+          "unif_frac": {
+            "num": "1",
+            "den": "1728",
+            "exact": "1/1728",
+            "dec6_floor": "0.000578",
+            "dec6_ceil": "0.000579"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "1935",
+            "exact": "1/1935",
+            "dec6_floor": "0.000516",
+            "dec6_ceil": "0.000517"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1999
+          ],
+          "dirs": [
+            22,
+            23,
+            23
+          ],
+          "unif_count": 734400,
+          "unif_frac": {
+            "num": "1",
+            "den": "1836",
+            "exact": "1/1836",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481,
+            1999
+          ],
+          "dirs": [
+            30,
+            26,
+            23
+          ],
+          "unif_count": 624240,
+          "unif_frac": {
+            "num": "1",
+            "den": "2160",
+            "exact": "1/2160",
+            "dec6_floor": "0.000462",
+            "dec6_ceil": "0.000463"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "145125",
+            "exact": "79/145125",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481,
+            2221
+          ],
+          "dirs": [
+            13,
+            26,
+            10
+          ],
+          "unif_count": 561816,
+          "unif_frac": {
+            "num": "1",
+            "den": "2400",
+            "exact": "1/2400",
+            "dec6_floor": "0.000416",
+            "dec6_ceil": "0.000417"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "26875",
+            "exact": "11/26875",
+            "dec6_floor": "0.000409",
+            "dec6_ceil": "0.000410"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1481
+          ],
+          "dirs": [
+            13,
+            23,
+            26
+          ],
+          "unif_count": 495720,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1481
+          ],
+          "dirs": [
+            30,
+            23,
+            26
+          ],
+          "unif_count": 495720,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "18275",
+            "exact": "3/18275",
+            "dec6_floor": "0.000164",
+            "dec6_ceil": "0.000165"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            2221
+          ],
+          "dirs": [
+            22,
+            30,
+            10
+          ],
+          "unif_count": 468180,
+          "unif_frac": {
+            "num": "1",
+            "den": "2880",
+            "exact": "1/2880",
+            "dec6_floor": "0.000347",
+            "dec6_ceil": "0.000348"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1999,
+            2221
+          ],
+          "dirs": [
+            22,
+            23,
+            10
+          ],
+          "unif_count": 416160,
+          "unif_frac": {
+            "num": "1",
+            "den": "3240",
+            "exact": "1/3240",
+            "dec6_floor": "0.000308",
+            "dec6_ceil": "0.000309"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1999
+          ],
+          "dirs": [
+            13,
+            23,
+            23
+          ],
+          "unif_count": 367200,
+          "unif_frac": {
+            "num": "1",
+            "den": "3672",
+            "exact": "1/3672",
+            "dec6_floor": "0.000272",
+            "dec6_ceil": "0.000273"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            2221
+          ],
+          "dirs": [
+            13,
+            23,
+            10
+          ],
+          "unif_count": 330480,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1481
+          ],
+          "dirs": [
+            22,
+            23,
+            26
+          ],
+          "unif_count": 330480,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "91375",
+            "exact": "11/91375",
+            "dec6_floor": "0.000120",
+            "dec6_ceil": "0.000121"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481,
+            1999
+          ],
+          "dirs": [
+            13,
+            26,
+            23
+          ],
+          "unif_count": 312120,
+          "unif_frac": {
+            "num": "1",
+            "den": "4320",
+            "exact": "1/4320",
+            "dec6_floor": "0.000231",
+            "dec6_ceil": "0.000232"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "48375",
+            "exact": "11/48375",
+            "dec6_floor": "0.000227",
+            "dec6_ceil": "0.000228"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481,
+            2221
+          ],
+          "dirs": [
+            30,
+            26,
+            10
+          ],
+          "unif_count": 280908,
+          "unif_frac": {
+            "num": "1",
+            "den": "4800",
+            "exact": "1/4800",
+            "dec6_floor": "0.000208",
+            "dec6_ceil": "0.000209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            2221
+          ],
+          "dirs": [
+            22,
+            23,
+            10
+          ],
+          "unif_count": 220320,
+          "unif_frac": {
+            "num": "1",
+            "den": "6120",
+            "exact": "1/6120",
+            "dec6_floor": "0.000163",
+            "dec6_ceil": "0.000164"
+          },
+          "surv_frac": {
+            "num": "9",
+            "den": "91375",
+            "exact": "9/91375",
+            "dec6_floor": "0.000098",
+            "dec6_ceil": "0.000099"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1999,
+            2221
+          ],
+          "dirs": [
+            13,
+            23,
+            10
+          ],
+          "unif_count": 208080,
+          "unif_frac": {
+            "num": "1",
+            "den": "6480",
+            "exact": "1/6480",
+            "dec6_floor": "0.000154",
+            "dec6_ceil": "0.000155"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481,
+            2221
+          ],
+          "dirs": [
+            22,
+            26,
+            10
+          ],
+          "unif_count": 187272,
+          "unif_frac": {
+            "num": "1",
+            "den": "7200",
+            "exact": "1/7200",
+            "dec6_floor": "0.000138",
+            "dec6_ceil": "0.000139"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "26875",
+            "exact": "3/26875",
+            "dec6_floor": "0.000111",
+            "dec6_ceil": "0.000112"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1999
+          ],
+          "dirs": [
+            30,
+            23,
+            23
+          ],
+          "unif_count": 91800,
+          "unif_frac": {
+            "num": "1",
+            "den": "14688",
+            "exact": "1/14688",
+            "dec6_floor": "0.000068",
+            "dec6_ceil": "0.000069"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "32895",
+            "exact": "1/32895",
+            "dec6_floor": "0.000030",
+            "dec6_ceil": "0.000031"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            2221
+          ],
+          "dirs": [
+            30,
+            23,
+            10
+          ],
+          "unif_count": 82620,
+          "unif_frac": {
+            "num": "1",
+            "den": "16320",
+            "exact": "1/16320",
+            "dec6_floor": "0.000061",
+            "dec6_ceil": "0.000062"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "18275",
+            "exact": "1/18275",
+            "dec6_floor": "0.000054",
+            "dec6_ceil": "0.000055"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1999,
+            2221
+          ],
+          "dirs": [
+            30,
+            23,
+            10
+          ],
+          "unif_count": 52020,
+          "unif_frac": {
+            "num": "1",
+            "den": "25920",
+            "exact": "1/25920",
+            "dec6_floor": "0.000038",
+            "dec6_ceil": "0.000039"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "48375",
+            "exact": "1/48375",
+            "dec6_floor": "0.000020",
+            "dec6_ceil": "0.000021"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            1999
+          ],
+          "dirs": [
+            23,
+            26,
+            23
+          ],
+          "unif_count": 36720,
+          "unif_frac": {
+            "num": "1",
+            "den": "36720",
+            "exact": "1/36720",
+            "dec6_floor": "0.000027",
+            "dec6_ceil": "0.000028"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "822375",
+            "exact": "11/822375",
+            "dec6_floor": "0.000013",
+            "dec6_ceil": "0.000014"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            2221
+          ],
+          "dirs": [
+            23,
+            26,
+            10
+          ],
+          "unif_count": 33048,
+          "unif_frac": {
+            "num": "1",
+            "den": "40800",
+            "exact": "1/40800",
+            "dec6_floor": "0.000024",
+            "dec6_ceil": "0.000025"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "456875",
+            "exact": "11/456875",
+            "dec6_floor": "0.000024",
+            "dec6_ceil": "0.000025"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999,
+            2221
+          ],
+          "dirs": [
+            23,
+            23,
+            10
+          ],
+          "unif_count": 24480,
+          "unif_frac": {
+            "num": "1",
+            "den": "55080",
+            "exact": "1/55080",
+            "dec6_floor": "0.000018",
+            "dec6_ceil": "0.000019"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "91375",
+            "exact": "1/91375",
+            "dec6_floor": "0.000010",
+            "dec6_ceil": "0.000011"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999,
+            2221
+          ],
+          "dirs": [
+            26,
+            23,
+            10
+          ],
+          "unif_count": 20808,
+          "unif_frac": {
+            "num": "1",
+            "den": "64800",
+            "exact": "1/64800",
+            "dec6_floor": "0.000015",
+            "dec6_ceil": "0.000016"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "80625",
+            "exact": "1/80625",
+            "dec6_floor": "0.000012",
+            "dec6_ceil": "0.000013"
+          }
+        }
+      ]
+    },
+    "8": {
+      "n_rows": 8,
+      "primes": [
+        149,
+        223,
+        593,
+        1259,
+        1481,
+        1999,
+        2221,
+        2591
+      ],
+      "ds": [
+        4,
+        6,
+        16,
+        34,
+        40,
+        54,
+        60,
+        35
+      ],
+      "indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "directions": [
+        13,
+        22,
+        30,
+        23,
+        26,
+        23,
+        10,
+        8
+      ],
+      "distinct_directions": 7,
+      "M": 257040,
+      "M_factors": {
+        "2": 4,
+        "3": 3,
+        "5": 1,
+        "7": 1,
+        "17": 1
+      },
+      "M_squared": 66069561600,
+      "surv_23_total": 87075,
+      "M23_squared": 186624,
+      "surv_frac": {
+        "num": "1075",
+        "den": "2304",
+        "exact": "1075/2304",
+        "dec6_floor": "0.466579",
+        "dec6_ceil": "0.466580"
+      },
+      "fixed_offset_histogram": [
+        13942774944,
+        12643449168,
+        3369197496,
+        753288564,
+        106758708,
+        10483662,
+        734706,
+        38556,
+        1071
+      ],
+      "mu": {
+        "num": "108503818",
+        "den": "5629156875",
+        "exact": "108503818/5629156875",
+        "dec6_floor": "0.019275",
+        "dec6_ceil": "0.019276"
+      },
+      "M2": {
+        "num": "4860494858",
+        "den": "5993801148125",
+        "exact": "4860494858/5993801148125",
+        "dec6_floor": "0.000810",
+        "dec6_ceil": "0.000811"
+      },
+      "M3": {
+        "num": "443542241662",
+        "den": "10549946278006875",
+        "exact": "443542241662/10549946278006875",
+        "dec6_floor": "0.000042",
+        "dec6_ceil": "0.000043"
+      },
+      "M3_over_M2": {
+        "num": "1552397845817",
+        "den": "29943078572709",
+        "exact": "1552397845817/29943078572709",
+        "dec6_floor": "0.051844",
+        "dec6_ceil": "0.051845"
+      },
+      "beats_0p3_scarf_threshold": true,
+      "fixed_offset_charge": {
+        "num": "220799",
+        "den": "669869668125",
+        "exact": "220799/669869668125",
+        "dec6_floor": "0.000000",
+        "dec6_ceil": "0.000001"
+      },
+      "scarf_bound": {
+        "num": "19441979432",
+        "den": "12227354342175",
+        "exact": "19441979432/12227354342175",
+        "dec6_floor": "0.001590",
+        "dec6_ceil": "0.001591"
+      },
+      "cubic_bound": {
+        "num": "113546813865472",
+        "den": "348654624595571205",
+        "exact": "113546813865472/348654624595571205",
+        "dec6_floor": "0.000325",
+        "dec6_ceil": "0.000326"
+      },
+      "e2_surv": {
+        "num": "3577766",
+        "den": "17269875",
+        "exact": "3577766/17269875",
+        "dec6_floor": "0.207168",
+        "dec6_ceil": "0.207169"
+      },
+      "e3_surv": {
+        "num": "3644996",
+        "den": "86349375",
+        "exact": "3644996/86349375",
+        "dec6_floor": "0.042212",
+        "dec6_ceil": "0.042213"
+      },
+      "e2_unif": {
+        "num": "1333363",
+        "den": "7711200",
+        "exact": "1333363/7711200",
+        "dec6_floor": "0.172912",
+        "dec6_ceil": "0.172913"
+      },
+      "e3_unif": {
+        "num": "596803",
+        "den": "15422400",
+        "exact": "596803/15422400",
+        "dec6_floor": "0.038697",
+        "dec6_ceil": "0.038698"
+      },
+      "e2_all_offset_cap": {
+        "num": "2666726",
+        "den": "6714575",
+        "exact": "2666726/6714575",
+        "dec6_floor": "0.397154",
+        "dec6_ceil": "0.397155"
+      },
+      "e3_all_offset_cap": {
+        "num": "596803",
+        "den": "6714575",
+        "exact": "596803/6714575",
+        "dec6_floor": "0.088881",
+        "dec6_ceil": "0.088882"
+      },
+      "charge_C2_e2_surv": {
+        "num": "389976494",
+        "den": "597451325625",
+        "exact": "389976494/597451325625",
+        "dec6_floor": "0.000652",
+        "dec6_ceil": "0.000653"
+      },
+      "charge_C3_e3_surv": {
+        "num": "911249",
+        "den": "15518216250",
+        "exact": "911249/15518216250",
+        "dec6_floor": "0.000058",
+        "dec6_ceil": "0.000059"
+      },
+      "charge_C2_e2_all_offset": {
+        "num": "290673134",
+        "den": "232290722125",
+        "exact": "290673134/232290722125",
+        "dec6_floor": "0.001251",
+        "dec6_ceil": "0.001252"
+      },
+      "charge_C3_e3_all_offset": {
+        "num": "596803",
+        "den": "4826820200",
+        "exact": "596803/4826820200",
+        "dec6_floor": "0.000123",
+        "dec6_ceil": "0.000124"
+      },
+      "direct_all_offset_sup_cap": {
+        "num": "242996",
+        "den": "156268303975",
+        "exact": "242996/156268303975",
+        "dec6_floor": "0.000001",
+        "dec6_ceil": "0.000002"
+      },
+      "direct_all_offset_exact_unif_note": "For |P|>=6 with heterogeneous offsets, distinct maximal subsets cannot all be translated simultaneously, so the superset-sum cap is universally valid while the homogeneous exact-subset sum is shown for fixed-offset reference only.",
+      "direct_fixed_offset_unif_over_eta": {
+        "num": "33661",
+        "den": "31253660795",
+        "exact": "33661/31253660795",
+        "dec6_floor": "0.000001",
+        "dec6_ceil": "0.000002"
+      },
+      "num_pairs": 28,
+      "num_triples": 56,
+      "triple_min_unif_frac": {
+        "num": "1",
+        "den": "113400",
+        "exact": "1/113400",
+        "dec6_floor": "0.000008",
+        "dec6_ceil": "0.000009"
+      },
+      "triple_max_unif_frac": {
+        "num": "1",
+        "den": "192",
+        "exact": "1/192",
+        "dec6_floor": "0.005208",
+        "dec6_ceil": "0.005209"
+      },
+      "top_5_triples_by_unif_count": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 344112300,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1999
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 305877600,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 275289840,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 206467380,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 161935200,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        }
+      ],
+      "bottom_5_triples_by_unif_count": [
+        {
+          "primes": [
+            1259,
+            1481,
+            2591
+          ],
+          "dirs": [
+            23,
+            26,
+            8
+          ],
+          "unif_count": 1388016,
+          "unif_frac": {
+            "num": "1",
+            "den": "47600",
+            "exact": "1/47600",
+            "dec6_floor": "0.000021",
+            "dec6_ceil": "0.000022"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "3198125",
+            "exact": "33/3198125",
+            "dec6_floor": "0.000010",
+            "dec6_ceil": "0.000011"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999,
+            2221
+          ],
+          "dirs": [
+            23,
+            23,
+            10
+          ],
+          "unif_count": 1199520,
+          "unif_frac": {
+            "num": "1",
+            "den": "55080",
+            "exact": "1/55080",
+            "dec6_floor": "0.000018",
+            "dec6_ceil": "0.000019"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "91375",
+            "exact": "1/91375",
+            "dec6_floor": "0.000010",
+            "dec6_ceil": "0.000011"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999,
+            2591
+          ],
+          "dirs": [
+            23,
+            23,
+            8
+          ],
+          "unif_count": 1028160,
+          "unif_frac": {
+            "num": "1",
+            "den": "64260",
+            "exact": "1/64260",
+            "dec6_floor": "0.000015",
+            "dec6_ceil": "0.000016"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1151325",
+            "exact": "13/1151325",
+            "dec6_floor": "0.000011",
+            "dec6_ceil": "0.000012"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999,
+            2221
+          ],
+          "dirs": [
+            26,
+            23,
+            10
+          ],
+          "unif_count": 1019592,
+          "unif_frac": {
+            "num": "1",
+            "den": "64800",
+            "exact": "1/64800",
+            "dec6_floor": "0.000015",
+            "dec6_ceil": "0.000016"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "80625",
+            "exact": "1/80625",
+            "dec6_floor": "0.000012",
+            "dec6_ceil": "0.000013"
+          }
+        },
+        {
+          "primes": [
+            1999,
+            2221,
+            2591
+          ],
+          "dirs": [
+            23,
+            10,
+            8
+          ],
+          "unif_count": 582624,
+          "unif_frac": {
+            "num": "1",
+            "den": "113400",
+            "exact": "1/113400",
+            "dec6_floor": "0.000008",
+            "dec6_ceil": "0.000009"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "188125",
+            "exact": "1/188125",
+            "dec6_floor": "0.000005",
+            "dec6_ceil": "0.000006"
+          }
+        }
+      ],
+      "all_pairs": [
+        {
+          "primes": [
+            149,
+            223
+          ],
+          "dirs": [
+            13,
+            22
+          ],
+          "unif_count": 2752898400,
+          "unif_frac": {
+            "num": "1",
+            "den": "24",
+            "exact": "1/24",
+            "dec6_floor": "0.041666",
+            "dec6_ceil": "0.041667"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "215",
+            "exact": "13/215",
+            "dec6_floor": "0.060465",
+            "dec6_ceil": "0.060466"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593
+          ],
+          "dirs": [
+            13,
+            30
+          ],
+          "unif_count": 1032336900,
+          "unif_frac": {
+            "num": "1",
+            "den": "64",
+            "exact": "1/64",
+            "dec6_floor": "0.015625",
+            "dec6_ceil": "0.015625"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "215",
+            "exact": "3/215",
+            "dec6_floor": "0.013953",
+            "dec6_ceil": "0.013954"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593
+          ],
+          "dirs": [
+            22,
+            30
+          ],
+          "unif_count": 1376449200,
+          "unif_frac": {
+            "num": "1",
+            "den": "48",
+            "exact": "1/48",
+            "dec6_floor": "0.020833",
+            "dec6_ceil": "0.020834"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "3225",
+            "exact": "79/3225",
+            "dec6_floor": "0.024496",
+            "dec6_ceil": "0.024497"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259
+          ],
+          "dirs": [
+            13,
+            23
+          ],
+          "unif_count": 485805600,
+          "unif_frac": {
+            "num": "1",
+            "den": "136",
+            "exact": "1/136",
+            "dec6_floor": "0.007352",
+            "dec6_ceil": "0.007353"
+          },
+          "surv_frac": {
+            "num": "521",
+            "den": "54825",
+            "exact": "521/54825",
+            "dec6_floor": "0.009502",
+            "dec6_ceil": "0.009503"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259
+          ],
+          "dirs": [
+            22,
+            23
+          ],
+          "unif_count": 323870400,
+          "unif_frac": {
+            "num": "1",
+            "den": "204",
+            "exact": "1/204",
+            "dec6_floor": "0.004901",
+            "dec6_ceil": "0.004902"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259
+          ],
+          "dirs": [
+            30,
+            23
+          ],
+          "unif_count": 121451400,
+          "unif_frac": {
+            "num": "1",
+            "den": "544",
+            "exact": "1/544",
+            "dec6_floor": "0.001838",
+            "dec6_ceil": "0.001839"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481
+          ],
+          "dirs": [
+            13,
+            26
+          ],
+          "unif_count": 412934760,
+          "unif_frac": {
+            "num": "1",
+            "den": "160",
+            "exact": "1/160",
+            "dec6_floor": "0.006250",
+            "dec6_ceil": "0.006250"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "5375",
+            "exact": "33/5375",
+            "dec6_floor": "0.006139",
+            "dec6_ceil": "0.006140"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481
+          ],
+          "dirs": [
+            22,
+            26
+          ],
+          "unif_count": 550579680,
+          "unif_frac": {
+            "num": "1",
+            "den": "120",
+            "exact": "1/120",
+            "dec6_floor": "0.008333",
+            "dec6_ceil": "0.008334"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "16125",
+            "exact": "161/16125",
+            "dec6_floor": "0.009984",
+            "dec6_ceil": "0.009985"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481
+          ],
+          "dirs": [
+            30,
+            26
+          ],
+          "unif_count": 825869520,
+          "unif_frac": {
+            "num": "1",
+            "den": "80",
+            "exact": "1/80",
+            "dec6_floor": "0.012500",
+            "dec6_ceil": "0.012500"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "5375",
+            "exact": "79/5375",
+            "dec6_floor": "0.014697",
+            "dec6_ceil": "0.014698"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481
+          ],
+          "dirs": [
+            23,
+            26
+          ],
+          "unif_count": 48580560,
+          "unif_frac": {
+            "num": "1",
+            "den": "1360",
+            "exact": "1/1360",
+            "dec6_floor": "0.000735",
+            "dec6_ceil": "0.000736"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1999
+          ],
+          "dirs": [
+            13,
+            23
+          ],
+          "unif_count": 305877600,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1999
+          ],
+          "dirs": [
+            22,
+            23
+          ],
+          "unif_count": 1223510400,
+          "unif_frac": {
+            "num": "1",
+            "den": "54",
+            "exact": "1/54",
+            "dec6_floor": "0.018518",
+            "dec6_ceil": "0.018519"
+          },
+          "surv_frac": {
+            "num": "643",
+            "den": "29025",
+            "exact": "643/29025",
+            "dec6_floor": "0.022153",
+            "dec6_ceil": "0.022154"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1999
+          ],
+          "dirs": [
+            30,
+            23
+          ],
+          "unif_count": 152938800,
+          "unif_frac": {
+            "num": "1",
+            "den": "432",
+            "exact": "1/432",
+            "dec6_floor": "0.002314",
+            "dec6_ceil": "0.002315"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "29025",
+            "exact": "79/29025",
+            "dec6_floor": "0.002721",
+            "dec6_ceil": "0.002722"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999
+          ],
+          "dirs": [
+            23,
+            23
+          ],
+          "unif_count": 35985600,
+          "unif_frac": {
+            "num": "1",
+            "den": "1836",
+            "exact": "1/1836",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999
+          ],
+          "dirs": [
+            26,
+            23
+          ],
+          "unif_count": 61175520,
+          "unif_frac": {
+            "num": "1",
+            "den": "1080",
+            "exact": "1/1080",
+            "dec6_floor": "0.000925",
+            "dec6_ceil": "0.000926"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "145125",
+            "exact": "161/145125",
+            "dec6_floor": "0.001109",
+            "dec6_ceil": "0.001110"
+          }
+        },
+        {
+          "primes": [
+            149,
+            2221
+          ],
+          "dirs": [
+            13,
+            10
+          ],
+          "unif_count": 275289840,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "5375",
+            "exact": "33/5375",
+            "dec6_floor": "0.006139",
+            "dec6_ceil": "0.006140"
+          }
+        },
+        {
+          "primes": [
+            223,
+            2221
+          ],
+          "dirs": [
+            22,
+            10
+          ],
+          "unif_count": 183526560,
+          "unif_frac": {
+            "num": "1",
+            "den": "360",
+            "exact": "1/360",
+            "dec6_floor": "0.002777",
+            "dec6_ceil": "0.002778"
+          },
+          "surv_frac": {
+            "num": "9",
+            "den": "5375",
+            "exact": "9/5375",
+            "dec6_floor": "0.001674",
+            "dec6_ceil": "0.001675"
+          }
+        },
+        {
+          "primes": [
+            593,
+            2221
+          ],
+          "dirs": [
+            30,
+            10
+          ],
+          "unif_count": 68822460,
+          "unif_frac": {
+            "num": "1",
+            "den": "960",
+            "exact": "1/960",
+            "dec6_floor": "0.001041",
+            "dec6_ceil": "0.001042"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "1075",
+            "exact": "1/1075",
+            "dec6_floor": "0.000930",
+            "dec6_ceil": "0.000931"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            2221
+          ],
+          "dirs": [
+            23,
+            10
+          ],
+          "unif_count": 64774080,
+          "unif_frac": {
+            "num": "1",
+            "den": "1020",
+            "exact": "1/1020",
+            "dec6_floor": "0.000980",
+            "dec6_ceil": "0.000981"
+          },
+          "surv_frac": {
+            "num": "97",
+            "den": "91375",
+            "exact": "97/91375",
+            "dec6_floor": "0.001061",
+            "dec6_ceil": "0.001062"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            2221
+          ],
+          "dirs": [
+            26,
+            10
+          ],
+          "unif_count": 27528984,
+          "unif_frac": {
+            "num": "1",
+            "den": "2400",
+            "exact": "1/2400",
+            "dec6_floor": "0.000416",
+            "dec6_ceil": "0.000417"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "26875",
+            "exact": "11/26875",
+            "dec6_floor": "0.000409",
+            "dec6_ceil": "0.000410"
+          }
+        },
+        {
+          "primes": [
+            1999,
+            2221
+          ],
+          "dirs": [
+            23,
+            10
+          ],
+          "unif_count": 20391840,
+          "unif_frac": {
+            "num": "1",
+            "den": "3240",
+            "exact": "1/3240",
+            "dec6_floor": "0.000308",
+            "dec6_ceil": "0.000309"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            149,
+            2591
+          ],
+          "dirs": [
+            13,
+            8
+          ],
+          "unif_count": 471925440,
+          "unif_frac": {
+            "num": "1",
+            "den": "140",
+            "exact": "1/140",
+            "dec6_floor": "0.007142",
+            "dec6_ceil": "0.007143"
+          },
+          "surv_frac": {
+            "num": "1049",
+            "den": "112875",
+            "exact": "1049/112875",
+            "dec6_floor": "0.009293",
+            "dec6_ceil": "0.009294"
+          }
+        },
+        {
+          "primes": [
+            223,
+            2591
+          ],
+          "dirs": [
+            22,
+            8
+          ],
+          "unif_count": 314616960,
+          "unif_frac": {
+            "num": "1",
+            "den": "210",
+            "exact": "1/210",
+            "dec6_floor": "0.004761",
+            "dec6_ceil": "0.004762"
+          },
+          "surv_frac": {
+            "num": "209",
+            "den": "37625",
+            "exact": "209/37625",
+            "dec6_floor": "0.005554",
+            "dec6_ceil": "0.005555"
+          }
+        },
+        {
+          "primes": [
+            593,
+            2591
+          ],
+          "dirs": [
+            30,
+            8
+          ],
+          "unif_count": 117981360,
+          "unif_frac": {
+            "num": "1",
+            "den": "560",
+            "exact": "1/560",
+            "dec6_floor": "0.001785",
+            "dec6_ceil": "0.001786"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "37625",
+            "exact": "79/37625",
+            "dec6_floor": "0.002099",
+            "dec6_ceil": "0.002100"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            2591
+          ],
+          "dirs": [
+            23,
+            8
+          ],
+          "unif_count": 55520640,
+          "unif_frac": {
+            "num": "1",
+            "den": "1190",
+            "exact": "1/1190",
+            "dec6_floor": "0.000840",
+            "dec6_ceil": "0.000841"
+          },
+          "surv_frac": {
+            "num": "1417",
+            "den": "1918875",
+            "exact": "1417/1918875",
+            "dec6_floor": "0.000738",
+            "dec6_ceil": "0.000739"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            2591
+          ],
+          "dirs": [
+            26,
+            8
+          ],
+          "unif_count": 47192544,
+          "unif_frac": {
+            "num": "1",
+            "den": "1400",
+            "exact": "1/1400",
+            "dec6_floor": "0.000714",
+            "dec6_ceil": "0.000715"
+          },
+          "surv_frac": {
+            "num": "23",
+            "den": "26875",
+            "exact": "23/26875",
+            "dec6_floor": "0.000855",
+            "dec6_ceil": "0.000856"
+          }
+        },
+        {
+          "primes": [
+            1999,
+            2591
+          ],
+          "dirs": [
+            23,
+            8
+          ],
+          "unif_count": 34957440,
+          "unif_frac": {
+            "num": "1",
+            "den": "1890",
+            "exact": "1/1890",
+            "dec6_floor": "0.000529",
+            "dec6_ceil": "0.000530"
+          },
+          "surv_frac": {
+            "num": "643",
+            "den": "1015875",
+            "exact": "643/1015875",
+            "dec6_floor": "0.000632",
+            "dec6_ceil": "0.000633"
+          }
+        },
+        {
+          "primes": [
+            2221,
+            2591
+          ],
+          "dirs": [
+            10,
+            8
+          ],
+          "unif_count": 31461696,
+          "unif_frac": {
+            "num": "1",
+            "den": "2100",
+            "exact": "1/2100",
+            "dec6_floor": "0.000476",
+            "dec6_ceil": "0.000477"
+          },
+          "surv_frac": {
+            "num": "97",
+            "den": "188125",
+            "exact": "97/188125",
+            "dec6_floor": "0.000515",
+            "dec6_ceil": "0.000516"
+          }
+        }
+      ],
+      "all_triples": [
+        {
+          "primes": [
+            149,
+            223,
+            593
+          ],
+          "dirs": [
+            13,
+            22,
+            30
+          ],
+          "unif_count": 344112300,
+          "unif_frac": {
+            "num": "1",
+            "den": "192",
+            "exact": "1/192",
+            "dec6_floor": "0.005208",
+            "dec6_ceil": "0.005209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "215",
+            "exact": "1/215",
+            "dec6_floor": "0.004651",
+            "dec6_ceil": "0.004652"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1999
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 305877600,
+          "unif_frac": {
+            "num": "1",
+            "den": "216",
+            "exact": "1/216",
+            "dec6_floor": "0.004629",
+            "dec6_ceil": "0.004630"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1935",
+            "exact": "13/1935",
+            "dec6_floor": "0.006718",
+            "dec6_ceil": "0.006719"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1481
+          ],
+          "dirs": [
+            22,
+            30,
+            26
+          ],
+          "unif_count": 275289840,
+          "unif_frac": {
+            "num": "1",
+            "den": "240",
+            "exact": "1/240",
+            "dec6_floor": "0.004166",
+            "dec6_ceil": "0.004167"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "16125",
+            "exact": "79/16125",
+            "dec6_floor": "0.004899",
+            "dec6_ceil": "0.004900"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1481
+          ],
+          "dirs": [
+            13,
+            30,
+            26
+          ],
+          "unif_count": 206467380,
+          "unif_frac": {
+            "num": "1",
+            "den": "320",
+            "exact": "1/320",
+            "dec6_floor": "0.003125",
+            "dec6_ceil": "0.003125"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "1075",
+            "exact": "3/1075",
+            "dec6_floor": "0.002790",
+            "dec6_ceil": "0.002791"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1259
+          ],
+          "dirs": [
+            13,
+            22,
+            23
+          ],
+          "unif_count": 161935200,
+          "unif_frac": {
+            "num": "1",
+            "den": "408",
+            "exact": "1/408",
+            "dec6_floor": "0.002450",
+            "dec6_ceil": "0.002451"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "3655",
+            "exact": "13/3655",
+            "dec6_floor": "0.003556",
+            "dec6_ceil": "0.003557"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1999
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 152938800,
+          "unif_frac": {
+            "num": "1",
+            "den": "432",
+            "exact": "1/432",
+            "dec6_floor": "0.002314",
+            "dec6_ceil": "0.002315"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "29025",
+            "exact": "79/29025",
+            "dec6_floor": "0.002721",
+            "dec6_ceil": "0.002722"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            1481
+          ],
+          "dirs": [
+            13,
+            22,
+            26
+          ],
+          "unif_count": 137644920,
+          "unif_frac": {
+            "num": "1",
+            "den": "480",
+            "exact": "1/480",
+            "dec6_floor": "0.002083",
+            "dec6_ceil": "0.002084"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "5375",
+            "exact": "11/5375",
+            "dec6_floor": "0.002046",
+            "dec6_ceil": "0.002047"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            2221
+          ],
+          "dirs": [
+            13,
+            22,
+            10
+          ],
+          "unif_count": 91763280,
+          "unif_frac": {
+            "num": "1",
+            "den": "720",
+            "exact": "1/720",
+            "dec6_floor": "0.001388",
+            "dec6_ceil": "0.001389"
+          },
+          "surv_frac": {
+            "num": "9",
+            "den": "5375",
+            "exact": "9/5375",
+            "dec6_floor": "0.001674",
+            "dec6_ceil": "0.001675"
+          }
+        },
+        {
+          "primes": [
+            149,
+            223,
+            2591
+          ],
+          "dirs": [
+            13,
+            22,
+            8
+          ],
+          "unif_count": 78654240,
+          "unif_frac": {
+            "num": "1",
+            "den": "840",
+            "exact": "1/840",
+            "dec6_floor": "0.001190",
+            "dec6_ceil": "0.001191"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "7525",
+            "exact": "13/7525",
+            "dec6_floor": "0.001727",
+            "dec6_ceil": "0.001728"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            2221
+          ],
+          "dirs": [
+            13,
+            30,
+            10
+          ],
+          "unif_count": 68822460,
+          "unif_frac": {
+            "num": "1",
+            "den": "960",
+            "exact": "1/960",
+            "dec6_floor": "0.001041",
+            "dec6_ceil": "0.001042"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "1075",
+            "exact": "1/1075",
+            "dec6_floor": "0.000930",
+            "dec6_ceil": "0.000931"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481,
+            1999
+          ],
+          "dirs": [
+            22,
+            26,
+            23
+          ],
+          "unif_count": 61175520,
+          "unif_frac": {
+            "num": "1",
+            "den": "1080",
+            "exact": "1/1080",
+            "dec6_floor": "0.000925",
+            "dec6_ceil": "0.000926"
+          },
+          "surv_frac": {
+            "num": "161",
+            "den": "145125",
+            "exact": "161/145125",
+            "dec6_floor": "0.001109",
+            "dec6_ceil": "0.001110"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1259
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 60725700,
+          "unif_frac": {
+            "num": "1",
+            "den": "1088",
+            "exact": "1/1088",
+            "dec6_floor": "0.000919",
+            "dec6_ceil": "0.000920"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "3655",
+            "exact": "3/3655",
+            "dec6_floor": "0.000820",
+            "dec6_ceil": "0.000821"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            1259
+          ],
+          "dirs": [
+            22,
+            30,
+            23
+          ],
+          "unif_count": 40483800,
+          "unif_frac": {
+            "num": "1",
+            "den": "1632",
+            "exact": "1/1632",
+            "dec6_floor": "0.000612",
+            "dec6_ceil": "0.000613"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "3655",
+            "exact": "1/3655",
+            "dec6_floor": "0.000273",
+            "dec6_ceil": "0.000274"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            2591
+          ],
+          "dirs": [
+            22,
+            30,
+            8
+          ],
+          "unif_count": 39327120,
+          "unif_frac": {
+            "num": "1",
+            "den": "1680",
+            "exact": "1/1680",
+            "dec6_floor": "0.000595",
+            "dec6_ceil": "0.000596"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "112875",
+            "exact": "79/112875",
+            "dec6_floor": "0.000699",
+            "dec6_ceil": "0.000700"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            1999
+          ],
+          "dirs": [
+            13,
+            30,
+            23
+          ],
+          "unif_count": 38234700,
+          "unif_frac": {
+            "num": "1",
+            "den": "1728",
+            "exact": "1/1728",
+            "dec6_floor": "0.000578",
+            "dec6_ceil": "0.000579"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "1935",
+            "exact": "1/1935",
+            "dec6_floor": "0.000516",
+            "dec6_ceil": "0.000517"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1999
+          ],
+          "dirs": [
+            22,
+            23,
+            23
+          ],
+          "unif_count": 35985600,
+          "unif_frac": {
+            "num": "1",
+            "den": "1836",
+            "exact": "1/1836",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1999,
+            2591
+          ],
+          "dirs": [
+            22,
+            23,
+            8
+          ],
+          "unif_count": 34957440,
+          "unif_frac": {
+            "num": "1",
+            "den": "1890",
+            "exact": "1/1890",
+            "dec6_floor": "0.000529",
+            "dec6_ceil": "0.000530"
+          },
+          "surv_frac": {
+            "num": "643",
+            "den": "1015875",
+            "exact": "643/1015875",
+            "dec6_floor": "0.000632",
+            "dec6_ceil": "0.000633"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481,
+            1999
+          ],
+          "dirs": [
+            30,
+            26,
+            23
+          ],
+          "unif_count": 30587760,
+          "unif_frac": {
+            "num": "1",
+            "den": "2160",
+            "exact": "1/2160",
+            "dec6_floor": "0.000462",
+            "dec6_ceil": "0.000463"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "145125",
+            "exact": "79/145125",
+            "dec6_floor": "0.000544",
+            "dec6_ceil": "0.000545"
+          }
+        },
+        {
+          "primes": [
+            149,
+            593,
+            2591
+          ],
+          "dirs": [
+            13,
+            30,
+            8
+          ],
+          "unif_count": 29495340,
+          "unif_frac": {
+            "num": "1",
+            "den": "2240",
+            "exact": "1/2240",
+            "dec6_floor": "0.000446",
+            "dec6_ceil": "0.000447"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "7525",
+            "exact": "3/7525",
+            "dec6_floor": "0.000398",
+            "dec6_ceil": "0.000399"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481,
+            2221
+          ],
+          "dirs": [
+            13,
+            26,
+            10
+          ],
+          "unif_count": 27528984,
+          "unif_frac": {
+            "num": "1",
+            "den": "2400",
+            "exact": "1/2400",
+            "dec6_floor": "0.000416",
+            "dec6_ceil": "0.000417"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "26875",
+            "exact": "11/26875",
+            "dec6_floor": "0.000409",
+            "dec6_ceil": "0.000410"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1481
+          ],
+          "dirs": [
+            13,
+            23,
+            26
+          ],
+          "unif_count": 24290280,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1481
+          ],
+          "dirs": [
+            30,
+            23,
+            26
+          ],
+          "unif_count": 24290280,
+          "unif_frac": {
+            "num": "1",
+            "den": "2720",
+            "exact": "1/2720",
+            "dec6_floor": "0.000367",
+            "dec6_ceil": "0.000368"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "18275",
+            "exact": "3/18275",
+            "dec6_floor": "0.000164",
+            "dec6_ceil": "0.000165"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481,
+            2591
+          ],
+          "dirs": [
+            30,
+            26,
+            8
+          ],
+          "unif_count": 23596272,
+          "unif_frac": {
+            "num": "1",
+            "den": "2800",
+            "exact": "1/2800",
+            "dec6_floor": "0.000357",
+            "dec6_ceil": "0.000358"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "188125",
+            "exact": "79/188125",
+            "dec6_floor": "0.000419",
+            "dec6_ceil": "0.000420"
+          }
+        },
+        {
+          "primes": [
+            223,
+            593,
+            2221
+          ],
+          "dirs": [
+            22,
+            30,
+            10
+          ],
+          "unif_count": 22940820,
+          "unif_frac": {
+            "num": "1",
+            "den": "2880",
+            "exact": "1/2880",
+            "dec6_floor": "0.000347",
+            "dec6_ceil": "0.000348"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1999,
+            2221
+          ],
+          "dirs": [
+            22,
+            23,
+            10
+          ],
+          "unif_count": 20391840,
+          "unif_frac": {
+            "num": "1",
+            "den": "3240",
+            "exact": "1/3240",
+            "dec6_floor": "0.000308",
+            "dec6_ceil": "0.000309"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            1999
+          ],
+          "dirs": [
+            13,
+            23,
+            23
+          ],
+          "unif_count": 17992800,
+          "unif_frac": {
+            "num": "1",
+            "den": "3672",
+            "exact": "1/3672",
+            "dec6_floor": "0.000272",
+            "dec6_ceil": "0.000273"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "32895",
+            "exact": "13/32895",
+            "dec6_floor": "0.000395",
+            "dec6_ceil": "0.000396"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            2221
+          ],
+          "dirs": [
+            13,
+            23,
+            10
+          ],
+          "unif_count": 16193520,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "91375",
+            "exact": "33/91375",
+            "dec6_floor": "0.000361",
+            "dec6_ceil": "0.000362"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            1481
+          ],
+          "dirs": [
+            22,
+            23,
+            26
+          ],
+          "unif_count": 16193520,
+          "unif_frac": {
+            "num": "1",
+            "den": "4080",
+            "exact": "1/4080",
+            "dec6_floor": "0.000245",
+            "dec6_ceil": "0.000246"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "91375",
+            "exact": "11/91375",
+            "dec6_floor": "0.000120",
+            "dec6_ceil": "0.000121"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481,
+            2591
+          ],
+          "dirs": [
+            22,
+            26,
+            8
+          ],
+          "unif_count": 15730848,
+          "unif_frac": {
+            "num": "1",
+            "den": "4200",
+            "exact": "1/4200",
+            "dec6_floor": "0.000238",
+            "dec6_ceil": "0.000239"
+          },
+          "surv_frac": {
+            "num": "23",
+            "den": "80625",
+            "exact": "23/80625",
+            "dec6_floor": "0.000285",
+            "dec6_ceil": "0.000286"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481,
+            1999
+          ],
+          "dirs": [
+            13,
+            26,
+            23
+          ],
+          "unif_count": 15293880,
+          "unif_frac": {
+            "num": "1",
+            "den": "4320",
+            "exact": "1/4320",
+            "dec6_floor": "0.000231",
+            "dec6_ceil": "0.000232"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "48375",
+            "exact": "11/48375",
+            "dec6_floor": "0.000227",
+            "dec6_ceil": "0.000228"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1259,
+            2591
+          ],
+          "dirs": [
+            13,
+            23,
+            8
+          ],
+          "unif_count": 13880160,
+          "unif_frac": {
+            "num": "1",
+            "den": "4760",
+            "exact": "1/4760",
+            "dec6_floor": "0.000210",
+            "dec6_ceil": "0.000211"
+          },
+          "surv_frac": {
+            "num": "521",
+            "den": "1918875",
+            "exact": "521/1918875",
+            "dec6_floor": "0.000271",
+            "dec6_ceil": "0.000272"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1481,
+            2221
+          ],
+          "dirs": [
+            30,
+            26,
+            10
+          ],
+          "unif_count": 13764492,
+          "unif_frac": {
+            "num": "1",
+            "den": "4800",
+            "exact": "1/4800",
+            "dec6_floor": "0.000208",
+            "dec6_ceil": "0.000209"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1481,
+            2591
+          ],
+          "dirs": [
+            13,
+            26,
+            8
+          ],
+          "unif_count": 11798136,
+          "unif_frac": {
+            "num": "1",
+            "den": "5600",
+            "exact": "1/5600",
+            "dec6_floor": "0.000178",
+            "dec6_ceil": "0.000179"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "188125",
+            "exact": "33/188125",
+            "dec6_floor": "0.000175",
+            "dec6_ceil": "0.000176"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            2221
+          ],
+          "dirs": [
+            22,
+            23,
+            10
+          ],
+          "unif_count": 10795680,
+          "unif_frac": {
+            "num": "1",
+            "den": "6120",
+            "exact": "1/6120",
+            "dec6_floor": "0.000163",
+            "dec6_ceil": "0.000164"
+          },
+          "surv_frac": {
+            "num": "9",
+            "den": "91375",
+            "exact": "9/91375",
+            "dec6_floor": "0.000098",
+            "dec6_ceil": "0.000099"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1999,
+            2221
+          ],
+          "dirs": [
+            13,
+            23,
+            10
+          ],
+          "unif_count": 10195920,
+          "unif_frac": {
+            "num": "1",
+            "den": "6480",
+            "exact": "1/6480",
+            "dec6_floor": "0.000154",
+            "dec6_ceil": "0.000155"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "5375",
+            "exact": "1/5375",
+            "dec6_floor": "0.000186",
+            "dec6_ceil": "0.000187"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1259,
+            2591
+          ],
+          "dirs": [
+            22,
+            23,
+            8
+          ],
+          "unif_count": 9253440,
+          "unif_frac": {
+            "num": "1",
+            "den": "7140",
+            "exact": "1/7140",
+            "dec6_floor": "0.000140",
+            "dec6_ceil": "0.000141"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "127925",
+            "exact": "13/127925",
+            "dec6_floor": "0.000101",
+            "dec6_ceil": "0.000102"
+          }
+        },
+        {
+          "primes": [
+            223,
+            1481,
+            2221
+          ],
+          "dirs": [
+            22,
+            26,
+            10
+          ],
+          "unif_count": 9176328,
+          "unif_frac": {
+            "num": "1",
+            "den": "7200",
+            "exact": "1/7200",
+            "dec6_floor": "0.000138",
+            "dec6_ceil": "0.000139"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "26875",
+            "exact": "3/26875",
+            "dec6_floor": "0.000111",
+            "dec6_ceil": "0.000112"
+          }
+        },
+        {
+          "primes": [
+            149,
+            1999,
+            2591
+          ],
+          "dirs": [
+            13,
+            23,
+            8
+          ],
+          "unif_count": 8739360,
+          "unif_frac": {
+            "num": "1",
+            "den": "7560",
+            "exact": "1/7560",
+            "dec6_floor": "0.000132",
+            "dec6_ceil": "0.000133"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "67725",
+            "exact": "13/67725",
+            "dec6_floor": "0.000191",
+            "dec6_ceil": "0.000192"
+          }
+        },
+        {
+          "primes": [
+            149,
+            2221,
+            2591
+          ],
+          "dirs": [
+            13,
+            10,
+            8
+          ],
+          "unif_count": 7865424,
+          "unif_frac": {
+            "num": "1",
+            "den": "8400",
+            "exact": "1/8400",
+            "dec6_floor": "0.000119",
+            "dec6_ceil": "0.000120"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "188125",
+            "exact": "33/188125",
+            "dec6_floor": "0.000175",
+            "dec6_ceil": "0.000176"
+          }
+        },
+        {
+          "primes": [
+            223,
+            2221,
+            2591
+          ],
+          "dirs": [
+            22,
+            10,
+            8
+          ],
+          "unif_count": 5243616,
+          "unif_frac": {
+            "num": "1",
+            "den": "12600",
+            "exact": "1/12600",
+            "dec6_floor": "0.000079",
+            "dec6_ceil": "0.000080"
+          },
+          "surv_frac": {
+            "num": "9",
+            "den": "188125",
+            "exact": "9/188125",
+            "dec6_floor": "0.000047",
+            "dec6_ceil": "0.000048"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            1999
+          ],
+          "dirs": [
+            30,
+            23,
+            23
+          ],
+          "unif_count": 4498200,
+          "unif_frac": {
+            "num": "1",
+            "den": "14688",
+            "exact": "1/14688",
+            "dec6_floor": "0.000068",
+            "dec6_ceil": "0.000069"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "32895",
+            "exact": "1/32895",
+            "dec6_floor": "0.000030",
+            "dec6_ceil": "0.000031"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1999,
+            2591
+          ],
+          "dirs": [
+            30,
+            23,
+            8
+          ],
+          "unif_count": 4369680,
+          "unif_frac": {
+            "num": "1",
+            "den": "15120",
+            "exact": "1/15120",
+            "dec6_floor": "0.000066",
+            "dec6_ceil": "0.000067"
+          },
+          "surv_frac": {
+            "num": "79",
+            "den": "1015875",
+            "exact": "79/1015875",
+            "dec6_floor": "0.000077",
+            "dec6_ceil": "0.000078"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            2221
+          ],
+          "dirs": [
+            30,
+            23,
+            10
+          ],
+          "unif_count": 4048380,
+          "unif_frac": {
+            "num": "1",
+            "den": "16320",
+            "exact": "1/16320",
+            "dec6_floor": "0.000061",
+            "dec6_ceil": "0.000062"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "18275",
+            "exact": "1/18275",
+            "dec6_floor": "0.000054",
+            "dec6_ceil": "0.000055"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            2221,
+            2591
+          ],
+          "dirs": [
+            26,
+            10,
+            8
+          ],
+          "unif_count": 3932712,
+          "unif_frac": {
+            "num": "1",
+            "den": "16800",
+            "exact": "1/16800",
+            "dec6_floor": "0.000059",
+            "dec6_ceil": "0.000060"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "188125",
+            "exact": "11/188125",
+            "dec6_floor": "0.000058",
+            "dec6_ceil": "0.000059"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1259,
+            2591
+          ],
+          "dirs": [
+            30,
+            23,
+            8
+          ],
+          "unif_count": 3470040,
+          "unif_frac": {
+            "num": "1",
+            "den": "19040",
+            "exact": "1/19040",
+            "dec6_floor": "0.000052",
+            "dec6_ceil": "0.000053"
+          },
+          "surv_frac": {
+            "num": "3",
+            "den": "127925",
+            "exact": "3/127925",
+            "dec6_floor": "0.000023",
+            "dec6_ceil": "0.000024"
+          }
+        },
+        {
+          "primes": [
+            593,
+            1999,
+            2221
+          ],
+          "dirs": [
+            30,
+            23,
+            10
+          ],
+          "unif_count": 2548980,
+          "unif_frac": {
+            "num": "1",
+            "den": "25920",
+            "exact": "1/25920",
+            "dec6_floor": "0.000038",
+            "dec6_ceil": "0.000039"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "48375",
+            "exact": "1/48375",
+            "dec6_floor": "0.000020",
+            "dec6_ceil": "0.000021"
+          }
+        },
+        {
+          "primes": [
+            593,
+            2221,
+            2591
+          ],
+          "dirs": [
+            30,
+            10,
+            8
+          ],
+          "unif_count": 1966356,
+          "unif_frac": {
+            "num": "1",
+            "den": "33600",
+            "exact": "1/33600",
+            "dec6_floor": "0.000029",
+            "dec6_ceil": "0.000030"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "37625",
+            "exact": "1/37625",
+            "dec6_floor": "0.000026",
+            "dec6_ceil": "0.000027"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            2221,
+            2591
+          ],
+          "dirs": [
+            23,
+            10,
+            8
+          ],
+          "unif_count": 1850688,
+          "unif_frac": {
+            "num": "1",
+            "den": "35700",
+            "exact": "1/35700",
+            "dec6_floor": "0.000028",
+            "dec6_ceil": "0.000029"
+          },
+          "surv_frac": {
+            "num": "97",
+            "den": "3198125",
+            "exact": "97/3198125",
+            "dec6_floor": "0.000030",
+            "dec6_ceil": "0.000031"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            1999
+          ],
+          "dirs": [
+            23,
+            26,
+            23
+          ],
+          "unif_count": 1799280,
+          "unif_frac": {
+            "num": "1",
+            "den": "36720",
+            "exact": "1/36720",
+            "dec6_floor": "0.000027",
+            "dec6_ceil": "0.000028"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "822375",
+            "exact": "11/822375",
+            "dec6_floor": "0.000013",
+            "dec6_ceil": "0.000014"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999,
+            2591
+          ],
+          "dirs": [
+            26,
+            23,
+            8
+          ],
+          "unif_count": 1747872,
+          "unif_frac": {
+            "num": "1",
+            "den": "37800",
+            "exact": "1/37800",
+            "dec6_floor": "0.000026",
+            "dec6_ceil": "0.000027"
+          },
+          "surv_frac": {
+            "num": "23",
+            "den": "725625",
+            "exact": "23/725625",
+            "dec6_floor": "0.000031",
+            "dec6_ceil": "0.000032"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            2221
+          ],
+          "dirs": [
+            23,
+            26,
+            10
+          ],
+          "unif_count": 1619352,
+          "unif_frac": {
+            "num": "1",
+            "den": "40800",
+            "exact": "1/40800",
+            "dec6_floor": "0.000024",
+            "dec6_ceil": "0.000025"
+          },
+          "surv_frac": {
+            "num": "11",
+            "den": "456875",
+            "exact": "11/456875",
+            "dec6_floor": "0.000024",
+            "dec6_ceil": "0.000025"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1481,
+            2591
+          ],
+          "dirs": [
+            23,
+            26,
+            8
+          ],
+          "unif_count": 1388016,
+          "unif_frac": {
+            "num": "1",
+            "den": "47600",
+            "exact": "1/47600",
+            "dec6_floor": "0.000021",
+            "dec6_ceil": "0.000022"
+          },
+          "surv_frac": {
+            "num": "33",
+            "den": "3198125",
+            "exact": "33/3198125",
+            "dec6_floor": "0.000010",
+            "dec6_ceil": "0.000011"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999,
+            2221
+          ],
+          "dirs": [
+            23,
+            23,
+            10
+          ],
+          "unif_count": 1199520,
+          "unif_frac": {
+            "num": "1",
+            "den": "55080",
+            "exact": "1/55080",
+            "dec6_floor": "0.000018",
+            "dec6_ceil": "0.000019"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "91375",
+            "exact": "1/91375",
+            "dec6_floor": "0.000010",
+            "dec6_ceil": "0.000011"
+          }
+        },
+        {
+          "primes": [
+            1259,
+            1999,
+            2591
+          ],
+          "dirs": [
+            23,
+            23,
+            8
+          ],
+          "unif_count": 1028160,
+          "unif_frac": {
+            "num": "1",
+            "den": "64260",
+            "exact": "1/64260",
+            "dec6_floor": "0.000015",
+            "dec6_ceil": "0.000016"
+          },
+          "surv_frac": {
+            "num": "13",
+            "den": "1151325",
+            "exact": "13/1151325",
+            "dec6_floor": "0.000011",
+            "dec6_ceil": "0.000012"
+          }
+        },
+        {
+          "primes": [
+            1481,
+            1999,
+            2221
+          ],
+          "dirs": [
+            26,
+            23,
+            10
+          ],
+          "unif_count": 1019592,
+          "unif_frac": {
+            "num": "1",
+            "den": "64800",
+            "exact": "1/64800",
+            "dec6_floor": "0.000015",
+            "dec6_ceil": "0.000016"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "80625",
+            "exact": "1/80625",
+            "dec6_floor": "0.000012",
+            "dec6_ceil": "0.000013"
+          }
+        },
+        {
+          "primes": [
+            1999,
+            2221,
+            2591
+          ],
+          "dirs": [
+            23,
+            10,
+            8
+          ],
+          "unif_count": 582624,
+          "unif_frac": {
+            "num": "1",
+            "den": "113400",
+            "exact": "1/113400",
+            "dec6_floor": "0.000008",
+            "dec6_ceil": "0.000009"
+          },
+          "surv_frac": {
+            "num": "1",
+            "den": "188125",
+            "exact": "1/188125",
+            "dec6_floor": "0.000005",
+            "dec6_ceil": "0.000006"
+          }
+        }
+      ]
+    }
+  }
+}

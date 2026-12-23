@@ -1,0 +1,121 @@
+{
+  "task": "Wave 22C-02: Portable replay_quick.sh Verification & Euler Majorant Floor Cross-Audit",
+  "source_package": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/",
+  "clean_copy": "/working_dir/c_cf6924f734146b76/ext_audit_pkg_clean/",
+  "date_utc": "2026-12-22",
+  "replay_quick_verification": {
+    "sha256sums_file": "SHA256SUMS.txt",
+    "sha256sums_entries_total": 422,
+    "sha256sums_entries_passed": 422,
+    "unmodified_run_exit_code": 127,
+    "unmodified_run_note": "replay_quick.sh line 6 invokes 'python -O' instead of 'python3 -O'; fails with 'python: command not found' on environments without a python symlink (sha256sum on line 5 passed first).",
+    "shim_run_exit_code": 0,
+    "shim_run_marker": "QUICK_REPLAY_PASS",
+    "diff_vs_packaged_quick_replay_log": "Identical except for Root staging path (<replay-root>/... vs /working_dir/c_cf6924f734146b76/ext_audit_pkg_clean/...).",
+    "checks_passed_in_replay": [
+      "SHA256SUMS.txt (422/422 OK)",
+      "pencil_q29.py (30 physical full-order primes, 841/841 points)",
+      "check_q29_five.py (PASS q29 finite five rows)",
+      "check_weighted.py (PASS 24576 exact fractional vector checks)",
+      "majorant_floor.py (t=2,3,4 output verified)",
+      "synthesis.py (exact numerator assertions PASS)",
+      "verify_lp.py (9/9 deltas minslack=0 exact producer match True)",
+      "verify_survivor.py (6/6 deltas PASS, 16128 columns each)",
+      "verify_v20_hardened.py (5/5 artifacts, 32/32 files, 1152 strict ledger rows)",
+      "test_hardened.py (PASS 19 negative tests)"
+    ]
+  },
+  "euler_majorant_floor_audit": {
+    "script": "w21audit/work/weighted_collision/majorant_floor.py",
+    "proof_doc": "w21audit/work/weighted_collision/PROOF.md",
+    "interval": [15187, 30000],
+    "scale": "10^12",
+    "results": {
+      "t2": {
+        "script_low_int_1e12": 172047476681,
+        "script_low_decimal": "0.172047476681",
+        "exact_pref_binned_decimal": "0.172047476689",
+        "exact_unbinned_sum_decimal": "0.180812863082",
+        "strictly_gt_0_172047": true,
+        "strictly_gt_0_10_suffix": true
+      },
+      "t3": {
+        "script_low_int_1e12": 1152044810884,
+        "script_low_decimal": "1.152044810884",
+        "exact_pref_binned_decimal": "1.152044810891",
+        "exact_unbinned_sum_decimal": "1.245362661031",
+        "script_strictly_gt_1_152045": false,
+        "script_rounds_to_1_152045_at_6dp": true,
+        "unbinned_strictly_gt_1_152045": true,
+        "strictly_gt_0_10_suffix": true
+      },
+      "t4": {
+        "script_low_int_1e12": 5142276327960384,
+        "script_low_decimal": "5142.276327960384",
+        "exact_pref_binned_decimal": "5142.276327960392",
+        "exact_unbinned_sum_decimal": "5729.421314728643",
+        "script_strictly_gt_5142_276328": false,
+        "script_rounds_to_5142_276328_at_6dp": true,
+        "unbinned_strictly_gt_5142_276328": true,
+        "strictly_gt_0_10_suffix": true
+      }
+    },
+    "note": "Values are lower bounds on the analytic Euler-product upper-envelope formula over [15187, 30000], not lower bounds on actual charges. All three exceed the ~0.10 wheel suffix, confirming the generic higher-moment Euler product cannot replace the W19 suffix."
+  },
+  "robust_schedule_dp_audit": {
+    "script": "w21audit/work/schedule/robust_schedule.py",
+    "primes_count": 1763,
+    "prime_range": "[29, 15187)",
+    "delta_grid": "{k/200 : k=1..100}",
+    "baseline_numerator_1e24": 2839098056212535176474457,
+    "baseline_ceil6": "2.839099",
+    "power_1": {
+      "total_numerator_1e24": 2839098056212535176474457,
+      "total_ceil6": "2.839099",
+      "delta_0_15_strict_wins": 1763,
+      "ties": 0,
+      "losses": 0,
+      "changed_count": 0
+    },
+    "power_2": {
+      "total_numerator_1e24": 2839098056212535176474457,
+      "total_ceil6": "2.839099",
+      "delta_0_15_strict_wins": 1763,
+      "ties": 0,
+      "losses": 0,
+      "changed_count": 0
+    }
+  },
+  "synthesis_audit": {
+    "script": "w21audit/work/synthesis.py",
+    "scale": "10^24",
+    "w20_model_a_supplied": {
+      "exact_numerator": 2839098056212535176474457,
+      "ceil6": "2.839099",
+      "matches_rebuilt_component_sum": true
+    },
+    "model_a_new_joint_head_only": {
+      "exact_numerator": 2768997499022973359713095,
+      "ceil6": "2.768998"
+    },
+    "model_a_stratified_directional_and_new_joint_head": {
+      "exact_numerator": 2703575968196257434658833,
+      "ceil6": "2.703576"
+    },
+    "model_b_new_joint_head_and_suffix_transfer": {
+      "exact_numerator": 2716192230234441876565133,
+      "ceil6": "2.716193"
+    }
+  },
+  "q_le_97_head_check": {
+    "q_le_7_oldhead": "0.563918124",
+    "q_le_7_new_joint_head": "0.493817566",
+    "q_11_to_23": "0.353001333",
+    "q_29_to_97_16_primes": "0.444847673",
+    "q_le_97_w20_supplied": "1.361767129",
+    "q_le_97_with_new_joint_head": "1.291666572",
+    "q_le_97_even_minus_all_model_a_strat_and_dir_savings": "1.226245041",
+    "exceeds_1_0": true
+  },
+  "overall_status": "PASS_WITH_MINOR_NOTES"
+}

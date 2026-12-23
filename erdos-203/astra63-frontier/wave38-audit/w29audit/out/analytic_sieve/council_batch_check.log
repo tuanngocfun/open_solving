@@ -1,0 +1,13 @@
+59 58 prime/order finite debit floor PASS 910000485222957209
+233 232 prime/order finite debit floor PASS 663617221819491895
+349 348 prime/order finite debit floor PASS 707632365048254359
+523 522 prime/order finite debit floor PASS 565628290588052477
+1103 551 prime/order finite debit floor PASS 400448033303805121
+929 928 prime/order finite debit floor PASS 413565387589205567
+2089 1044 prime/order finite debit floor PASS 517238126861440547
+1277 1276 prime/order finite debit floor PASS 466104234471744897
+1451 1450 prime/order finite debit floor PASS 411449190854284097
+1567 1566 prime/order finite debit floor PASS 393667384439011487
+TOTAL 5449350720198247656 2450534664916736781 5449350720198247661
+prefix 988474967898664818109913 global conservative 2328814647144595545915752 global tightened archive suffix 2323833265210331850183080 global fresh suffix 2323833265210098180870209
+PASS, conditional inherited envelope; no global theorem

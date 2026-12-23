@@ -1,0 +1,630 @@
+{
+  "wave": "Wave 22A-04",
+  "scope": "Cross-Audit q=29 30-Prime Counterexample (Pure/Noncube) & Cube 123,268 GMP Census (strictly separated models)",
+  "audited_root": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work",
+  "model_separation_note": "Pure/Noncube (q=29 30-prime counterexample on mod-144/385 periodic model) and Cube (hybrid cube census 1..225,000) are strictly separated and must not be merged.",
+  "pure_noncube_collision_audit": {
+    "model": "Pure/Noncube (finite periodic mod-144 / B0b wheel gcd(p,385)=1, e%24!=0, e<=5,000,000)",
+    "script_path": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/collision/pencil_q29.py",
+    "log_path": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/collision/pencil_q29.log",
+    "python_O_rerun_stdout": "PASS: 30 physical full-order primes, 841/841 points, L= 392352256296000",
+    "log_exact_match": true,
+    "q": 29,
+    "num_primes": 30,
+    "num_distinct_primes": 30,
+    "num_anchors": 8,
+    "anchors": [
+      5,
+      7,
+      13,
+      17,
+      19,
+      37,
+      73,
+      97
+    ],
+    "disjoint_from_anchors": true,
+    "all_30_prime": true,
+    "all_30_full_joint_order": true,
+    "all_30_pass_stage_branch_wheel": true,
+    "max_e": 195750,
+    "min_e": 58,
+    "slopes_covered_count": 30,
+    "prior_lattice_L": 392352256296000,
+    "prior_lattice_L_factorization": {
+      "2": 6,
+      "3": 4,
+      "5": 3,
+      "7": 2,
+      "11": 1,
+      "13": 2,
+      "17": 2,
+      "23": 1
+    },
+    "L_divisible_by_144": true,
+    "L_not_divisible_by_q": true,
+    "anchors_fixed_by_L": true,
+    "crt_modulus_digits": 127,
+    "crt_m_congruent_minus_1_mod_all_30_primes": true,
+    "crt_m_congruent_1_mod_all_8_anchors": true,
+    "covered_points": 841,
+    "total_points_in_fibre": 841,
+    "multiplicity_histogram_on_841_points": {
+      "1": 840,
+      "30": 1
+    },
+    "prime_details": [
+      {
+        "slope": "0",
+        "p": 51157,
+        "e_equals_p_minus_1": 51156,
+        "d_equals_e_div_q": 1764,
+        "prime_factors_of_e": [
+          2,
+          3,
+          7,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "1",
+        "p": 9803,
+        "e_equals_p_minus_1": 9802,
+        "d_equals_e_div_q": 338,
+        "prime_factors_of_e": [
+          2,
+          13,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 10,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "2",
+        "p": 1277,
+        "e_equals_p_minus_1": 1276,
+        "d_equals_e_div_q": 44,
+        "prime_factors_of_e": [
+          2,
+          11,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 4,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "3",
+        "p": 1567,
+        "e_equals_p_minus_1": 1566,
+        "d_equals_e_div_q": 54,
+        "prime_factors_of_e": [
+          2,
+          3,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 6,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "4",
+        "p": 7309,
+        "e_equals_p_minus_1": 7308,
+        "d_equals_e_div_q": 252,
+        "prime_factors_of_e": [
+          2,
+          3,
+          7,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "5",
+        "p": 8933,
+        "e_equals_p_minus_1": 8932,
+        "d_equals_e_div_q": 308,
+        "prime_factors_of_e": [
+          2,
+          7,
+          11,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 4,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "6",
+        "p": 104053,
+        "e_equals_p_minus_1": 104052,
+        "d_equals_e_div_q": 3588,
+        "prime_factors_of_e": [
+          2,
+          3,
+          13,
+          23,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "7",
+        "p": 523,
+        "e_equals_p_minus_1": 522,
+        "d_equals_e_div_q": 18,
+        "prime_factors_of_e": [
+          2,
+          3,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 18,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "8",
+        "p": 16763,
+        "e_equals_p_minus_1": 16762,
+        "d_equals_e_div_q": 578,
+        "prime_factors_of_e": [
+          2,
+          17,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 10,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "9",
+        "p": 9397,
+        "e_equals_p_minus_1": 9396,
+        "d_equals_e_div_q": 324,
+        "prime_factors_of_e": [
+          2,
+          3,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "10",
+        "p": 1451,
+        "e_equals_p_minus_1": 1450,
+        "d_equals_e_div_q": 50,
+        "prime_factors_of_e": [
+          2,
+          5,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 10,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "11",
+        "p": 1973,
+        "e_equals_p_minus_1": 1972,
+        "d_equals_e_div_q": 68,
+        "prime_factors_of_e": [
+          2,
+          17,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 4,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "12",
+        "p": 2437,
+        "e_equals_p_minus_1": 2436,
+        "d_equals_e_div_q": 84,
+        "prime_factors_of_e": [
+          2,
+          3,
+          7,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "13",
+        "p": 1741,
+        "e_equals_p_minus_1": 1740,
+        "d_equals_e_div_q": 60,
+        "prime_factors_of_e": [
+          2,
+          3,
+          5,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "14",
+        "p": 929,
+        "e_equals_p_minus_1": 928,
+        "d_equals_e_div_q": 32,
+        "prime_factors_of_e": [
+          2,
+          29
+        ],
+        "v_2_of_e": 5,
+        "e_mod_24": 16,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "15",
+        "p": 109621,
+        "e_equals_p_minus_1": 109620,
+        "d_equals_e_div_q": 3780,
+        "prime_factors_of_e": [
+          2,
+          3,
+          5,
+          7,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "16",
+        "p": 25579,
+        "e_equals_p_minus_1": 25578,
+        "d_equals_e_div_q": 882,
+        "prime_factors_of_e": [
+          2,
+          3,
+          7,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 18,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "17",
+        "p": 4931,
+        "e_equals_p_minus_1": 4930,
+        "d_equals_e_div_q": 170,
+        "prime_factors_of_e": [
+          2,
+          5,
+          17,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 10,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "18",
+        "p": 195751,
+        "e_equals_p_minus_1": 195750,
+        "d_equals_e_div_q": 6750,
+        "prime_factors_of_e": [
+          2,
+          3,
+          5,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 6,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "19",
+        "p": 11311,
+        "e_equals_p_minus_1": 11310,
+        "d_equals_e_div_q": 390,
+        "prime_factors_of_e": [
+          2,
+          3,
+          5,
+          13,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 6,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "20",
+        "p": 103357,
+        "e_equals_p_minus_1": 103356,
+        "d_equals_e_div_q": 3564,
+        "prime_factors_of_e": [
+          2,
+          3,
+          11,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "21",
+        "p": 59,
+        "e_equals_p_minus_1": 58,
+        "d_equals_e_div_q": 2,
+        "prime_factors_of_e": [
+          2,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 10,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "22",
+        "p": 11369,
+        "e_equals_p_minus_1": 11368,
+        "d_equals_e_div_q": 392,
+        "prime_factors_of_e": [
+          2,
+          7,
+          29
+        ],
+        "v_2_of_e": 3,
+        "e_mod_24": 16,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "23",
+        "p": 9281,
+        "e_equals_p_minus_1": 9280,
+        "d_equals_e_div_q": 320,
+        "prime_factors_of_e": [
+          2,
+          5,
+          29
+        ],
+        "v_2_of_e": 6,
+        "e_mod_24": 16,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "24",
+        "p": 179453,
+        "e_equals_p_minus_1": 179452,
+        "d_equals_e_div_q": 6188,
+        "prime_factors_of_e": [
+          2,
+          7,
+          13,
+          17,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 4,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "25",
+        "p": 41413,
+        "e_equals_p_minus_1": 41412,
+        "d_equals_e_div_q": 1428,
+        "prime_factors_of_e": [
+          2,
+          3,
+          7,
+          17,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "26",
+        "p": 349,
+        "e_equals_p_minus_1": 348,
+        "d_equals_e_div_q": 12,
+        "prime_factors_of_e": [
+          2,
+          3,
+          29
+        ],
+        "v_2_of_e": 2,
+        "e_mod_24": 12,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "27",
+        "p": 233,
+        "e_equals_p_minus_1": 232,
+        "d_equals_e_div_q": 8,
+        "prime_factors_of_e": [
+          2,
+          29
+        ],
+        "v_2_of_e": 3,
+        "e_mod_24": 16,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "28",
+        "p": 5801,
+        "e_equals_p_minus_1": 5800,
+        "d_equals_e_div_q": 200,
+        "prime_factors_of_e": [
+          2,
+          5,
+          29
+        ],
+        "v_2_of_e": 3,
+        "e_mod_24": 16,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      },
+      {
+        "slope": "infinity",
+        "p": 143551,
+        "e_equals_p_minus_1": 143550,
+        "d_equals_e_div_q": 4950,
+        "prime_factors_of_e": [
+          2,
+          3,
+          5,
+          11,
+          29
+        ],
+        "v_2_of_e": 1,
+        "e_mod_24": 6,
+        "gcd_p_385": 1,
+        "is_prime": true,
+        "is_full_joint_order": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "cube_gmp_census_audit": {
+    "model": "Cube hybrid model (strictly separate from Pure/Noncube)",
+    "log_files_verified": {
+      "replay_low.log": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/cube/replay_low.log",
+      "delta_225k.log": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/cube/delta_225k.log",
+      "prior_70700.log": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/cube/prior_70700.log",
+      "partition.log": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/cube/partition.log"
+    },
+    "input_files_and_sha256": {
+      "orders_1_35000.txt": {
+        "path": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/cube/orders_1_35000.txt",
+        "sha256": "fe0120182946a50df04f13e1b93338d89459cbbf90ed6af1041640bd08eb5d0f",
+        "matches_replay_low_log": true,
+        "orders": 35000,
+        "prime_rows": 5713
+      },
+      "orders_35001_40000.txt": {
+        "path": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/cube/orders_35001_40000.txt",
+        "sha256": "868c185d10604d53c678f2e066c4f93c1ce23555ae440a7bc4a994e16a308bba",
+        "matches_replay_low_log": true,
+        "orders": 5000,
+        "prime_rows": 730
+      },
+      "prior_70700_orders.txt": {
+        "path": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w21audit/work/cube/prior_70700_orders.txt",
+        "sha256": "34ddb26fab7aebc2ce0fd1fcdaf24fc6e43fa402ff6a4a118d36e0131f4585bc",
+        "matches_prior_70700_log": true,
+        "orders": 70700,
+        "prime_rows": 10661
+      },
+      "w17audit_cube_delta_orders.txt": {
+        "path": "/working_dir/c_f1747e554a7d588a/ext_audit_pkg/w17audit/cube_delta_orders.txt",
+        "sha256": "fed0f23124c3b6131011a5118ad06e36575d6eea7f97f2dcd293597accef42df",
+        "orders": 12568,
+        "prime_rows": 1885
+      }
+    },
+    "order_totals": {
+      "low_1_35000": 35000,
+      "low_35001_40000": 5000,
+      "low_subtotal_le_40000": 40000,
+      "delta_225k": 12568,
+      "prior_70700": 70700,
+      "upper_disjoint_union_40k_225k": 83268,
+      "grand_total_checked_orders": 123268,
+      "matches_expected_123268": true,
+      "all_partitions_pairwise_disjoint": true
+    },
+    "prime_row_totals": {
+      "low_le_40000_distinct_primes": 6443,
+      "low_1_35000_primes": 5713,
+      "low_35001_40000_primes": 730,
+      "prior_70700_primes": 10661,
+      "delta_225k_primes": 1885,
+      "upper_40k_225k_distinct_primes": 12546,
+      "grand_total_distinct_prime_rows": 18989,
+      "matches_expected_18989": true,
+      "low_and_upper_prime_sets_disjoint": true
+    },
+    "prime_square_orders": {
+      "low_35001_40000": 0,
+      "low_1_35000": 0,
+      "delta_225k": 0,
+      "prior_70700": 0,
+      "total": 0
+    },
+    "check_partition_python_O_rerun_stdout": "PASS disjoint exact 70700+12568=83268, row census: 12546",
+    "partition_log_exact_match": true,
+    "gmp_cpp_binary_rerun_in_this_wave": false,
+    "gmp_log_verification_note": "All 4 logs and all 4 order input files (with SHA-256 matches for the 3 hashed logs) were independently inspected and cross-checked. check_partition.py was re-run under python3 -O. The C++ GMP binary (cof) was not re-compiled/re-executed in this read-only audit turn.",
+    "status": "PASS (logs, hashes, partition & arithmetic cross-checked)"
+  }
+}

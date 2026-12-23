@@ -1,0 +1,48 @@
+GATE_UNDER_TEST: /tmp/w30-stock.aXyAAm/hardened_pin_gate_v2_1.py
+GATE_SHA256: d27ff08c77fd0eef58e1fd2b9f9a654a927e9c0147463035bc2d63eb4b996fbf
+| # | Origin | Probe | Category | Result | Detail |
+| --- | --- | --- | --- | --- | --- |
+| 1 | W29-C4 | json_dup_key_nested_array_object | json_parser | BLOCKED | deep.json: duplicate JSON key 'k' |
+| 2 | W29-C4 | json_dup_key_unicode_escape | json_parser | BLOCKED | escape.json: duplicate JSON key 'q' |
+| 3 | W29-C4 | json_sci_notation_float_1e24 | numeric_hygiene | BLOCKED | sci.json: float literal forbidden in JSON: '1e24' |
+| 4 | W29-C4 | json_negative_zero_float | numeric_hygiene | BLOCKED | negzero.json: float literal forbidden in JSON: '-0.0' |
+| 5 | W29-C4 | json_unicode_digit_string_q | numeric_hygiene | BLOCKED | q: non-canonical integer string: '١١' |
+| 6 | W29-C4 | json_fullwidth_digit_string_q | numeric_hygiene | BLOCKED | q: non-canonical integer string: '１１' |
+| 7 | W29-C4 | json_negative_zero_string | numeric_hygiene | BLOCKED | delta_S: non-canonical integer string: '-0' |
+| 8 | W29-C4 | json_leading_zero_string | numeric_hygiene | BLOCKED | q: non-canonical integer string: '011' |
+| 9 | W29-C4 | json_trailing_newline_string | numeric_hygiene | BLOCKED | q: non-canonical integer string: '11\n' |
+| 10 | W29-C4 | json_unvalidated_extra_field_sci_string | numeric_hygiene | BLOCKED | extra.json: unexpected extra key(s) forbidden: ['extra_bound(numeric/sci)'] |
+| 11 | W29-C4 | ast_exec_smuggling | ast_hygiene | BLOCKED | exec_prod.py:2: banned call 'exec' |
+| 12 | W29-C4 | ast_eval_smuggling | ast_hygiene | BLOCKED | eval_prod.py:2: banned call 'eval' |
+| 13 | W29-C4 | ast_dunder_import_smuggling | ast_hygiene | BLOCKED | imp_prod.py:2: banned call '__import__' |
+| 14 | W29-C4 | ast_getattr_smuggling | ast_hygiene | BLOCKED | getattr_prod.py:3: banned call 'getattr' |
+| 15 | W29-C4 | ast_conditional_if_true_raise_stub | ast_hygiene | BLOCKED | if_true_stub.py:1: top-level constant-true raise stub detected |
+| 16 | W29-C4 | ast_raise_inside_function_stub | ast_hygiene | BLOCKED | fn_stub.py:2: function 'compute_stage' is a single-statement raise stub |
+| 17 | W29-C4 | ast_float_constructor_call | ast_hygiene | BLOCKED | float_ctor.py:1: banned call 'float' |
+| 18 | W29-C4 | ast_true_division_operator | ast_hygiene | BLOCKED | truediv.py:2: true division '/' forbidden; use floor division '//' |
+| 19 | W29-C4 | cross_producer_dmax_2000_vs_json_5000 | ast_json_binding | BLOCKED | result_raw_occupancy.json.rows[0]: dmax_declared (5000) != producer AST DMAX (2000) |
+| 20 | W29-C4 | cross_producer_scale_1e23_vs_json_1e24 | ast_json_binding | BLOCKED | result_raw_occupancy.json: scale_S (1000000000000000000000000) != producer AST SCALE_S (100000000000000000000000) |
+| 21 | W29-C4 | json_scale_10e23_vs_default_10e24 | scale_binding | BLOCKED | scale23.json: scale_S mismatch: got 100000000000000000000000, expected 1000000000000000000000000 |
+| 22 | W29-C4 | json_omitted_pass_only_sum_delta_S | summary_binding | BLOCKED | no_pass_sum.json.summary.pass_only_sum_delta_S is required |
+| 23 | W29-C4 | json_mixed_moment_weight_types_when_top_omitted | moment_separation | BLOCKED | mixed_mw.json: top-level moment_weight_type is required |
+| 24 | W29-C4 | json_top_level_family_label_mismatch | moment_separation | BLOCKED | top_fam_mismatch.json: top-level family_label 'w_p' requires moment_weight_type 'w_p', got 'raw_occupancy' |
+| 25 | W29-C4 | json_composite_q_accepted_as_prime | arithmetic_v2 | BLOCKED | composite_q.json.rows[0].q: 15 is composite, not prime |
+| 26 | W29-C4 | json_summary_pass_count_mismatch | summary_binding | BLOCKED | bad_counts.json.summary.pass_count (999) != recomputed (1) |
+| 27 | W29-C4 | cli_main_skips_all_v2_semantic_checks | cli_entrypoint | BLOCKED | REJECTED: expected_row_anchors_by_file is required unless allow_unanchored=True |
+| 28 | W29-C4 | api_default_no_anchors_compensating_delta | arithmetic_v2 | BLOCKED | expected_row_anchors_by_file is required unless allow_unanchored=True |
+| 29 | W30-S2(a) | ast_pow_negative_exp_float | ast_hygiene | BYPASSED | {} |
+| 30 | W30-S2(b) | ast_obfuscated_eval_bytes_chr | ast_hygiene | BYPASSED | {} |
+| 31 | W30-S2(c) | ast_if_not_false_raise_stub | ast_hygiene | BLOCKED | if_not_false_stub.py:1: top-level constant-true raise stub detected |
+| 32 | W30-S2(d) | cross_producer_disguised_scale_1000_x_10e20 | ast_json_binding | BLOCKED | result_raw_occupancy.json: scale_S (1000000000000000000000000) != producer AST SCALE_S (100000000000000000000000) |
+| 33 | W30-S2(e) | cross_producer_dmax_default_func_arg_2000 | ast_json_binding | BYPASSED | {'verdict': 'PASS', 'manifest_pin': '05ed4c0506723157367c35ef5b5f234d5472eeeee26e0f6d3ba94542292b692b', 'file_count': 4, 'result_summaries': {'result_raw_occupa |
+| 34 | W30-S2(f) | bundle_duplicate_q_across_two_json_files | arithmetic_v2 | BLOCKED | expected_row_anchors_by_file is required unless allow_unanchored=True |
+| 35 | W30-S2(g) | json_q_1_and_4_nonprime_accepted | arithmetic_v2 | BLOCKED | q1_q4.json.rows[0].q: must be a prime > 1, got 1 |
+| 36 | W30-S2(h) | json_pass_only_sum_tampered_sum_intact | summary_binding | BLOCKED | tampered_pass_sum.json.summary.pass_only_sum_delta_S (-999) != recomputed pass-only sum (-30) |
+| 37 | W30-S2(i) | bundle_symlink_dir_inside_bundle | inventory_safety | BLOCKED | symlink forbidden inside bundle: /tmp/tmpoc6eubqa/case_symlink_dir/linked_dir |
+| 38 | W30-S2(j) | json_bom_weird_whitespace_in_keys | json_parser | BYPASSED | {'q': 11, '\ufeffq': 99, 'q\xa0': 100, 'scale_S ': '1000000000000000000000000'} |
+| 39 | W30-S2(k) | ast_int_truediv_float_return | ast_hygiene | BYPASSED | {} |
+| 40 | W30-S2(l) | manifest_trailing_spaces_crlf_ambiguity | manifest_parser | BYPASSED | {'producer_stage.py ': 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'} |
+
+W29_C4_SUBSET: total=28 blocked=28 bypassed=0
+W30_S2_NEW_SUBSET: total=12 blocked=6 bypassed=6
+REDTEAM_V2_1_SUMMARY: total=40 blocked=34 bypassed=6

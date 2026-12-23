@@ -1,0 +1,59 @@
+Tôi đã hoàn tất **Wave 30** cho bài toán **Erdős #203** (vẫn **OPEN**, không push GitHub, không nộp ngoài), đóng gói đầy đủ mã nguồn, kết quả kiểm toán và sổ cái số nguyên thuần (`S = 10^24`, `python3 -B -O`, zero floats):
+
+Gói gồm `20` tệp (`112,555` B, SHA-256 `c2b05101c8eb382ed26ff414d9dde602569c26c2ee264bb7c52799327349c6df`), đã qua `WAVE30_LEDGER_VERIFY: PASS` với song ánh `1770/1770` số nguyên tố.
+
+*Lưu ý điều phối*: Hội đồng **W30-C1** đã chạy độc lập bộ 40-probe thực tế; ba luồng kiểm toán còn lại (**Track 2/3 & Tổng hợp sổ cái**) chạm giới hạn 10 hội thoại song song/lượt nên được đối soát trực tiếp bằng script số nguyên thuần từ các tệp JSON và mã nguồn gốc trên đĩa (nhờ đó bắt luôn một sai lệch nhỏ trong ghi chú nháp và khóa đúng số nguyên cuối).
+
+## 1. Track 1 — Pin Gate v2.1 (`W30-S1`, `W30-S2`, `W30-C1`)
+
+* Tệp `hardened_pin_gate_v2_1.py` (SHA-256 `d27ff08c77fd0eef58e1fd2b9f9a654a927e9c0147463035bc2d63eb4b996fbf`) chạy trực tiếp với `redteam_v2_1_suite.py` đạt **`34 / 40 BLOCKED`**, **`6 / 40 BYPASSED`**:
+* Bộ cũ **W29-C4 (probes 1–28)**: **`28 / 28 BLOCKED`** (`0` bypass).
+* Bộ mới **W30-S2 (probes 29–40)**: **`6 / 12 BLOCKED`**, **`6 / 12 BYPASSED`**: `(a)` `ast_pow_negative_exp_float`, `(b)` `ast_obfuscated_eval_bytes_chr`, `(e)` `cross_producer_dmax_default_func_arg_2000`, `(j)` `json_bom_weird_whitespace_in_keys`, `(k)` `ast_int_truediv_float_return`, `(l)` `manifest_trailing_spaces_crlf_ambiguity`.
+
+
+* Hai phát hiện bổ sung từ **W30-C1**:
+* Hồi quy khả dụng: cấm toàn bộ `ast.Div` chặn cả toán tử nối đường dẫn `pathlib.Path /`.
+* Lỗ hổng bị che bởi mặc định anchor: trùng `q` giữa hai tệp JSON (`W30-S2(f)`) vượt qua khi bật `allow_unanchored=True`.
+
+
+* **Phiếu hội đồng W30-C1**: **`HOLD`** (cần bản `v2.2` vá 6 bypass + theo dõi `seen_qs_by_moment` xuyên tệp).
+
+## 2. Track 2 — Đưa Prefix `q <= 97` xuống dưới `1.0` (`W30-S3..S6`)
+
+* **`W30-S5`** (sàng `100M < e <= 200M` trên `q=31..97`, không trùng `omitted_correction` ở `e <= 100M`, tái lập chính xác `q=29 = 390164341410152884407`): giảm mới **`6098493731156218503856 / S`** (`-0.006098493731`). Kiểm tra `16/16` hàng đạt `tail_rem_after_om+ts_S > 0` và `B0 + B1 == bad_tail`. Chỉ riêng `W30-S5` đã đưa Prefix `q <= 97` xuống **`996705367445427313936617 / S` (`0.996705367445`)**.
+* **`W30-S3`** (`q=29,31,37,41,43` @ `100M`): tổng sàn **`1623684820800340450171 / S`** (`sum_saving_exact_floor_S = 1623684820800340450172`).
+* **`W30-S4`** (`q=47..97`, 11 số nguyên tố @ `100M`): tổng sàn **`536829536325305690137 / S`** (`s4_exact_floor_S = 536829536325305690141`).
+* **`W30-S6`** (Định lý hợp nhất đồng thời `D_q` + mixed-depth factorial ở `delta = 3/20`): **chứng minh trên `16/16` giai đoạn Heavy-16** với **`37,965`** kiểm tra chính xác và không suy giảm hệ số (`D_uni == D_geom`).
+* **Prefix `q <= 97` sau `S5 + S3 + S4`**: **`994544853088301667796309 / S` (`0.994544853088`)**, thấp hơn `1.0` một biên **`5455146911698332203691 / S`** *(vẫn `CONDITIONAL` vì phụ thuộc bao `W19A/W21A` kế thừa)*.
+
+## 3. Track 3 — Hậu tố `[15187, ∞)`, DFT/`q={5,7}` & siết `cross_upper` (`W30-S7..S9`)
+
+* **Xác nhận trực tiếp lỗi `W29-S2`**: Trong `reprice_w29_s2_q101_250.py` (dòng 234 & 250), `q_partner = F(1 + vq_extra) + F(1, q - 1)` làm phồng `cross_upper_exc_S` khoảng `~q`.
+* **`W30-S9`** thu hồi tổng **`-35278388072912981048184 / S`**:
+* `w27b04` (`211..241`, 7 số nguyên tố): **`-16192778804552875262412 / S`** → `64081070703743597818172 / S`.
+* `w28c01..04` (`251..499`, 42 số nguyên tố): khớp bit-for-bit với W29-S3 (`242647504189720948440149 / S`, 3 NO-GO `[257, 317, 389]`).
+* `w24a03` (`503..1999`, 208 số nguyên tố): **`-19085609268360105785772 / S`** → `417069503880990739148313 / S` (thắng `W19A-03` & `17/20` trên `208/208` số nguyên tố).
+
+
+* **`W30-S7`**: tái lập bit-for-bit hậu tố `W19A-08` (`98498370867160318527441 / S`, sạch `h57`/DP1). Tùy chọn siết `prefix=1009` giữ nguyên `R` đạt **`93516988932896622794769 / S`** (`-4981381934263695732672 / S`).
+* **`W30-S8`**: Khối gộp `q={5,7}` (`492946469420970724022189 / S`) và `q=11` DFT (`W21A-01`) xác minh cục bộ sạch `h57`/DP1; `q=13..23` giữ `CONDITIONAL_INHERITED`.
+
+## 4. Sổ cái toàn cục `[5, ∞)` (`S = 10^24`, song ánh `1770/1770`)
+
+| Dải | Số NT | Wave 29 (`S=10^24`) | Wave 30 (`S=10^24`) | Trạng thái |
+| --- | --- | --- | --- | --- |
+| `[5, 7]` | 2 | `492946469420970724022189` | `492946469420970724022189` | `CONDITIONAL` |
+| `[11, 23]` | 5 | `301163589992770469715799` | `301163589992770469715799` | `CONDITIONAL` |
+| `[29, 97]` | 16 | `208693801762842338702485` | `200434793674560474058321` | `CONDITIONAL` |
+| **Prefix `q <= 97`** | **23** | **`1002803861176583532440473`** | **`994544853088301667796309`** | **`CONDITIONAL (< 1.0)`** |
+| `[101, 241]` | 28 | `341357598644013661841670` | `325164819839460786579258` | `CONDITIONAL` |
+| `[251, 499]` | 42 | `242647504189720948440149` | `242647504189720948440149` | `HOLD` (3 NO-GO) |
+| `[503, 1999]` | 208 | `436155113149350844934085` | `417069503880990739148313` | `CONDITIONAL` |
+| `[2003, 15173]` | 1,469 | `256530600160071372519178` | `256530600160071372519178` | `CONDITIONAL` |
+| **Tổng hữu hạn** | **1,770** | **`2279494677319740360175555`** | **`2235957281158545514483207`** | **PASS `1770/1770`** |
+| `[15187, ∞)` (W19A-08) | ∞ | `98498370867160318527441` | `98498370867160318527441` | `CONDITIONAL` |
+| **Toàn cục Conservative** | **1,770+∞** | **`2377993048186900678702996`** | **`2334455652025705833010648`** (`2.334456`) | **`CONDITIONAL`** |
+| **Toàn cục (`prefix=1009`)** | **1,770+∞** | — | **`2329474270091442137277976`** (`2.329474`) | **`CONDITIONAL`** |
+
+* **Mốc `RELEASE` không đổi** (tách riêng Pure/Cube): Pure `W18B-01`: `16,652` | Pure `W16`: `10,169` | Cube `W19B-01`: `LB = 8,841` | `B0b` (`W21B-01`): `2839098056212535176474457 / S` (`2.839099`).
+* **Mốc `RETRACT` / `HOLD` cũ**: giữ nguyên như Wave 29 (`W28 2.369333`, `C04 2.367895`, `0.9899…`, `2.30…`, `2.32…` là `RETRACT`; `W24 2.602614`, `DP1-fallback 2.381864` là `HOLD`).

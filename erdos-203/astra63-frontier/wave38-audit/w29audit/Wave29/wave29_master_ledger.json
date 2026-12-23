@@ -1,0 +1,139 @@
+{
+  "schema_version": 2,
+  "wave": "29",
+  "problem": "Erdos #203 (OPEN)",
+  "scale_S": "1000000000000000000000000",
+  "subagents_wave29": {
+    "phase1_specialists": 10,
+    "phase2_councils": 5,
+    "total_wave29": 15,
+    "cumulative_through_wave29": 200
+  },
+  "tier_a_release_unchanged": {
+    "pure_w18b01_ip_le_2": 16652,
+    "pure_w16_ip_le_3": 10169,
+    "cube_w19b01_225k_p37_lb": 8841,
+    "zero_new_assumption_b0b_S": "2839098056212535176474457",
+    "status": "RELEASE"
+  },
+  "tier_b_repaired_prefix_q_le_97": {
+    "q5_7_inherited_w23c02_S": "492946469420970724022189",
+    "q11_23_repaired_row_support_S": "301163589992770469715799",
+    "q29_97_raw_modelb_S": "234058614507636676932885",
+    "q29_97_omitted_positive_save_S": "24974648403384185345993",
+    "q29_tail_sieve_100m_200m_save_S": "390164341410152884407",
+    "q29_97_net_S": "208693801762842338702485",
+    "prefix_total_S": "1002803861176583532440473",
+    "excess_above_1_S": "2803861176583532440473",
+    "q11_23_extra_geo_tail_fixed_U_floor_S": "456383987972390371",
+    "status": "CONDITIONAL"
+  },
+  "tier_c_historical_hold_retract": {
+    "w24_baseline_S": "2602613924459467024566275",
+    "dp1_fallback_86_safe_S": "2381863541582190891440988",
+    "w28_reported_Ip_S": "2369333178332402872563327",
+    "c04_corrected_Ip_S": "2367895521132569019060575",
+    "c04_actual_delta_Ip_S": "-3696313786285241525722",
+    "c04_stale_delta_Ip_S": "-2258656586451388022970",
+    "w24_verdict": "HOLD",
+    "dp1_fallback_verdict": "HOLD",
+    "w28_reported_verdict": "RETRACT",
+    "c04_corrected_verdict": "RETRACT"
+  },
+  "tier_d_wave29_same_law_ledger": {
+    "bands": [
+      {
+        "id": "D-S1",
+        "range": [5, 7],
+        "prime_count": 2,
+        "owner": "Inherited W23C-02 / B0b",
+        "w24_S": "492946469420970724022189",
+        "w29_S": "492946469420970724022189",
+        "kernel_type": "joint_q57_b0b_inherited",
+        "prior_cap_model": "model_b_pooled_57",
+        "council_vote": "CONDITIONAL"
+      },
+      {
+        "id": "D-S2",
+        "range": [11, 23],
+        "prime_count": 5,
+        "owner": "W29-S6",
+        "w24_S": "323541616417217271339460",
+        "w29_S": "301163589992770469715799",
+        "kernel_type": "row_support_C1C2",
+        "prior_cap_model": "model_b_restored",
+        "council_vote": "CONDITIONAL"
+      },
+      {
+        "id": "D-S3",
+        "range": [29, 97],
+        "prime_count": 16,
+        "owner": "W29-S5",
+        "w24_S": "408067225384673850371894",
+        "w29_S": "208693801762842338702485",
+        "kernel_type": "row_support_C1C2",
+        "prior_cap_model": "model_b_restored",
+        "council_vote": "CONDITIONAL"
+      },
+      {
+        "id": "D-S4",
+        "range": [101, 241],
+        "prime_count": 28,
+        "owner": "W29-S2",
+        "w24_S": "355557862288613551200970",
+        "w29_S": "341357598644013661841670",
+        "kernel_type": "row_support_B0B1_and_17_20_upper",
+        "prior_cap_model": "model_b_restored",
+        "council_vote": "HOLD_REPAIR_PENDING_FULL_W27B04_RERUN"
+      },
+      {
+        "id": "D-S5",
+        "range": [251, 499],
+        "prime_count": 42,
+        "owner": "W29-S3",
+        "w24_S": "252332413341329575799855",
+        "w29_S": "242647504189720948440149",
+        "kernel_type": "cross_ub30_conservative_upper",
+        "prior_cap_model": "model_b_restored",
+        "council_vote": "HOLD_3_NOGO_RETAINED_257_317_389"
+      },
+      {
+        "id": "D-S6a",
+        "range": [503, 1999],
+        "prime_count": 208,
+        "owner": "W29-S4",
+        "w24_S": "415139366579430360785288",
+        "w29_S": "436155113149350844934085",
+        "kernel_type": "min_17_20_and_w19a03",
+        "prior_cap_model": "model_b_restored",
+        "council_vote": "HOLD_PER_ROW_REDERIVATION"
+      },
+      {
+        "id": "D-S6b",
+        "range": [2003, 15173],
+        "prime_count": 1469,
+        "owner": "W29-S4",
+        "w24_S": "256530600160071372519178",
+        "w29_S": "256530600160071372519178",
+        "kernel_type": "dft_ball_verified_explicit_57_split",
+        "prior_cap_model": "model_b_restored",
+        "council_vote": "CONDITIONAL"
+      }
+    ],
+    "total_finite_primes": 1770,
+    "w24_finite_1770_S": "2504115553592306706038834",
+    "w29_finite_1770_S": "2279494677319740360175555",
+    "w24_suffix_ge_15187_S": "98498370867160318527441",
+    "w29_global_with_w24_suffix_S": "2377993048186900678702996",
+    "global_delta_vs_w24_S": "-224620876272566345863279",
+    "global_delta_vs_b0b_S": "-461105008025634497771461",
+    "global_verdict": "CONDITIONAL"
+  },
+  "council_key_adjudications": {
+    "W29_C1_S1_vs_S2": "W29-S2 UPHELD; w27b01..03 (101..199) are clean of h57 (call w21 row-support) but still carry DP1; only w27b04 (211..241) and w28c01 (157,167 retry + 251..293) call flawed w22c.",
+    "W29_C2_DP1_and_k_sat": "DP1 refutation RELEASE; Heavy-16 rollback RELEASE; k_sat(r) constructively saturated for all primes 11 <= r <= 47; joint {5,7} D=20/17 requires pooled clipping.",
+    "W29_C3_S7_and_S8": "geometry/PROOF.md false general claim D_q >= 0 refuted at delta=4/5 (q=11,29), holds at delta=3/20 for q in {7..97} with explicit D_q>=0 hypothesis; RETRACT S8 expanded_base 13587279019643413542757/S ROI claim (already captured in 301163589992770469715799/S).",
+    "W29_C4_gate_v2": "CONDITIONAL; 10/28 adversarial probes blocked, 18/28 bypassed (P0: CLI main() skips semantic checks, exec/eval/__import__/getattr, ast.Div, if True: raise, float('0.5'), cross-producer DMAX/SCALE_S mismatch); v2.1 patches ranked.",
+    "W29_C5_suffix_and_sum_fix": "Caught missing [15187, inf) suffix 98498370867160318527441/S and +5102200000000000000 sum typo in interim brief; exact global total with W24 suffix is 2377993048186900678702996/S (CONDITIONAL)."
+  }
+}
