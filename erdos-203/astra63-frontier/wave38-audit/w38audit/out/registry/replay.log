@@ -1,0 +1,47 @@
+{
+  "total": 57,
+  "counts": {
+    "coupled-fibre": 6,
+    "maximal-depth peel": 3,
+    "density": 3,
+    "core/Hunter": 10,
+    "factor-free": 34,
+    "factor-free + target-core": 1
+  },
+  "largest": 9369360,
+  "density": [
+    {
+      "L": 144144,
+      "method": "density",
+      "upper": "35645/36036",
+      "deficit": "391/36036",
+      "scope": "all-index finite pure; period divides L",
+      "margin_type": "direct rational bound",
+      "source": "registry/density.jsonl",
+      "source_sha256": "c7980f7f6eca08f50eecc164706e659e60935b53ffc7e57a5f9cb502329bc20f",
+      "proof": "registry/density.py; registry/verify_registry.py"
+    },
+    {
+      "L": 648648,
+      "method": "density",
+      "upper": "74314/81081",
+      "deficit": "6767/81081",
+      "scope": "all-index finite pure; period divides L",
+      "margin_type": "direct rational bound",
+      "source": "registry/density.jsonl",
+      "source_sha256": "c7980f7f6eca08f50eecc164706e659e60935b53ffc7e57a5f9cb502329bc20f",
+      "proof": "registry/density.py; registry/verify_registry.py"
+    },
+    {
+      "L": 840840,
+      "method": "density",
+      "upper": "837497/840840",
+      "deficit": "3343/840840",
+      "scope": "all-index finite pure; period divides L",
+      "margin_type": "direct rational bound",
+      "source": "registry/density.jsonl",
+      "source_sha256": "c7980f7f6eca08f50eecc164706e659e60935b53ffc7e57a5f9cb502329bc20f",
+      "proof": "registry/density.py; registry/verify_registry.py"
+    }
+  ]
+}

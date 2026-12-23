@@ -1,0 +1,3 @@
+PASS 57 explicit IDs; {'coupled-fibre': 6, 'maximal-depth peel': 3, 'density': 3, 'core/Hunter': 10, 'factor-free': 34, 'factor-free + target-core': 1}
+Largest 9369360 repair 803581/858000
+Scope: finite pure period divides each listed L; no interval claim, no unlisted periods.
