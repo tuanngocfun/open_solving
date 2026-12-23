@@ -1,0 +1,4 @@
+r 23 independent kernel directions PASS
+r 47 independent kernel directions PASS
+ratio 964776859189961052841211/1000000000000000000000000 reduction 35223140810038947158789/1000000000000000000000000
+PASS: conditional local pair transfer only, no global debit

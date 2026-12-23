@@ -1,0 +1,397 @@
+{
+  "scope": "unconditional Haar first moment; index<=2 only",
+  "S": 1000000000000000000000000,
+  "X": 5000000,
+  "M": 385,
+  "rows": [
+    {
+      "r": 23,
+      "generic_head_count": 3572,
+      "genuine_head_count": 794,
+      "full_upper": 175722216852796493374063,
+      "head_lower": 174977256541189861222633,
+      "tail_upper": 744960311606632151430,
+      "genuine_head_upper": 80079013708856514896287,
+      "total_upper": 80823974020463147047717
+    },
+    {
+      "r": 29,
+      "generic_head_count": 3843,
+      "genuine_head_count": 849,
+      "full_upper": 141491019629883731912588,
+      "head_lower": 140617553363925231709592,
+      "tail_upper": 873466265958500202996,
+      "genuine_head_upper": 44028255785946149851814,
+      "total_upper": 44901722051904650054810
+    },
+    {
+      "r": 31,
+      "generic_head_count": 4333,
+      "genuine_head_count": 926,
+      "full_upper": 81661988648191091614249,
+      "head_lower": 80599561476222547112381,
+      "tail_upper": 1062427171968544501868,
+      "genuine_head_upper": 24651741698967323100426,
+      "total_upper": 25714168870935867602294
+    },
+    {
+      "r": 37,
+      "generic_head_count": 4507,
+      "genuine_head_count": 967,
+      "full_upper": 74020150500026396195513,
+      "head_lower": 72837705082992951398767,
+      "tail_upper": 1182445417033444796746,
+      "genuine_head_upper": 26443064466945140727648,
+      "total_upper": 27625509883978585524394
+    },
+    {
+      "r": 41,
+      "generic_head_count": 4792,
+      "genuine_head_count": 1015,
+      "full_upper": 100101958748956308926386,
+      "head_lower": 98777224181135533037880,
+      "tail_upper": 1324734567820775888506,
+      "genuine_head_upper": 27433915249887500989777,
+      "total_upper": 28758649817708276878283
+    },
+    {
+      "r": 43,
+      "generic_head_count": 5171,
+      "genuine_head_count": 1077,
+      "full_upper": 107140311691979378682750,
+      "head_lower": 105634705422838714987458,
+      "tail_upper": 1505606269140663695292,
+      "genuine_head_upper": 21286738004552891462278,
+      "total_upper": 22792344273693555157570
+    },
+    {
+      "r": 47,
+      "generic_head_count": 5367,
+      "genuine_head_count": 1080,
+      "full_upper": 68574336921571438838732,
+      "head_lower": 66928066784934260106010,
+      "tail_upper": 1646270136637178732722,
+      "genuine_head_upper": 19709610545432126991357,
+      "total_upper": 21355880682069305724079
+    },
+    {
+      "r": 53,
+      "generic_head_count": 5403,
+      "genuine_head_count": 1079,
+      "full_upper": 88311202240092714202955,
+      "head_lower": 86567943890973158612373,
+      "tail_upper": 1743258349119555590582,
+      "genuine_head_upper": 21147611041126246665492,
+      "total_upper": 22890869390245802256074
+    },
+    {
+      "r": 59,
+      "generic_head_count": 5430,
+      "genuine_head_count": 1075,
+      "full_upper": 57433822348635319846534,
+      "head_lower": 55605291925349897019999,
+      "tail_upper": 1828530423285422826535,
+      "genuine_head_upper": 12460717581533020036504,
+      "total_upper": 14289248004818442863039
+    },
+    {
+      "r": 61,
+      "generic_head_count": 5652,
+      "genuine_head_count": 1094,
+      "full_upper": 78635342034395704691358,
+      "head_lower": 76650013403333690320762,
+      "tail_upper": 1985328631062014370596,
+      "genuine_head_upper": 14215211123932258325412,
+      "total_upper": 16200539754994272696008
+    },
+    {
+      "r": 67,
+      "generic_head_count": 5642,
+      "genuine_head_count": 1111,
+      "full_upper": 51345219375678110678931,
+      "head_lower": 49286892673658856617313,
+      "tail_upper": 2058326702019254061618,
+      "genuine_head_upper": 13850348151863695827465,
+      "total_upper": 15908674853882949889083
+    },
+    {
+      "r": 71,
+      "generic_head_count": 5737,
+      "genuine_head_count": 1087,
+      "full_upper": 46199028408484881505089,
+      "head_lower": 44043031109888892877939,
+      "tail_upper": 2155997298595988627150,
+      "genuine_head_upper": 12667526032873811259542,
+      "total_upper": 14823523331469799886692
+    },
+    {
+      "r": 73,
+      "generic_head_count": 5896,
+      "genuine_head_count": 1152,
+      "full_upper": 49575274467095013716463,
+      "head_lower": 47279465788792463911999,
+      "tail_upper": 2295808678302549804464,
+      "genuine_head_upper": 14092820255976906141454,
+      "total_upper": 16388628934279455945918
+    },
+    {
+      "r": 79,
+      "generic_head_count": 5881,
+      "genuine_head_count": 1141,
+      "full_upper": 62969966582638843610600,
+      "head_lower": 60622886217526660847073,
+      "tail_upper": 2347080365112182763527,
+      "genuine_head_upper": 12078248909504499707497,
+      "total_upper": 14425329274616682471024
+    },
+    {
+      "r": 83,
+      "generic_head_count": 5922,
+      "genuine_head_count": 1096,
+      "full_upper": 63908308527091370302042,
+      "head_lower": 61469182082311504696305,
+      "tail_upper": 2439126444779865605737,
+      "genuine_head_upper": 20047591364811871611267,
+      "total_upper": 22486717809591737217004
+    },
+    {
+      "r": 89,
+      "generic_head_count": 5844,
+      "genuine_head_count": 1090,
+      "full_upper": 54632478110021259313245,
+      "head_lower": 52145402331398192476497,
+      "tail_upper": 2487075778623066836748,
+      "genuine_head_upper": 13418138466098650364167,
+      "total_upper": 15905214244721717200915
+    },
+    {
+      "r": 97,
+      "generic_head_count": 5710,
+      "genuine_head_count": 1031,
+      "full_upper": 39532935596246141395394,
+      "head_lower": 37033727379949803806899,
+      "tail_upper": 2499208216296337588495,
+      "genuine_head_upper": 10386496317033366586502,
+      "total_upper": 12885704533329704174997
+    },
+    {
+      "r": 101,
+      "generic_head_count": 5715,
+      "genuine_head_count": 1078,
+      "full_upper": 36504571205176427179062,
+      "head_lower": 33936379453311226163500,
+      "tail_upper": 2568191751865201015562,
+      "genuine_head_upper": 9310045137243314826521,
+      "total_upper": 11878236889108515842083
+    },
+    {
+      "r": 103,
+      "generic_head_count": 5799,
+      "genuine_head_count": 1061,
+      "full_upper": 52365861823916471405616,
+      "head_lower": 49698877335221287633917,
+      "tail_upper": 2666984488695183771699,
+      "genuine_head_upper": 9610844480859900479956,
+      "total_upper": 12277828969555084251655
+    },
+    {
+      "r": 107,
+      "generic_head_count": 5819,
+      "genuine_head_count": 1062,
+      "full_upper": 32686268967450810089838,
+      "head_lower": 29959224266704757241071,
+      "tail_upper": 2727044700746052848767,
+      "genuine_head_upper": 7426141819581033299704,
+      "total_upper": 10153186520327086148471
+    },
+    {
+      "r": 109,
+      "generic_head_count": 5915,
+      "genuine_head_count": 1065,
+      "full_upper": 51238097834662377248602,
+      "head_lower": 48416407166868254209219,
+      "tail_upper": 2821690667794123039383,
+      "genuine_head_upper": 6991364451041276048369,
+      "total_upper": 9813055118835399087752
+    },
+    {
+      "r": 113,
+      "generic_head_count": 5897,
+      "genuine_head_count": 1095,
+      "full_upper": 49337732932210583074822,
+      "head_lower": 46453558031905257360860,
+      "tail_upper": 2884174900305325713962,
+      "genuine_head_upper": 11524953295550705944889,
+      "total_upper": 14409128195856031658851
+    },
+    {
+      "r": 127,
+      "generic_head_count": 5548,
+      "genuine_head_count": 1005,
+      "full_upper": 32643501786065650292000,
+      "head_lower": 29863382091240933015669,
+      "tail_upper": 2780119694824717276331,
+      "genuine_head_upper": 6871850510321247756192,
+      "total_upper": 9651970205145965032523
+    },
+    {
+      "r": 131,
+      "generic_head_count": 5546,
+      "genuine_head_count": 1027,
+      "full_upper": 41606760156208441549466,
+      "head_lower": 38779867507936193264799,
+      "tail_upper": 2826892648272248284667,
+      "genuine_head_upper": 15120795405897756498026,
+      "total_upper": 17947688054170004782693
+    },
+    {
+      "r": 137,
+      "generic_head_count": 5483,
+      "genuine_head_count": 997,
+      "full_upper": 31161734864628831642245,
+      "head_lower": 28320717436204368234488,
+      "tail_upper": 2841017428424463407757,
+      "genuine_head_upper": 7385659600397736056728,
+      "total_upper": 10226677028822199464485
+    },
+    {
+      "r": 139,
+      "generic_head_count": 5544,
+      "genuine_head_count": 1012,
+      "full_upper": 38975267506104973282775,
+      "head_lower": 36069013256811206077753,
+      "tail_upper": 2906254249293767205022,
+      "genuine_head_upper": 6629288793008347436219,
+      "total_upper": 9535543042302114641241
+    },
+    {
+      "r": 149,
+      "generic_head_count": 5368,
+      "genuine_head_count": 991,
+      "full_upper": 36703387563916120024360,
+      "head_lower": 33832210982824656101686,
+      "tail_upper": 2871176581091463922674,
+      "genuine_head_upper": 6231980231510331021762,
+      "total_upper": 9103156812601794944436
+    },
+    {
+      "r": 151,
+      "generic_head_count": 5413,
+      "genuine_head_count": 950,
+      "full_upper": 36509357993077938475221,
+      "head_lower": 33577051466682579406678,
+      "tail_upper": 2932306526395359068543,
+      "genuine_head_upper": 7044863796372438415870,
+      "total_upper": 9977170322767797484413
+    },
+    {
+      "r": 157,
+      "generic_head_count": 5324,
+      "genuine_head_count": 984,
+      "full_upper": 28387583432529048765195,
+      "head_lower": 25442073392862554748645,
+      "tail_upper": 2945510039666494016550,
+      "genuine_head_upper": 4510531730338752901613,
+      "total_upper": 7456041770005246918163
+    },
+    {
+      "r": 163,
+      "generic_head_count": 5264,
+      "genuine_head_count": 937,
+      "full_upper": 34109952580796426763129,
+      "head_lower": 31158024139537117605180,
+      "tail_upper": 2951928441259309157949,
+      "genuine_head_upper": 5223049161448607419237,
+      "total_upper": 8174977602707916577186
+    },
+    {
+      "r": 167,
+      "generic_head_count": 5260,
+      "genuine_head_count": 943,
+      "full_upper": 26494867827153954486871,
+      "head_lower": 23514348147293201987162,
+      "tail_upper": 2980519679860752499709,
+      "genuine_head_upper": 3519479382420167737439,
+      "total_upper": 6499999062280920237148
+    },
+    {
+      "r": 173,
+      "generic_head_count": 5183,
+      "genuine_head_count": 873,
+      "full_upper": 33315836093439535515742,
+      "head_lower": 30324457391756260446557,
+      "tail_upper": 2991378701683275069185,
+      "genuine_head_upper": 7602146197722478177608,
+      "total_upper": 10593524899405753246793
+    },
+    {
+      "r": 179,
+      "generic_head_count": 5129,
+      "genuine_head_count": 929,
+      "full_upper": 33482635642327252274288,
+      "head_lower": 30491623169935928589603,
+      "tail_upper": 2991012472391323684685,
+      "genuine_head_upper": 9586500333738767756462,
+      "total_upper": 12577512806130091441147
+    },
+    {
+      "r": 181,
+      "generic_head_count": 5131,
+      "genuine_head_count": 898,
+      "full_upper": 22620029829490437049933,
+      "head_lower": 19574333480726200974133,
+      "tail_upper": 3045696348764236075800,
+      "genuine_head_upper": 5582348108367625463792,
+      "total_upper": 8628044457131861539592
+    },
+    {
+      "r": 191,
+      "generic_head_count": 4989,
+      "genuine_head_count": 906,
+      "full_upper": 28665386566505905867956,
+      "head_lower": 25658563006609692938663,
+      "tail_upper": 3006823559896212929293,
+      "genuine_head_upper": 8914839843059364460033,
+      "total_upper": 11921663402955577389326
+    },
+    {
+      "r": 193,
+      "generic_head_count": 5005,
+      "genuine_head_count": 879,
+      "full_upper": 31219685345947988207550,
+      "head_lower": 28168744725974886944837,
+      "tail_upper": 3050940619973101262713,
+      "genuine_head_upper": 4849692073425947504418,
+      "total_upper": 7900632693399048767131
+    },
+    {
+      "r": 197,
+      "generic_head_count": 4976,
+      "genuine_head_count": 861,
+      "full_upper": 23301180778043124331778,
+      "head_lower": 20224407525779386868034,
+      "tail_upper": 3076773252263737463744,
+      "genuine_head_upper": 3242425975927581778682,
+      "total_upper": 6319199228191319242426
+    },
+    {
+      "r": 199,
+      "generic_head_count": 4995,
+      "genuine_head_count": 847,
+      "full_upper": 22120043743974014293184,
+      "head_lower": 19001754396655499872399,
+      "tail_upper": 3118289347318514420785,
+      "genuine_head_upper": 4162414330476464605552,
+      "total_upper": 7280703677794979026337
+    }
+  ],
+  "aggregate": {
+    "generic_head_count": 202005,
+    "genuine_head_count": 38064,
+    "full_upper": 2064705305157410510626525,
+    "head_lower": 1973540928029263670446733,
+    "tail_upper": 91164377128146840179792,
+    "genuine_head_upper": 539338263364051820133961,
+    "total_upper": 630502640492198660313753
+  }
+}
