@@ -1,0 +1,5 @@
+prime-power stress 1465 full support extraction; partial raw valuations 427 PASS
+{"L": 3603600, "known": 52, "residual": 86, "core": [720, 294900, 34560], "upper": "30550141/30888000", "excluded": true}
+{"L": 4324320, "known": 55, "residual": 87, "core": [720, 294900, 34560], "upper": "255778031/259459200", "excluded": true}
+{"L": 7207200, "known": 54, "residual": 105, "core": [720, 294900, 34560], "upper": "216472547/216216000", "excluded": false}
+{"L": 9369360, "known": 48, "residual": 70, "core": [720, 294900, 34560], "upper": "35857561/37477440", "excluded": true}

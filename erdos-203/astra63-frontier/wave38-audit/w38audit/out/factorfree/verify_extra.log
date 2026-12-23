@@ -1,0 +1,9 @@
+{"L": 4324320, "known": 55, "residual_orders": 87, "upper": "255778031/259459200", "deficit": "3681169/259459200", "core_max": [720, 294900, 34560], "excluded": true}
+{"L": 5045040, "known": 50, "residual_orders": 79, "upper": "5292103/5503680", "deficit": "211577/5503680", "core_max": [720, 294900, 34560], "excluded": true}
+{"L": 5765760, "known": 52, "residual_orders": 77, "upper": "47995319/49420800", "deficit": "1425481/49420800", "core_max": [720, 294900, 34560], "excluded": true}
+{"L": 6486480, "known": 55, "residual_orders": 98, "upper": "76751231/77837760", "deficit": "1086529/77837760", "core_max": [720, 294900, 34560], "excluded": true}
+{"L": 7207200, "known": 54, "residual_orders": 105, "upper": "216472547/216216000", "deficit": "-256547/216216000", "core_max": [720, 294900, 34560], "excluded": false}
+{"L": 7927920, "known": 48, "residual_orders": 80, "upper": "1809767/1887600", "deficit": "77833/1887600", "core_max": [720, 294900, 34560], "excluded": true}
+{"L": 8648640, "known": 56, "residual_orders": 100, "upper": "42830819/43243200", "deficit": "412381/43243200", "core_max": [720, 294900, 34560], "excluded": true}
+{"L": 9369360, "known": 48, "residual_orders": 70, "upper": "35857561/37477440", "deficit": "1619879/37477440", "core_max": [720, 294900, 34560], "excluded": true}
+PASS: all exact residual-cofactor certificates; G_L input must be direct exact GCD
