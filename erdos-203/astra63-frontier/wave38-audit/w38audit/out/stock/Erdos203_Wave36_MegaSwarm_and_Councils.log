@@ -1,0 +1,11 @@
+[PASS] Coincidence-safe incidence lemma: greedy f_min matches brute force with 0 errors (f_min==0 guard verified).
+[PASS] L=180,180: n=63 (cof=1), sum(1/e)=1.076590>=1, (11,13) c=(18,14,17,14), c00=0.8722<1, s=6, r=8, T=84, f_min=23, u_max=3, |c10|+u_max=17<21 (margin=4).
+[PASS] L=240,240: n=67 (cof=1), sum(1/e)=1.086330>=1, (11,13) c=(21,17,16,13), c00=0.8845<1, s=4, r=9, T=73, f_min=32, u_max=2, |c10|+u_max=19<21 (margin=2).
+[PASS] L=288,288: n=60 (cof=1), sum(1/e)=1.004045>=1, (11,13) c=(18,14,14,14), c00=0.8001<1, s=3, r=11, T=83, f_min=47, u_max=1, |c10|+u_max=15<21 (margin=6).
+[PASS] L=432,432: n=69 (cof=1), sum(1/e)=1.009893>=1, (11,13) c=(21,17,15,16), c00=0.8075<1, s=6, r=10, T=109, f_min=36, u_max=3, |c10|+u_max=20<21 (margin=1).
+[PASS] L=576,576: n=68 (cof=1), sum(1/e)=1.009421>=1, (11,13) c=(21,16,16,15), c00=0.8048<1, s=6, r=9, T=96, f_min=29, u_max=3, |c10|+u_max=19<21 (margin=2).
+[PASS] Smallest survivor L=166,320 verified: n=72 (cof=1), sum(1/e)=1.191300.
+[PASS] BBMST Tail & <2.0 Audit: q>=23 breakeven=5.2648% (delta_crit=0.06663040); q=23 only Euler=2.066567 (OVERCLAIM confirmed); full [23..199] tight alpha_r (1.40/r) => q>=23:1.977549, tail:1.994340 (<2.0 CONDITIONAL GO).
+[PASS] B0b Coincidence NO-GO verified: (61,181)=2160/10800=1/5, (127,2017)=18144/127008=1/7 (1/14 uncond); CRT witness m=2P-1=614588360875532476874340574201 (gcd(m,6)=1) hits all 14 primes.
+[PASS] AST audit: 0 bare asserts across 4 Python files.
+[ALL PASS] Wave 36 standalone verification suite completed with 0 errors.

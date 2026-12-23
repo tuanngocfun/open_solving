@@ -1,0 +1,10 @@
+[PASS] AG(2, 13) 25-line cover witness: 169/169 covered, max_mult=3, missing=(1,1), [X^12 Y^12]=0, reduced=0.
+[PASS] L=120,120 (11,13) Coupled-Fibre Jamison Proof: 55 primes (cofactor=1), partition=(15,15,14,11), 0 anomalies, D(c11,11)=7>=2, 14+11=25=2*13-1 => |U|<=1 => 15+1=16<21=2*11-1 CONTRADICTION; L/143=840 sum(1/e)=0.788095<1.
+[PASS] q=3 Projection Contraction: HNF=((1530900,0),(0,1224720)), SNF=(306180, 6123600), det=1,874,923,848,000, v_2=6 (306,180x vs lcm).
+[PASS] L=510,510: 36 primes (cofactor=1), max_e=102,102, peels unconditionally to 0 primes (sum 1/e=0.0000<1).
+[PASS] L=330,330: 31 primes (cofactor=1), max_e=330,330, peels unconditionally to 0 primes (sum 1/e=0.0000<1).
+[PASS] Exact S=10^24 Ledger: W35 [B] (all-offset-sound) = 2071324205455341249043141 (2.071324, -10.8661% vs W30); W35 [A] (conditional) = 2067905210950661175184419 (2.067905, -11.0132% vs W30).
+[PASS] Offset-coincidence witnesses verified: m1=5656503037 (1 mod 6), m2=16969509113 (5 mod 6), both == -1 mod (61*181*127*2017).
+[PASS] BBMST <2.0 NO-GO: literal P_211=1.215923, tail_23_199=1.090842, (W35[B]-0.140836)*tail = 2.105857 > 2.0.
+[PASS] AST audit: 0 bare asserts across 4 Python files.
+[ALL PASS] Wave 34-35 standalone verification suite completed with 0 errors.

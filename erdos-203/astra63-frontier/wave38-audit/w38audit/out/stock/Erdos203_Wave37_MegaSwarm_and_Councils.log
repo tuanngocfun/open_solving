@@ -1,0 +1,69 @@
+=== [1] EXACT MANDATORY OVERLAP ON TORUS ===
+T0={5,7,13} on (Z/12Z)^2: sum=1/2, max_cov=31/72, loss=5/72
+T={5,7,13,23} (CRT): max_cov<=191/396, loss>=43/396 (0.108585859)
+T'={5,7,13,19,23} (CRT): max_cov<=623/1188, loss>=145/1188 (0.122053872)
+
+=== [2] EXPLICIT 5-PRIME COUNTEREXAMPLE TO W37-S3 JAMISON 5/9 STEP (L=166,320) ===
+5 primes [41, 661, 2161, 2521, 13441] cover 25/25 points of AG(2,5) fibre via CRT => 5/9 Jamison bound REFUTED!
+
+=== [3] GAP-FREE MANDATORY-OVERLAP AUDIT ON ALL 10 WAVE 36 SURVIVORS ===
+L= 166320 | n= 72 | sum=198137/166320  | T' | max_cov<=1.069246 | deficit=-349/5040        (-0.069246) | SURVIVES
+L= 277200 | n= 81 | sum=335017/277200  | T' | max_cov<=1.086521 | deficit=-6541/75600      (-0.086521) | SURVIVES
+L= 360360 | n= 82 | sum=410933/360360  | T' | max_cov<=1.018286 | deficit=-19769/1081080   (-0.018286) | SURVIVES
+L= 480480 | n= 76 | sum=176367/160160  | T  | max_cov<=0.992607 | deficit=10657/1441440    (+0.007393) | ELIMINATED (TRUE, ZERO-GAP)
+L= 540540 | n= 82 | sum=148483/135135  | T' | max_cov<=0.976721 | deficit=12583/540540     (+0.023279) | ELIMINATED (TRUE, ZERO-GAP)
+L= 600600 | n= 84 | sum=88057/85800    | T  | max_cov<=0.917720 | deficit=21179/257400     (+0.082280) | ELIMINATED (TRUE, ZERO-GAP)
+L= 720720 | n= 99 | sum=900149/720720  | T' | max_cov<=1.126904 | deficit=-274387/2162160  (-0.126904) | SURVIVES
+L= 864864 | n= 80 | sum=886547/864864  | T' | max_cov<=0.903017 | deficit=27959/288288     (+0.096983) | ELIMINATED (TRUE, ZERO-GAP)
+L= 960960 | n= 83 | sum=1061779/960960 | T  | max_cov<=0.996329 | deficit=10583/2882880    (+0.003671) | ELIMINATED (TRUE, ZERO-GAP)
+L=1081080 | n=109 | sum=13891/11880    | T' | max_cov<=1.047222 | deficit=-17/360          (-0.047222) | SURVIVES
+
+PASS: verify_w37_mandatory_overlap_and_jamison_counterexample.py (5/10 unconditionally eliminated, 5/9 Jamison refuted)
+=== [1] RANKIN SMALL-INDEX TAIL BOUND BARRIER ===
+SUM38 Rankin(X=1M, T0=1)  = 1.322219
+SUM38 Rankin(X=1M, T0=10) = 19.586008
+SUM38 Rankin(X=5M, T0=10) = 13.025075 (HONEST BARRIER confirmed)
+
+=== [2] EXACT S=10^24 LEDGER & TRUE SUBSET-SCALED C_max BUDGET ===
+q>=23 (true subset)  | c=1 | capped C_max=5.622664891157875 (at_0.14_or_D1=1.935629) | uncapped C_max=4.703185046984116
+q>=23 (true subset)  | c=2 | capped C_max=20.124291789448897 (at_0.14_or_D1=1.816229) | uncapped C_max=6.723983346928936
+q>=23 (true subset)  | c=3 | capped C_max=inf (at_0.14_or_D1=1.972904) | uncapped C_max=7.3481163437252235
+q>=101 (true subset) | c=1 | capped C_max=None (at_0.14_or_D1=2.037045) | uncapped C_max=None
+q>=101 (true subset) | c=2 | capped C_max=None (at_0.14_or_D1=2.004112) | uncapped C_max=None
+q>=101 (true subset) | c=3 | capped C_max=8.03515284171641 (at_0.14_or_D1=1.971771) | uncapped C_max=8.03515284171641
+
+=== [3] EXACT SIEVE UP TO X = 5,000,000 ===
+X=1,000,000: SUM38 = 0.68221324
+X=5,000,000: SUM38 = 0.70748544 (t<=10 share = 95.1681%)
+
+PASS: verify_w37_analytic_barrier_and_subset_cmax.py
+=== [1] EXACT CLOSED FORM I_k(17) ===
+I_ 1(17) = 18/17 ≈ 1.058823529412
+I_ 2(17) = 325/289 ≈ 1.124567474048
+I_ 3(17) = 5888/4913 ≈ 1.198453083656
+I_ 4(17) = 107073/83521 ≈ 1.281988960860
+I_ 5(17) = 1955222/1419857 ≈ 1.377055576724
+I_ 6(17) = 35868901/24137569 ≈ 1.486019615314
+I_ 7(17) = 661420980/410338673 ≈ 1.611890429835
+I_ 8(17) = 12267125281/6975757441 ≈ 1.758536672864
+I_ 9(17) = 228992004026/118587876497 ≈ 1.930990003281
+I_10(17) = 4305913940709/2015993900449 ≈ 2.135876472518
+
+=== [2] q={11, 13} CORE & CRT WITNESS NO-GO ===
+q=11 core (8 primes): [23, 67, 89, 331, 661, 881, 1321, 5281]
+q=13 core (9 primes): [53, 79, 157, 313, 937, 1249, 1873, 6553, 7489]
+17-prime CRT witness m17 = 6*P17 - 1 verified (gcd(m17,6)=1, m17 === -1 mod all 17 primes).
+W37-S6 14-prime witness verified: factors=[23, 53, 67, 79, 89, 157, 199, 313, 397, 937, 1249, 1873, 3169, 6553]
+
+PASS: verify_w37_ik_closed_form_and_q11_13_nogo.py
+AST check: ZERO bare asserts across all Wave 37 scripts.
+
+>>> Running python3 -B -O verify_w37_mandatory_overlap_and_jamison_counterexample.py ...
+
+>>> Running python3 -B -O verify_w37_analytic_barrier_and_subset_cmax.py ...
+
+>>> Running python3 -B -O verify_w37_ik_closed_form_and_q11_13_nogo.py ...
+
+============================================================
+ALL 3 WAVE 37 VERIFIERS PASSED UNDER python3 -B -O (ZERO BARE ASSERTS)
+============================================================
