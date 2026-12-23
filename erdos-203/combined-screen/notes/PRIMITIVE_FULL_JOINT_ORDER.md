@@ -2,10 +2,12 @@
 
 **Theorem.** No finite pure covering system for Erdős #203 can use
 only primes $p>3$ with
-\[
+
+$$
 e_p=\operatorname{lcm}(\operatorname{ord}_p(2),
                          \operatorname{ord}_p(3))=p-1.
-\]
+$$
+
 There is no bound on the orders, their smoothness, how many prime
 coordinates occur in an order, or the size of the cover. This theorem
 concerns the finite pure-cover model, not every possible reason that
@@ -71,9 +73,11 @@ the entire tuple complement, including all larger orders. For the
 analytic pair majorant $D$, let $L$ denote its total and $L(U)$ its
 row sum over $U$. The stage second moment is bounded by the
 improved known-pair contribution plus
-\[
+
+$$
 2\bigl(L(A)-D(A,P)\bigr)+L-2L(P)+D(P,P).
-\]
+$$
+
 This is $2D(A,R)+D(R,R)$; the same filter, thresholds and analytic
 geometry are used on both sides of each subtraction. The finite
 head therefore includes the tails in **order** at all these stages.
@@ -106,10 +110,12 @@ for the positive powers of the current prime of a future stage.
 Each such map preserves the ordered pair
 $(\gcd(s,35),\gcd(t,35))$ and permutes the entries inside its block.
 Thus the rearrangement inequality gives one uniform envelope
-\[
+
+$$
 E_Q=\sum_{\text{gcd blocks }J}\sum_i
        B^{\uparrow}_{J,i}M^{\uparrow}_{J,i},
-\]
+$$
+
 where the up-arrows sort the lists of coefficients independently
 within each block. For rigor the code sorts the integer **upper**
 endpoints. Those sorted products bound the inner product under
@@ -121,21 +127,25 @@ assuming eventual equidistribution.
 
 For $q>Q$, choose $\delta_q=3/10$. The future earlier-prime
 local factor has total mass
-\[
+
+$$
 1+\frac{10}{7}\frac{3r-1}{(r-1)^2},
-\]
+$$
+
 because the one-row and shared-row valuation sums have weights
 $\lambda_r/(r-1)$ and $\lambda_r(r+1)/(r-1)^2$,
 respectively. The current factor has total mass $1/(q-1)^2$.
 Crucially, the factor through $Q$ is already inside $E_Q$ and
 is not included again. Thus the later stage charges are at most
-\[
+
+$$
 \frac{25E_Q}{21}
-\sum_{\substack{q>Q\\q\ {\rm prime}}}
+\sum_{\substack{q>Q\\q\ {\mathrm{prime}}}}
 \frac{1}{(q-1)^2}
-\prod_{\substack{Q<r<q\\r\ {\rm prime}}}
+\prod_{\substack{Q<r<q\\r\ {\mathrm{prime}}}}
 \left(1+\frac{10}{7}\frac{3r-1}{(r-1)^2}\right).
-\]
+$$
+
 Every stage above 499 is allowed, including all the formerly
 forbidden intermediate stages. The sum through $2^{24}$ uses
 integer upward rounding. For all higher stages the
@@ -152,11 +162,13 @@ For selecting thresholds numerically, write a surrogate stage
 second-moment bound as $a_q P_q$ with a scalar prefix Euler
 product $P_q$ and fit $a_q$ from trial wheel data. For a fixed
 suffix charge per unit prefix $V$, the scalar model minimizes
-\[
+
+$$
 \frac{a_q}{4\delta(1-\delta)}
 +\left(1+\frac{b_q}{1-\delta}\right)V,\qquad
 b_q=(3q-1)/(q-1)^2.
-\]
+$$
+
 Its interior minimizer is
 $\delta=1/(1+\sqrt{1+4b_qV/a_q})$; the recurrence searches the
 neighboring percent-grid choices backwards. This optimizes the

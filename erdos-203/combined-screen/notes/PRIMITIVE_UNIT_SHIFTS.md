@@ -37,10 +37,12 @@ prime exactly once before the scalar suffix begins.
 Let $M_Q,B$ be the matrices in the full-order proof. Instead of
 arbitrary reorderings within the gcd blocks, bound each future
 translation by
-\[
-E_Q^{\rm unit}=\max_{u,v\in(\mathbb Z/840\mathbb Z)^\times}
+
+$$
+E_Q^{\mathrm{unit}}=\max_{u,v\in(\mathbb Z/840\mathbb Z)^\times}
       \sum_{s,t} M_Q(s,t) B(us,vt).
-\]
+$$
+
 The verifier enumerates all $192^2=36{,}864$ shifts (retaining
 the nonunit states $s,t$); for each it sums products of upper
 integer endpoints, then rounds upward. This can be substituted
@@ -49,7 +51,7 @@ a total upper bound of $0.9726408601985494$.
 
 For the final replay use the same head through 499, then compute the
 analytic wheel stages 503 through 997 with no additional finite
-order table and threshold $3/10$. Compute $E_{997}^{\rm unit}$
+order table and threshold $3/10$. Compute $E_{997}^{\mathrm{unit}}$
 from the resulting prefix; the maximum of the endpoint products
 is attained at $u=v=401$. The later scalar product starts
 strictly after 997. The dyadic proof above $2^{24}$ is unchanged.
@@ -72,9 +74,11 @@ stages with no full-order hits. The union of those full-order rows
 has mass at most $0.9705983506762959$ by the certificate. An
 additional row of joint order $e$, regardless of offset or index
 $(p-1)/e$, has mass bounded above by
-\[
+
+$$
 w(e)=\frac{1}{e}\prod_{r\mid e,\ r\ge5}(1-\delta_r)^{-1},
-\]
+$$
+
 where $r$ ranges over primes. Integrate coordinates in reverse
 distortion order. A constrained odd primary coordinate contributes
 at most its uniform hit fraction times the kernel density cap;
@@ -82,10 +86,12 @@ an unconstrained coordinate integrates to 1. The uniform base
 contributes the reciprocals of its exact primary indices. The
 bound also holds when the class is empty. By the union bound,
 any finite pure cover therefore needs
-\[
+
+$$
 \sum_{p:\,e_p<p-1} w(e_p)\ \ge\
 \rho=\frac{294016493237041}{10^{16}}.
-\]
+$$
+
 In particular, suppose **exactly one prime is not full-order**,
 with no restriction on its index. Then that prime must be one of
 **23, 47, 71**. Every multiplier is at most $10/7\le\sqrt r$
@@ -132,8 +138,7 @@ two coordinates (5 and 7); forbidding its mod-7 line only over
 the forbidden mod-5 line is a possible next refinement.
 
 For index 2 alone, $H_p$ is the unique index-2 subgroup, so both 2
-and 3 are squares mod $p$. Quadratic reciprocity gives $p\equiv1,23
-\pmod{24}$, equivalently $e\equiv0,11\pmod{12}$ since $p=2e+1$.
+and 3 are squares mod $p$. Quadratic reciprocity gives $p\equiv1,23\pmod{24}$, equivalently $e\equiv0,11\pmod{12}$ since $p=2e+1$.
 
 For a general index-≤2 extension, residue filters for $p=e+1$
 and $p=2e+1$ differ. The index-2 branch has odd orders and permits

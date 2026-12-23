@@ -70,11 +70,13 @@ allowed base exponents lie in $U=(a\ge1,b=0)$ or
 $V=(a=1,2,b\ge1)$. The total ordered-pair base factor is exactly 6
 over $U\cup V$ (respectively $3,5/4,7/4$ for $U^2,V^2$, and
 the two cross sums combined). For a fixed $g=2^a3^b$ its row sum is
+
 $$
-F_g=\sum_h\frac1{\operatorname{lcm}$g,h$}
-=\frac{a+1+\kappa_a$b+1/2$}{g},
-\qquad \kappa_1=3/2,\quad \kappa_a=2\ $a\ge2$.
+F_g=\sum_h\frac1{\operatorname{lcm}(g,h)}
+=\frac{a+1+\kappa_a(b+1/2)}{g},
+\qquad \kappa_1=3/2,\quad \kappa_a=2\quad(a\ge2).
 $$
+
 Indeed, summing $2^{-\max(a,i)}$ over $i\ge1$ gives
 $(a+1)2^{-a}$; summing it over $i=1,2$ gives $\kappa_a2^{-a}$,
 and the $V$ contribution uses
@@ -90,12 +92,13 @@ with $W_q^2$ and replace the shared-$r$ contribution
 $4/(r-1)^2$ by $2(r+1)/(r-1)^2$. The difference is $2/(r-1)$,
 so the sum is $W_q^2+2S_q$. Consequently the all-tuples contribution
 at stage $q$, and the all-tuples row sum for $i$, are respectively
+
 $$
-L_q=\frac{6$W_q^2+2S_q$}{$q-1$^2},
-\qquad L_q$i$=\frac{F_g}{u$q-1$}
+L_q=\frac{6(W_q^2+2S_q)}{(q-1)^2},
+\qquad L_q(i)=\frac{F_g}{u(q-1)}
 \begin{cases}
 W_q & v=1,\\
-2r^{-d}$W_q+d-1/(r-1)$ & v=r^d .
+2r^{-d}(W_q+d-1/(r-1)) & v=r^d .
 \end{cases}
 $$
 
@@ -107,10 +110,12 @@ The primality sieve is exhaustive; the order test checks jointly
 whether both bases have power 1 at any maximal proper divisor of $e$.
 By Fermat and divisibility of the joint order, that test is equivalent
 to full order. The moment upper bound is
+
 $$
-\sum_{i,j\in A_q}D_q$i,j$
-+2\left$L_q-\sum_{i\in P_q}L_q(i)\right$.
+\sum_{i,j\in A_q}D_q(i,j)
++2\left(L_q-\sum_{i\in P_q}L_q(i)\right).
 $$
+
 Indeed any pair not counted in the first term must have at least one
 row outside $P_q$. The remainder counts such pairs by ordered first
 row, and doubling safely includes the opposite orientation. It
@@ -132,9 +137,11 @@ There are at most $2^{K+j}$ candidate odd integers in the block,
 and $1/(q-1)^2\le1/(4\cdot2^{2(K+j)})$. Summing the dyadic
 geometric moments $\sum2^{-j}=2$, $\sum j2^{-j}=2$,
 $\sum j^2 2^{-j}=6$ (each from $j=0$) gives the explicit upper bound
+
 $$
-\sum_{q>Q} L_q\ \le\ \frac{3}{2^K}$H^2+2H+5+2S_*$.
+\sum_{q>Q} L_q\ \le\ \frac{3}{2^K}(H^2+2H+5+2S_*).
 $$
+
 The replay rounds $S_*$ upward. No prime asymptotic, maximum order,
 or hypothesis about the distribution of primitive orders is needed.
 

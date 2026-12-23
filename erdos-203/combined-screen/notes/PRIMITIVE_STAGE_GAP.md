@@ -7,9 +7,11 @@ Write $P^+(e)$ for the largest prime divisor of an integer $e>1$.
 In any finite pure cover for Erdős #203 formed entirely from primes
 $p>3$ of full joint order $e_p=p-1$, there must be a row with
 $P^+(e_p)$ in each of the intervals
-\[
+
+$$
 (97,24000],\qquad (127,100000].
-\]
+$$
+
 The two rows need not be distinct. Equivalently, forbidding either
 interval for the *largest* prime divisor is enough to exclude a cover.
 These are exclusions for pools that may include arbitrarily large
@@ -52,10 +54,12 @@ The small-stage proof is unchanged: later kernels preserve its mass.
 
 At an earlier prime $r\ge5$ at which the conditional inflation
 is $\lambda_r$, the ordered-pair factor for all valuations is
-\[
+
+$$
 1+\lambda_r\left(\frac{2}{r-1}+\frac{r+1}{(r-1)^2}\right)
 =1+\lambda_r\frac{3r-1}{(r-1)^2}.
-\]
+$$
+
 The middle two possibilities are that just one row uses $r$;
 if both do, there is a single multiplier on the intersection
 with valuation $\max(d,d')$. Integrating earlier coordinates from
@@ -69,11 +73,13 @@ only decrease the tail bound. Each tuple represents at most one
 prime because $p=e+1$.
 
 Consequently the stage charges above $G$ are bounded by
-\[
-\frac{150}{21}\sum_{q>G,\ q\ {\rm prime}}
-   \frac{1}{(q-1)^2}\prod_{5\le r<q,\ r\ {\rm prime}}
+
+$$
+\frac{150}{21}\sum_{q>G,\ q\ {\mathrm{prime}}}
+   \frac{1}{(q-1)^2}\prod_{5\le r<q,\ r\ {\mathrm{prime}}}
    \left(1+\lambda_r\frac{3r-1}{(r-1)^2}\right).
-\]
+$$
+
 Sum through $N=2^{24}$ by exact integer upward rounding.
 For $n=2^j$, $j\ge24$, the primes in $(n,2n]$ divide
 $\binom{2n}{n}\le4^n$, so there are at most $2n/j$ of them.
@@ -81,9 +87,11 @@ The log factor for each such $r$ is at most
 $(10/7)(3+2/n)/n$. The whole block thus grows the prefix
 product by at most $A=36/25$, since the exponent is at most
 $9/25$ and
-\[
+
+$$
 \exp(x)\le 1+x+\frac{x^2}{2(1-x/3)}\quad(0\le x<3).
-\]
+$$
+
 The factorial bound underlying this inequality is $k!\ge2\cdot3^{k-2}$
 for $k\ge2$. Each stage in the block has $(q-1)^2\ge n^2$.
 The first block after $N$ contributes at most
@@ -124,9 +132,11 @@ after taking more of the exact complement.
 **Cubic.** At $\delta=1/2$, the cubic charge multiplier is $32/27$.
 The full-support third-moment Euler factor at an earlier prime
 $r$ is
-\[
+
+$$
 1+\frac{14}{r-1}+\frac{24}{(r-1)^2}+\frac{12}{(r-1)^3}.
-\]
+$$
+
 Indeed the local possibilities of one, two, and three active rows
 use respectively the geometric sums of $r^{-d}$,
 $r^{-\max(d_1,d_2)}$, and $r^{-\max(d_1,d_2,d_3)}$, with a

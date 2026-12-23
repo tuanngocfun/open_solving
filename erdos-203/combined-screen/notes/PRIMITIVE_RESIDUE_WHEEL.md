@@ -41,9 +41,7 @@ coordinate of the exponent space:
 | 10, 12 | $(1,0)$ |
 
 The allowed prime residues mod 24 exclude 1 and 23 on this test. Also
-$e
-ot\equiv4\pmod5$ for $p
-e5$. The exception $p=5$ is not discarded:
+$e\not\equiv4\pmod5$ for $p\ne5$. The exception $p=5$ is not discarded:
 it is in the base-only accounting, handled separately below. These
 tests are necessary, not sufficient for primality or full joint
 order. Their effect need not equal a uniform fraction of the
@@ -103,11 +101,13 @@ This gives $L(A)$ and $L(P)$ in the complement formula.
 The base matrices and fixed-row base vectors sum over
 $a\le64,\ b\le42$ in the analytic calculation. The omitted
 unnormalized maximum-valuation pair weight is at most
-\[
+
+$$
 3\sum_{a\ge65}(2a-1)2^{-a}
 +3\sum_{b\ge43}(2b+1)3^{-b}
 =\frac{786}{2^{65}}+\frac{396}{3^{43}}<10^{-16}.
-\]
+$$
+
 This upper bound follows from allowing the full independent
 base exponents in both rows; each of the unrestricted prime-part
 pair sums is 3. For a fixed row, use $1/\operatorname{lcm}(g,h)\le1/h$;
@@ -122,10 +122,12 @@ the valuations of primes in a candidate cover.
 At each stage take $P$ to be the wheel-admissible tuples through
 the arithmetic order cutoff $T$, $A\subseteq P$ the genuine full-order rows,
 and $R$ the infinite admissible complement. As before,
-\[
+
+$$
 D(A,R)=L(A)-D(A,P),\qquad
 D(R,R)=L-2L(P)+D(P,P).
-\]
+$$
+
 Use the same wheel and analytic mod-2 transverse factor in
 **every** term of these identities. Rounding is directed on
 each addition, division, multiplication or subtraction.
@@ -143,9 +145,11 @@ six), so they are not covered by the three-coordinate theorem.
 The stage sum is at most $4259038389731865/10^{16}$. Add the
 base-only bound $569444984779096/10^{15}$ from the earlier exact
 forest replay. The total upper bound is
-\[
+
+$$
 \frac{9953488237522825}{10^{16}} < 1.
-\]
+$$
+
 For a 127-smooth cover the stages above 127 are absent, so the
 strict bound proves the theorem. A positive fraction refers to the
 distorted probability, not natural density of exponent pairs.

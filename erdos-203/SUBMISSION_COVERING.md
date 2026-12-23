@@ -15,16 +15,16 @@ one per line. The index points to the individual proof notes and scripts.
 ## Write-up to adapt
 
 These are partial results on covering systems for Erdős Problem #203.
-Let \(e_p=\operatorname{lcm}(\operatorname{ord}_p(2),\operatorname{ord}_p(3))\)
-for each prime \(p>3\).
+Let $e_p=\operatorname{lcm}(\operatorname{ord}_p(2),\operatorname{ord}_p(3))$
+for each prime $p>3$.
 
 1. No finite pure cover has only 53-smooth joint orders at most 100,000.
 2. No finite pure cover has all joint orders at most 35,000, with no smoothness restriction.
 3. Every finite pure cover and every finite polynomial-coset hybrid
-   of Theorem 4 requires at least 1,200 distinct primes \(p>3\), with
+   of Theorem 4 requires at least 1,200 distinct primes $p>3$, with
    no restriction on orders or period. Here the extra cosets are
-   those contained in an active odd-power locus \(q\mathbb Z^2\)
-   or the active fourth-power locus \((2,0)+4\mathbb Z^2\).
+   those contained in an active odd-power locus $q\mathbb Z^2$
+   or the active fourth-power locus $(2,0)+4\mathbb Z^2$.
 
 The method uses a mod-36 distribution, local line deletions and
 independent block bounds. The bounded replays check complete pools by

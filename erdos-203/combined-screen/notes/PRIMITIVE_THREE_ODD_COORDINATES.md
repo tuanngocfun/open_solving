@@ -79,11 +79,13 @@ order, $24\nmid e$, and the base exponent regions $U,V$ have total
 pair factor 6. A stage row can have zero, one or two earlier primes.
 The odd contribution to the all-tuples pair sum is the sum of
 coefficients of $x^i y^j$ with $0\le i,j\le2$ in
-\[
-\prod_{5\le r<q,\ r\ {\rm prime}}(1+w_r x+w_r y+z_rxy),
+
+$$
+\prod_{5\le r<q,\ r\ {\mathrm{prime}}}(1+w_r x+w_r y+z_rxy),
 \quad
 w_r=\frac{2}{r-1},\quad z_r=\frac{2(r+1)}{(r-1)^2}.
-\]
+$$
+
 A factor counts no use of $r$, use only in the first or second row,
 or use in both rows. For the last case the exponent sum is
 $2\sum_{d,d'\ge1}r^{-\max(d,d')}=z_r$.
@@ -93,10 +95,12 @@ For a fixed row, let $E$ be its earlier-odd support and
 $w,z$ the first and second elementary symmetric sums of $w_r$ over
 earlier primes **not** in $E$. For each $r^d$ in the row define
 $c_r=d+1/(r-1)$. The odd row sum factor is
-\[
+
+$$
 \left(\prod_{r\in E}2/r^d\right)
 \left[1+w+z+(1+w)\sum_{r\in E}c_r+\sum_{r<s\in E}c_rc_s\right].
-\]
+$$
+
 A column that also uses $r$ contributes $c_r$ instead of 1 after
 factoring $2/r^d$; it uses one of the two available column coordinates.
 Multiplying by the base row sum $F_g$ of the two-coordinate proof
@@ -110,10 +114,12 @@ be its genuine full-order rows. For sets of rows write $D(S,S')$ for
 the sum of $D_q$ over $S\times S'$. The remaining tuples $R$
 are the complement of $P$ in the full infinite parametrization.
 Writing $L(S)=\sum_{i\in S}L_q(i)$ gives the exact identities
-\[
+
+$$
 D(A,R)=L(A)-D(A,P),\qquad
 D(R,R)=L_q-2L(P)+D(P,P).
-\]
+$$
+
 The moment is bounded by the tightened $A\times A$ sum plus
 $2D(A,R)+D(R,R)$. No slope estimate for unenumerated rows is assumed.
 The program rounds each positive contribution upward and each
@@ -148,11 +154,13 @@ Only terms through the fourth power of $x+y+2xy$ can contribute.
 There are at most $2^{K+j}$ candidate stage integers per block
 and each $(q-1)^{-2}$ is at most $1/(4\cdot2^{2(K+j)})$.
 One therefore multiplies the prefix polynomial by
-\[
+
+$$
 \sum_{h=0}^4\frac{m_h}{h!}(x+y+2xy)^h,\qquad
 m_h=\sum_{j=0}^{\infty}\frac{(j+1)^h}{2^j}
 \quad(m_0,\ldots,m_4)=(2,4,12,52,300),
-\]
+$$
+
 sums its capped coefficients, and multiplies by $3/2^{K+1}$.
 This includes every large stage and order and needs no prime
 density assumption.
