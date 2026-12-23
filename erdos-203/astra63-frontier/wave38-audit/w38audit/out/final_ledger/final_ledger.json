@@ -1,0 +1,26 @@
+{
+  "scope": "CONDITIONAL inherited B0b, static positive envelopes, wheel-transfer, extra-row/analytic-tail bounds; arithmetic only, not an Erd\u0151s #203 solution",
+  "scale": 1000000000000000000000000,
+  "baseline_w33_S": 2086083176469602706248969,
+  "old_schedule_S": 2114178560256033532000756,
+  "replacement_schedule_S": 2100755294792011574053623,
+  "schedule_debit_S": 13423265464021957947133,
+  "old_q57_S": 485627270384987044179557,
+  "replacement_q57_S": 480823850855173426192699,
+  "q57_debit_S": 4803419529813617986858,
+  "final_prefix_q_le_97_S": 955699917343499182535884,
+  "final_tail_q_ge_101_S": 1112156574132267947779094,
+  "final_global_S": 2067856491475767130314978,
+  "source_hashes": {
+    "baseline_w33.json": "937fd31c1e87f82da3ba3c07b41d6e96608589a7c518de944ce190edc212700c",
+    "baseline_components_w33.json": "f9674ba2732851ec89f30763cab33692fadf7652676e4953796432d06c2026f7",
+    "old_schedule_w33.json": "a9684b4e84cd975788fa52284702c163caf64926acc762feae4b4a88467618e4",
+    "old_q57_w33.json": "387fa80d3b33407d71a56ebb68094b051370fe5607fdd660abb124dea996d8b2",
+    "new_schedule_w38.json": "02dfe019a4a2a1804861c426a13e0912116e63d6992d3575130f25ec033ecad5",
+    "new_q57_w38.json": "931a42afa16adb6256d43763187ab8fb4d87e1edaccb6dac956a06ff35ca3d75",
+    "schedule_council_review.md": "5872e7d3141ca986927bb873c02fb5fe70182ed3ab7597ca62b1a29ce70ea242",
+    "schedule_council_replay.log": "f978a6722469524cbe5a1ee47b3fa4917c4560636d11c212ee7fc43667a3e4b2",
+    "q57_council_review.md": "340f08c334a601303bb97a9e30d428308815f31574a3cbb509b67db3ce70b41e",
+    "q57_council_replay.log": "993f526bc1d884799b94c246f48d55ec88833aa8e5f60be63e8ffaf42b5a3563"
+  }
+}

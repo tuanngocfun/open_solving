@@ -1,0 +1,12 @@
+independent census 1089 228 tail 174867371015767/500000000000000000
+6/6 equality bounds rebuilt
+133/133 signed moment bounds rebuilt
+55/55 conditional bounds rebuilt with inherited anchor-orbit alpha routine
+201/201 extra per-row cap and tail replay PASS 47108668869750579168167410284272178442231/743249619972886896331501921875000000000000
+8064/8064 objective states rebuilt via Kruskal
+profiles5 [1, 5, 3, 22, 35, 62, 49] profiles7 [1, 7, 3, 72, 145, 561, 1214, 2372, 2218]
+profile caps5 448 7 1598
+W33 improvements 6492 max 3/25
+exact refinement improves 7645 of 8064 states; max gap 28863/214375
+Exact profile replay and 16128 rational dual columns PASS 0
+New conditional ceiling 480823850855173426192699 net debit floor 4803419529813617986858

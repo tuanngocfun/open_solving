@@ -1,0 +1,23 @@
+# Coincidence-safe exact shallow-residual profile refinement
+
+The Wave34/35 archive gives neither its claimed profile table nor its rational dual. Its literal k-profile [A] is reported invalid due to offset coincidence; its [B] numerical result is not independently reproducible from the supplied archive. Instead we produce an independent stronger objective for the same inherited Model B q5/7 block.
+
+**Conditional result:** ceiling 480823850855173426192699 / S; exact net debit floor 4803419529813617986858 / S relative to Wave33. Depends on the same inherited 195 moment right-hand sides, rho caps and B0b survivor law as Wave33. No separate debit for W35 [B] may be combined.
+
+## Proof
+
+At q in {5,7}, take the shallow pure line group and enumerate every active subset, and every arrangement of its lines on F_q². By translation, fix its first active offset to zero; if there is a transverse active row, also fix the first such row's offset to zero. These two linear equations are independently surjective (determinant nonzero mod q); if no transverse row, only fix first. Every actual arrangement is therefore represented. Parallel rows may have the same or different offsets, and every such arrangement is enumerated. Profile records (U, R_0,...,R_q), where U is cardinality of actual shallow union, R_h is the maximum number of uncovered points on any coarse line of normal direction h. Direction convention x+h y mod q, or y for h=q. Record counts conditional on occupancy only; allowing nonrealizable predecessor combinations increases cap safely.
+
+For given profile and a depth-two pure row with projected normal h, the row on (Z/q²Z)² reduces to some line of direction h on F_q². Each point on this line has precisely q lifts in the row because the gradient is primitive. Thus its mass outside shallow union is <= R_h/q³. If d deep rows active, add the d largest such caps over all possible deep rows; this is ordinary union bound on pieces outside the shallow union. Pure union <= min(1, U/q² + sum_largest R_h/q³, old joint Hunter cap). We do not take an extra debit on these same intersections: only use the min of two upper bounds.
+
+For a mixed rectangle L5×L7, its mass outside pure unions is <= (1/35)*(R_h5/5)*(R_h7/7). Uniform conditional coordinates at this fresh CRT block factor exactly; predecessor activations need not be independent, since bound applies pointwise to their fixed occupancy. We may strengthen each R_h/q by min with 1-b where b is inherited guaranteed transverse conditional mass from Wave33 (b in {0,1/q,1/q²}). Add c largest mixed residual caps, clipped by old mixed-only Hunter bound. This counts only the mixed portions not already covered by pure union. Sum with pure product union cap 1−(1−A5)(1−A7). Both pure and mixed capacities are monotone in profile coordinates, so discard profiles componentwise dominated by another; take maximum over remaining pair of profiles for each state. Min again with old W33 state cap. This keeps compatible coarse union/holes from the same actual shallow arrangement, though residual maxima for individual rows may occur at different offsets, conservatively. Every bound applies to coincident lines as well as distinct lines.
+
+All state comparisons use exact integer common denominators q^4 for pure caps, q² for mixed residual conditional fractions, and 35^4 for product union; clipping and final LP are rational. profiles.cpp enumerates normal bit masks (q≤7, 49 points) and records exact popcounts. A single profile has 6 bits for U, 3 bits per R_h. No overflow. Subset and shift loops exhaustive, with only valid translation normalization.
+
+Actual finite counts: profiles by shallow occupancy at q5 = [1,5,3,22,35,62,49]; q7 = [1,7,3,72,145,561,1214,2372,2218]. After deep residual and componentwise domination, 448 q5 and 1598 q7 cap tuples across all occupancies. New objective improves 6492/8064 W33 states, max difference 3/25. 195 dual multipliers and 16128 columns checked exact under the inherited moment model; min slack zero. Scientific novelty not claimed; this is a concrete finite exact all-offset refinement.
+
+## Replay
+
+From overall audit root: python3 -B -O w38audit/out/q57/verify.py
+
+The verifier rebuilds the bitset enumerator with g++, reruns actual group and moment census using prior trusted Wave29–33 audit dependencies, reconstitutes all profiles and checks all exact dual columns and ceil/floor. Optional producer discovery (requires SciPy) after compiling profiles: python3 -B -O w38audit/out/q57/refine_fast.py --solve. Only the pinned exact certificate should be used for ledger; solver floats are discovery, never final evidence.

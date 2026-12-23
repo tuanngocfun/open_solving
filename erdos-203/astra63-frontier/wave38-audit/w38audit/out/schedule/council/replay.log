@@ -1,0 +1,14 @@
+restored all 4 invalid minima from archived moment decompositions {211: 9763858274194327567520, 257: 7808503971198671319505, 317: 6496919937694606595376, 389: 5357180857703250679249}
+{
+  "q_rows": 1726,
+  "all_primes": 3001134,
+  "old_stage": 980757559243053220517312,
+  "new_stage": 754572195533320446713981,
+  "moment_increment": 98370284092903781385354,
+  "suffix_raw": 6112578988114595885174,
+  "tail": 301185960243866367184,
+  "suffix": 96624382224309120468643,
+  "conditional_global": 2100755294792011574053623,
+  "largest_old_moment_overround": 1,
+  "status": "PASS conditional arithmetic + source row binding; not fresh producer proof"
+}

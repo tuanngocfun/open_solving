@@ -1,0 +1,12 @@
+positive authenticated ledger PASS
+REJECT false solved scope
+REJECT double debit q57
+REJECT forged prefix
+REJECT false all-index label
+REJECT fake zero schedule
+REJECT forged q57 prior
+REJECT modified council
+REJECT missing input
+REJECT duplicate JSON
+REJECT mutated pin manifest
+10/10 negative mutations rejected; positive PASS
