@@ -28,3 +28,7 @@ python3 verify_hybrid_four_nonfull.py
 ```
 
 **Next checkpoint:** use the essential-cell test to prune exact hybrid quotient searches, and look for a majorant that absorbs uncontrolled extra top-level rows from the all-full-order tail. The later three- and four-exception results constrain the *number* of exceptional rows, not unrestricted extensions of the earlier finite regression. The current proof must not be used to assert that any arbitrary extension of the finite regression fails.
+
+## Later research audit (23 December 2026)
+
+[Wave 34–38 research snapshot](wave38-audit/README.md) records the 57 named pure-period exclusions, corrected fibre proofs and residual-capacity method. Its global BBMST ledger is conditional and above one. It is separate from the preprint and prior submissions; see corrections and scope before using earlier pilot budgets.
