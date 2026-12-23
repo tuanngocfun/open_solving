@@ -1,13 +1,21 @@
 # Wave35 per-prime variable-schedule exact replay
 **CONDITIONAL PASS, independently regenerated**, not a claim of unconditional covering obstruction. The supplied Wave34/35 archive only checks supplied constants; it does not give the per-prime generator. Using Wave33's pinned old static positive moment envelopes, fixed wheel prefix101 and uniform Model B transfer, this work independently rediscovers the exact W35 direct sum.
 
-For p>1 and D=1/(1-d), put z=1/(p-1). The unfiltered local factor is F(p,D)=1+3Dz+2Dz². For integer k>=max(3,ceil(3D)), the binomial terms beyond quadratic are positive and
-(1+z)^k - F(p,D) >= (k-3D)z+(k(k-1)/2-2D)z²>=0.
-Hence beyond X=50M the previously proved/inherited uniform Rosser–Schoenfeld multiplier is raised to k, not 4. The analytic remainder uses falling factorials:
-I_k(m)=sum_{j=0}^k (k!/(k-j)!)/m^j,
-m=17, with log(50M)>17 by 11^17<50M*4^17 and e<11/4. Set d_suf=37/100; D=100/63 and k=5. Thus R_RS=(579/577)^5. The same fixed wheel and positive model transfer apply because the changed primes are all >=211, beyond prefix101 and units modulo385.
+For p>1 and D=1/(1-d), put z=1/(p-1). The unfiltered local factor is $F(p,D)=1+3Dz+2Dz^2$. For integer k>=max(3,ceil(3D)), the binomial terms beyond quadratic are positive and
 
-For each genuine stage q>=211 use exactly the Wave33 positive absolute increment, not an Euler-product ratio. With G_q^old and G_q^new each predecessor product and c_eff w fixed, increment upper is ceil(c_eff w*(G_q^new(high)-G_q^old(low))/(q-1)^2), added to pinned old nonnegative pair-envelope moment. Use the selected charge coefficient to reprice local stage. Applies only to the static positive envelope interpretation already verified conditionally in Wave33, not a moment upper bound that depends on the original distortion law.
+```math
+(1+z)^k-F(p,D)\ge(k-3D)z+\left(\frac{k(k-1)}{2}-2D\right)z^2\ge0.
+```
+
+Hence beyond X=50M the previously proved/inherited uniform Rosser–Schoenfeld multiplier is raised to k, not 4. The analytic remainder uses falling factorials:
+
+```math
+I_k(m)=\sum_{j=0}^k\frac{k!}{(k-j)!m^j},
+```
+
+m=17, with log(50M)>17 by 11^17<50M*4^17 and e<11/4. Set d_suf=37/100; D=100/63 and k=5. Thus $R_{\mathrm{RS}}=(579/577)^5$. The same fixed wheel and positive model transfer apply because the changed primes are all >=211, beyond prefix101 and units modulo385.
+
+For each genuine stage q>=211 use exactly the Wave33 positive absolute increment, not an Euler-product ratio. With G_q^old and G_q^new each predecessor product and c_eff w fixed, increment upper is $\left\lceil c_{\mathrm{eff}}w\frac{G_q^{\mathrm{new}}(\mathrm{high})-G_q^{\mathrm{old}}(\mathrm{low})}{(q-1)^2}\right\rceil$, added to pinned old nonnegative pair-envelope moment. Use the selected charge coefficient to reprice local stage. Applies only to the static positive envelope interpretation already verified conditionally in Wave33, not a moment upper bound that depends on the original distortion law.
 
 Three-band exact coordinate search (delta grid 1/200; nine suffix trials) found d=(11/50,57/200,33/100), suffix d=.37, total **2103159893500710589466726/S**. It does not reproduce the reported improved W35 value.
 
