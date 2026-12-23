@@ -18,9 +18,9 @@ This strengthens the noncube branch of Corollary 1.4 in `v9` (which required $73
 
 We start from the verified `v9` stage-$5$-replacement noncube bound at commit [864d38c](https://github.com/tuanngocfun/open_solving/tree/864d38c4b5d4aba00b87083fc60b0355553af595/erdos-203/astra63-frontier/stages-five-seven):
 
-$$
+```math
 B_{\mathrm{start}} = \frac{84806890917763878598331}{85030560000000000000000} \approx 0.9973695447585418,
-$$
+```
 
 which already permits all $\{2,3\}$-smooth even-order index-two primes other than $\{73, 97\}$ and all even-order index-two primes with $P^+(e_p) = 5$.
 
@@ -28,9 +28,9 @@ which already permits all $\{2,3\}$-smooth even-order index-two primes other tha
 
 In the pinned C++ wheel verifier [wheel\_index2odd.cpp](https://github.com/tuanngocfun/open_solving/blob/13c5121640b8c70d084457a81f96539b05deb54c/erdos-203/astra63-frontier/odd-index-two/wheel_index2odd.cpp) (lines 355 and 396–399), the interval accumulators `known`, `cross`, and `both` are initialized once before the stage loop and updated cumulatively (`+=`), with `head = known + cross + both`. Because interval addition adds upper endpoints verbatim, the exact isolated additive upper bound contributed by stage $q=7$ alone (covering known pairs, cross terms, and wheel-complement `both` terms at $q=7$) is the difference of the upper endpoints at $q=7$ and $q=5$ in `ban-three.log` (SHA-256 `42c1d3c248499d2a0bdfa3084eecf67edcaffb713c42910c64a8dece85b88146`):
 
-$$
+```math
 \mathrm{head}_7^{\mathrm{iso}} = \frac{2075167015778506 - 1381971486672195}{10^{16}} = \frac{693195529106311}{10^{16}} = 0.0693195529106311.
-$$
+```
 
 No stage-$5$ contribution is removed a second time. (Note: an earlier internal draft reported $0.914634887$ by mistakenly subtracting the cumulative `head` at $q=7$; that figure is withdrawn.)
 
@@ -48,15 +48,15 @@ In the `odd-index-two` certificate, the stage-$7$ known-pair table contains $43$
 
 Across all $124{,}416$ mod-$144$ anchor configurations, $2y \le x \le 11080$, and the global deductions in the old certificate are downward-rounded sums over stages. Restoring the uniform upper bound
 
-$$
+```math
 G_7 = \frac{11080}{20736}(J_7 + V_7) + U_7 + H_7 = \frac{1046042596855454209}{107291530241886412800} \approx 0.0097495356296734
-$$
+```
 
 before maximizing over offsets is therefore strictly conservative and leaves the stage-$5$ restoration intact. The strict allowance available for the entire replacement stage-$7$ cap is:
 
-$$
+```math
 \mathrm{Budget}_7 = 1 - B_{\mathrm{start}} + \mathrm{head}_7^{\mathrm{iso}} - G_7 = \frac{1042747481046625484765253906107}{16764301600294752000000000000000} \approx 0.0622004725224158.
-$$
+```
 
 ## 3. Preservation of Downstream Stages ($q > 7$) and Reference Law
 
@@ -66,9 +66,9 @@ Replacing the stage-$7$ upper-bound charge does **not** alter the stage-$7$ refe
 
 2. **Conditional BBMST density cap** $\lambda_7 = 100/81$**:** Form the standard BBMST update at stage $7$ for the enlarged union of all stage-$7$ rows (full-order, odd-order index-two excluding $71$, and even-order index-two). For every fixed predecessor fibre $x_{<7}$, the updated stage-$7$ kernel preserves the predecessor marginal and satisfies the pointwise density bound
 
-   $$
+   ```math
    \frac{d\mu_7(\cdot \mid x_{<7})}{d\mu_7^{\mathrm{ref}}(\cdot \mid x_{<7})} \le \frac{1}{1-\delta_7} = \frac{100}{81} = \lambda_7
-   $$
+   ```
 
    **relative to the fixed local reference law** $\mu_7^{\mathrm{ref}}(\cdot \mid x_{<7})$ (not relative to the uniform law; the separate $7/6$ factor bounds the one-line deletion in $\mu_7^{\mathrm{ref}}$ relative to uniform on $E_5$).
 
@@ -90,9 +90,9 @@ Enumerating all primes $p$ with $e_p \le 50{,}000$, $i_p \le 2$, $P^+(e_p) = 7$,
 
 For each ordered pair $(p, u)$ among these $74$ primes, write $S$, $W$, and $V$ for the exact reduced lists of prime-power congruences (each entry recording its modulus $m$) at the predecessor coordinates $r = 2, 3, 5$, respectively. At each $r \in \{2, 3, 5\}$, any pair of affine congruences at depths $M \ge N$ is either empty or a translate of its homogeneous intersection. Pivoting on the deeper primitive form $u_1 x + v_1 y \equiv 0 \pmod M$ and eliminating into the second form $u_2 x + v_2 y \equiv 0 \pmod N$ constrains the free variable to depth
 
-$$
+```math
 N' = \frac{N}{\gcd(N,\, u_1 v_2 - v_1 u_2)} = r^{\max(0,\, v_r(N) - v_r(\det))},
-$$
+```
 
 valid for all prime-power depths $M \ge N \ge 1$. Because the reduced system is triangular with $N' \le M$, its projection onto $(\mathbb{Z}/16\mathbb{Z})^2$ (at $r=2$) and $(\mathbb{Z}/9\mathbb{Z})^2$ (at $r=3$) has uniform lift multiplicity even when $M > 16$ or $M > 9$.
 
@@ -106,15 +106,15 @@ At coordinate $7$, let
 
 At coordinate $5$, define the trigger bound $c = \mathrm{density}_5(V)$ by $c = 1/4$ when $(p, u)$ imposes **no mod-**$5$ **constraint** ($5 \nmid e_p e_u$), $c = 1/5$ when $V$ consists of a single congruence transverse to $E_5$ mod $5$, and $c = 1$ otherwise (including when $V$ has two congruences forcing $(0,0) \bmod 5$). Applying $\lambda_5 = 5/4$ whenever $(p, u)$ carries at least one mod-$5$ constraint (written $\mathbf{1}_{5 \mid e_p e_u}$), each ordered pair $(p, u)$ contributes at most
 
-$$
+```math
 \frac{2500}{1539 \cdot 7^{v_7(e_p) + v_7(e_u)}} \cdot \frac{\lambda_5^{\mathbf{1}_{5 \mid e_p e_u}}}{\prod_{m \in S \cup W \cup V} m} \cdot t \cdot \bigl(h + (g - h)c\bigr),
-$$
+```
 
 taking the pointwise minimum with the relaxed predecessor bound. Summing over all $74^2 = 5{,}476$ ordered pairs gives the exact finite charge:
 
-$$
+```math
 C_7^{\mathrm{fin}} = \frac{127550203649153011837}{2288885978493576806400} \approx 0.0557258879855167.
-$$
+```
 
 ### 4.2 Infinite smooth geometric tail ($e_p > 50{,}000$)
 
@@ -128,29 +128,29 @@ By the increment inequality $\frac{(\alpha + \beta - \delta_7)_+}{1 - \delta_7} 
 
 Multiplying the sum of the three nominal tails by $\frac{5}{4}\cdot\frac{7}{6}\cdot\frac{100}{81}$ gives:
 
-$$
+```math
 C_7^{\mathrm{tail}} = \frac{1246238322797}{261322719436800} \approx 0.0047689627808974.
-$$
+```
 
 ### 4.3 Combined upper bound
 
 Adding the finite replacement charge and smooth geometric tail yields:
 
-$$
+```math
 C_7^{\mathrm{rep}} = C_7^{\mathrm{fin}} + C_7^{\mathrm{tail}} \approx 0.0604948507664142 < \mathrm{Budget}_7 \approx 0.0622004725224158,
-$$
+```
 
 and the complete verified upper bound is:
 
-$$
+```math
 B_{\mathrm{total}} = B_{\mathrm{start}} - \mathrm{head}_7^{\mathrm{iso}} + G_7 + C_7^{\mathrm{rep}} = \frac{16735708042761116283494023437643}{16764301600294752000000000000000} \approx 0.9982943782439984 < 1,
-$$
+```
 
 with exact positive slack
 
-$$
+```math
 1 - B_{\mathrm{total}} = \frac{28593557533635716505976562357}{16764301600294752000000000000000} \approx 0.0017056217560016.
-$$
+```
 
 ## 5. Hybrid Algebraic Punctures at $q = 5$, $q = 7$, and Simultaneously at $q = 5$ and $q = 7$
 
@@ -180,9 +180,9 @@ We verify all three puncture regimes directly:
 
    For every ordered pair $(p, u)$, we have $g \in \{1, 7/6, 49/36\} \ge 1 \ge h \in \{19/25, 1\}$, so $g - h \ge 0$ unconditionally. Integrating the stage-$7$ fibre bound $h + (g - h)\mathbf{1}_{E_5}$ over the stage-$5$ law gives
 
-   $$
+   ```math
    \mathbb{E}_{\mu_5}\!\bigl[\mathbf{1}_V\bigl(h + (g - h)\mathbf{1}_{E_5}\bigr)\bigr] = h\,\mu_5(V) + (g - h)\,\mu_5(V \cap E_5).
-   $$
+   ```
 
    Because both coefficients $h > 0$ and $g - h \ge 0$ are nonnegative, and by (2) both $\mu_5(V)$ and $\mu_5(V \cap E_5)$ under the punctured mod-$5$ law are bounded above by their unpunctured majorants, the finite bound $z \cdot t \cdot (h + (g-h)c)$ and the tail bound hold uniformly whether $5$ alone, $7$ alone, or **both** $5$ **and** $7$ **simultaneously** are punctured.
 

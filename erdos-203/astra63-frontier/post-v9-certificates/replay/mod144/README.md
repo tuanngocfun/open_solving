@@ -84,9 +84,11 @@ checker scans **integer order shapes**, not presumed primes. If $c_q$
 is the universal odd inflation, it checks $c_q^7\le q$ at every
 scheduled prime and proves the same for unscheduled primes by the
 decreasing cap $q^2/(q^2-1)$. Hence
-$$
+
+```math
 \left(\frac{\prod_{q\mid e,\ q\ge5}c_q}{e}\right)^7 \le \frac{1}{\gcd(e,144)e^6}.
-$$
+```
+
 For each $\gcd(e,144)$ and group the finite scan to 600,000 plus
 this integer guard covers all larger orders. The smooth group uses
 the reciprocal of the least eligible order as its exact relaxed

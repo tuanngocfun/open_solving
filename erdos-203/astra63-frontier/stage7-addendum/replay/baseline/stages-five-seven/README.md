@@ -7,14 +7,18 @@
 Fix the earlier CRT coordinates. Write $\alpha$ for the actual hit-union fraction in the current reference and $X$ for the sum of the original nominal row marginals on that fibre. Thus $\alpha\le X$. At 5 these summands are $5^{-j}$, where $j$ is the primary depth. At 7 use $7^{-j}$ on untriggered fibres and $(7/6)7^{-j}$ on triggered fibres. For each law let $1/v$ be the corresponding depth-one nominal marginal: $v=q$ without a trigger and $v=6$ on a triggered 7-fibre.
 
 Let $N$ be the number of active depth-one rows, counted as rows even when they have coincident lines. Let $T$ be the number of **unordered** pairs among these rows whose mod-$q$ lines have distinct directions. For $q=5$ use $\delta=1/5,\ \kappa=4/5$; for $q=7$ use $\delta=19/100,\ \kappa=12/25$. Then
-$$
+
+```math
 \frac{\max(0,\alpha-\delta)}{1-\delta}
  \le \frac{X^2-\kappa T/v^2}{4\delta(1-\delta)}.
-$$
+```
+
 We are not substituting intersection densities for the current square. Rather, we lower-bound the deficit $X-\alpha$; indeed
-$$
+
+```math
 X^2-4\delta(\alpha-\delta)=(X-2\delta)^2+4\delta(X-\alpha).
-$$
+```
+
 If $\alpha\le\delta$, the corrected numerator is nonnegative because the ordered expansion of $X^2$ contains $2T/v^2$ from these pairs. Deep rows can only increase $X$, and their union is bounded by their sum. For $T>0$ use $N\ge2$ and the following bounds on the deficit.
 
 * **Uniform reference.** Each unordered transverse pair meets in one point. At a point of multiplicity $h\ge1$, the overlap loss in the union is $h-1$ and the number of pairs meeting there is at most $h(h-1)/2\le N(h-1)/2$. Summing gives $X-\alpha\ge 2T/(q^2N)$.

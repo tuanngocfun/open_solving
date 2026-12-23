@@ -16,10 +16,12 @@ For pairs of the same mod-2 direction use these disjoint deductions:
 With the same earlier kernels, their bounds can be integrated in reverse CRT order uniformly at every base point. Any later projection cap or conditional-71 factor multiplies the odd factor by a number at least one, independent of the base once earlier odd coordinates have been bounded. Thus the reduction by the *unmodified* known-pair deduction remains valid. Equivalently one can retain the full old upper bound on each nonnegative incremental charge and deduct only from the baseline known part. The analytic complements, later upper bounds, optional forest leaves and direct exceptional costs stay unchanged. These deductions **replace**, not add to, the two improvements at a02e1ae.
 
 The independently enumerated subset has 2,201 rows and 82,135 ordered within-stage pairs. Downward floors at scale $10^{12}$ are 32517165945, 23660176241, and 6597330669 for $J,U,H$. Exact enumeration of all 124,416 anchor configurations gives
-$$
+
+```math
  \frac{953}{1728}-\frac{x}{20736}+\frac{2y}{20736}J+U+H
  \ \ge\ \frac{64449557}{10^9}.
-$$
+```
+
 The minimum for the lower-rounded weights is at $(x,y)=(11080,5428)$. This uniform replacement saving is valid for the unmodified, conditional-71, and projection recipes used in the old ledger.
 
 ## Reduce arbitrary orders to five primes
@@ -31,10 +33,12 @@ $\eta=80262102074309019/2000000000000000000$.
 For pairs in the 309 ledger, subtract the new saving from the original upper bound (the column *before* the two previous deductions). For pairs rejected by the predecessor directional or ordinary mass gates, the selected old bound was below 1. For a pair with a light row outside the old weighted census, use the old uniform single-exception gap $69/50000$ for the other row, then add at most $7/6$ times the light row's weight. This gives an upper bound at most 1 before the new saving, using one of the same-base reference measures. Thus in every case the same new reserve applies.
 
 For exactly three exceptions, apply this to each of their three pairs. The third must satisfy $w(e)\ge3\eta/5$, hence $e\le143$. Direct GCD residual checks for the 52 orders meeting the weight test (largest 70) give five possible primes: 23, 47, 71, 73, 431. Using the ledger's pair recipes and adding the last row with only the projection factors that actually divide its order excludes all ten triples. The worst is $(23,47,71)$,
-$$
+
+```math
 \frac{4084538683538884227961}{4100250000000000000000}
 =0.996168205240871\ldots<1.
-$$
+```
+
 The cases of at most two exceptions are excluded at a02e1ae. This establishes the stated pure-cover result, with no cap on the joint orders of the full-order background.
 
 Run from this directory: python3 verify_four_nonfull.py. This uses the pinned old ledger, recomputes the new rational saving and census, and checks all ten upper bounds. The earlier diagnostic verify_three_exception_reduction.py uses only the a02e1ae savings and thus leaves 537 triples; it is not the final gate.

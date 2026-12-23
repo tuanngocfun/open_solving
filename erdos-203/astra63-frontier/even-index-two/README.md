@@ -12,10 +12,12 @@ No upper bound on individual prime orders is assumed in either result. These are
 Use the reference measures and distortion process in [the odd-order certificate](../odd-index-two/README.md), including its treatment of 23, 47, and 71. Build its distortion kernels using only the old family (index one or odd order at index two), but take the finite CRT period large enough to include the extra rows as well. The initial base and later marginal laws used in the old estimate are unchanged. No extra row is used to compute a distortion kernel, so it cannot raise either the old charge or the trigger cap. Between included stages, pass through unrestricted coordinates by their original reference; coordinates relevant only to extras can be added with no loss and pointwise density factor at most the same $\lambda_q$. Thus bound the extra rows' mass under this **same final probability measure**, using a union bound after the old-family charge.
 
 The square-subgroup filter gives $p\equiv1\bmod24$ and $e=12n$ for an extra row. Each has $p=2e+1$, so at most one prime exists per eligible order. Define
-$$
+
+```math
   w(e)=\frac1e\prod_{\substack{q\mid e\\q\ge5}}\lambda_q c_q,
   \qquad c_7=7/6,\; c_{11}=11/10,\; c_{23}=23/22
-$$
+```
+
 with other $c_q=1$. Reverse CRT integration uses each factor just once. The odd algebraic origin exclusions do not inflate the original marginal of a saturated row, and all $i_p\le2$ here are saturated at odd divisors. When 7 is constrained but 5 is not, one may sharpen $c_7$ to $1+(1/4)/6=25/24$: the higher-coordinate bounds are uniform in the earlier coordinates and the trigger has conditional mass at most $1/4$. When 5 is constrained keep $7/6$. Only the noncube single-row screen needs this sharpening. For cubes, the origin at 3 is removed from the base, reducing the base marginal of every extra row by $3/4$ because $3\mid e$.
 
 We charge extra hits only outside the already counted base anchors. If the extra row's primitive mod-2 form is not diagonal, its 2-primary condition is transverse to $p=5$; within that condition the 5-anchor occupies exactly $1/4$. Otherwise use $p=17$, whose 2-direction is not diagonal, and save $1/16$. Both anchors constrain only the 2-primary coordinate. The uniform density within a transverse fibre follows by solving the invertible linear equations modulo the larger power of 2 and reducing to the smaller powers. The orthogonal 3-coordinate restriction (including on cubes) does not alter this calculation. If an anchor is absent, use its already charged dummy target.

@@ -20,18 +20,21 @@ On higher stages keep the same schedule and reference caps. The stage-5 kernel i
 From the [pinned old noncube bound](../odd-index-two/README.md), restore at most $413004519942619/12093235200000000$ in previous stage-5 deductions, remove the original stage-5 upper term $1381971486672195/10^{16}$, and insert the new stage upper. The restoration is uniform: take the exact stage-5 $U,H$ and bound the $J,V$ factors using $2y\le x\le11080$. It also covers old downward rounding. Thus replacement works for each offset configuration before maximizing, without retaining any stage-5 saving twice. The new total is $4633414898695690195567/4723920000000000000000<1$.
 
 We may also allow every extra row of 2,3-smooth order apart from 73 and 97. Charge these base-only rows outside the same already charged anchors, using the $3/4$ or $15/16$ transversality factor at 2 from [the even-index-two note](../even-index-two/README.md). An exact census through 4,000,000 plus a geometric remainder gives added cost at most $9210578477/557256278016$. The combined upper is
-$$
+
+```math
 84806890917763878598331/85030560000000000000000<1.
-$$
+```
 
 ## Cube: sum the full 17-smooth extra family
 
 Use the strengthened cube budget from [the 40-row calculation](../even-index-two/README.md). Here do **not** change the old kernel: charge additional rows directly under the same final measure, outside the same anchor union. Allow all extra orders $e=2^a3^b\prod_{q\in Q}q^{v_q}$ with $a\ge2,b\ge1$ and $Q=\{5,7,11,13,17\}$. There is at most one prime per order **among the extra rows**.
 
 Through 4,000,000 the exact census has 4,131 order shapes, of which 717 give the required prime $p=2e+1$. Use the full marginal multiplier at each present odd coordinate, the $3/4$ factor at coordinate 3 and the chosen 2-anchor factor. The nominal total beyond the cutoff is at most
-$$
+
+```math
 \frac14\prod_{q\in Q}\frac{q}{q-1}-\sum_{\text{all 4,131 shapes }e}\frac1e.
-$$
+```
+
 Multiply that remainder by $3/4$ and all possible odd inflation factors, omitting the 2-anchor saving. The upper for total extra mass is $12807645791224731597550978316198255413/138339353880592204344832186181222400000$, less than the conservatively retained cube budget of 0.0929. This excludes even the whole 17-smooth extra family; the finite cutoff only bounds its summed marginal, not the theorem's scope.
 
 ## Replay

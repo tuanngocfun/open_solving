@@ -39,27 +39,27 @@ All ledger arithmetic is carried out in exact arbitrary-precision rationals (`fr
 
 1. **Prior cube budget (`prior_budget`):** From the pinned cube certificate, the starting positive reserve before charging the new even-order index-two stages is
 
-   $$
+   ```math
    \mathrm{prior\_budget} = \frac{439249602288969640313}{4723920000000000000000} \approx 0.092984132.
-   $$
+   ```
 
 2. **Eight-anchor cube base (`extra_base`):** On the $18{,}432$ cube-punctured cells of $(\mathbb{Z}/144\mathbb{Z})^2 \setminus 3\mathbb{Z}^2$, enlarging the 6-anchor union $\{5, 7, 13, 17, 19, 37\}$ ($M_6 = 8{,}760$) to the 8-anchor union $\{5, 7, 13, 17, 19, 37, 73, 97\}$ ($M_8 = 9{,}246$) yields a net base saving of $1/256$ in the worst-case budget, compared with charging the two new anchors separately after paying for the $\{2, 3\}$-smooth even-order index-two family (verified in `check_cube_anchors.py`: exactly $17$ genuine $\{2, 3\}$-smooth even-order index-two primes out of $122$ raw order shapes with $e \le 4 \times 10^6$, plus the exact $\{2, 3\}$-smooth tail). The resulting net `extra_base` charge is
 
-   $$
+   ```math
    \mathrm{extra\_base} = -\frac{28801619501}{743008370688} \approx -0.038763520.
-   $$
+   ```
 
 3. **Old-family suffix credit (`old_suffix_savings.cpp`):** Re-maximizing the $q \ge 503$ old-family suffix over all $36{,}864$ unit shifts in `old_suffix_savings.cpp` (preserving full exactness against the `odd-index-two` schedule) recovers an exact positive credit of
 
-   $$
+   ```math
    \mathrm{credit}_{q \ge 503} = +\frac{280297286300883}{10^{16}} = +0.0280297286300883.
-   $$
+   ```
 
 4. **Baseline stages $q \in \{5, 7, 11, 13, 17, 19, 23, 29\}$ (`baseline_q5_29.log`):** Regenerated deterministically inside `replay.sh` via `make_replays.py` at finite cutoff $D = 32 \times 10^6$, these eight stages consume a combined charge of
 
-   $$
+   ```math
    \sum_{q \in \{5, \dots, 29\}} C_q = \frac{50860568451233224}{10^{18}} \approx 0.050860568,
-   $$
+   ```
 
    leaving a reserve of $\frac{88969665708603649605427}{2834352000000000000000000} \approx 0.031389773$ entering stage $q = 31$.
 

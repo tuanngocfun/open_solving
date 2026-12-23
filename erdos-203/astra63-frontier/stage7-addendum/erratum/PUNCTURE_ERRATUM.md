@@ -18,16 +18,16 @@ modulo 5, the affine intersection can project to a **nonorigin** singleton
 on their common line.
 
 For example, take full-order primes 701 and 10501, of orders 700 and
-10500. Their 5-primary forms are \(k+4\ell\pmod{25}\) and
-\(k+89\ell\pmod{125}\). Take \(m=t^5\) where \(t=3589273831\).
-Then \(t\equiv1\pmod6\), \(t\equiv11\pmod{121}\) (so \(m\) is not a
-cube), and \(-m^{-1}\equiv 6\) modulo each prime. The pair of congruences
-is \(k+4\ell\equiv 5\pmod{25}\),
-\(k+89\ell\equiv90\pmod{125}\), as both hit at \((k,\ell)=(1,1)\).
-Eliminating \(k\) gives \(10(\ell-1)\equiv0\pmod{25}\), forcing their
-intersection to project to \((1,1)\pmod5\). Its uniform density is
-\(1/625\), and its density after removal of the origin modulo 5 is
-\(1/600=(25/24)/625\). Both primes have largest order factor 7 and lie
+10500. Their 5-primary forms are $k+4\ell\pmod{25}$ and
+$k+89\ell\pmod{125}$. Take $m=t^5$ where $t=3589273831$.
+Then $t\equiv1\pmod6$, $t\equiv11\pmod{121}$ (so $m$ is not a
+cube), and $-m^{-1}\equiv 6$ modulo each prime. The pair of congruences
+is $k+4\ell\equiv 5\pmod{25}$,
+$k+89\ell\equiv90\pmod{125}$, as both hit at $(k,\ell)=(1,1)$.
+Eliminating $k$ gives $10(\ell-1)\equiv0\pmod{25}$, forcing their
+intersection to project to $(1,1)\pmod5$. Its uniform density is
+$1/625$, and its density after removal of the origin modulo 5 is
+$1/600=(25/24)/625$. Both primes have largest order factor 7 and lie
 in the actual finite stage-7 census.
 
 ## Exact repair and simultaneous punctures
@@ -35,7 +35,7 @@ in the actual finite stage-7 census.
 In the archived `q7_whole_finite.py` notation, `V` is the relaxed
 predecessor description at 5 and `X` the exact refinement. In the
 **no anchor-enumeration** variant, leave the relaxed candidate `a`
-unchanged and multiply the refined candidate `b` by \(25/24\)
+unchanged and multiply the refined candidate `b` by $25/24$
 when `len(X) == 2 and len(V) == 1`. Only then take the pointwise
 minimum. This condition identifies exactly the parallel-refined case.
 Apply the factor only where a fifth-power puncture is possible; using the
@@ -47,33 +47,35 @@ A single retained row has no greater density after the puncture:
 its reduction is a line through the origin. Its intersection with the
 trigger line has zero punctured mass in the transverse case, and no more
 than the single-row mass in the parallel case. If no row constrains 5,
-the trigger has punctured mass \(1/6\) before distortion, so the original
-\(1/4\) bound after distortion is still valid.
+the trigger has punctured mass $1/6$ before distortion, so the original
+$1/4$ bound after distortion is still valid.
 
 For a parallel-refined intersection, both its density and the density of
-its intersection with the trigger increase by **at most** \(25/24\) under
-uniform origin puncturing. With the stage-5 cap \(5/4\), they are both
-bounded by \(25/24\) times the old single-pair majorant. The old trigger
-cap in this case is \(c=1\). On the stage-7 fibres the envelope remains
-\(h+(g-h)\mathbf{1}_{E_5}\): puncturing at 7 on untriggered fibres is
+its intersection with the trigger increase by **at most** $25/24$ under
+uniform origin puncturing. With the stage-5 cap $5/4$, they are both
+bounded by $25/24$ times the old single-pair majorant. The old trigger
+cap in this case is $c=1$. On the stage-7 fibres the envelope remains
+$h+(g-h)\mathbf{1}_{E_5}$: puncturing at 7 on untriggered fibres is
 handled by the original depth-one deficit, and puncturing at 7 on
 triggered fibres does not change the reference law because the erased
 line of 71 contains the origin. Thus the same envelope holds even if
 both odd coordinates are punctured. Integrating it against the repaired
-5-primary estimate is valid since \(h\ge0\) and \(g-h\ge0\).
+5-primary estimate is valid since $h\ge0$ and $g-h\ge0$.
 The reference deletion, the later-stage conditional caps, and the old
 geometric tail bound do not change.
 
 The replay compares the exact old and repaired finite caps over all
-\(74^2\) ordered pairs. Fifty ordered pairs change, increasing the
-finite cap by \(154429369/144816340354560\). The repaired total for
+$74^2$ ordered pairs. Fifty ordered pairs change, increasing the
+finite cap by $154429369/144816340354560$. The repaired total for
 noncube hybrids is
-\[
+
+```math
 \frac{16735725919890945145994023437643}
      {16764301600294752000000000000000}
 = 0.9982954446\ldots < 1.
-\]
-The original \(0.9982943782\ldots\) calculation for pure covers does
+```
+
+The original $0.9982943782\ldots$ calculation for pure covers does
 not use a fifth-power puncture and is unchanged. This correction does
 not establish the old numerical cap for all noncube hybrids.
 

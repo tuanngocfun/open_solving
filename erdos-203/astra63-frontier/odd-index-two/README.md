@@ -94,9 +94,11 @@ reference deletions (counts aggregated over stages), and $R$ the
 complement of **all** of $P$ in the analytic wheel. With $D$ the
 analytic ordered-pair majorant and $\Omega=P\cup R$, the known sum
 is the geometrically improved sum on $A^2$. Add only
-$$
+
+```math
 2[D(A,\Omega)-D(A,P)]+D(\Omega,\Omega)-2D(P,\Omega)+D(P,P).
-$$
+```
+
 This equals $2D(A,R)+D(R,R)$. The three rows stay in $P$ and do not
 re-enter $R$. Hence there is no second subtraction of their masses.
 The same caps and flags are used throughout these signed differences.
@@ -104,9 +106,10 @@ The shift after 997 preserves both 5 and 7 flags. The $192^2$
 unit-shift envelope is $2320848530164370775/10^{16}$ at $(191,191)$.
 The head through 997 and the two scalar suffix numerators at the same
 scale are 10116350885559759, 654161960222045 and 2999888821167:
-$$
+
+```math
 B=10773512734602971/10^{16}>1.
-$$
+```
 
 ## Restricted charges
 
@@ -156,10 +159,12 @@ majorant. At scale $10^{12}$ the downward floors of $J,U,H,V$ are
 41690668624, 29718507224, 8650797807 and 7400988846, respectively.
 Below use those lower-rounded values. Enumeration of 124,416 translated
 anchor configurations gives
-$$
+
+```math
 \min\left(\frac{953}{1728}-\frac{x}{20736}
  +\frac{2yJ+xV}{20736}+U+H\right)=\frac{21077784551483}{259200000000000}
-$$
+```
+
 at $(11080,5428)$. Translation only enumerates anchor sizes and the
 minimum over parity classes; it does not translate the algebraic loci.
 The noncube upper bound is therefore
@@ -171,10 +176,12 @@ $15870684463/30958682112$. Restrict the selected stage charges only
 outside the 5-anchor. Since it involves just the 2-part, a quarter
 of the $J$ and $V$ majorants and the already quarter-weighted $U$
 are saved even on the punctured 3-base. Do not use $H$. The result is
-$$
+
+```math
 B-\frac{569444984779096}{10^{15}}+\frac{15870684463}{30958682112}
  -U-(J+V)/4
 =\frac{4622618823926511679687}{4723920000000000000000}<1.
-$$
+```
+
 These deductions are separate from the base count; neither branch
 uses a second copy of any earlier off-base saving.

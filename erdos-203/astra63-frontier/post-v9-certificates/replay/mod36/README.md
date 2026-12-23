@@ -18,23 +18,23 @@ inside the proof, not a restriction on any hypothetical cover.
   [mod-36 certificate](https://github.com/tuanngocfun/open_solving/blob/3696c5e1078f78bc57ed55fb153dae42257d4e50/erdos-203/combined-screen/notes/MOD36_HYBRID1200.md).
   The proof of algebraic puncture transport and the old complete census to
   35,000 remain dependencies. The known-row cap uses the correct saturation
-  filter on cube phases and the extra puncture factor \(q^2/(q^2-1)\) for known
+  filter on cube phases and the extra puncture factor $q^2/(q^2-1)$ for known
   support above 35,000. The factor for unseen coordinates above 35,000
-  stays \(35001/35000\), even though the order cutoff increases.
+  stays $35001/35000$, even though the order cutoff increases.
 * A standalone gcd-strip census supplies 730 additional distinct primes.
   The certificate uses all 6,443 rows and applies the analytic exterior only
-  at orders \(e>40000\). For a base component \(g\), a small-prime support
-  \(S\), and \(n\) extra support primes from the \(q>100\) table, use
-  \(d=g\prod_{q\in S}q\) and
-  \(e\ge\max(d\lceil 40001/d\rceil,d\cdot101^n)\).
-  The rounding is valid because **\(d\mid e\)**. Evaluate the first threshold
+  at orders $e>40000$. For a base component $g$, a small-prime support
+  $S$, and $n$ extra support primes from the $q>100$ table, use
+  $d=g\prod_{q\in S}q$ and
+  $e\ge\max(d\lceil 40001/d\rceil,d\cdot101^n)$.
+  The rounding is valid because **$d\mid e$**. Evaluate the first threshold
   crossing before pruning: above it, another small prime introduces a
-  factor at most \(c_q/q<1\); after \(n=3\), the lower denominator grows by
+  factor at most $c_q/q<1$; after $n=3$, the lower denominator grows by
   101 per step and the upper inflation grows by less than 101.
-* With every feasible budget split, charge 2/3-only rows as \(A\), odd-only
-  rows as \(B\), and crossing rows as \(C\). The first two unions depend on
-  disjoint coordinates in the product law, so the bound is \(A+B-AB+C\)
-  with \(A,B\) clipped to 1. Each known or unseen row gets upward rounding;
+* With every feasible budget split, charge 2/3-only rows as $A$, odd-only
+  rows as $B$, and crossing rows as $C$. The first two unions depend on
+  disjoint coordinates in the product law, so the bound is $A+B-AB+C$
+  with $A,B$ clipped to 1. Each known or unseen row gets upward rounding;
   the verifier maximizes over all compatible targets, orbits and splits.
   The next-budget failures only mark a ceiling of this fixed certificate
   (its upper bound exceeds 1), not the existence of a cover.

@@ -5,11 +5,11 @@ fixed-law arithmetic certificates, the finite pure and noncube hybrid models
 require at least **1,210** distinct fixed primes; the finite cube hybrid
 model requires at least **1,265**. No bound on order or index is added.
 
-**Lemma.** Fix one probability law for \(N\) sets. If every \(M\)-subset
-of these sets has union measure at most \(U\), with \(M\le N\), then
-the whole union has measure at most \(NU/M\). For a uniform \(M\)-subset,
+**Lemma.** Fix one probability law for $N$ sets. If every $M$-subset
+of these sets has union measure at most $U$, with $M\le N$, then
+the whole union has measure at most $NU/M$. For a uniform $M$-subset,
 a point of the whole union belongs to at least one specified set and that
-set is selected with probability \(M/N\). Integrate and use the upper
+set is selected with probability $M/N$. Integrate and use the upper
 bound on all subset unions.
 
 **Why the law is fixed here.** Choose the mod-36 base law using the offsets
@@ -24,11 +24,11 @@ and splits, or uses a conservative tail cap. This is stronger than merely
 knowing that each small subset is not a cover, which would not be enough
 to use the lemma. Row weights and the deletion schedule are not recomputed.
 
-**Arithmetic.** The pinned replay (with conservative upward decimal rounding) bounds \(U\) by
-\(0.991265963771\) in the pure case,
-\(0.991267629941\) in the noncube hybrid case, and
-\(0.948316868428\) in the cube hybrid case. For the first two,
-\(1209U<1199\), and for the last, \(1264U<1199\).
+**Arithmetic.** The pinned replay (with conservative upward decimal rounding) bounds $U$ by
+$0.991265963771$ in the pure case,
+$0.991267629941$ in the noncube hybrid case, and
+$0.948316868428$ in the cube hybrid case. For the first two,
+$1209U<1199$, and for the last, $1264U<1199$.
 For systems with fewer than 1,199 rows use the original certificate.
 The argument is an exact consequence of those replay bounds, not an
 independent refactor of the original prime pools, and does not solve #203.

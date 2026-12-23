@@ -20,7 +20,7 @@ failure of the upper bound to exclude that budget, not a cover witness.
 A separate anchor audit checked retained saturation for all 1068 odd-prime
 groups. The 42 released physical primes are distinct and exactly the old-used
 minus new-used set. Exact index splits these into 27 eligible and 15 ineligible
-for (i_p\le2). The staged runner adds explicit guards for the set and saturation.
+for $i_p\le2$. The staged runner adds explicit guards for the set and saturation.
 An independent prime census through 100000 checked 9590 primes ≥5: all
 indices 1–17 that occur pass the necessary branch filter. This tests the filter,
 not the reported 2411 bound. Both powers equal to one prove divisibility of

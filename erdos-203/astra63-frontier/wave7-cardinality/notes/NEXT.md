@@ -12,9 +12,9 @@
    result needs every canonical phase, not successes on a handful of them.
 3. **Use truly conditional residual bounds, or stop.** At one legal binding
    phase, condition on the required previous coordinates. For head mass
-   \(h\), residual \(0\le r\le u\le1-h\), and \(t=(\delta-h)_+\), use
-   \((r-t)_+\le(1-t/u)_+r\) when \(u>0\): the chord bound for the convex
-   function \((r-t)_+\) on \([0,u]\). Exact bitsets or a tree bound using
+   $h$, residual $0\le r\le u\le1-h$, and $t=(\delta-h)_+$, use
+   $(r-t)_+\le(1-t/u)_+r$ when $u>0$: the chord bound for the convex
+   function $(r-t)_+$ on $[0,u]$. Exact bitsets or a tree bound using
    intersections computed on the same fibre can price the head. Freeze
    downstream density caps. If the frozen additive certificate already fails
    on a legal configuration with an exact head and its residual charge set to
@@ -24,10 +24,10 @@
    specification and its Python mirror are not Lean verification.
 
 Why the proposed marginal-product subtraction fails: on
-\(\mathbb F_5^2\times\mathbb F_7^2\), let \(A\) be \(x_5=0,x_7=0\)
-and \(B\) be \(y_5=0,x_7=1\). Both have mass \(1/35\) and the lines at 5
-are transverse, but \(A\cap B=\varnothing\). Subtracting the product of
-marginals underestimates union mass by \(1/1225\). This is a counterexample
+$\mathbb F_5^2\times\mathbb F_7^2$, let $A$ be $x_5=0,x_7=0$
+and $B$ be $y_5=0,x_7=1$. Both have mass $1/35$ and the lines at 5
+are transverse, but $A\cap B=\varnothing$. Subtracting the product of
+marginals underestimates union mass by $1/1225$. This is a counterexample
 to the generic inequality, not a claim that these exact rows occur in the
 prime census. Disjoint sets of prior coordinates alone do not imply
 independence under an arbitrary distorted law.
