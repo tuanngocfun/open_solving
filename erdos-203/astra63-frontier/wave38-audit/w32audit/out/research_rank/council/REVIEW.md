@@ -14,7 +14,7 @@ The verifier uses sqrt-based divisor enumeration, all proper divisors rather tha
 
 | L | Initial genuine order types | Remaining types | First witness |
 |---:|---:|---:|---|
-|60060|36|0|q=11, [X^8 Y^10]=9 mod 11|
+|60060|36|0|q=11, $[X^8Y^{10}]=9\pmod{11}$|
 |90090|31|0|q=11, N=14,D=8, Jamison inequality|
 
 Replay: `python3 -B -O independent_lcm.py` (from this directory). The nonempty cores in larger sampled periods are failure to certify, not positive cover witnesses. No global numerical budget subtraction or novelty assertion beyond the factorization-free proof approach.

@@ -349,7 +349,7 @@ c29c783057b40d1ab3fc6c94750073d808eaa7ea1f8d5fc9c7345d8e8ab164bd  ./w32audit/out
 16f088376fce7ee0aac8b7299f9ceaec12614bff781dddf3b7fa3ddc8cb01e8b  ./w32audit/out/core_lp/replay.log
 c2c47f91276bfecb2b971ba3dabf5beba19642a07d12f0f494ef6cbc8f6b2f25  ./w32audit/out/core_lp/solve_core.py
 d077008cc0a8cab431ea02b59b724c5d28a406be812c58a4618b2482bb529b4e  ./w32audit/out/delta/REPORT.md
-913ffe051e6fcf19b1e84b2cdfba88d5c0fcce4cbc6ccb112fa68c755f0df97f  ./w32audit/out/delta/council/COUNCIL.md
+c6eb79e6034a65025df3587d68ea2c19bc1e20a0b913f1b69cee26ef3fe334b3  ./w32audit/out/delta/council/COUNCIL.md
 24b4d0493a9113c43064cd0d1ecededd3ca18f7d51e209b85fad5e940249047a  ./w32audit/out/delta/council/ceff.log
 fa1d61376e3ed20d3ae4526a514b21251ea0eb2b32da1a045dee2b796dcf4232  ./w32audit/out/delta/council/combined_suffix.log
 4517c28291f972bd48b7ad914f2acec54ac8a39488e99590253912480f81745a  ./w32audit/out/delta/council/combined_suffix.py
@@ -393,7 +393,7 @@ c8ee020f6c245df438410afd253b90d462eed75e8396f281295f491e626f73ab  ./w32audit/out
 5e923d760e39058774811b82943107d31edc1fc268caf48f094a71156b651798  ./w32audit/out/global_scope/final_with_q57.py
 f9674ba2732851ec89f30763cab33692fadf7652676e4953796432d06c2026f7  ./w32audit/out/global_scope/ledger.json
 5c24e76305b6b78afccdd27707120f532e4616bb73da087afcb98441cd85a78a  ./w32audit/out/global_scope/reconcile.py
-b06d72f6c64918eef4e42ec2ccd51503c9301c6dd799fe747477e0a28e52c229  ./w32audit/out/indexfree/PROOF.md
+460f4dc01ca2a76bf2aa0687a7d2f147d6c6806b8e1122bb8b923d07563c2770  ./w32audit/out/indexfree/PROOF.md
 3f2679c2fe34c6c202dcea905ed330199f44c50bd0bec4e7e383eae5ea4b35ef  ./w32audit/out/indexfree/council/REVIEW.md
 e2588ca7f8b6059f6c79da0523394231b5573754af35cb618733f0e0d5b2d492  ./w32audit/out/indexfree/council/replay.log
 5c1b3ad25ebb030d2fe6d9087c15d544a97cbae7c0b4874dc91ca3b6731ed819  ./w32audit/out/indexfree/council/verify.py
@@ -401,8 +401,8 @@ e2588ca7f8b6059f6c79da0523394231b5573754af35cb618733f0e0d5b2d492  ./w32audit/out
 ff5e55f4543333ca55407ef7ed8ab1d06824eb351cf2ec4bb267498d7db70290  ./w32audit/out/indexfree/pilot_m1.jsonl
 ac0b2612a361fb2de0ce6d5c7ac4642a272c5b05ecfd7e04b557725e92620ed4  ./w32audit/out/indexfree/pilot_m2.jsonl
 4211ed3ee7e37ead0d7b182efbeefa65cbeffdd9a8e295cac628d01d40bc133d  ./w32audit/out/indexfree/pilot_structural.jsonl
-6fbf48c751d325816bbad8b643cd57ca1eb7eabe0dfd050caa79f45836d1d1a5  ./w32audit/out/indexfree_scale/README.md
-07a0376b1b719ce92e5b2b147e17a6c10ce254be0439789372fde22c380cbbdc  ./w32audit/out/indexfree_scale/SHA256SUMS.txt
+e2ed34312ee2c213fa0a0b37ef1d0551c2fa5099bc043abd4cbef7b8fdb51233  ./w32audit/out/indexfree_scale/README.md
+c859591fa7ec55e424acec5e8115002995198cd81d9ab3b23497812d1c82eff1  ./w32audit/out/indexfree_scale/SHA256SUMS.txt
 5c1b3ad25ebb030d2fe6d9087c15d544a97cbae7c0b4874dc91ca3b6731ed819  ./w32audit/out/indexfree_scale/audit_base.py
 cf4f6607ba7f59ff5cc486a2046a401a47aaafcd5d2458037a70eaa8ad751d3c  ./w32audit/out/indexfree_scale/scan.jsonl
 2bbf5ff83a3d46bbf4932caaa9e075806ece24e7387fa56f262974e991bbf017  ./w32audit/out/indexfree_scale/scan.py
@@ -417,7 +417,7 @@ ce6feefe9cacc966de30373678b82e7c998b2084dfd5aa0283a2050c8b683bfe  ./w32audit/out
 e0f81ad1c34844a26acb51d75801a1af3226256959336ceb7216852e8c5bb361  ./w32audit/out/kernel/validate_payload.py
 93995396155254c8db83304c9be1c0d230a6983060ab3c79184fe62572b512ce  ./w32audit/out/kernel/validated_replay.json
 2a2ad51a49f005dcae916dc03a935333ee8cc1909c4c828b3bbf74394c1f1066  ./w32audit/out/kernel/verify_u256.py
-3dca47ef2cbf1b108993d9d95b4968d2f164bf86191c8bc07ce4a5ce793bd8c6  ./w32audit/out/lambda/REPORT.md
+fd3aff779c7c6b33d0c7e2a348d2fc54ee4bc9292696035df59163b93adbb239  ./w32audit/out/lambda/REPORT.md
 e973a71143ee013ded263cadf3b08eb60ab013b4190a2b1a95dd80b0dd1f05e9  ./w32audit/out/lambda/independent_tail.log
 bfb9baf8bda7e62c99d299558ecf9b4d11d25945428c556bb7029baaba44f5d8  ./w32audit/out/lambda/independent_tail.py
 8203a5780eecfd79617b88597cfe6fb640b63bb4fb7b5551b6fdfed0949e7eb2  ./w32audit/out/lambda/stock_asserts_enabled.log
@@ -435,8 +435,8 @@ b3b5a0f42f47a6b3238d4d8a86befd8f3dcbdc4486ddd2368060bfd9c8c3e094  ./w32audit/out
 f7daf54c43aee3affffdd6cfeded3e35a7fc6a6ce803aea6ce01f482e8f98f56  ./w32audit/out/midregen/README.md
 34f8c29b005f9bb983b280e640c605c24059d5928e518d3d724c9cab749d3bd8  ./w32audit/out/midregen/SHA256SUMS.txt
 892f8c690343b43dd4dce7d1b81d60df8d40c65a262e8943c6890aa611451972  ./w32audit/out/midregen/census.jsonl
-9d7ebd0321297a7f62361d0f555d44e972e0d305e1f71c41ab99ad9fcd13334f  ./w32audit/out/midregen/council/COUNCIL.md
-ad1c9a933e0935e6c80d7ff0ce69bce156a3905e222696f92fe29782f42eb692  ./w32audit/out/midregen/council/SHA256SUMS.txt
+88e5e41f401a179856c020a85129723850b3b9a65a1c8454a34aa5bcaf486438  ./w32audit/out/midregen/council/COUNCIL.md
+9c50613cd369f9606bbb275c46046637eacc511b582d6f388e5d319cd44c3cb7  ./w32audit/out/midregen/council/SHA256SUMS.txt
 8643f96847230ec1a7c44a37343665ad298c4d4a8ab5e7e703fb49b401bc40fd  ./w32audit/out/midregen/council/check_replacement.py
 ae43cd49f66dd468bab97398027584734cb0e47845da4577942afd2b8ec983d7  ./w32audit/out/midregen/council/replay.log
 d0bdcff03329e0647377654036e56f6fdfd62c74d2daf9ae2ced7e80d9e8db74  ./w32audit/out/midregen/direction_audit.jsonl
@@ -449,7 +449,7 @@ c16fef437ce3512c50f04c02f9cabd6e85adaa1286d5cec44b2b0f84d3fab994  ./w32audit/out
 df83c0061a73c4ab529a916367545bb9f6bbd04fb904bf5473dd64a9c88f46d5  ./w32audit/out/midregen/replay.py
 b6a0d80d34b71ec88b9d839518bd3f1ed604433fec8b4e0b051e628722d6d064  ./w32audit/out/midregen/summary.json
 57a2b9b8091b3f39dd45020b3500e48becee32fda8e2e04121e5939c09c60d5d  ./w32audit/out/midregen/verify_results.py
-c8c0d09082e98120e52905a24316a3b15ae2c85d52fde88603a95ed91096bb94  ./w32audit/out/peel_deep/PROOF.md
+3e971514b64c2f4b03d255748a284b30bbbe82bc0a18fad96ef2d92bc76d80bd  ./w32audit/out/peel_deep/PROOF.md
 798728782109558f5b350751cce3be207cb8fd852848fa1a936d3780b7049e4d  ./w32audit/out/peel_deep/council/COUNCIL.md
 cf661d0793e41adbf020a47c4e12de966928b5c1f3bef41bbf8db802b6d0ea68  ./w32audit/out/peel_deep/council/independent_crt_and_relaxation.py
 93491928e0cd23de8d2261b9e77428ea23d9cd6bac8c4f4e89253ce377753b94  ./w32audit/out/peel_deep/council/replay.log
@@ -463,8 +463,8 @@ fb7a1e44fe030b9151d9aedd26b605014829a0085546ce3742f79ccacc7a470d  ./w32audit/out
 34dbf2357860b79f65b1786afac82177e0f107bec9f35c8168ae98d3b360399d  ./w32audit/out/peel_scale/pilot_2m_i2.json
 38448c4eb0060a8619a282364cc543c1bdd9a38b1b7a04fc45a3d9c8500d8b7e  ./w32audit/out/peel_scale/pilot_500k_i3.json
 a542f02281437d031d9b16b29d5de5696a356f4a95bf9f7ef50ba401210781fd  ./w32audit/out/peel_scale/witnesses.log
-73720062b95bf49a19ac3f77348f8f172f2788dec01ab16537df4c4120b2cada  ./w32audit/out/peeling/COUNCIL.md
-11680785b52decae75a667586cd85ee39850b9d2375c26650e1a5f1edda87621  ./w32audit/out/peeling/PROOF.md
+5a087831d3b54f9cad8053a3b87bf9cade0db22aab4024da7c7d6559fed7f384  ./w32audit/out/peeling/COUNCIL.md
+6b79f5a88ffefe3f22d50da55663727aba8e2fb0fea13906f265fc469f201db8  ./w32audit/out/peeling/PROOF.md
 1a4047f5a9d2e6a874006abe9fa89538bfd1cab8731b702d4f1bbb68dd408655  ./w32audit/out/peeling/council_check.log
 0f223e7db17c7c33232a842c4f7e7ede726c364782f66637dd7d7c8a46a354e5  ./w32audit/out/peeling/council_check.py
 40ba12b824506b3d1f8227b03a3789dc3de407035e809f5d0ffe4c429da42a28  ./w32audit/out/peeling/pilot_1m.json
@@ -491,8 +491,8 @@ e3a19be7805f396b85e1cb73acf4159c687a7079cec2f83e13c6785c211d92e4  ./w32audit/out
 91752e84fded78841ace7933d07889b5f19a512db4ed8fea703b99ae7cb8225d  ./w32audit/out/q23lp/residual.py
 3c7106de22925075fc237190b8f454fb93b1416321ed1a0473459344397c4e0b  ./w32audit/out/q23lp/solve_core.py
 cb6ef792356dfc3d7a6e90fb9aa7d8b888a3b0fb6ea8143f1ddc5d78a18fddbb  ./w32audit/out/q23lp/verify.log
-440d1294b666eb9e81764a7a83179c1dce4289d8ad8f692dd24e7034228eeecf  ./w32audit/out/q57_frontier/README.md
-059a0c7886cf91113ba2c4d839eeb57ad9fc51cb5289b122629ee5905edf5831  ./w32audit/out/q57_frontier/SHA256SUMS.txt
+3c5d7e0692960757cbfcf4405f74b93b4fd31a6e2b8b3a6d4231e5b2634bc331  ./w32audit/out/q57_frontier/README.md
+e044095ab3caa37666816cad9d1abe67efa44a0c974993770930b99bfa3b8e2d  ./w32audit/out/q57_frontier/SHA256SUMS.txt
 e8ed2fba702821c5d4fae8f4b6a932c1f320ca7546f16abd93fc1094e8cce121  ./w32audit/out/q57_frontier/council/REVIEW.md
 e619c775756b7bdefb99d8c996db3e670297c130207cb905a46ae854c7c55d1b  ./w32audit/out/q57_frontier/council/SHA256SUMS.txt
 a18856e7242b3dd0a73a43f5946a03ffcab6d24e15e853ee526018a8461bc562  ./w32audit/out/q57_frontier/council/check.py
@@ -512,8 +512,8 @@ eeefe1a077080db7eca80d2a42ec23d2dd8493a852fa823bc01ce4a5b57ca5d2  ./w32audit/out
 6f10ab31714469f4081ac9ac3c95d577cd73aa9aee84ae74517ad8d2c57e195a  ./w32audit/out/rankone/verify_rankone.py
 064e6014f55d324f1c60309070d59a17e22d0bec80ac00976767b4d2cbb98a35  ./w32audit/out/research_rank/REPORT.md
 f680fbffab58f619a65534b8021a94db81223a5ae7e99470561c0e4b5e300651  ./w32audit/out/research_rank/SHA256SUMS.txt
-3fb1c521d202b8cec0bcb44b77d4947f3ac36030d64ca1ac415ff8678c278914  ./w32audit/out/research_rank/council/REVIEW.md
-8a000862f2114dad1ff01992361c65f06990eb67919f513c95861a4ac1cba751  ./w32audit/out/research_rank/council/SHA256SUMS.txt
+549ff9f9c2108fcb0eb27b5478173cb8c08864c33ff4b7362561a46e1a5341b1  ./w32audit/out/research_rank/council/REVIEW.md
+a38d7905adbc26804c53b16ba14e06915404ea766ac6d968207df75f479eb85c  ./w32audit/out/research_rank/council/SHA256SUMS.txt
 8909b8b2472f2d80d626558f96ae4bc499f14326f2d91d7bbbc747276d3a661a  ./w32audit/out/research_rank/council/independent_lcm.py
 0f55c6caf6db12471868bb8332cd646f57c949ec74b3e4e78371554d60af1d1f  ./w32audit/out/research_rank/council/replay.log
 5b58652b1d306ebbe63dce416744079b75f00bbb5bc7872f2677c6f45b3d762e  ./w32audit/out/research_rank/lcm_peel.py

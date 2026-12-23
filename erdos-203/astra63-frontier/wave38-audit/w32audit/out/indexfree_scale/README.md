@@ -3,11 +3,11 @@ Exact integer computations; no primality factorization, no restriction on prime 
 
 | q | Largest B certified (tested up to B=200/600) | Largest B by older count/direction/Jamison tests | N | D | surviving coefficient | first B not certified by tested methods |
 |---:|---:|---:|---:|---:|---|---:|
-|17|149|125|32|13|[X^16Y^16] = 3 mod 17|150|
-|19|179|179|36|19|[X^18Y^18] = 9 mod 19|180|
-|23|223|194|44|19|[X^22Y^22] = 1 mod 23|224|
-|29|293|293|55|28|[X^27Y^28] = 5 mod 29|294|
-|31|335|285|60|25|[X^30Y^30] = 15 mod 31|336|
+|17|149|125|32|13|$[X^{16}Y^{16}]=3\pmod{17}$|150|
+|19|179|179|36|19|$[X^{18}Y^{18}]=9\pmod{19}$|180|
+|23|223|194|44|19|$[X^{22}Y^{22}]=1\pmod{23}$|224|
+|29|293|293|55|28|$[X^{27}Y^{28}]=5\pmod{29}$|294|
+|31|335|285|60|25|$[X^{30}Y^{30}]=15\pmod{31}$|336|
 
 Interpretation: In an inclusion-minimal pure finite cover, if the maximal q-adic depth is **exactly one**, some maximal-layer row e=qs must have s>B for the certified B in the table. This is a necessary condition under the fixed cofactor bound, not a global contradiction. The first unproved B is not a positive cover witness. Polynomial-only improvements extend cofactor thresholds by +24, +29, +50 for q=17,23,31 respectively.
 

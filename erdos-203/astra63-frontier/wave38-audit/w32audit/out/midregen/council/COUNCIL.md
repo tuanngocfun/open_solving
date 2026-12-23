@@ -5,10 +5,12 @@
 ## Source identity and coefficient proof
 
 The replay supplies the same ordered-weight scale-S positive pair envelopes as W27B01..03; all 21 off-diagonal values equal the archived producer values. The old W29-S2 selected stage values were not inferred from the fresh savings: we recomputed, for every q,
+
 $$
 T=Q_{pg,hi}-D_{gen,lo}-O_{gen,lo},\quad
 U_{old}=\left\lceil\frac{Aq^2}{2}(T+O_{MB,hi})\right\rceil.
 $$
+
 The alternative no-diagonal candidate was no smaller, and these old values equal the actual W29 per-row selected reprice fields. Hence no hidden minimum branch can invalidate a naive subtraction from the wrong envelope.
 
 The local inequality concerns the within-fibre union on a uniform fresh q-adic two-coordinate grid. It combines endpoint packing of deep weights, a Hunter forest of transverse shallow intersections and attachments from deep rows, and two endpoint bounds in mixed-transverse mass. The mixed coefficient certificates reduce to nonnegative integer quadratics. Their integer minimum is at zero or floor/ceil of the vertex for small s; once s is at least ceil(b/C0), the slope is nonnegative and the pure-shallow n=0 case suffices. The independent consumer recomputes A,A-D,B from neighboring integer maxima, checks the two endpoint coefficients by this minimization, and verifies 10,902 finite inequalities. The assumptions hold at delta=3/20 for all these q.
