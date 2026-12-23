@@ -2,23 +2,29 @@
 
 **Scope:** conditional same-law Model B generic pair envelope (Wave 30); not a proof of Erdős #203 or the full global bound. The pilot is a reproducible, infinitude-covering alternative to adding finite smooth-order shells. The inherited `rho_table.json` is the only numerical law input.
 
-Let q be a stage prime, f a genuine admitted head order, and v_r(f)=b_r. Let e be a generic candidate order, with largest prime factor q and exponents a_r=v_r(e), and i∈{1,2} an allowed index branch. The inherited generic pair kernel is
+Let q be a stage prime, f a genuine admitted head order, and $v_r(f)=b_r$. Let e be a generic candidate order, with largest prime factor q and exponents $a_r=v_r(e)$, and $i\in\{1,2\}$ an allowed index branch. The inherited generic pair kernel is
 
-    K(e,f)=rho(min(max(a2,b2),4),min(max(a3,b3),2))
-      × 2^-max(a2,b2) 3^-max(a3,b3)
-      × [5^-max(a5,b5) 7^-max(a7,b7) D^{1[a5+a7+b5+b7>0]}]
-      × ∏_{11≤r<q prime} D^{1[a_r+b_r>0]} r^-max(a_r,b_r)
-      × q^-(a_q+b_q),   D=20/17.
+```math
+\begin{aligned}
+K(e,f)={}&\rho(\min(\max(a_2,b_2),4),\min(\max(a_3,b_3),2))\\
+&\times 2^{-\max(a_2,b_2)}3^{-\max(a_3,b_3)}\\
+&\times [5^{-\max(a_5,b_5)}7^{-\max(a_7,b_7)}D^{1[a_5+a_7+b_5+b_7>0]}]\\
+&\times\prod_{\substack{11\le r<q\\r\ \mathrm{prime}}}D^{1[a_r+b_r>0]}r^{-\max(a_r,b_r)}\\
+&\times q^{-(a_q+b_q)},\qquad D=20/17.
+\end{aligned}
+```
 
 This is exactly the positive gcd-convolution kernel used in W30/S5: both e and f have q support; the q-coordinate weights multiply, unlike predecessor max-exponent weights. Pooled 5/7 distortion occurs exactly once even on exclusive supports. There is no DP1 or h57 shortcut.
 
-Take trial prime ℓ distinct from 2,3,5,7,11,q; set M=385ℓ, U≥ℓ. Retain all e>U with gcd(i e+1,385)=1 and ℓ|(i e+1). The latter condition proves compositeness because i e+1>ℓ. The condition is solely a residue test modulo M, so the total mass across **all** such exponents before the restriction e>U is an exact rational residue sum. Finite e≤U terms are then subtracted exactly (including possible prime ℓ itself). For each factor r, the local residue distribution is
+Take trial prime ℓ distinct from 2,3,5,7,11,q; set M=385ℓ, U≥ℓ. Retain all e>U with $\gcd(ie+1,385)=1$ and $\ell\mid (ie+1)$. The latter condition proves compositeness because i e+1>ℓ. The condition is solely a residue test modulo M, so the total mass across **all** such exponents before the restriction e>U is an exact rational residue sum. Finite e≤U terms are then subtracted exactly (including possible prime ℓ itself). For each factor r, the local residue distribution is
 
-    L_r(z)=∑_{a in permitted range, r^a≡z mod M} w_r(a),
+```math
+L_r(z)=\sum_{\substack{a\ \mathrm{in\ permitted\ range}\\r^a\equiv z\pmod M}} w_r(a),
+```
 
-with w_r from K. Split at max(1,b_r) and further branch/rho thresholds. Past the split the ratio w_r(a+t)/w_r(a)=r^-t. Since M is squarefree, the residue sequence is periodic past exponent zero for r∤M and past exponent one for r|M. With residue period t, a residue class of exponents has exact mass w_r(a)/(1-r^-t). For M=5005, t divides lcm(4,6,10,12)=60. Thus each local distribution is finite and exact. Multiply distributions by modular residue convolution (a one-dimensional array, not the general 2D DFT). In the even-coordinate factors, use a2 bins 0,1,2,3,≥4 and a3 bins 0,1,≥2 so both branch eligibility and the clamped rho multiplier are constant inside each bin. If f lacks 5/7 support, apply the pooled D separately to rows with at least one factor; equivalently D times all mass minus (D−1) times rows with both exponents zero. If f already has either support, multiply all by D.
+with w_r from K. Split at max(1,b_r) and further branch/rho thresholds. Past the split the ratio $w_r(a+t)/w_r(a)=r^{-t}$. Since M is squarefree, the residue sequence is periodic past exponent zero for $r\nmid M$ and past exponent one for $r\mid M$. With residue period t, a residue class of exponents has exact mass $w_r(a)/(1-r^{-t})$. For M=5005, t divides lcm(4,6,10,12)=60. Thus each local distribution is finite and exact. Multiply distributions by modular residue convolution (a one-dimensional array, not the general 2D DFT). In the even-coordinate factors, use a2 bins 0,1,2,3,≥4 and a3 bins 0,1,≥2 so both branch eligibility and the clamped rho multiplier are constant inside each bin. If f lacks 5/7 support, apply the pooled D separately to rows with at least one factor; equivalently D times all mass minus (D−1) times rows with both exponents zero. If f already has either support, multiply all by D.
 
-The admissible residue mask is exact, every local series is absolutely convergent (finite prime set, rational geometric tails), and all operations use integer/Fraction arithmetic without rounding until final floor. In particular the finite debit is not a lower estimate: its exact value is subtracted. For fixed f, ordered-pair deduction is twice the remaining mass, and charge deduction is C_q q²/2 times the ordered-pair deduction, rounded downward. A collection of distinct genuine head primes/orders can be summed because pairs have exactly one tail and one genuine head endpoint. If several partners share the same joint order, count each genuine row once; it is the prime/index row, not order alone, that identifies an endpoint.
+The admissible residue mask is exact, every local series is absolutely convergent (finite prime set, rational geometric tails), and all operations use integer/Fraction arithmetic without rounding until final floor. In particular the finite debit is not a lower estimate: its exact value is subtracted. For fixed f, ordered-pair deduction is twice the remaining mass, and charge deduction is $C_q q^2/2$ times the ordered-pair deduction, rounded downward. A collection of distinct genuine head primes/orders can be summed because pairs have exactly one tail and one genuine head endpoint. If several partners share the same joint order, count each genuine row once; it is the prime/index row, not order alone, that identifies an endpoint.
 
 ## No double-subtraction rule
 
