@@ -9,3 +9,5 @@ Start with the [reader’s guide](erdos-203/READING_GUIDE.md) for a worked examp
 - [Earlier covering manuscript and Lean bridges](erdos-203/binomial-hybrids/README.md) · [Prime-pool screens](erdos-203/combined-screen/combined_screen_report.md) · [Fixed-period note](erdos-203/period-12252240/README.md) · [Earlier product-measure methods](erdos-203/r-primary/README.md).
 
 - [Wave 34–38 research audit](erdos-203/astra63-frontier/wave38-audit/README.md): 57 explicitly named finite pure-cover period exclusions, a sparse infinite-family theorem, and separately labeled conditional BBMST budget. Includes corrected affine-line and distortion arguments. The original problem remains open.
+
+[Markdown math rendering guide and checker](erdos-203/tools/README.md) (presentation only; proof pins and numerical data are unchanged).
