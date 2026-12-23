@@ -1,0 +1,6 @@
+L=120120, subsets=2048, eligible=1, r_min=11, f_min=51, U<=1, witness=['jamison', 16, 9] PASS
+L=180180, subsets=16384, eligible=6690, r_min=6, f_min=14, U<=4, witness=['jamison', 18, 9] PASS
+L=240240, subsets=8192, eligible=1195, r_min=7, f_min=20, U<=2, witness=['jamison', 19, 10] PASS
+L=288288, subsets=16384, eligible=549, r_min=9, f_min=31, U<=1, witness=['jamison', 15, 11] PASS
+L=432432, subsets=65536, eligible=15966, r_min=8, f_min=23, U<=3, witness=['poly', 10, 10, 2] PASS
+L=576576, subsets=32768, eligible=10499, r_min=7, f_min=17, U<=4, witness=['jamison', 20, 11] PASS

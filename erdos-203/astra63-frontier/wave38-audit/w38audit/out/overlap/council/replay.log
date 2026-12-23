@@ -1,0 +1,10 @@
+{"L": 1081080, "n": 109, "largest_p": 565111, "core_max": "623/1188", "pair_edges": 3087, "forest_edges": 104, "deficit": "359657/4989600", "upper": "4629943/4989600"}
+{"L": 166320, "n": 72, "largest_p": 332641, "core_max": "623/1188", "pair_edges": 1362, "forest_edges": 67, "deficit": "13837/249480", "upper": "235643/249480"}
+{"L": 277200, "n": 81, "largest_p": 332641, "core_max": "623/1188", "pair_edges": 1724, "forest_edges": 76, "deficit": "103/2475", "upper": "2372/2475"}
+{"L": 360360, "n": 82, "largest_p": 270271, "core_max": "623/1188", "pair_edges": 1800, "forest_edges": 77, "deficit": "20417/216216", "upper": "195799/216216"}
+{"L": 480480, "n": 76, "largest_p": 1921921, "core_max": "191/396", "pair_edges": 1605, "forest_edges": 72, "deficit": "885851/7207200", "upper": "6321349/7207200"}
+{"L": 540540, "n": 82, "largest_p": 565111, "core_max": "623/1188", "pair_edges": 1731, "forest_edges": 77, "deficit": "4107973/32432400", "upper": "28324427/32432400"}
+{"L": 600600, "n": 84, "largest_p": 1458601, "core_max": "191/396", "pair_edges": 1924, "forest_edges": 80, "deficit": "3233761/18018000", "upper": "14784239/18018000"}
+{"L": 720720, "n": 99, "largest_p": 332641, "core_max": "623/1188", "pair_edges": 2628, "forest_edges": 94, "deficit": "2063/196560", "upper": "194497/196560"}
+{"L": 864864, "n": 80, "largest_p": 576577, "core_max": "623/1188", "pair_edges": 1710, "forest_edges": 75, "deficit": "6854359/38054016", "upper": "31199657/38054016"}
+{"L": 960960, "n": 83, "largest_p": 1921921, "core_max": "191/396", "pair_edges": 1893, "forest_edges": 79, "deficit": "769441/6406400", "upper": "5636959/6406400"}

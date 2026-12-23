@@ -1,0 +1,661 @@
+{
+  "L": 360360,
+  "rows": [
+    {
+      "p": 5,
+      "e": 4,
+      "cert": {
+        "p": 5,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 7,
+      "e": 6,
+      "cert": {
+        "p": 7,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 11,
+      "e": 10,
+      "cert": {
+        "p": 11,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 13,
+      "e": 12,
+      "cert": {
+        "p": 13,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 19,
+      "e": 18,
+      "cert": {
+        "p": 19,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 23,
+      "e": 11,
+      "cert": {
+        "p": 23,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 29,
+      "e": 28,
+      "cert": {
+        "p": 29,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 31,
+      "e": 30,
+      "cert": {
+        "p": 31,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 37,
+      "e": 36,
+      "cert": {
+        "p": 37,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 41,
+      "e": 40,
+      "cert": {
+        "p": 41,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 43,
+      "e": 42,
+      "cert": {
+        "p": 43,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 53,
+      "e": 52,
+      "cert": {
+        "p": 53,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 61,
+      "e": 60,
+      "cert": {
+        "p": 61,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 67,
+      "e": 66,
+      "cert": {
+        "p": 67,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 71,
+      "e": 35,
+      "cert": {
+        "p": 71,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 73,
+      "e": 36,
+      "cert": {
+        "p": 73,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 79,
+      "e": 78,
+      "cert": {
+        "p": 79,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 89,
+      "e": 88,
+      "cert": {
+        "p": 89,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 127,
+      "e": 126,
+      "cert": {
+        "p": 127,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 131,
+      "e": 130,
+      "cert": {
+        "p": 131,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 157,
+      "e": 156,
+      "cert": {
+        "p": 157,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 181,
+      "e": 180,
+      "cert": {
+        "p": 181,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 199,
+      "e": 198,
+      "cert": {
+        "p": 199,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 211,
+      "e": 210,
+      "cert": {
+        "p": 211,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 241,
+      "e": 120,
+      "cert": {
+        "p": 241,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 281,
+      "e": 280,
+      "cert": {
+        "p": 281,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 313,
+      "e": 156,
+      "cert": {
+        "p": 313,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 331,
+      "e": 330,
+      "cert": {
+        "p": 331,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 337,
+      "e": 168,
+      "cert": {
+        "p": 337,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 397,
+      "e": 396,
+      "cert": {
+        "p": 397,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 421,
+      "e": 420,
+      "cert": {
+        "p": 421,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 463,
+      "e": 462,
+      "cert": {
+        "p": 463,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 521,
+      "e": 520,
+      "cert": {
+        "p": 521,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 547,
+      "e": 546,
+      "cert": {
+        "p": 547,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 617,
+      "e": 616,
+      "cert": {
+        "p": 617,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 631,
+      "e": 630,
+      "cert": {
+        "p": 631,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 661,
+      "e": 660,
+      "cert": {
+        "p": 661,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 859,
+      "e": 858,
+      "cert": {
+        "p": 859,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 911,
+      "e": 455,
+      "cert": {
+        "p": 911,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 937,
+      "e": 234,
+      "cert": {
+        "p": 937,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 991,
+      "e": 990,
+      "cert": {
+        "p": 991,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 1009,
+      "e": 504,
+      "cert": {
+        "p": 1009,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 1093,
+      "e": 364,
+      "cert": {
+        "p": 1093,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 1171,
+      "e": 1170,
+      "cert": {
+        "p": 1171,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 1321,
+      "e": 660,
+      "cert": {
+        "p": 1321,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 1873,
+      "e": 936,
+      "cert": {
+        "p": 1873,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 2003,
+      "e": 2002,
+      "cert": {
+        "p": 2003,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 2311,
+      "e": 2310,
+      "cert": {
+        "p": 2311,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 2341,
+      "e": 780,
+      "cert": {
+        "p": 2341,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 2521,
+      "e": 1260,
+      "cert": {
+        "p": 2521,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 2731,
+      "e": 2730,
+      "cert": {
+        "p": 2731,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 2861,
+      "e": 2860,
+      "cert": {
+        "p": 2861,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 2971,
+      "e": 990,
+      "cert": {
+        "p": 2971,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 3121,
+      "e": 1560,
+      "cert": {
+        "p": 3121,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 3433,
+      "e": 1716,
+      "cert": {
+        "p": 3433,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 3697,
+      "e": 1848,
+      "cert": {
+        "p": 3697,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 4621,
+      "e": 4620,
+      "cert": {
+        "p": 4621,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 6007,
+      "e": 6006,
+      "cert": {
+        "p": 6007,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 6553,
+      "e": 117,
+      "cert": {
+        "p": 6553,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 7393,
+      "e": 1848,
+      "cert": {
+        "p": 7393,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 8009,
+      "e": 8008,
+      "cert": {
+        "p": 8009,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 8191,
+      "e": 910,
+      "cert": {
+        "p": 8191,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 8581,
+      "e": 8580,
+      "cert": {
+        "p": 8581,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 9241,
+      "e": 2310,
+      "cert": {
+        "p": 9241,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 16381,
+      "e": 16380,
+      "cert": {
+        "p": 16381,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 18481,
+      "e": 9240,
+      "cert": {
+        "p": 18481,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 20021,
+      "e": 20020,
+      "cert": {
+        "p": 20021,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 20593,
+      "e": 3432,
+      "cert": {
+        "p": 20593,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 21841,
+      "e": 2184,
+      "cert": {
+        "p": 21841,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 24571,
+      "e": 8190,
+      "cert": {
+        "p": 24571,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 25741,
+      "e": 25740,
+      "cert": {
+        "p": 25741,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 26209,
+      "e": 6552,
+      "cert": {
+        "p": 26209,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 36037,
+      "e": 36036,
+      "cert": {
+        "p": 36037,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 48049,
+      "e": 24024,
+      "cert": {
+        "p": 48049,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 51481,
+      "e": 25740,
+      "cert": {
+        "p": 51481,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 55441,
+      "e": 4620,
+      "cert": {
+        "p": 55441,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 65521,
+      "e": 16380,
+      "cert": {
+        "p": 65521,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 72073,
+      "e": 36036,
+      "cert": {
+        "p": 72073,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 120121,
+      "e": 30030,
+      "cert": {
+        "p": 120121,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 131041,
+      "e": 32760,
+      "cert": {
+        "p": 131041,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 180181,
+      "e": 180180,
+      "cert": {
+        "p": 180181,
+        "method": "deterministic-mr64"
+      }
+    },
+    {
+      "p": 270271,
+      "e": 12870,
+      "cert": {
+        "p": 270271,
+        "method": "deterministic-mr64"
+      }
+    }
+  ]
+}
