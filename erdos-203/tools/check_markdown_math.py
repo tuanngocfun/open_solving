@@ -13,6 +13,48 @@ import subprocess
 from pathlib import Path
 
 RAW_TEX = re.compile(r"\\[a-zA-Z]+|\$")
+# GitHub rejected this macro in its live Markdown renderer. Pandoc and KaTeX
+# may accept it, so check the actual math nodes separately. This is an
+# observed restriction, not a purported exhaustive GitHub allowlist.
+GITHUB_BLOCKED = re.compile(r"\\(operatorname)(?![A-Za-z])")
+# Ordinary dollar math is subject to Markdown punctuation escaping before
+# reaching GitHub's MathJax. Observed by inspecting public Markdown API
+# math-renderer payloads: braces, spacing, underscores and double slash.
+GITHUB_ESCAPE_RISK = re.compile(r"\\(?:[{},;!_#|]|\\)")
+FENCE = re.compile(r"^\s*(`{3,}|~{3,})(.*?)\s*$")
+INLINE = re.compile(
+    r"(?P<code>`+)(?P<codetext>.*?)\1|(?P<protected>\$`[^`\n]*`\$)|"
+    r"(?P<ordinary>(?<!\\)\$(?![\s$`])(?:\\.|[^$\n])+?(?<!\s)\$)"
+)
+
+
+def ordinary_math_payloads(raw):
+    """Find ordinary math delimiters, ignoring code and protected math."""
+    fence = None
+    block = None
+    for line in raw.decode().splitlines():
+        match = FENCE.match(line)
+        if fence:
+            if (match and match[1][0] == fence[0] and len(match[1]) >= len(fence)
+                    and not match[2].strip()):
+                fence = None
+            continue
+        if block is not None:
+            if line.strip() == "$$":
+                yield "\n".join(block)
+                block = None
+            else:
+                block.append(line)
+            continue
+        if match:
+            fence = match[1]
+        elif line.strip() == "$$":
+            block = []
+        else:
+            for token in INLINE.finditer(line):
+                if token["ordinary"]:
+                    yield token["ordinary"][1:-1]
+
 
 
 def walk(value):
@@ -50,6 +92,13 @@ def inspect(raw):
         "unparsed math-like token: " + n["c"][:100]
         for n in nodes if n["t"] == "Str" and RAW_TEX.search(n["c"])
     ]
+    for node in nodes:
+        if node["t"] == "Math":
+            for macro in GITHUB_BLOCKED.finditer(node["c"][1]):
+                problems.append("GitHub-incompatible macro: \\" + macro.group(1))
+    for payload in ordinary_math_payloads(raw):
+        if GITHUB_ESCAPE_RISK.search(payload):
+            problems.append("GitHub Markdown escape risk; use protected inline math or a math fence: " + payload[:100])
     rendered = pandoc(raw, "-t", "html", "--mathml")
     actual = len(re.findall(rb"<math(?:\s|>)", rendered.stdout))
     if actual != count:
@@ -69,7 +118,30 @@ def self_test():
         _, issues = inspect(bad)
         if not issues:
             raise RuntimeError(f"negative fixture accepted: {bad!r}")
-    print("Math rendering fixture tests PASS (1 positive; 3 negative).")
+    # The screenshot reported this exact inline macro error even though
+    # the original local renderer check passed. Also test display and star.
+    for bad in (br"$p\equiv1\pmod{\operatorname{lcm}(2,e)}$",
+                b"```math\n\\operatorname{ord}_p(2)\n```\n",
+                br"$\operatorname*{cap}(r)$"):
+        _, issues = inspect(bad)
+        if not any("GitHub-incompatible macro:" in issue for issue in issues):
+            raise RuntimeError(f"GitHub restriction fixture accepted: {bad!r}")
+    safe = br"$p\equiv1\pmod{\mathrm{lcm}(2,e)}$ and `\operatorname{lcm}`."
+    _, issues = inspect(safe)
+    if issues:
+        raise RuntimeError(f"supported replacement/code fixture failed: {issues}")
+    for bad in (br"$\{1,2\}$", br"$a\,b$", br"$a\_b$",
+                b"$$\n\\sum_{\\substack{a>0\\\\b>0}}\n$$\n"):
+        _, issues = inspect(bad)
+        if not any("GitHub Markdown escape risk" in issue for issue in issues):
+            raise RuntimeError(f"GitHub escape fixture accepted: {bad!r}")
+    for safe in (br"$`\{1,2\}`$", br"$`a\,b`$", br"$`a\_b`$",
+                 b"```math\n\\sum_{\\substack{a>0\\\\b>0}}\n```\n",
+                 b"```sh\necho '$a\\,b$'\n```\n"):
+        _, issues = inspect(safe)
+        if issues:
+            raise RuntimeError(f"protected math/code fixture failed: {safe!r}: {issues}")
+    print("Math rendering fixture tests PASS (7 positive; 10 negative).")
 
 
 def main():
