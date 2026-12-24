@@ -15,7 +15,7 @@ one per line. The index points to the individual proof notes and scripts.
 ## Write-up to adapt
 
 These are partial results on covering systems for Erdős Problem #203.
-Let $e_p=\operatorname{lcm}(\operatorname{ord}_p(2),\operatorname{ord}_p(3))$
+Let $e_p=\mathrm{lcm}(\mathrm{ord}_p(2),\mathrm{ord}_p(3))$
 for each prime $p>3$.
 
 1. No finite pure cover has only 53-smooth joint orders at most 100,000.

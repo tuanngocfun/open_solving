@@ -2,7 +2,7 @@
 
 **Theorem.** Every finite pure covering system for Erdős #203 contains
 at least two primes $p>3$ with joint order
-$e_p=\operatorname{lcm}(\operatorname{ord}_p(2),\operatorname{ord}_p(3))<p-1$.
+$e_p=\mathrm{lcm}(\mathrm{ord}_p(2),\mathrm{ord}_p(3))<p-1$.
 No bounds on the orders, smoothness, index, or cover size are imposed.
 This does not exclude all covers of index at most 2 and does not
 settle Erdős #203.

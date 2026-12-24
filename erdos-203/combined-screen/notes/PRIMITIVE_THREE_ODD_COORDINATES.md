@@ -36,7 +36,7 @@ do not assume the distorted coordinates are independent.
 Both the old pair bound and the tightened bound multiply by $1/(uu')$
 from the current fibre, where $u=q^c,u'=q^{c'}$. Write $g=2^a3^b$
 for a row's base order. Start the base projection of an ordered pair
-with $1/\operatorname{lcm}(g,g')$. At any prime $r$ shared by the
+with $1/\mathrm{lcm}(g,g')$. At any prime $r$ shared by the
 pair (other than the current fibre $q$), if the directions modulo $r$
 differ, the uniform intersection of the projected cosets is exactly
 $r^{-(v_1+v_2)}$, not just at most $r^{-\max(v_1,v_2)}$.

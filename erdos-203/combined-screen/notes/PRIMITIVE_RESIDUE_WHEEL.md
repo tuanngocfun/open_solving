@@ -110,7 +110,7 @@ $$
 
 This upper bound follows from allowing the full independent
 base exponents in both rows; each of the unrestricted prime-part
-pair sums is 3. For a fixed row, use $1/\operatorname{lcm}(g,h)\le1/h$;
+pair sums is 3. For a fixed row, use $1/\mathrm{lcm}(g,h)\le1/h$;
 the omitted sum is at most $3/2^{65}+(3/2)3^{-43}$, also below
 $10^{-16}$. One upper fixed-point unit per entry covers these
 remainders. The interval propagation uses nonnegative convolution

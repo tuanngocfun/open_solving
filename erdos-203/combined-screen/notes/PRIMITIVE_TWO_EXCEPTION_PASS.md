@@ -94,7 +94,7 @@ a new leaf to one of the verified small full-order anchors
 $5,7,13,17,19,37$. These anchors are already among the original
 forest vertices, with dummy cosets if missing from an actual cover.
 If the local directions are transverse at each shared primary prime,
-the guaranteed overlap is $1/(e\,e_{\mathrm{anchor}})$ for all offsets.
+the guaranteed overlap is $`1/(e\,e_{\mathrm{anchor}})`$ for all offsets.
 Subtract the largest such overlap for each new leaf from the union
 bound. If both exceptional rows are base-only, attaching both as
 leaves still gives a forest. All projection variants retain the

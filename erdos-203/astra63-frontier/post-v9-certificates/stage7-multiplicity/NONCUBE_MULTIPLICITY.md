@@ -87,7 +87,7 @@ because $i_p\le2$. The unlisted stage cap is $10/7$.
 
 For every such outsider $p=24n+1,\ e_p=12n$. If all erase factors
 are instead taken at their worst values, the checker verifies
-$\operatorname{cap}(r)^4\le r$ on the schedule including those
+$\mathrm{cap}(r)^4\le r$ on the schedule including those
 factors, and verifies $(10/7)^4<5$ off the schedule. Thus
 $1/(12 n^{3/4})$ is an upper envelope on its weight. The checker
 ranks the 731 genuine outsider rows through $n=4096$, and proves by

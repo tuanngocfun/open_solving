@@ -4,8 +4,8 @@
 only primes $p>3$ with
 
 $$
-e_p=\operatorname{lcm}(\operatorname{ord}_p(2),
-                         \operatorname{ord}_p(3))=p-1.
+e_p=\mathrm{lcm}(\mathrm{ord}_p(2),
+                         \mathrm{ord}_p(3))=p-1.
 $$
 
 There is no bound on the orders, their smoothness, how many prime
@@ -138,13 +138,13 @@ respectively. The current factor has total mass $1/(q-1)^2$.
 Crucially, the factor through $Q$ is already inside $E_Q$ and
 is not included again. Thus the later stage charges are at most
 
-$$
+```math
 \frac{25E_Q}{21}
 \sum_{\substack{q>Q\\q\ {\mathrm{prime}}}}
 \frac{1}{(q-1)^2}
 \prod_{\substack{Q<r<q\\r\ {\mathrm{prime}}}}
 \left(1+\frac{10}{7}\frac{3r-1}{(r-1)^2}\right).
-$$
+```
 
 Every stage above 499 is allowed, including all the formerly
 forbidden intermediate stages. The sum through $2^{24}$ uses

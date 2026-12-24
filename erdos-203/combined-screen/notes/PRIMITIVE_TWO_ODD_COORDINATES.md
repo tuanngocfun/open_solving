@@ -37,7 +37,7 @@ of the stage-$q$ union is the prefix expectation of
 $\max(0,2\alpha_q-1)\le\alpha_q^2$.
 
 On the common uniform base, two projected cosets of indices $g,h$
-have intersection mass at most $1/\operatorname{lcm}(g,h)$: a nonempty
+have intersection mass at most $1/\mathrm{lcm}(g,h)$: a nonempty
 intersection is a coset of the subgroup intersection, whose index is
 divisible by both. **No independence of these two cosets is used.**
 This is also the intersection bound in
@@ -56,7 +56,7 @@ For a constrained coordinate the conditional probability is at most
 twice the uniform probability, independently of the preceding prefix.
 For the shared coordinate, the uniform intersection has measure at most
 the reciprocal of the larger index. Multiplying these odd factors by
-$1/(u u'\operatorname{lcm}(g,h))$ defines the nonnegative pair
+$1/(u u'\mathrm{lcm}(g,h))$ defines the nonnegative pair
 majorant $D_q(i,j)$. The same reasoning treats the diagonal.
 
 ## Exact finite head and the analytic complement in order
@@ -72,7 +72,7 @@ over $U\cup V$ (respectively $3,5/4,7/4$ for $U^2,V^2$, and
 the two cross sums combined). For a fixed $g=2^a3^b$ its row sum is
 
 $$
-F_g=\sum_h\frac1{\operatorname{lcm}(g,h)}
+F_g=\sum_h\frac1{\mathrm{lcm}(g,h)}
 =\frac{a+1+\kappa_a(b+1/2)}{g},
 \qquad \kappa_1=3/2,\quad \kappa_a=2\quad(a\ge2).
 $$
@@ -93,14 +93,14 @@ $4/(r-1)^2$ by $2(r+1)/(r-1)^2$. The difference is $2/(r-1)$,
 so the sum is $W_q^2+2S_q$. Consequently the all-tuples contribution
 at stage $q$, and the all-tuples row sum for $i$, are respectively
 
-$$
+```math
 L_q=\frac{6(W_q^2+2S_q)}{(q-1)^2},
 \qquad L_q(i)=\frac{F_g}{u(q-1)}
 \begin{cases}
 W_q & v=1,\\
 2r^{-d}(W_q+d-1/(r-1)) & v=r^d .
 \end{cases}
-$$
+```
 
 For $q\le32767$, let $P_q$ be **all** permitted tuples of
 order at most $T=4{,}000{,}000$, including composites $e+1$.

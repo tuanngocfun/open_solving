@@ -22,7 +22,7 @@ We start from the verified `v9` stage-$5$-replacement noncube bound at commit [8
 B_{\mathrm{start}} = \frac{84806890917763878598331}{85030560000000000000000} \approx 0.9973695447585418,
 ```
 
-which already permits all $\{2,3\}$-smooth even-order index-two primes other than $\{73, 97\}$ and all even-order index-two primes with $P^+(e_p) = 5$.
+which already permits all $`\{2,3\}`$-smooth even-order index-two primes other than $`\{73, 97\}`$ and all even-order index-two primes with $P^+(e_p) = 5$.
 
 ### 2.1 Isolating the old stage-7 additive term (no double subtraction)
 
@@ -62,7 +62,7 @@ before maximizing over offsets is therefore strictly conservative and leaves the
 
 Replacing the stage-$7$ upper-bound charge does **not** alter the stage-$7$ reference law or the stage-$5$ kernel:
 
-1. **Unchanged reference deletion for** $p=71$**:** Since $e_{71} = 35 = 5 \cdot 7$, the mod-$7$ line $C_{71,7}$ is erased from the stage-$7$ reference fibre **only** on the trigger event $E_5 = \{X_5 \in C_{71,5}\}$. No second line is erased from the reference fibre, and $p=71$ retains measure $0$ under the reference law (and all subsequent distorted laws).
+1. **Unchanged reference deletion for** $p=71$**:** Since $e_{71} = 35 = 5 \cdot 7$, the mod-$7$ line $C_{71,7}$ is erased from the stage-$7$ reference fibre **only** on the trigger event $`E_5 = \{X_5 \in C_{71,5}\}`$. No second line is erased from the reference fibre, and $p=71$ retains measure $0$ under the reference law (and all subsequent distorted laws).
 
 2. **Conditional BBMST density cap** $\lambda_7 = 100/81$**:** Form the standard BBMST update at stage $7$ for the enlarged union of all stage-$7$ rows (full-order, odd-order index-two excluding $71$, and even-order index-two). For every fixed predecessor fibre $x_{<7}$, the updated stage-$7$ kernel preserves the predecessor marginal and satisfies the pointwise density bound
 
@@ -88,7 +88,7 @@ Enumerating all primes $p$ with $e_p \le 50{,}000$, $i_p \le 2$, $P^+(e_p) = 7$,
 
 * $31$ even-order index-two primes ($i_p = 2$, $12 \mid e_p$).
 
-For each ordered pair $(p, u)$ among these $74$ primes, write $S$, $W$, and $V$ for the exact reduced lists of prime-power congruences (each entry recording its modulus $m$) at the predecessor coordinates $r = 2, 3, 5$, respectively. At each $r \in \{2, 3, 5\}$, any pair of affine congruences at depths $M \ge N$ is either empty or a translate of its homogeneous intersection. Pivoting on the deeper primitive form $u_1 x + v_1 y \equiv 0 \pmod M$ and eliminating into the second form $u_2 x + v_2 y \equiv 0 \pmod N$ constrains the free variable to depth
+For each ordered pair $(p, u)$ among these $74$ primes, write $S$, $W$, and $V$ for the exact reduced lists of prime-power congruences (each entry recording its modulus $m$) at the predecessor coordinates $r = 2, 3, 5$, respectively. At each $`r \in \{2, 3, 5\}`$, any pair of affine congruences at depths $M \ge N$ is either empty or a translate of its homogeneous intersection. Pivoting on the deeper primitive form $u_1 x + v_1 y \equiv 0 \pmod M$ and eliminating into the second form $u_2 x + v_2 y \equiv 0 \pmod N$ constrains the free variable to depth
 
 ```math
 N' = \frac{N}{\gcd(N,\, u_1 v_2 - v_1 u_2)} = r^{\max(0,\, v_r(N) - v_r(\det))},
@@ -96,13 +96,13 @@ N' = \frac{N}{\gcd(N,\, u_1 v_2 - v_1 u_2)} = r^{\max(0,\, v_r(N) - v_r(\det))},
 
 valid for all prime-power depths $M \ge N \ge 1$. Because the reduced system is triangular with $N' \le M$, its projection onto $(\mathbb{Z}/16\mathbb{Z})^2$ (at $r=2$) and $(\mathbb{Z}/9\mathbb{Z})^2$ (at $r=3$) has uniform lift multiplicity even when $M > 16$ or $M > 9$.
 
-For each anchor $a \in \{5, 7, 13, 17, 19, 37\}$ whose character maps the projected homogeneous kernel $H \le (\mathbb{Z}/144\mathbb{Z})^2$ surjectively onto $\mathbb{Z}/e_a\mathbb{Z}$, every affine translate $z_0 + H$ hits the anchor coset with exact probability $1/e_a$, and any pair $(a, b)$ of usable anchors meets on $z_0 + H$ with probability at most $1/\vert{}(\phi_a, \phi_b)(H)\vert{}$. Taking the minimum of $1 - \sum_{a \in S} \frac{1}{e_a} + \sum_{a < b \in S} \frac{1}{\vert{}(\phi_a, \phi_b)(H)\vert{}}$ over subsets $S$ of usable anchors (`old.retained`) gives a uniform off-anchor survival bound $t \in (0, 1]$ valid for all offsets.
+For each anchor $`a \in \{5, 7, 13, 17, 19, 37\}`$ whose character maps the projected homogeneous kernel $H \le (\mathbb{Z}/144\mathbb{Z})^2$ surjectively onto $\mathbb{Z}/e_a\mathbb{Z}$, every affine translate $z_0 + H$ hits the anchor coset with exact probability $1/e_a$, and any pair $(a, b)$ of usable anchors meets on $z_0 + H$ with probability at most $1/\vert{}(\phi_a, \phi_b)(H)\vert{}$. Taking the minimum of $1 - \sum_{a \in S} \frac{1}{e_a} + \sum_{a < b \in S} \frac{1}{\vert{}(\phi_a, \phi_b)(H)\vert{}}$ over subsets $S$ of usable anchors (`old.retained`) gives a uniform off-anchor survival bound $t \in (0, 1]$ valid for all offsets.
 
 At coordinate $7$, let
 
 * $h = \frac{19}{25}$ if $v_7(e_p) = v_7(e_u) = 1$ and $p, u$ have distinct mod-$7$ directions (and $h = 1$ otherwise),
 
-* $g = (7/6)^j$, where $j \in \{0, 1, 2\}$ counts how many of $p, u$ share the erased mod-$7$ direction of $p=71$.
+* $g = (7/6)^j$, where $`j \in \{0, 1, 2\}`$ counts how many of $p, u$ share the erased mod-$7$ direction of $p=71$.
 
 At coordinate $5$, define the trigger bound $c = \mathrm{density}_5(V)$ by $c = 1/4$ when $(p, u)$ imposes **no mod-**$5$ **constraint** ($5 \nmid e_p e_u$), $c = 1/5$ when $V$ consists of a single congruence transverse to $E_5$ mod $5$, and $c = 1$ otherwise (including when $V$ has two congruences forcing $(0,0) \bmod 5$). Applying $\lambda_5 = 5/4$ whenever $(p, u)$ carries at least one mod-$5$ constraint (written $\mathbf{1}_{5 \mid e_p e_u}$), each ordered pair $(p, u)$ contributes at most
 
@@ -154,11 +154,11 @@ with exact positive slack
 
 ## 5. Hybrid Algebraic Punctures at $q = 5$, $q = 7$, and Simultaneously at $q = 5$ and $q = 7$
 
-A noncube integer $m$ excludes the cube algebraic cell $3\mathbb{Z}^2$, so the $\{2,3\}$-base law is unchanged, but $m$ may still be a $5$-th power, a $7$-th power, or a $35$-th power (both $5\mathbb{Z}^2$ and $7\mathbb{Z}^2$ active simultaneously), as well as a $4$-th power (already absorbed by the locked $p=5$ anchor row). Because every fixed prime in our theorem has $i_p \in \{1, 2\}$, **every** mod-$5$ and mod-$7$ hit equation is **saturated** ($5 \nmid i_p$ and $7 \nmid i_p$), so its projected line passes through the origin $(0,0) \bmod q$.
+A noncube integer $m$ excludes the cube algebraic cell $3\mathbb{Z}^2$, so the $`\{2,3\}`$-base law is unchanged, but $m$ may still be a $5$-th power, a $7$-th power, or a $35$-th power (both $5\mathbb{Z}^2$ and $7\mathbb{Z}^2$ active simultaneously), as well as a $4$-th power (already absorbed by the locked $p=5$ anchor row). Because every fixed prime in our theorem has $`i_p \in \{1, 2\}`$, **every** mod-$5$ and mod-$7$ hit equation is **saturated** ($5 \nmid i_p$ and $7 \nmid i_p$), so its projected line passes through the origin $(0,0) \bmod q$.
 
 We verify all three puncture regimes directly:
 
-1. **Coordinate** $7$ **punctured (**$\mathbb{F}_7^2 \setminus \{(0,0)\}$**), fixed coordinate-**$5$ **fibre:**
+1. **Coordinate** $7$ **punctured (**$`\mathbb{F}_7^2 \setminus \{(0,0)\}`$**), fixed coordinate-**$5$ **fibre:**
 
    By CRT independence of coordinates $5$ and $7$ in the product reference law, the stage-$7$ fibre law depends on coordinate $5$ only through the indicator $\mathbf{1}_{E_5}$.
 
@@ -166,19 +166,19 @@ We verify all three puncture regimes directly:
 
    * *Triggered fibre (*$E_5$*):* Because $p=71$ has $i_{71} = 2$ ($7 \nmid i_{71}$), its erased mod-$7$ line $C_{71,7}$ is saturated and **already contains the punctured origin** $(0,0) \bmod 7$. Erasing $C_{71,7}$ therefore produces the exact same $42$-point reference law on $\mathbb{F}_7^2 \setminus C_{71,7}$ as in the unpunctured case, so the triggered endpoint factor $g = (7/6)^j$ holds verbatim.
 
-2. **Coordinate** $5$ **punctured (**$\mathbb{F}_5^2 \setminus \{(0,0)\}$**):**
+2. **Coordinate** $5$ **punctured (**$`\mathbb{F}_5^2 \setminus \{(0,0)\}`$**):**
 
-   Every active mod-$5$ hit equation—including the trigger $E_5 = \{X_5 \in C_{71,5}\}$—is saturated and passes through $(0,0) \bmod 5$:
+   Every active mod-$5$ hit equation—including the trigger $`E_5 = \{X_5 \in C_{71,5}\}`$—is saturated and passes through $(0,0) \bmod 5$:
 
    * If $(p, u)$ imposes no mod-$5$ constraint ($5 \nmid e_p e_u$): $\mu_5^{\mathrm{punc}}(E_5) = \frac{4}{24} = \frac{1}{6} < \frac{1}{5}$, so $\mu_5(E_5) \le \frac{5}{4}\cdot\frac{1}{6} = \frac{5}{24} < \frac{1}{4} = 1/4$.
 
    * If $V$ is a single equation of depth $5^c$: $\mu_5^{\mathrm{punc}}(V) = \frac{5^{1-c}}{6} < 5^{-c}$. If $V$ is transverse to $E_5$ mod $5$, their mod-$5$ lines intersect only at $(0,0)$, so $\mu_5^{\mathrm{punc}}(V \cap E_5) = 0 < \frac{1}{5}\cdot 5^{-c}$. If $V$ is parallel to $E_5$ mod $5$, then $\mathrm{density}_5(V) = 1$ and $\mu_5(V \cap E_5) \le \mu_5(V) \le \frac{5}{4}\cdot 5^{-c}$.
 
-   * If $V$ has two equations (either transverse mod $5$, or parallel mod $5$ with exact triangular reduction constraining the free variable mod $5$): the mod-$5$ projection of $V$ is $\{(0,0)\}$, which is deleted, so $\mu_5^{\mathrm{punc}}(V) = \mu_5^{\mathrm{punc}}(V \cap E_5) = 0$.
+   * If $V$ has two equations (either transverse mod $5$, or parallel mod $5$ with exact triangular reduction constraining the free variable mod $5$): the mod-$5$ projection of $V$ is $`\{(0,0)\}`$, which is deleted, so $\mu_5^{\mathrm{punc}}(V) = \mu_5^{\mathrm{punc}}(V \cap E_5) = 0$.
 
 3. **Simultaneous puncture at both** $q = 5$ **and** $q = 7$ **(**$35$**-th power** $m$**):**
 
-   For every ordered pair $(p, u)$, we have $g \in \{1, 7/6, 49/36\} \ge 1 \ge h \in \{19/25, 1\}$, so $g - h \ge 0$ unconditionally. Integrating the stage-$7$ fibre bound $h + (g - h)\mathbf{1}_{E_5}$ over the stage-$5$ law gives
+   For every ordered pair $(p, u)$, we have $`g \in \{1, 7/6, 49/36\} \ge 1 \ge h \in \{19/25, 1\}`$, so $g - h \ge 0$ unconditionally. Integrating the stage-$7$ fibre bound $h + (g - h)\mathbf{1}_{E_5}$ over the stage-$5$ law gives
 
    ```math
    \mathbb{E}_{\mu_5}\!\bigl[\mathbf{1}_V\bigl(h + (g - h)\mathbf{1}_{E_5}\bigr)\bigr] = h\,\mu_5(V) + (g - h)\,\mu_5(V \cap E_5).

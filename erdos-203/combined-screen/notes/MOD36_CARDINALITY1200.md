@@ -50,10 +50,10 @@ $q\le100$ with $q\mid e$, and let $n$ count the inflated coordinates
 $q>100$ with $q\mid e$. Put $d=g\prod_{q\in S}q$. Since the large
 coordinates are at least 101, one prime's hit mass is at most
 
-$$
+```math
 gM_g\,\frac{(\prod_{q\in S}c_q)c_*^n}{\max(T+1,d\,101^n)},
 \qquad c_*=\max_{q>100}c_q<101 .
-$$
+```
 
 There is **no bound on the number of factors of an actual tail order**.
 Instead the displayed upper expression decreases with $n$ once
@@ -67,7 +67,7 @@ replay conservatively maximizes over all $g$.
 
 ## Cardinality check
 
-For each orbit, split the rows into orders supported on $\{2,3\}$,
+For each orbit, split the rows into orders supported on $`\{2,3\}`$,
 orders coprime to 6, and mixed orders. A per-block list includes
 the caps of known non-anchor rows and 1,199 copies of the appropriate
 tail cap. It suffices to take the largest $i,j,k$ entries for a

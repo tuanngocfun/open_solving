@@ -43,7 +43,7 @@ All ledger arithmetic is carried out in exact arbitrary-precision rationals (`fr
    \mathrm{prior\_budget} = \frac{439249602288969640313}{4723920000000000000000} \approx 0.092984132.
    ```
 
-2. **Eight-anchor cube base (`extra_base`):** On the $18{,}432$ cube-punctured cells of $(\mathbb{Z}/144\mathbb{Z})^2 \setminus 3\mathbb{Z}^2$, enlarging the 6-anchor union $\{5, 7, 13, 17, 19, 37\}$ ($M_6 = 8{,}760$) to the 8-anchor union $\{5, 7, 13, 17, 19, 37, 73, 97\}$ ($M_8 = 9{,}246$) yields a net base saving of $1/256$ in the worst-case budget, compared with charging the two new anchors separately after paying for the $\{2, 3\}$-smooth even-order index-two family (verified in `check_cube_anchors.py`: exactly $17$ genuine $\{2, 3\}$-smooth even-order index-two primes out of $122$ raw order shapes with $e \le 4 \times 10^6$, plus the exact $\{2, 3\}$-smooth tail). The resulting net `extra_base` charge is
+2. **Eight-anchor cube base (`extra_base`):** On the $18{,}432$ cube-punctured cells of $(\mathbb{Z}/144\mathbb{Z})^2 \setminus 3\mathbb{Z}^2$, enlarging the 6-anchor union $`\{5, 7, 13, 17, 19, 37\}`$ ($M_6 = 8{,}760$) to the 8-anchor union $`\{5, 7, 13, 17, 19, 37, 73, 97\}`$ ($M_8 = 9{,}246$) yields a net base saving of $1/256$ in the worst-case budget, compared with charging the two new anchors separately after paying for the $`\{2, 3\}`$-smooth even-order index-two family (verified in `check_cube_anchors.py`: exactly $17$ genuine $`\{2, 3\}`$-smooth even-order index-two primes out of $122$ raw order shapes with $e \le 4 \times 10^6$, plus the exact $`\{2, 3\}`$-smooth tail). The resulting net `extra_base` charge is
 
    ```math
    \mathrm{extra\_base} = -\frac{28801619501}{743008370688} \approx -0.038763520.
@@ -55,7 +55,7 @@ All ledger arithmetic is carried out in exact arbitrary-precision rationals (`fr
    \mathrm{credit}_{q \ge 503} = +\frac{280297286300883}{10^{16}} = +0.0280297286300883.
    ```
 
-4. **Baseline stages $q \in \{5, 7, 11, 13, 17, 19, 23, 29\}$ (`baseline_q5_29.log`):** Regenerated deterministically inside `replay.sh` via `make_replays.py` at finite cutoff $D = 32 \times 10^6$, these eight stages consume a combined charge of
+4. **Baseline stages $`q \in \{5, 7, 11, 13, 17, 19, 23, 29\}`$ (`baseline_q5_29.log`):** Regenerated deterministically inside `replay.sh` via `make_replays.py` at finite cutoff $D = 32 \times 10^6$, these eight stages consume a combined charge of
 
    ```math
    \sum_{q \in \{5, \dots, 29\}} C_q = \frac{50860568451233224}{10^{18}} \approx 0.050860568,
@@ -88,21 +88,21 @@ Across all stages $q = 5 \dots 61$, the total even-order index-two charge is $0.
 
 ## 3. Stage Verification ($q = 31 \dots 61$) and Analytical Controls
 
-Each stage $q \in \{31, 37, 41, 43, 47, 53, 59, 61\}$ splits into an exact finite C++ census (`check_q31_finite.cpp`, `deep14_q{37..61}_*finite.cpp`, with $D = 64\text{M}$ at $q = 31$ and $D = 32\text{M}$ at $q \in \{37, 41, 43\}$ and $D = 128\text{M}$ at $q \in \{47, 53, 59, 61\}$) and an exact BigInt/directed-rounding analytic exterior script (`check_q31_analytic_exact.js`, `deep14_q{37..61}_*an.js`). Independent audit reported the following structural invariants:
+Each stage $`q \in \{31, 37, 41, 43, 47, 53, 59, 61\}`$ splits into an exact finite C++ census (`check_q31_finite.cpp`, `deep14_q{37..61}_*finite.cpp`, with $D = 64\text{M}$ at $q = 31$ and $D = 32\text{M}$ at $`q \in \{37, 41, 43\}`$ and $D = 128\text{M}$ at $`q \in \{47, 53, 59, 61\}`$) and an exact BigInt/directed-rounding analytic exterior script (`check_q31_analytic_exact.js`, `deep14_q{37..61}_*an.js`). Independent audit reported the following structural invariants:
 
-1. **Max-depth $\{2, 3\}$ factor (`45/64`):** The combined anchor/cube-puncture factor $\frac{45}{64} = \frac{3}{4} \cdot \frac{15}{16}$ is applied strictly against the max-depth $\{2, 3\}$ denominator (never against a transverse $\{2, 3\}$ denominator), preserving soundness across all predecessor configurations.
+1. **Max-depth $`\{2, 3\}`$ factor (`45/64`):** The combined anchor/cube-puncture factor $\frac{45}{64} = \frac{3}{4} \cdot \frac{15}{16}$ is applied strictly against the max-depth $`\{2, 3\}`$ denominator (never against a transverse $`\{2, 3\}`$ denominator), preserving soundness across all predecessor configurations.
 2. **Conditional $p = 71$ trigger for $q > 7$:** For every stage $q > 7$, the conditional-$71$ factor inflates only the preceding $7$-support, leaving non-$7$ coordinates uninflated while remaining strictly conservative.
 3. **Directed rounding and 64-bit safety:** All signed terms in the analytic exterior scripts use outward-directed rounding (`ceil`/`floor` on BigInt scaled integers). At $q = 31$, the typed census through $64\text{M}$ explicitly checks the overflow witness $e = 54{,}835{,}404$ ($p = 109{,}670{,}809$), handled cleanly without integer overflow.
-4. **Thirteen-anchor cut (`3/4` replacing `15/16`) on rank-adaptive caps:** For $p = 1{,}129$ ($e = 564 = 2^2 \cdot 3 \cdot 47$, $P^+(e) = 47$), the sharper $13$-anchor cut replacing $15/16$ by $3/4$ is algebraically valid, exhaustively verified, and load-bearing for $Q \in \{31, 37, 41, 43\}$. The second branch coded for $p = 1{,}489$ ($e = 744 = 2^3 \cdot 3 \cdot 31$, $P^+(e) = 31$) is algebraically valid as well, but **inactive** for all $Q \ge 31$ (since $P^+(744) = 31 \not> Q$).
+4. **Thirteen-anchor cut (`3/4` replacing `15/16`) on rank-adaptive caps:** For $p = 1{,}129$ ($e = 564 = 2^2 \cdot 3 \cdot 47$, $P^+(e) = 47$), the sharper $13$-anchor cut replacing $15/16$ by $3/4$ is algebraically valid, exhaustively verified, and load-bearing for $`Q \in \{31, 37, 41, 43\}`$. The second branch coded for $p = 1{,}489$ ($e = 744 = 2^3 \cdot 3 \cdot 31$, $P^+(e) = 31$) is algebraically valid as well, but **inactive** for all $Q \ge 31$ (since $P^+(744) = 31 \le Q$).
 
 ## 4. Simultaneous Algebraic Punctures in Cube Hybrids
 
 When $m$ is a cube, the cube algebraic cell $3\mathbb{Z}^2$ is removed from the base law, and $m$ may simultaneously be a higher power (such as a $4$-th power / $12$-th power, or an odd $q$-th power / $3q$-th power for one or more primes $q \ge 5$, e.g., $15$-th, $21$-st, or $105$-th powers):
 
-1. **Fourth-power ($12$-th power $m$) puncture:** Already absorbed by the locked $p = 5$ anchor row in the $\{2, 3\}$-base construction.
+1. **Fourth-power ($12$-th power $m$) puncture:** Already absorbed by the locked $p = 5$ anchor row in the $`\{2, 3\}`$-base construction.
 2. **Odd $q \ge 5$ punctures (single or simultaneous):** Because every prime $p \in \mathcal{P}$ satisfies $i_p \le 2$, we have $q \nmid i_p$ for every odd prime $q \ge 5$. Hence every mod-$q$ hit equation is **saturated**, and its projected line in $\mathbb{F}_q^2$ passes through the origin $(0, 0) \bmod q$. By CRT independence across distinct prime coordinates in the product reference law:
-   * Puncturing $\mathbb{F}_q^2 \setminus \{(0, 0)\}$ strictly decreases the measure of every active depth-$q^j$ ($j \ge 1$) row from $q^{-j}$ to $\frac{q^{1-j}}{q + 1} = \frac{q}{q+1} \cdot q^{-j} < q^{-j}$, and annihilates any pair of congruences forcing $(0, 0) \bmod q$.
-   * At reference-deletion stages $q \in \{7, 11, 23\}$ (conditional only at $7$), the erased prime has $i_p \le 2$ ($q \nmid i_p$), so its erased mod-$q$ line already contains $(0, 0) \bmod q$; deleting the origin therefore leaves the triggered reference fibre law unchanged.
+   * Puncturing $`\mathbb{F}_q^2 \setminus \{(0, 0)\}`$ strictly decreases the measure of every active depth-$q^j$ ($j \ge 1$) row from $q^{-j}$ to $\frac{q^{1-j}}{q + 1} = \frac{q}{q+1} \cdot q^{-j} < q^{-j}$, and annihilates any pair of congruences forcing $(0, 0) \bmod q$.
+   * At reference-deletion stages $`q \in \{7, 11, 23\}`$ (conditional only at $7$), the erased prime has $i_p \le 2$ ($q \nmid i_p$), so its erased mod-$q$ line already contains $(0, 0) \bmod q$; deleting the origin therefore leaves the triggered reference fibre law unchanged.
    * For the rank-adaptive $13$-anchor cut at $p = 1{,}129$, the cut operates on the 2- and 3-primary components of the mod-$144$ base (the prime $13$ has joint order $12$) and remains invariant under simultaneous $3\mathbb{Z}^2$ and $q\mathbb{Z}^2$ ($q \ge 5$) punctures.
 
 For same-direction pairs the finite scorer uses a single maximum-depth row cap, not the exact pair mass. Exact deep intersections can increase on a puncture, as `check_puncture_control.py` demonstrates. The stage majorants, analytic exterior bounds, and rank-adaptive caps hold uniformly under any combination of simultaneous algebraic punctures compatible with cube $m$.

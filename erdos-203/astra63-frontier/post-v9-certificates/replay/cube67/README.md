@@ -52,7 +52,7 @@ reused.
 Let $O$ and $E$ be the infinite raw order shapes for the old and
 new rows. Write $e=2^a3^bq^cw$ with $c\ge1$ and with $w$
 supported on odd primes below $q$ other than 3. For $O$ allow
-$a\in\{1,2\}$, $a\ge3,b=0$, or $a=b=0$ (the latter for
+$`a\in\{1,2\}`$, $a\ge3,b=0$, or $a=b=0$ (the latter for
 odd-order index two), and for $E$ allow $a\ge2,b\ge1$.
 Exact prime/order checks identify the finite live set $L_j$ and
 the finite absent set $B_j$ in each family $j$ for $e\le D$.
@@ -108,8 +108,8 @@ joint order with modular powers. The largest surviving rank cap
 with $P^+(e)>67$ is $25/31536$ at $p=1753$. For
 $n>65{,}536$ the per-prime upper is at most $1/(16n^{3/4})$:
 for all active earlier coordinates the replay verifies
-$\operatorname{cap}(r)^4\le r$, and the default
-$\operatorname{cap}(r)=10/7$ satisfies $(10/7)^4<5$.
+$\mathrm{cap}(r)^4\le r$, and the default
+$\mathrm{cap}(r)=10/7$ satisfies $(10/7)^4<5$.
 The exact integer comparison
 $(16\cdot25/31536)^4\cdot65537^3>1$ excludes any unseen
 competitor. The final reserve exceeds $25/31536$, so one

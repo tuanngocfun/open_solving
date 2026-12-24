@@ -87,10 +87,10 @@ contributes the reciprocals of its exact primary indices. The
 bound also holds when the class is empty. By the union bound,
 any finite pure cover therefore needs
 
-$$
+```math
 \sum_{p:\,e_p<p-1} w(e_p)\ \ge\
 \rho=\frac{294016493237041}{10^{16}}.
-$$
+```
 
 In particular, suppose **exactly one prime is not full-order**,
 with no restriction on its index. Then that prime must be one of

@@ -27,7 +27,7 @@ We may also allow every extra row of 2,3-smooth order apart from 73 and 97. Char
 
 ## Cube: sum the full 17-smooth extra family
 
-Use the strengthened cube budget from [the 40-row calculation](../even-index-two/README.md). Here do **not** change the old kernel: charge additional rows directly under the same final measure, outside the same anchor union. Allow all extra orders $e=2^a3^b\prod_{q\in Q}q^{v_q}$ with $a\ge2,b\ge1$ and $Q=\{5,7,11,13,17\}$. There is at most one prime per order **among the extra rows**.
+Use the strengthened cube budget from [the 40-row calculation](../even-index-two/README.md). Here do **not** change the old kernel: charge additional rows directly under the same final measure, outside the same anchor union. Allow all extra orders $e=2^a3^b\prod_{q\in Q}q^{v_q}$ with $a\ge2,b\ge1$ and $`Q=\{5,7,11,13,17\}`$. There is at most one prime per order **among the extra rows**.
 
 Through 4,000,000 the exact census has 4,131 order shapes, of which 717 give the required prime $p=2e+1$. Use the full marginal multiplier at each present odd coordinate, the $3/4$ factor at coordinate 3 and the chosen 2-anchor factor. The nominal total beyond the cutoff is at most
 

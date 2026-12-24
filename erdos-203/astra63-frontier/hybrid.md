@@ -13,7 +13,7 @@ For $m>1$ let $J$ be the maximal exponent such that $m$ is a $J$-th integer powe
 
 This is just independence of coprime moduli in each exponent coordinate. Its sharp supremum over $m>1$ is $1-15/(2\pi^2)\approx0.240091$ by the Euler product for $\zeta(2)$. It is strict for each fixed $m>1$, and approached by $m=5^{4\prod_{3\le q\le X}q}$ with the product over primes. For $m=1$ all cells are permitted, and the same limiting density holds. In the positive square of side $H$, the upper density error from primes $q>X$ is bounded by $\sum_{q>X}\lfloor H/q\rfloor^2/H^2\le\sum_{n>X}n^{-2}$; axes have density zero.
 
-If a finite fixed-prime family has orders $e_p$, take $L=\operatorname{lcm}(4,\{e_p\})$. Count the $R$ residues in $(\mathbb Z/L)^2$ avoiding the prime hits and active cells of moduli dividing $L$. The exact density avoiding all hits and **all standard algebraic cells** is
+If a finite fixed-prime family has orders $e_p$, take $`L=\mathrm{lcm}(4,\{e_p\})`$. Count the $R$ residues in $(\mathbb Z/L)^2$ avoiding the prime hits and active cells of moduli dividing $L$. The exact density avoiding all hits and **all standard algebraic cells** is
 
 ```math
 \frac{R}{L^2}\prod_{\substack{q\nmid L\\q\ \text{active odd prime}}}(1-q^{-2})

@@ -2,7 +2,7 @@
 
 **Theorem.** No finite pure covering system for Erdős #203 can use
 only primes $p>3$ satisfying both of the following:
-1. $e_p=\operatorname{lcm}(\operatorname{ord}_p 2,\operatorname{ord}_p 3)=p-1$;
+1. $e_p=\mathrm{lcm}(\mathrm{ord}_p 2,\mathrm{ord}_p 3)=p-1$;
 2. $e_p$ has at most one distinct prime factor $q\ge5$.
 
 The conditions permit arbitrary powers of $2,3,q$ and arbitrary
@@ -62,7 +62,7 @@ For $q=5,7$, let $a$ and $b$ be the fractions of the fibre
 covered by the enumerated and remaining groups separately. Their
 full union has fraction $\alpha_q\le\min(1,a+b)$, so
 $\alpha_q^2\le a^2+2b$. Two base cosets of indices $g,h$ have
-intersection measure at most $1/\operatorname{lcm}(g,h)$: if
+intersection measure at most $1/\mathrm{lcm}(g,h)$: if
 nonempty their intersection is a coset of a subgroup whose index
 is divisible by both $g,h$. Applying this to the square of the
 known sum, and using the reciprocal bound for $\mathbb E b$,
@@ -73,7 +73,7 @@ gives $0.135942752428$ at $q=5$ and $0.033785627580$ at $q=7$.
 For $q\ge11$, first note $24\nmid e_p$ for a full joint order:
 if $p\equiv1\bmod 24$, then both 2 and 3 are squares modulo $p$
 by quadratic reciprocity. The permitted $(a,b)$ therefore lie in
-the union of $U=\{a\ge1,b=0\}$ and $V=\{a\in\{1,2\},b\ge1\}$.
+the union of $`U=\{a\ge1,b=0\}`$ and $`V=\{a\in\{1,2\},b\ge1\}`$.
 For two distinct rows (or two copies of the same row in the moment),
 the base intersection has measure at most
 $2^{-\max(a,a')}3^{-\max(b,b')}$. Summing over the full set $U\cup V$,
