@@ -1,0 +1,7 @@
+PASS 5332320 bits=836
+PASS 5667840 bits=611
+all 2 gcd equalities verified
+
+real	0m2.942s
+user	0m2.883s
+sys	0m0.059s

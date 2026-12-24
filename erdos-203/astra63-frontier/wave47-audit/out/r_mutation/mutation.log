@@ -1,0 +1,7 @@
+dropped_witness REJECTED ValueError: q29 partition
+duplicate_witness REJECTED ValueError: duplicate key (26, 25, 4, 1, 9)
+false_witness REJECTED ValueError: false cover
+duplicate_matrix REJECTED ValueError: duplicate key (1470268800, 1000, 'C9_41_73_17')
+forged_matrix_sum REJECTED ValueError: forged matrix sum
+forged_census_sum REJECTED ValueError: forged census total
+dropped_census_row REJECTED ValueError: census key coverage
