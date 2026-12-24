@@ -1,0 +1,25 @@
+q=11 (7,5,5,3,m=8): det(M1)=2 mod 11, unique t=1 tuple verified, 8/24 uncovered: [(4, 4), (4, 10), (5, 2), (5, 10), (6, 1), (6, 9), (7, 1), (7, 7)]
+Infinite 3x3 H-blind no-cover family verified across all 11 primes q in [11..97] with q === +-1 (mod 12).
+4x4 m=-1 explicit infinite cover family verified (16/16 covered for q=11,13,17,19).
+PASS: verify_w39_beyond_h_nullstellensatz.py
+Wheel M=   15 (r=   8, q_min=   1000): c_exact=0.761844 <= 77/100 (PASS)
+Wheel M=  105 (r=  48, q_min=  10000): c_exact=0.643068 <= 13/20 (PASS)
+Wheel M=15015 (r=5760, q_min=1000000): c_exact=0.543287 <= 11/20 (PASS)
+QR mod-24 check (5 <= p < 50,000): 0 violations across k=0 (669), k=1 (2664), k=2 (4224).
+W38 Global = 2067856491475767130314978/S (2.067856491); C_[23,199] = 509599566631992591231174/S; Oracle floor = 1.991417; q>=211 split exact.
+PASS: verify_w39_wheel_and_bbmst_floor.py
+Verified exact rational integrity of all 21 newly certified periods L > 10M (max L = 147,026,880).
+Verified Council-1 sharpened Forest-on-C^c bounds (720720 and 7207200 strictly beat W38).
+Verified 3 tightest NEW L <= 500,000 periods (428400, 453600, 468720).
+PASS: verify_w39_registry_and_147m_summary.py
+AST check: ZERO bare asserts across all Wave 39 scripts.
+
+>>> Running python3 -B -O verify_w39_beyond_h_nullstellensatz.py ...
+
+>>> Running python3 -B -O verify_w39_wheel_and_bbmst_floor.py ...
+
+>>> Running python3 -B -O verify_w39_registry_and_147m_summary.py ...
+
+============================================================
+ALL 3 WAVE 39 VERIFIERS PASSED UNDER python3 -B -O (ZERO BARE ASSERTS)
+============================================================

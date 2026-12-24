@@ -1,0 +1,20 @@
+[
+  {
+    "m": 7,
+    "kernel_sizes": [
+      1,
+      19,
+      19
+    ],
+    "all_candidates": 756
+  },
+  {
+    "m": 11,
+    "kernel_sizes": [
+      1,
+      19,
+      19
+    ],
+    "all_candidates": 756
+  }
+]

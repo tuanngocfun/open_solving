@@ -1,0 +1,225 @@
+{
+  "council": "W46-C3",
+  "role": "Independent Cross-Domain Adversarial Audit of Direction 3 (W46-S8, W46-S9, W46-S10)",
+  "erdos_problem_203_status": "OPEN",
+  "overall_verdict": "PASS",
+  "elapsed_seconds": 6.08,
+  "W46_S8": {
+    "verdict": "PASS",
+    "deg_F14": 12,
+    "irreducible": true,
+    "palindromic": true,
+    "F14_at_1": 5200300,
+    "candidates_verified_prime": 11,
+    "q29_root_count": 0,
+    "pencil_kills_verified": [
+      {
+        "q": "313",
+        "m": "77",
+        "branches": [
+          {
+            "st": [
+              "154",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          },
+          {
+            "st": [
+              "160",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          }
+        ]
+      },
+      {
+        "q": "313",
+        "m": "187",
+        "branches": [
+          {
+            "st": [
+              "45",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          },
+          {
+            "st": [
+              "250",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          }
+        ]
+      },
+      {
+        "q": "49595920151",
+        "m": "22465640419",
+        "branches": [
+          {
+            "st": [
+              "42451965407",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          },
+          {
+            "st": [
+              "47624985758",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          }
+        ]
+      },
+      {
+        "q": "49595920151",
+        "m": "27130279370",
+        "branches": [
+          {
+            "st": [
+              "45109725082",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          },
+          {
+            "st": [
+              "38399044734",
+              "1"
+            ],
+            "ok4": true,
+            "ok6": false
+          }
+        ]
+      }
+    ],
+    "m2m4_m6_kills_verified": [
+      {
+        "q": "14135863187",
+        "m": "5138013016",
+        "ok4": false,
+        "ok6": null,
+        "method": "M2->M4"
+      },
+      {
+        "q": "14135863187",
+        "m": "5164654391",
+        "ok4": true,
+        "ok6": false,
+        "method": "M2*M4->M6"
+      },
+      {
+        "q": "14135863187",
+        "m": "8263375836",
+        "ok4": true,
+        "ok6": false,
+        "method": "M2*M4->M6"
+      },
+      {
+        "q": "14135863187",
+        "m": "9985627004",
+        "ok4": false,
+        "ok6": null,
+        "method": "M2->M4"
+      },
+      {
+        "q": "1603737700345969813",
+        "m": "262042365235525813",
+        "ok4": true,
+        "ok6": false,
+        "method": "M2*M4->M6"
+      },
+      {
+        "q": "1603737700345969813",
+        "m": "1555202046421217687",
+        "ok4": true,
+        "ok6": false,
+        "method": "M2*M4->M6"
+      }
+    ]
+  },
+  "W46_S9": {
+    "verdict": "PASS",
+    "deg_H15": 14,
+    "irreducible": true,
+    "H15_at_1": 40116600,
+    "M1_primes_ge15": [
+      17,
+      19,
+      23
+    ],
+    "M3_primes_ge15": [
+      17,
+      19,
+      23,
+      29,
+      59,
+      3373,
+      1624854422124096317140616552479
+    ],
+    "zero_root_primes_verified": [
+      29,
+      3373,
+      "1624854422124096317140616552479"
+    ],
+    "killed_roots_verified": [
+      {
+        "q": 19,
+        "m": 7,
+        "ok4_e": false,
+        "ok4_h": false,
+        "ok6_e": false,
+        "ok6_h": false
+      },
+      {
+        "q": 19,
+        "m": 11,
+        "ok4_e": false,
+        "ok4_h": false,
+        "ok6_e": false,
+        "ok6_h": false
+      },
+      {
+        "q": 59,
+        "m": 36,
+        "ok4_e": false,
+        "ok4_h": false,
+        "ok6_e": false,
+        "ok6_h": false
+      },
+      {
+        "q": 59,
+        "m": 41,
+        "ok4_e": false,
+        "ok4_h": false,
+        "ok6_e": false,
+        "ok6_h": false
+      }
+    ],
+    "Q0_excluding_degenerate_m1": 17,
+    "Q0_including_degenerate_m1": 29
+  },
+  "W46_S10": {
+    "verdict": "PASS",
+    "eliminated_verified": 29,
+    "new_witnesses_verified": 56,
+    "family_counts": {
+      "corner_diagonal_d1": 44,
+      "2xk_two_disjoint_cycles": 6,
+      "2xk_single_cycle_interleaved": 6
+    },
+    "false_kills_w45": 0,
+    "false_kills_w46": 0,
+    "e_vs_h_mismatches": 0,
+    "disjoint_accounting": "142 = 29 + 56 + 57 (0 overlaps)"
+  }
+}

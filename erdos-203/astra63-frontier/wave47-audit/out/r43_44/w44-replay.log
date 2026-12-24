@@ -1,0 +1,45 @@
+README.md: OK
+councils/w44_c1_audit.py: OK
+councils/w44_c2_audit.py: OK
+councils/w44_c2_audit_summary.json: OK
+councils/w44_c3_audit.py: OK
+councils/w44_c3_m2m4_check.py: OK
+direction1_4m/s1_analyze_ff_3m_4m.py: OK
+direction1_4m/s1_exact_s_known_3m_4m_ge95.tsv: OK
+direction1_4m/s1_ff_3m_4m_all1136.jsonl: OK
+direction1_4m/s1_gcds_3m_4m_ge100.txt: OK
+direction1_4m/s1_gcds_3m_4m_ge95.txt: OK
+direction1_4m/s2_3m_3333k_summary.txt: OK
+direction1_4m/s2_certify_chunk_4m.cpp: OK
+direction1_4m/s2_exact_stage_a_a2_4m.cpp: OK
+direction1_4m/s2_scan_and_stage_a_4m.cpp: OK
+direction1_4m/s2_verify_w44_s2.py: OK
+direction1_4m/s3_3333k_3666k_summary.txt: OK
+direction1_4m/s3_w44_stage_a2b_phi.cpp: OK
+direction1_4m/s3_w44_verify_stageb_exact.py: OK
+direction1_4m/s4_3666k_4m_summary.txt: OK
+direction1_4m/s4_verify_w44_exact.py: OK
+direction1_4m/s4_w44_certify_chunk.cpp: OK
+direction1_4m/s4_w44_stage_a2_phi.cpp: OK
+direction2_g720_3split/s5_gcd_3l.cpp: OK
+direction2_g720_3split/s5_lte_50k_12972m.json: OK
+direction2_g720_3split/s5_p_12972_f2_small.txt: OK
+direction2_g720_3split/s5_p_12972_f3_small.txt: OK
+direction2_g720_3split/s5_results_12972m.json: OK
+direction2_g720_3split/s6_f1_8821_le10m.txt: OK
+direction2_g720_3split/s6_f23_8821_le21m.txt: OK
+direction2_g720_3split/s6_gcd_3l_81.cpp: OK
+direction2_g720_3split/s6_save_status_8821m.py: OK
+direction2_g720_3split/s6_status_8821m.json: OK
+direction2_g720_3split/s7_core_cmax_joint_v3.cpp: OK
+direction2_g720_3split/s7_w44_s7_bench.py: OK
+direction2_g720_3split/s7_w44_s7_results.json: OK
+direction3_infinite_theorems/w44_s10_q29_and_f12.py: OK
+direction3_infinite_theorems/w44_s8_10x10_theorem.py: OK
+direction3_infinite_theorems/w44_s9_13x13_theorem.py: OK
+run_all_verifiers.py: OK
+OK: 0 bare asserts across 14 Python files
+OK: Exact [1, 4,000,000] partition sum = 4,000,000
+OK: 1,136/1,136 exact JSONL records < 1; tightest L=3,603,600 = 30550141/30888000 (0.9890618039)
+OK: W44-C2 summary JSON loaded and validated
+ALL WAVE 44 ARCHIVE CHECKS PASSED.

@@ -1,0 +1,115 @@
+=========================================================================
+WAVE 46 S8: COMPLETE 14x14 F_14(m) INFINITE THEOREM & FULL VERIFICATION
+=========================================================================
+
+[1] POLYNOMIAL
+  H_14(m) = m**13 + 169*m**12 + 6084*m**11 + 81796*m**10 + 511225*m**9 + 1656369*m**8 + 2944656*m**7 + 2944656*m**6 + 1656369*m**5 + 511225*m**4 + 81796*m**3 + 6084*m**2 + 169*m + 1
+  F_14(m) = H_14(m)/(m+1) = m**12 + 168*m**11 + 5916*m**10 + 75880*m**9 + 435345*m**8 + 1221024*m**7 + 1723632*m**6 + 1221024*m**5 + 435345*m**4 + 75880*m**3 + 5916*m**2 + 168*m + 1
+  deg(F_14) = 12, irreducible over Q = True, palindromic = True
+  F_14(1)  = 5200300 = 2^2 * 5^2 * 7 * 17 * 19 * 23
+  F_14(-1) = 12012 = 2^2 * 3 * 7 * 11 * 13
+  F_14(2)  = 469977873 = 3 * 79 * 463 * 4283
+
+[2] MINOR-RESULTANT GCDs & [M_4 | rhs_4] OBSTRUCTION (EXACT vs SUPERSET)
+  M1_CD    [EXACT (1/1)       ]: 2^86 * 3^40 * 5^26 * 7^23 * 11^20 * 17^19 * 19^15 * 23^7
+  M2       [EXACT (4/4)       ]: 2^84 * 3^27 * 5^14 * 7^13 * 11^31 * 13^13 * 17^27 * 19^21 * 23^9 * 313^2 * 49595920151^2
+  M3       [EXACT (1/1)       ]: 2^34 * 3^64 * 5^28 * 7^25 * 11^20 * 13^24 * 17^35 * 19^27 * 23^11 * 1087^2 * 8481843366936542380803884117798843^2
+  M4       [EXACT (5/5)       ]: 2^72 * 3^36 * 5^10 * 7^26 * 11^21 * 13^25 * 17^13 * 19^25 * 23^9 * 131^2 * 20171712952259841782077^2
+  M5       [EXACT (15/15)     ]: 2^34 * 5^32 * 7^25 * 11^20 * 13^24 * 17^11 * 19^23 * 23^9
+  M6       [EXACT (35/35)     ]: 2^22 * 3^13 * 5^6 * 7^26 * 11^21 * 13^25 * 17^9 * 19^5 * 23^9
+  M7       [SUPERSET (15/70)  ]: 2^18 * 5^6 * 7^37 * 11^20 * 13^24 * 17^7 * 19^3 * 23^9
+  M8       [SUPERSET (15/126) ]: 2^68 * 3^2 * 5^6 * 7^2 * 11^22 * 13^26 * 17^5 * 19 * 23^9
+  M9       [SUPERSET (15/210) ]: 2^20 * 3^37 * 5^8 * 7 * 11^12 * 13^24 * 17^3 * 19 * 23^9
+  M10      [SUPERSET (15/330) ]: 2^6 * 3^6 * 5^22 * 7^2 * 11^14 * 13^36 * 17 * 19 * 23^5
+  M11      [SUPERSET (15/495) ]: 2^2 * 5^8 * 7 * 11^25 * 13^36 * 17 * 19 * 23
+  M12      [SUPERSET (15/715) ]: 2^30 * 3 * 5^4 * 7^3 * 11^2 * 13^37 * 17 * 19 * 23
+  M13      [SUPERSET (15/1001)]: 2^2 * 5^2 * 7 * 11 * 13^25 * 17 * 19 * 23
+  M14_AB   [SUPERSET (20/105) ]: 3^9 * 5^2 * 7^24 * 11^11 * 13^12 * 17^10 * 19^8 * 23^4
+  M4_aug   [EXACT (1/1)       ]: 2^178 * 3^54 * 5^26 * 7^39 * 11^94 * 13^40 * 17^77 * 19^75 * 23^31 * 131^2 * 313^4 * 14135863187^2 * 49595920151^4 * 1603737700345969813^2 * 20171712952259841782077^2
+
+  Complete superset of exceptional primes q >= 15 (11 primes):
+    q = 17  (isprime=True)
+    q = 19  (isprime=True)
+    q = 23  (isprime=True)
+    q = 131  (isprime=True)
+    q = 313  (isprime=True)
+    q = 1087  (isprime=True)
+    q = 14135863187  (isprime=True)
+    q = 49595920151  (isprime=True)
+    q = 1603737700345969813  (isprime=True)
+    q = 20171712952259841782077  (isprime=True)
+    q = 8481843366936542380803884117798843  (isprime=True)
+
+[3] EXHAUSTIVE PER-PRIME & PER-ROOT CLOSURE TABLE (e-form + standalone h-form)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+  q =                                  17 | m =                                   1 | DEGENERATE m=1 (3 directions, X+Y coincides with X+mY)
+  q=17 | m=3 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=17 | m=6 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q =                                  19 | m =                                   1 | DEGENERATE m=1 (3 directions, X+Y coincides with X+mY)
+  q =                                  23 | m =                                   1 | DEGENERATE m=1 (3 directions, X+Y coincides with X+mY)
+  q=23 | m=17 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=23 | m=19 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q =                                 131 | Frob=0 -> NO roots of F_14(m) mod q -> CLOSED (vacuous)
+  q=313 | m=77 | rk=(2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(pencil_M2*M4->M6, 2 roots killed) | h:CLOSED(standalone pencil_M2*M4->M6, 2 roots killed)
+  q=313 | m=187 | rk=(2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(pencil_M2*M4->M6, 2 roots killed) | h:CLOSED(standalone pencil_M2*M4->M6, 2 roots killed)
+  q=1087 | m=311 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=1087 | m=351 | rk=(2, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4+M3->M6) | h:CLOSED(M2->M4+M3->M6)
+  q=1087 | m=727 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=1087 | m=991 | rk=(2, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4+M3->M6) | h:CLOSED(M2->M4+M3->M6)
+  q=14135863187 | m=5138013016 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=14135863187 | m=5164654391 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2*M4->M6) | h:CLOSED(standalone M2*M4->M6)
+  q=14135863187 | m=8263375836 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2*M4->M6) | h:CLOSED(standalone M2*M4->M6)
+  q=14135863187 | m=9985627004 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=49595920151 | m=10245419557 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=49595920151 | m=19348232134 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4) | h:CLOSED(M2->M4)
+  q=49595920151 | m=22465640419 | rk=(2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(pencil_M2*M4->M6, 2 roots killed) | h:CLOSED(standalone pencil_M2*M4->M6, 2 roots killed)
+  q=49595920151 | m=27130279370 | rk=(2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(pencil_M2*M4->M6, 2 roots killed) | h:CLOSED(standalone pencil_M2*M4->M6, 2 roots killed)
+  q=1603737700345969813 | m=262042365235525813 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2*M4->M6) | h:CLOSED(standalone M2*M4->M6)
+  q=1603737700345969813 | m=1555202046421217687 | rk=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2*M4->M6) | h:CLOSED(standalone M2*M4->M6)
+  q=20171712952259841782077 | m=3422879461249751994717 | rk=(2, 3, 4, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4+M4->M8) | h:CLOSED(M2->M4+M4->M8)
+  q=20171712952259841782077 | m=14468548860115304274984 | rk=(2, 3, 4, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2) | e:CLOSED(M2->M4+M4->M8) | h:CLOSED(M2->M4+M4->M8)
+  q =  8481843366936542380803884117798843 | Frob=0 -> NO roots of F_14(m) mod q -> CLOSED (vacuous)
+
+[4] EXPLICIT CHECK OF q = 29 (14 = (29-1)/2)
+  F_14(m) mod 29: frobenius root count = 0, roots = []
+  H_14(2) mod 29 = 19, H_14(-1) mod 29 = 0
+  Even-rectangle r1=r2=7 over F_29^2 (transformed to m=2):
+    |A^c|=16, |B^c|=14, |C|=15, |D|=13 -> N=56 lines
+    full cover = 841/841, missed = 0
+    WHY q=29 is NOT a 14x14 F_14(m) exception: r1=r2=7 gives |A^c|=16, |B^c|=14, |C|=15, |D|=13 (asymmetric, NOT 14x14 with c=d=13!).
+  Compare even-rectangle r1=r2=8 over F_29^2 (transformed to m=2):
+    |A^c|=14, |B^c|=16, |C|=13, |D|=15 -> N=56 lines, covered=841/841, missed=0
+  (For q=23, 12x12 worked because r1=r2=6 => |A^c|=|B^c|=12, |C|=|D|=11, N=44=2*23-2.
+   For q=29, F_14(m) has NO roots in F_29 at all, and the N=56=2*29-2 even-rect covers are 16x14 / 14x16 with {15,13} diagonals.)
+
+[5] VERIFICATION SUMMARY
+  Total candidate primes q >= 15 tested: 11
+  Degenerate m=1 (3-direction) primes: [17, 19, 23]  [exact primes >= 15 dividing F_14(1)=5200300]
+  Unclosed roots / gaps: 0
+
+[6] EXACT EXCEPTION-FREE THEOREM (14x14 F_14(m))
+  Let q >= 15 be prime, and let m in F_q be a root of
+    F_14(m) = H_14(m)/(m+1) = m**12 + 168*m**11 + 5916*m**10 + 75880*m**9 + 435345*m**8 + 1221024*m**7 + 1723632*m**6 + 1221024*m**5 + 435345*m**4 + 75880*m**3 + 5916*m**2 + 168*m + 1.
+  Suppose a 14x14 rectangle A^c x B^c subset F_q^2 (|A^c|=|B^c|=14) is covered by
+  c=13 lines X+Y=z (z in C) and d=13 lines X+mY=w (w in D) over F_q.
+  Then NO such non-degenerate (m != 1 mod q) 4-direction covering exists for ANY prime q >= 15!
+  (At q in {17, 19, 23}, the unique root is m = 1, where X+Y and X+mY coincide -> 3 directions.
+   Unlike q=19 (10x10) and q=23 (12x12), q=29 has 0 roots of F_14(m) mod 29; its N=56=2*29-2
+   even-rectangle witnesses give asymmetric 16x14 and 14x16 covers with {15,13} diagonal lines.)
+
+  Elapsed: 4.34s  |  0 gaps  |  0 unclosed primes
+  Note: Erdős Problem #203 remains OPEN.
+  Saved: w46_s8_14x14_results.json
+EXIT:0

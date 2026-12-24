@@ -1,0 +1,3 @@
+W 43 records 1143 exact target labels {'100': 561, '95': 582} max (Fraction(34487977, 35380800), 2948400)
+W 44 records 1136 exact target labels {'100': 560, '95': 576} max (Fraction(30550141, 30888000), 3603600)
+q29 all ordered parity rectangles covered 196

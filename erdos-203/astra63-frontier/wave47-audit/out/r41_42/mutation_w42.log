@@ -1,0 +1,5 @@
+[PASS] Zero bare asserts across 17 Python files
+[PASS] Direction 1: 2,000,000/2,000,000 partition & 1,163/1,163 >=0.95 verified (worst L=1965600 = 849349/873600)
+[PASS] Direction 2: G_180, G_360, G_{4.324B} (8,281b), G_{2.940B} (9,624b) & Council 2 bounds verified
+[PASS] Direction 3: w42_s8_close_331.py, w42_s9_close_945431.py & Legendre identities verified
+=== ALL WAVE 42 VERIFIERS PASSED (python3 -B -O, zero bare asserts) ===

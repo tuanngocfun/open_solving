@@ -1,0 +1,16 @@
+w39_331_factorfree.jsonl 331 record arithmetic and known pool <=1000 PASS
+ff_95_100_cut1000.jsonl 292 record arithmetic and known pool <=1000 PASS
+ff_1m_2m_ge95.jsonl 1163 record arithmetic and known pool <=1000 PASS
+total 1786 PASS
+residual exact from supplied G 100
+residual exact from supplied G 200
+residual exact from supplied G 300
+residual exact from supplied G 400
+residual exact from supplied G 500
+residual exact from supplied G 600
+residual exact from supplied G 700
+residual exact from supplied G 800
+residual exact from supplied G 900
+residual exact from supplied G 1000
+residual exact from supplied G 1100
+1163/1163 residual order completeness, primitive residues, cap counts PASS from supplied G

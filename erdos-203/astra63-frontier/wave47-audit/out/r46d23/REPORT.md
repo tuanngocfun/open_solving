@@ -1,0 +1,20 @@
+# Wave 46 direction 2/3 independent audit
+
+**Problem #203 remains OPEN.** All tests below concern the frozen finite periodic or affine-geometric models, not unconditional #203.
+
+## Integrity
+All 100 lines in W46's SHA256SUMS match. W46-S5 and W46-S6 contain distinct v5 engine sources; tested the S6 one below.
+
+## Direction 2
+* Independent full-grid bitset verifier, not trusting the shipped benchmark output. Compiled W46-S6 v5 and W45-S6 v4 separately with C++17; 75 seeded instances, 450 exact min/max comparisons over subgroup points and all independent coset choices per engine, all equal. See fuzz_d2.py/log. This verifies general finite instances with M <= 20, not the largest G720 benchmark instances or claimed speedup.
+* All 50 S6 cells form the full 5 cores × 5 benchmark periods × 2 cutoffs Cartesian product. Exact Fraction identities total + margin = 1, known + residual = total, residual = min(w38, core), baseline delta consistency, and all total < 1 confirmed. This is arithmetic consistency only, not source-to-bound replay. C2 full replay blocked by hardcoded /working_dir paths, missing w40_s4_joint.py and factorfree.py imports, v4/v5 executables and gcd files distributed across waves. No claim that 50 large cells were independently recomputed; require a portable full data-to-query-to-bound manifest and replay.
+* Claimed “26 new cyclotomic factors” = 26 rows of common-divisor subproblems; **6 nontrivial** (4 at L=12,972,960,000, 2 at L=8,821,612,800). Each row proven coprime to 210 and a common divisor using exact modular powers; all pairwise coprime within each tested family. Product bit lengths 449 and 107 respectively. This does not certify maximality of each GCD or full product. Counts 64/96,147/180 remain partial source-reported completion. No fresh period exclusion and no proof of infeasibility with arbitrary algorithms.
+
+## Direction 3
+* W46-S8 full script replay in isolated directory under python -B -O, exit 0 in 4.34s. Exact F14(m)=H14(m)/(m+1), degree 12, 11 candidate primes >=15, zero nondegenerate unclosed roots. Scope is 14×14 rectangular covers by 13 lines of each diagonal slope **under F14(m)=0**, not automatically all H14(m)=0 roots. Handle m=-1 separately before broadening. 
+* W46-S9 full script replay under same flags, exit 0 in 22.04s. Exact H15 degree 14; 7 candidate primes >=15; 6 nondegenerate odd-full +4 odd-drop roots closed; no nondegenerate survivors. Reported exception-free thresholds Q0=17 excluding m=1, Q0=29 including m=1. The latter is a sufficient no-exception threshold in the coefficient/rank model; geometric sharpness requires existence witnesses, not merely failure of the obstruction. SymPy isprime above 64 bits is a probable-prime test, not a rigorous certificate; a fully formal infinite theorem should attach proof of candidate factorization/primality or factor-certificate validation.
+* Council C3 relocated only 5 file paths (4 input paths and 1 output path); W45 input supplied from uploaded archive. Full replay exit 0 in 6.08s. Verified all 29/29 eliminations by e/h pencil (subject to model hypotheses), 56/56 covers directly on 841 points (44 corner diagonal, 6 single cycle, 6 double cycle), exact 56 lines, matching canonical S4 orbit, no reported e/h mismatch; disjoint partition 142 =29+56+57. Scope: on the inherited 142 orbit list, not from-scratch proof of the prior census. Remaining 57 open. No claim of general prime covers or #203 solution. 
+* C3 independently checks only selected high-risk algebra branches; the full S8/S9 author script reruns address candidate enumeration arithmetic but shared mathematical assumptions (linear/multilinear recurrence and reduction from rectangles) still require careful proof review.
+
+## Verdict
+REPLAY PASS for precise arithmetic and finite witness certificates as above. Conditional for all universal statements pending full mathematical bridge, candidate primality certification, and from-scratch prior orbit census. HOLD the large engine speed and bound rollup as independent rerun until portable dependencies and exact query ledger supplied. Preserve partial factorizations as partial.

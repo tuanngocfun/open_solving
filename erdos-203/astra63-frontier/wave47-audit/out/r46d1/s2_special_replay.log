@@ -1,0 +1,14 @@
+Loaded 31 unique Stage-B special cases from 5 files.
+Independent Python Fraction verification complete: 31/31 checked, 0 failures.
+Worst upper L=5028480:
+  S_known = 298459/314280 (0.949659539264)
+  R_ff    = 0 (0.000000000000)
+  upper   = 298459/314280 (0.949659539264)
+  deficit = 15821/314280 (0.050340460736)
+  nz      = []
+Max R_ff L=5205420:
+  S_known = 42709/47322 (0.902518912979)
+  R_ff    = 403/5205420 (0.000077419305)
+  upper   = 1566131/1735140 (0.902596332284)
+  nz      = [(13145, 1, 24), (1301355, 1, 26), (1735140, 1, 26)]
+Partition sum check: 190 + 193 + 305087 + 26866 + 997 == 333333 EXACT.

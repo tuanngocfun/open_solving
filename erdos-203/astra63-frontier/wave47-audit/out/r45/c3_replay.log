@@ -1,0 +1,46 @@
+=== AUDIT 1: W45-S8 (12x12 F_12(m)) ===
+  q=23 m=2 sanity: M2(pure +1)*h2=[0, 8, 15], M2(pure +1)*e2=[0, 8, 15]
+  q=23 m=2 sanity: M2(s8   -1)*h2=[13, 0, 5], M2(s8   -1)*e2=[13, 0, 5]
+  q=23 m=2 w=4 check: pure_h(h4,h2)=[3, 7, 9, 16, 19], pure_h(e4,e2)=[3, 7, 9, 16, 19]
+  q=23 m=2 w=4 check: s8_h(h4,h2)=[1, 4, 14, 1, 21]
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+  q=67 m=12: ranks(2,3,4,6)=[3, 4, 4, 4] | standalone h-form M2*M4->M6: ok4=True, ok6=False
+  q=67 m=28: ranks(2,3,4,6)=[3, 4, 4, 4] | standalone h-form M2*M4->M6: ok4=True, ok6=False
+  q=3094477906068600433 m=459625824451700507: ranks(2,3,4,6)=[3, 4, 4, 4] | standalone h-form M2*M4->M6: ok4=True, ok6=False
+  q=3094477906068600433 m=2653764309366321771: ranks(2,3,4,6)=[3, 4, 4, 4] | standalone h-form M2*M4->M6: ok4=True, ok6=False
+
+=== AUDIT 2: W45-S9 (13x13 H_13(m) = 0) ===
+  M1[:,CD] resultant primes >= 13: [13, 17, 19, 23]
+  M3       resultant primes >= 13: [13, 17, 19, 23, 434075899, 22525821200903835350949943]
+  q_big m=11396457545155537503641203: M2->M4 aug=(5,5)/4, M3->M6 aug=(5,5)/4 -> KILLED
+  q_big m=15403525402910773149802263: M2->M4 aug=(5,5)/4, M3->M6 aug=(5,5)/4 -> KILLED
+  q=13 m=1: odd_full=False ranks=(0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1)
+  q=17 m=1: odd_full=False ranks=(0, 0, 0, 0, 2, 2, 2, 3, 3, 3, 3, 3, 2)
+  q=17 m=4: odd_full=True ranks=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2)
+  q=17 m=13: odd_full=True ranks=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2)
+  q=19 m=1: odd_full=False ranks=(0, 0, 0, 0, 0, 1, 3, 3, 3, 3, 3, 3, 2)
+  q=23 m=1: odd_full=False ranks=(0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 2)
+  q=23 m=7: odd_full=True ranks=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2)
+  q=23 m=10: odd_full=True ranks=(2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2)
+
+=== AUDIT 3: W45-S10 (q=29, N=56, 198 Surviving Orbits) ===
+  Re-verified ALL 11 ELIM_B_M2M4 orbits: 0 valid M2->M4 lines in each.
+  Re-verified ELIM_C_M4M8 [23, 22, 7, 4, 13]: sizes=[6, 7, 7, 4], M4->M8 valid=0/0, after_roots=0
+  Verified 13 family witnesses + 38 extra 2xk witnesses = 44 distinct witness orbits in 198 (all 841/841, N=56).
+  Overlap between 12 eliminated orbits and 44 witness orbits: 0
+  Accounting: 198 - 12 (elim) - 44 (witnessed) = 142
+
+=== W45-C3 FINAL VERDICT: PASS (0.741s) | saved ./out/r45/replay/w45_c3_audit.json ===
+exit=0

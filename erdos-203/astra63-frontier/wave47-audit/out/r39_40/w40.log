@@ -1,0 +1,8 @@
+AST CHECK PASS: 0 bare asserts across 8 Python files.
+OK [verify_w40_dir1_500k_and_1m_summary.py] -> PASS verify_w40_dir1_500k_and_1m_summary (Euler LB=0.288788095087, 500k partition=500000, direct GCDs & Fractions OK)
+OK [verify_w40_dir2_1081m_and_joint_theorem.py] -> PASS verify_w40_dir2_1081m_and_joint_theorem (G_1081M=6333 bits, 63/63 primes <=1000 LTE exact, 14 ultra/giga Fractions < 1)
+OK [verify_w40_dir3_symbolic_4x4_5x5_m5.py] -> Wait: in 5x5, f_A(z) = z^5 + e2 z^3 + e4 z - e5 (monic, e1=e3=0) -> e5(A) CAN be nonzero!
+OK [verify_w40_dir3_close_4x4_q11_and_5x5_q19.py] ->   Unhandled branch: len(ns2)=2, len(ns3)=0, time=2.27ms
+OK [verify_w40_dir3_q17_exceptions.py] ->   checked_D=7, checked_CD=372, checked_CDA=0, found=None, time=83.29ms
+OK [verify_w40_dir3_m4_q11.py] ->   q=23 (N=44, d=3): tested=30 H=0 cases in 292.97ms | outcomes={'M2_null_dim_2': 9, 'CERTIFIED_NOCOVER_M4_TRIPLE_ROOT': 15, 'M3_not_full_3': 6}
+ALL 6/6 WAVE 40 VERIFIERS PASSED UNDER python3 -B -O.

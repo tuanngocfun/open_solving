@@ -1,0 +1,38 @@
+=======================================================================
+W46-C1 INDEPENDENT ADVERSARIAL AUDIT — DIRECTION 1: (5M, 6M] (P=12M)
+Guardrails: Erdős #203 OPEN | Exact ZZ/Fraction | 0 bare asserts
+=======================================================================
+
+=== AUDIT 1: EXACT PARTITION & CROSS-SLICE RECONCILIATION ===
+  Slice sizes: 333333 + 333333 + 333334 = 1000000 (0 gaps, 0 overlaps)
+  S_known >= 1.0:        190 + 187 + 188 = 565 (exact)
+  S_known in [0.95,1.0): 193 + 190 + 195 = 578 (exact)
+  Total >= 0.95:         565 + 578 = 1143 (exact)
+  W46-S3 exact L-set match vs S1: 377/377 EXACT
+  W46-S4 exact L-set match vs S1: 188 ge100 + 195 in[0.95,1) EXACT
+  W46-S2 summary partition verified: 190 + 193 + 305,087 + 26,866 + 997 = 333,333
+
+=== AUDIT 2: FULL 1,143 / 1,143 GCD & EXACT FRACTION VERIFICATION ===
+  Verified 1143/1143 GCDs: gcd(G_L, 6)==1, 2^L ≡ 3^L ≡ 1 (mod G_L).
+  Verified 1143/1143 ff_5m_6m_all.jsonl records: upper+deficit==1, upper<1, excluded==True, 0 HOLD, 0 breaches.
+  Tightest S1 bound: L=5569200, upper=165847469/167076000 (0.992646873279), deficit=1228531/167076000
+
+=== AUDIT 3: NEAR-BOUNDARY & WORST-CASE EXACT FRACTION VERIFICATION ===
+  Near-boundary L=5076540: class=in[0.95,1), exact_S=178629/188020 (0.950053185831)
+  Near-boundary L=5336640: class=lt095, exact_S=None (N/A)
+  Near-boundary L=5339520: class=lt095, exact_S=None (N/A)
+  Near-boundary L=5557680: class=lt095, exact_S=None (N/A)
+  Near-boundary L=5703840: class=in[0.95,1), exact_S=23257/24480 (0.950040849673)
+  Near-boundary L=5761800: class=ge100, exact_S=720232/720225 (1.000009719185)
+  Confirmed all 6 near-boundary cases agree across S1/S2/S3/S4.
+  Verified 59 special hex G_L entries in S2 (gcd(G_L,6)==1, 2^L≡3^L≡1 mod G_L).
+Traceback (most recent call last):
+  File "./out/r46d1/c1_relocated.py", line 376, in <module>
+    main()
+  File "./out/r46d1/c1_relocated.py", line 327, in main
+    nb_details, special_counts = audit_near_boundary_and_specials(s1_exact, ff_rows)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./out/r46d1/c1_relocated.py", line 232, in audit_near_boundary_and_specials
+    with open(p) as fp:
+         ^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './src/w46/W46_S3_5333k_5666k/w46_s3_sb2_special.txt'

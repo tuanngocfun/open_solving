@@ -1,0 +1,65 @@
+README.md: OK
+councils/w43_c1_audit.py: OK
+councils/w43_c2_audit.py: OK
+councils/w43_c3_audit.py: OK
+direction1_3m/s1_analyze_ff_2m_3m.py: OK
+direction1_3m/s1_candidates_2m_3m_ge0949.txt: OK
+direction1_3m/s1_enum_2m_3m.cpp: OK
+direction1_3m/s1_exact_s_known_2m_3m_ge95.tsv: OK
+direction1_3m/s1_ff_2m_3m_ge95.jsonl: OK
+direction1_3m/s1_gcd_fast_even.cpp: OK
+direction1_3m/s1_gcds_2m_3m_ge95.txt: OK
+direction1_3m/s1_verify_s_known_2m_3m.py: OK
+direction1_3m/s2_2m_2333k_summary.txt: OK
+direction1_3m/s2_S_ge_0945_2m_2333k.txt: OK
+direction1_3m/s2_border_ap_2m_2333k.txt: OK
+direction1_3m/s2_border_hyb2_2m_2333k.txt: OK
+direction1_3m/s2_border_hyb3_2m_2333k.txt: OK
+direction1_3m/s2_border_hyb_2m_2333k.txt: OK
+direction1_3m/s2_certify_chunk_3m.cpp: OK
+direction1_3m/s2_exact_stage_a_a2_3m.cpp: OK
+direction1_3m/s3_2333k_2666k_summary.txt: OK
+direction1_3m/s3_w43_stage_a2b_phi.cpp: OK
+direction1_3m/s4_2666k_3m_summary.txt: OK
+direction1_3m/s4_w43_stage_a2_phi.cpp: OK
+direction2_giga_v2/s5_certify_8648m.py: OK
+direction2_giga_v2/s5_g_4324m.txt: OK
+direction2_giga_v2/s5_g_8648m.txt: OK
+direction2_giga_v2/s5_gcd_8l.cpp: OK
+direction2_giga_v2/s5_p_8648_m1_8_105.txt: OK
+direction2_giga_v2/s5_p_8648_m1_8rest.txt: OK
+direction2_giga_v2/s5_p_8648_m1_a7_to_0.txt: OK
+direction2_giga_v2/s5_p_8648_m2_105.txt: OK
+direction2_giga_v2/s5_p_8648_m2_21_15.txt: OK
+direction2_giga_v2/s5_p_8648_m2_35.txt: OK
+direction2_giga_v2/s5_p_8648_m2_small.txt: OK
+direction2_giga_v2/s6_f1_5881_a60.txt: OK
+direction2_giga_v2/s6_f1_5881_a7.txt: OK
+direction2_giga_v2/s6_f1_5881_a8.txt: OK
+direction2_giga_v2/s6_f23_5881_105.txt: OK
+direction2_giga_v2/s6_f23_5881_rest.txt: OK
+direction2_giga_v2/s6_g_2940m.txt: OK
+direction2_giga_v2/s6_g_5881m.txt: OK
+direction2_giga_v2/s6_gcd_2l_512.cpp: OK
+direction2_giga_v2/s6_results_5881m.json: OK
+direction2_giga_v2/s6_verify_and_certify_5881.py: OK
+direction2_giga_v2/s7_core_cmax_joint_v2.cpp: OK
+direction2_giga_v2/s7_w43_s7_bench.py: OK
+direction2_giga_v2/w41_s4_joint.py: OK
+direction3_infinite_theorems/w43_s10_pencils.py: OK
+direction3_infinite_theorems/w43_s10_q23_and_f10.py: OK
+direction3_infinite_theorems/w43_s10_witnesses.py: OK
+direction3_infinite_theorems/w43_s8_8x8_close.py: OK
+direction3_infinite_theorems/w43_s8_8x8_infinite.py: OK
+direction3_infinite_theorems/w43_s8_close_29_181.py: OK
+direction3_infinite_theorems/w43_s9_11x11_theorem.py: OK
+run_all_verifiers.py: OK
+OK: 0 bare asserts across 17 Python files
+OK: Exact [1, 3,000,000] partition sum = 3,000,000
+OK: direction2_giga_v2/s5_g_8648m.txt L=8,648,640,000 bits=9287 gcd(G,6)=1 Fermat=PASS
+OK: direction2_giga_v2/s6_g_5881m.txt L=5,881,075,200 bits=10820 gcd(G,6)=1 Fermat=PASS
+OK: 8.648B C8_41_73 @ 5000 = 135540968347/142702560000 (0.949814554 < 1, margin=0.050185446)
+OK: 5.881B C8_41_73 @ 5000 = 1379662884851/1399695897600 (0.985687596 < 1, margin=0.014312404)
+OK: 4.324B C8_41_73 @ 5000 = 12702778871/13378365000 (0.949501592 < 1, margin=0.050498408)
+OK: 1.470B C9_41_73_61 @ 5000 = 3462860633317/3534946272000 (0.979607713 < 1, margin=0.020392287)
+ALL WAVE 43 ARCHIVE CHECKS PASSED.

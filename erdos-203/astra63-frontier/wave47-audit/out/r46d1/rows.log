@@ -1,0 +1,2 @@
+PASS 1143 records: exact threshold membership and S-known sums, supplied G common-divisor status, all known rows p<=1000, 30989 surjective Hunter edges, acyclic graph, 45377 residue & residual sum checks
+CORE UNION AND CAP VALIDITY NOT CERTIFIED: direction-specific residual candidate classification and integer product capacity not tested; full G equality sampled separately.

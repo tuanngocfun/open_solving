@@ -1,0 +1,36 @@
+
+=== AUDIT 1: W46-S8 (14x14 F_14 Infinite Theorem) ===
+  [OK] F14 deg=12, irred=True, palindromic=True, F14(1)=5200300={2: 2, 5: 2, 7: 1, 17: 1, 19: 1, 23: 1}
+  [OK] All 11 candidate primes >= 15 verified sp.isprime == True
+  [OK] F14 mod 29 has 0 roots (exhaustive + Frobenius)
+  [OK] Pencil kill q=313, m=77: 2/2 roots have ok4=True, ok6=False (standalone h-form)
+  [OK] Pencil kill q=313, m=187: 2/2 roots have ok4=True, ok6=False (standalone h-form)
+  [OK] Pencil kill q=49595920151, m=22465640419: 2/2 roots have ok4=True, ok6=False (standalone h-form)
+  [OK] Pencil kill q=49595920151, m=27130279370: 2/2 roots have ok4=True, ok6=False (standalone h-form)
+  [OK] M2->M4 kill q=14135863187, m=5138013016: ok4=False (standalone h-form)
+  [OK] M2*M4->M6 kill q=14135863187, m=5164654391: ok4=True, ok6=False (standalone h-form)
+  [OK] M2*M4->M6 kill q=14135863187, m=8263375836: ok4=True, ok6=False (standalone h-form)
+  [OK] M2->M4 kill q=14135863187, m=9985627004: ok4=False (standalone h-form)
+  [OK] M2*M4->M6 kill q=1603737700345969813, m=262042365235525813: ok4=True, ok6=False (standalone h-form)
+  [OK] M2*M4->M6 kill q=1603737700345969813, m=1555202046421217687: ok4=True, ok6=False (standalone h-form)
+
+=== AUDIT 2: W46-S9 (15x15 H_15 = 0 Infinite Theorem) ===
+  [OK] H15 deg=14, irred=True, palindromic=True, H15(1)=40116600={2: 3, 3: 3, 5: 2, 17: 1, 19: 1, 23: 1}
+  [OK] All 7 minor-resultant primes >= 15 verified sp.isprime == True
+  [OK] Zero-root primes [29, 3373, 1624854422124096317140616552479] verified Frob=0
+  [OK] M1_CD res primes >=15 = [17, 19, 23]; M3 res primes >=15 = [17, 19, 23, 29, 59, 3373, 1624854422124096317140616552479]
+  [OK] q=19, m=7: killed by M2->M4 and M3->M6 in both e-form and h-form
+  [OK] q=19, m=11: killed by M2->M4 and M3->M6 in both e-form and h-form
+  [OK] q=59, m=36: killed by M2->M4 and M3->M6 in both e-form and h-form
+  [OK] q=59, m=41: killed by M2->M4 and M3->M6 in both e-form and h-form
+  [OK] Locked thresholds confirmed: Q_0 = 17 (m != 1), Q_0 = 29 (including m = 1)
+
+=== AUDIT 3: W46-S10 (q=29, N=56, 142 Open Orbits) ===
+  [OK] 29/29 eliminated orbits confirmed dead (0 surviving lines in BOTH e-form and h-form)
+  [OK] 0 false kills on all 44 W45 2xk witnesses (e-vs-h mismatches=0)
+  [OK] 56/56 new witnesses cover 841/841 with N=56 lines and match S4 orbit canon: {'corner_diagonal_d1': 44, '2xk_two_disjoint_cycles': 6, '2xk_single_cycle_interleaved': 6}
+  [OK] 0 false kills on all 56 W46 new witnesses (total e-vs-h mismatches=0)
+  [OK] Exact disjoint accounting verified: 142 = 29 + 56 + 57 (0 overlaps across W44/W45/W46)
+
+=== OVERALL VERDICT: PASS (6.08s) -> saved ./out/r46d23/c3_replay.json ===
+C3 exit:0

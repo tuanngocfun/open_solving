@@ -1,0 +1,33 @@
+[PASS] w39_331_factorfree.jsonl: 331/331 exact < 1, tightest L=327600 (247003/262080)
+[PASS] ff_95_100_cut1000.jsonl: 292/292 exact < 1, tightest L=966000 (9551737/11592000)
+[PASS] hyb2_final_summary.txt: n=1099, border=0, failed=0
+[PASS] c0_summary.txt: n=2522, border=0, failed=0
+[PASS] c1_summary.txt: n=2522, border=0, failed=0
+[PASS] Direction 1 partition sum: 500,000 + 285 + 292 + 249,710 + 249,713 == 1,000,000
+[PASS] g_1470m.txt: L=1,470,268,800, 8527 bits, 2^L=3^L=1 mod G, 0/667 LTE mismatches
+[PASS] g_2162m.txt: L=2,162,160,000, 7161 bits, 2^L=3^L=1 mod G, 0/667 LTE mismatches
+[PASS] C_10 cut=5000 L=1,081,080,000: 75726020789/80160080000 = 0.944685 < 0.945
+[PASS] C_10 cut=5000 L=1,470,268,800: 28410107588293/28868727888000 = 0.984114 < 0.985
+[PASS] C_10 cut=5000 L=2,162,160,000: 2462400324983/2597186592000 = 0.948103 < 0.950
+[PASS] Legendre identity H_k(m) == (1-m)^{k-1} P_{k-1}((1+m)/(1-m)) verified for k=1..12
+[PASS] Universal Even-k (m=-1) explicit cover verified (r=1..6, 10 edge cases 2r<=q<=4r-3)
+[PASS] 6x6 F(m) explicit 36/36 covers verified at q=11 (m=2, 6)
+[PASS] H_7(m) mod 479 exact roots == [112, 181, 201, 262, 278, 367] (M_3-drop pair {112, 278} closed in src/w41_c3_closure479.py)
+=== FULL CLOSURE CHECK: q=479, m=112 ===
+  Step 1 (M2->M4): rk(M2)=3/4, v2=[185, 302, 201, 1]; rk(M4)=4/4, rk([M4|rhs4])=5/5
+    => rhs4 in col(M4)? False  ==> IF False, FORCES t=0 => e_2=0 AND e_4=0!
+  Step 2 (M3->M6, given e1=e2=e4=0): rk(M3)=3/4, v3=[309, 458, 172, 1]; rk(M6)=4/4, rk([M6|rhs6])=5/5
+    => rhs6 in col(M6)? False  ==> IF False, FORCES s=0 => e_3=0 AND e_6=0!
+  Step 3 (M5, M7 given e1=e2=e3=e4=e6=0): rk(M5)=4/4 => e_5=0; rk(M7[:,A,B])=2/2 => e_7(A^c)=e_7(B^c)=0 => (0,0) uncovered!
+=== FULL CLOSURE CHECK: q=479, m=278 ===
+  Step 1 (M2->M4): rk(M2)=3/4, v2=[356, 364, 367, 1]; rk(M4)=4/4, rk([M4|rhs4])=5/5
+    => rhs4 in col(M4)? False  ==> IF False, FORCES t=0 => e_2=0 AND e_4=0!
+  Step 2 (M3->M6, given e1=e2=e4=0): rk(M3)=3/4, v3=[38, 262, 259, 1]; rk(M6)=4/4, rk([M6|rhs6])=5/5
+    => rhs6 in col(M6)? False  ==> IF False, FORCES s=0 => e_3=0 AND e_6=0!
+  Step 3 (M5, M7 given e1=e2=e3=e4=e6=0): rk(M5)=4/4 => e_5=0; rk(M7[:,A,B])=2/2 => e_7(A^c)=e_7(B^c)=0 => (0,0) uncovered!
+[PASS] AST audit: 0 bare assert statements across 7 Python files
+--- Running verify_w41_dir1_closure_1m.py ---
+--- Running verify_w41_dir2_giga_2b.py ---
+--- Running verify_w41_dir3_algebra.py ---
+--- Running src/w41_c3_closure479.py ---
+[ALL PASS] Wave 41 Mega-Swarm & Councils verification suite completed cleanly.

@@ -1,0 +1,35 @@
+=======================================================================
+W45-C1 INDEPENDENT ADVERSARIAL AUDIT — DIRECTION 1 (4M, 5M]
+=======================================================================
+
+=== CHECK 1: EXACT PARTITION & CROSS-SLICE RECONCILIATION ===
+  Slice sizes: S2=333333, S3=333333, S4=333334, sum=1000000
+  S1 >= 1.0  split: S2=187, S3=184, S4=185, sum=556
+  S1 [95,100) split: S2=180, S3=194, S4=194, sum=568
+  S2 S_ge_0945 file: 31 rows (exact S1>=0.95 covered=0/367, extra in [0.945,0.95)=31)
+  -> Confirmed S_ge_0945_4m_4333k.txt is the disjoint [0.945, 0.95) check set (31 rows, 0 overlap with S1>=0.95).
+  S3 w45_s3_ge95.txt exact L-set match vs S1: True (378 vs 378)
+  S4 w45_ge100.txt exact L-set match vs S1: True (185 vs 185)
+  S4 w45_in95_100.txt exact L-set match vs S1: True (194 vs 194)
+
+=== CHECK 2: FULL 1,124/1,124 GCD & FF JSONL EXACT VERIFICATION ===
+  gcds_4m_5m_all.txt: 1124/1124 verified gcd(G_L,6)=1 and 2^L==3^L==1 (mod G_L), bad=0 (0.19s)
+  ff_4m_5m_all.jsonl: 1124/1124 excluded, upper+deficit==1 and upper<1 verified on all 1124 rows, bad=0
+  Global tightest S1 upper bound: L=4324320, upper=255778031/259459200 (0.985812146958), deficit=3681169/259459200
+  Confirmed L=4324320 exact upper = 255778031/259459200 == 255778031/259459200!
+
+=== CHECK 3: NEAR-BOUNDARY & STAGE-B WORST-CASE VERIFICATION ===
+  Near-boundary L=4255020: in_S1_ge95=True, S_known=4255109/4255020
+  Near-boundary L=4635540: in_S1_ge95=True, S_known=2202013/2317770
+  Near-boundary L=4948560: in_S1_ge95=False, S_known=< 0.95 (not in S1 >=0.95 TSV)
+Traceback (most recent call last):
+  File "./out/r45/replay/w45_c1_audit.py", line 358, in <module>
+    main()
+  File "./out/r45/replay/w45_c1_audit.py", line 240, in main
+    s4_special.update(load_hex_map(S4 / fn))
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "./out/r45/replay/w45_c1_audit.py", line 51, in load_hex_map
+    with open(path, "r") as f:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './src/w45/W45_S4_4666k_5m/w45_sb_c2_special.txt'
+exit=1
