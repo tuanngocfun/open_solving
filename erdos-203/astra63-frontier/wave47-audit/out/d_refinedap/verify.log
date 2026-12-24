@@ -1,0 +1,4 @@
+log lower table: 256/256 exact, monotonicity verified
+containment PASS; baseline=541202, refined=537914, removed=3288
+newly excluded by million:  [(1, 122), (2, 335), (3, 317), (4, 285), (5, 408), (6, 983), (7, 838)]
+all new exclusions exact old/new comparisons: PASS

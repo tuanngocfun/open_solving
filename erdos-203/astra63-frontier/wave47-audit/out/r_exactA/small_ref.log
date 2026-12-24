@@ -1,0 +1,7 @@
+256 exact log-table entries PASS
+N=1000 P=2000 primes=303 joint_used=202 SCALE=1000000000000
+interval 1..1000 excluded=990 unresolved=10 max_pass=997835497848 at L=924
+independent exhaustive row classification and exact cap/cyclotomic checks d<=80: PASS N=1000
+N=4096 P=8192 primes=1028 joint_used=697 SCALE=1000000000000
+interval 1..4096 excluded=3979 unresolved=117 max_pass=999446290155 at L=3612
+independent exhaustive row classification and exact cap/cyclotomic checks d<=80: PASS N=4096

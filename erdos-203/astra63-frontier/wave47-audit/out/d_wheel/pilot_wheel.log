@@ -1,0 +1,2 @@
+N=1000000 P=2000000 primes=148933 joint_used=99775 SCALE=1000000000000
+interval 1..1000000 excluded=937748 unresolved=62252 max_pass=999995912780 at L=489328

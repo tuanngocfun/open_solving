@@ -1,0 +1,9 @@
+N=7000000 P=14000000 primes=910077 joint_used=607598 SCALE=1000000000000 subdivisions=8 strict_caps=6988109 total_cap_reduction=4546232750
+interval 1..1000000 excluded=942452 old_unresolved=57670 unresolved=57548 new_exclusions=122 max_pass=999990319295 at L=929682
+interval 1000001..2000000 excluded=928262 old_unresolved=72073 unresolved=71738 new_exclusions=335 max_pass=999994788523 at L=1726950
+interval 2000001..3000000 excluded=923028 old_unresolved=77289 unresolved=76972 new_exclusions=317 max_pass=999992587205 at L=2428228
+interval 3000001..4000000 excluded=919634 old_unresolved=80651 unresolved=80366 new_exclusions=285 max_pass=999997955300 at L=3423450
+interval 4000001..5000000 excluded=917386 old_unresolved=83022 unresolved=82614 new_exclusions=408 max_pass=999998305496 at L=4721100
+interval 5000001..6000000 excluded=916139 old_unresolved=84844 unresolved=83861 new_exclusions=983 max_pass=999994770155 at L=5545072
+interval 6000001..7000000 excluded=915185 old_unresolved=85653 unresolved=84815 new_exclusions=838 max_pass=999998296248 at L=6456276
+both TSV byte-identical
