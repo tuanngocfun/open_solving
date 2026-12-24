@@ -1,0 +1,20 @@
+W43-S4 SUMMARY: 100% Unconditional All-Prime Closure of S_known < 0.95 in (2,666,666, 3,000,000] (P = 6,000,000)
+Slice total: 333334
+  n_ge100 (S_known >= 1.00):         188
+  n_in95_100 (S_known in [0.95, 1)): 202
+  S_known < 0.95:                    332944
+    n_stageA  (R_phi_AP):                    306255 (borderline >=0.99: 722, exact Fraction verified: bad=0, worst L=2800336 upper=1400117/1400168)
+    n_stageA2 (cap_ff<=30k + AP tail):       18296 (borderline >=0.99: 437, exact Fraction verified: bad=0, worst L=2913984 upper=455306671/455310000)
+    n_stageA2b (cap_ff<=30k + Phi_d<=60k):   5806 (borderline >=0.99: 3925, inline exact mpq_class verified ok=3925, bad=0, worst L=2793504 tot=0.99999959)
+    n_stageA2c (cap_ff<=30k + Phi_d<=120k):  1641 (borderline >=0.99: 1175, inline exact mpq_class verified ok=1175, bad=0, worst L=2851800 tot=0.99999719)
+    n_stageA2_total:                         25743
+    n_stageB  (Full GMP G_L):                946 (c0: 237, c1: 237, c2: 236, c3: 236; closed=946, border=0, failed=0, has_r=305)
+Stage-B chunk worst cases:
+  c0 [0,237):   max_sum L=2735460 S=0.9494224006 R=0.0000000000 sum=0.9494224006 bits=593 nz=0 cap=0 | max_R L=2990736 R=0.0000538329
+  c1 [237,474): max_sum L=2779200 S=0.9491324842 R=0.0000000000 sum=0.9491324842 bits=549 nz=0 cap=0 | max_R L=2978400 R=0.0000506984
+  c2 [474,710): max_sum L=2739600 S=0.9323167616 R=0.0000000000 sum=0.9323167616 bits=419 nz=0 cap=0 | max_R L=2991120 R=0.0000404531
+  c3 [710,946): max_sum L=2866320 S=0.9124012671 R=0.0000000000 sum=0.9124012671 bits=378 nz=0 cap=0 | max_R L=2713680 R=0.0000132661
+Near boundary (|S-0.95|<=1e-4 or |S-1.0|<=1e-4): 0
+Breaches: 0
+HOLD:     0
+Partition identity: 188 + 202 + 306255 + 25743 + 946 = 333334

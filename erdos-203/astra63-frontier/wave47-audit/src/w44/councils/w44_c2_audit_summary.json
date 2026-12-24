@@ -1,0 +1,31 @@
+{
+  "W44-S5": {
+    "verdict": "PASS",
+    "f2_rows": 10,
+    "f2_bits": 891,
+    "f3_rows": 30,
+    "f3_bits": 151,
+    "new_primes_50k": 20,
+    "captured_50k": 19,
+    "missing_50k": [
+      23167
+    ]
+  },
+  "W44-S6": {
+    "verdict": "PASS",
+    "f1_rows": 111,
+    "p1_bits": 478,
+    "f23_rows": 18,
+    "p2_bits": 1439,
+    "partial_g_bits": 11528,
+    "status_reported_bits": 11528
+  },
+  "W44-S7": {
+    "verdict": "PASS",
+    "fuzz_queries": 32,
+    "fuzz_mismatches": 0,
+    "c9_tot_joint_full": "169688801844563/173212367328000",
+    "c9_float": 0.9796575409839837
+  },
+  "erdos_203_status": "OPEN"
+}

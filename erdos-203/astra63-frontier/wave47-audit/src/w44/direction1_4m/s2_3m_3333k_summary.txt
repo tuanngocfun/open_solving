@@ -1,0 +1,39 @@
+W44-S2 Summary: (3,000,000, 3,333,333] (LMAX = 4,000,000, P = 8,000,000)
+Status: Erdos Problem #203 remains OPEN.
+Primes 5..8M: 539,775 (360,695 with e_p <= 4,000,000).
+
+Exact Integer Partition (333,333 integers):
+  n_ge100     (S_known >= 1.0):       187 (max L=3326400, S=1.2590978235; 0 within 1e-5 of 1.0)
+  n_in95_100  (S_known in [0.95,1.0)):194 (0 within 1e-5 of 0.95)
+  n_stageA    (R_{phi,AP}):           306,185 (91.96% of <0.95) -- 296/296 borderlines >=0.99 exact mpq_class verified, 0 breaches
+  n_stageA2   (hybrid total):         26,108 (7.84% of <0.95)   -- 857/857 borderlines >=0.99 exact mpq_class verified, 0 breaches
+    - D_CUT=25,000  (stop<0.989):     20,988 (290/290 borderlines >=0.99 exact mpq_class verified, 85.7s)
+    - D_CUT=60,000  (stop<0.989):     2,956  (317/317 borderlines >=0.99 exact mpq_class verified, 151.1s)
+    - D_CUT=120,000 (stop<0.989):     1,695  (153/153 borderlines >=0.99 exact mpq_class verified, 213.7s)
+    - D_CUT=200,000 (stop<0.989):     469    (97/97 borderlines >=0.99 exact mpq_class verified, 153.1s)
+  n_stageB    (full GMP certify):     659 (0.20% of <0.95) -- 659 <0.9999, 0 border, 0 failed, 197 R_ff>0, 660.0s
+    - q0 [0, 165):   165/165 closed (has_r=47, 270.0s)
+    - q1 [165, 330): 165/165 closed (has_r=42, 152.8s)
+    - q2 [330, 495): 165/165 closed (has_r=60, 119.7s)
+    - q3 [495, 659): 164/164 closed (has_r=48, 117.5s)
+  Check: 187 + 194 + 306185 + 26108 + 659 = 333333 EXACT.
+  Breaches: 0, Unresolved/HOLD: 0.
+
+Additional Full GMP Check:
+  S_known in [0.945, 0.95): 30/30 closed (0 border, 0 failed, 12 R_ff>0, 50.8s)
+
+Exact Worst Cases (zero floating-point reliance, mpq_class / fractions.Fraction):
+  Stage-A (296/296 borderlines verified, 0 breaches, 284.1s):
+    L=3249408: S=650289/1083136 (0.600376130052), R_ap=108207/270784 (0.399606328291), upper=1083117/1083136 (0.999982458343), deficit=19/1083136 (0.000017541657)
+  Stage-A2 D_CUT=25,000 (290/290 verified, 0 breaches, 179.2s):
+    L=3170244: S=2196283/3170244 (0.692780429519), R=243482/792561 (0.307209161188), upper=96067/96068 (0.999989590707), deficit=1/96068 (0.000010409293)
+  Stage-A2 D_CUT=60,000 (317/317 verified, 0 breaches, 165.9s):
+    L=3031080: S=782321/1010360 (0.774299259670), R=114017/505180 (0.225695791599), upper=202071/202072 (0.999995051269), deficit=1/202072 (0.000004948731)
+  Stage-A2 D_CUT=120,000 (153/153 verified, 0 breaches, 72.6s):
+    L=3143088: S=1316833/1571544 (0.837923087104), R=169721/1047696 (0.161994509858), upper=3142829/3143088 (0.999917596962), deficit=259/3143088 (0.000082403038)
+  Stage-A2 D_CUT=200,000 (97/97 verified, 0 breaches, 41.3s):
+    L=3078180: S=226742/256515 (0.883932713487), R=118873/1026060 (0.115853848703), upper=341947/342020 (0.999786562189), deficit=73/342020 (0.000213437811)
+  Stage-B (30/30 unique special cases verified in Python Fraction, 0 failures):
+    Worst upper L=3109920: S=95267/100320 (0.949631180223), R_ff=0, upper=95267/100320 (0.949631180223), deficit=5053/100320 (0.050368819777), nz=[]
+    Max R_ff (special.txt subset, >=0.0001/S>=0.945) L=3066000: S=967961/1022000 (0.947124266145), R_ff=3/51100 (0.000058708415), upper=968021/1022000 (0.947182974560), nz=[(21900, 1, 26), (76650, 1, 24)]
+    Max R_ff (overall Stage-B, float log hyb4_4m_q1_summary.txt) L=3154800: S=0.9354447192, R_ff=0.0000760746, sum=0.9355207937, bits=431, nz=1, cap=1

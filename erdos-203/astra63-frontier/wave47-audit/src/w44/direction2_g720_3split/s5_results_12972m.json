@@ -1,0 +1,143 @@
+{
+  "status": "PARTIAL_COMPUTE_BOUNDED_BY_VM_BUDGET",
+  "guardrail": "Erdos Problem #203 remains OPEN. Do NOT treat partial divisor as full G_{12,972,960,000}.",
+  "L0": 4324320000,
+  "L": 12972960000,
+  "factorization_L": "2^8 * 3^4 * 5^4 * 7 * 11 * 13",
+  "d_L": 1800,
+  "identity": "G_{3*L0} = strip_{210}(G_{L0}) * F2 * F3 * LTE_{210}(3*L0)",
+  "LTE_210_3L0": 153125,
+  "G0_bits": 8281,
+  "G0_stripped_bits": 8264,
+  "lte_50k_summary": {
+    "n_primes_checked": 5131,
+    "mismatches_against_G0": 0,
+    "total_dividing_L": 229,
+    "new_primes_count": 20,
+    "increased_val_count": 0,
+    "G_50k_bits": 2633,
+    "new_primes_captured_in_small_splits": [
+      [
+        163,
+        "F2_part"
+      ],
+      [
+        811,
+        "F3_part"
+      ],
+      [
+        1297,
+        "F2_part"
+      ],
+      [
+        1621,
+        "F2_part"
+      ],
+      [
+        1783,
+        "F2_part"
+      ],
+      [
+        2269,
+        "F2_part"
+      ],
+      [
+        2593,
+        "F2_part"
+      ],
+      [
+        3889,
+        "F2_part"
+      ],
+      [
+        4051,
+        "F3_part"
+      ],
+      [
+        6481,
+        "F2_part"
+      ],
+      [
+        7129,
+        "F2_part"
+      ],
+      [
+        8101,
+        "F3_part"
+      ],
+      [
+        10369,
+        "F2_part"
+      ],
+      [
+        10531,
+        "F3_part"
+      ],
+      [
+        21061,
+        "F3_part"
+      ],
+      [
+        28351,
+        "F2_part"
+      ],
+      [
+        28513,
+        "F2_part"
+      ],
+      [
+        32401,
+        "F2_part"
+      ],
+      [
+        45361,
+        "F2_part"
+      ]
+    ],
+    "new_primes_pending_in_large_splits": [
+      [
+        23167,
+        11583,
+        23166
+      ]
+    ]
+  },
+  "computed_splits": {
+    "F2_small_file": "p_12972_f2_small.txt",
+    "F2_factors_done": 10,
+    "F2_factors_total": 32,
+    "F2_part_bits": 891,
+    "F2_part_pow2_eq_1": true,
+    "F2_part_pow3_eq_1": true,
+    "F3_small_file": "p_12972_f3_small.txt",
+    "F3_factors_done": 30,
+    "F3_factors_total": 64,
+    "F3_part_bits": 151,
+    "F3_part_pow2_eq_1": true,
+    "F3_part_pow3_eq_1": true,
+    "pairwise_coprime": [
+      true,
+      true,
+      true
+    ]
+  },
+  "pending_remaining_work": {
+    "F2_remaining_factors": 22,
+    "F2_largest_factors_Mbits": {
+      "5005": 2488.3,
+      "10010": 2488.3,
+      "1001": 622.1,
+      "2002": 622.1
+    },
+    "F3_remaining_factors": 34,
+    "F3_largest_factors_Mbits": {
+      "15015": 829.4,
+      "30030": 829.4,
+      "5005": 414.7,
+      "10010": 414.7
+    },
+    "measured_rate_s_per_Mbit": 1.85,
+    "estimated_remaining_wall_hours": 6.5,
+    "certifier_status": "NOT_RUN_ON_PARTIAL_G (running core_cmax_joint_v2 on incomplete G would undercount prim[e] capacity and invalidate the upper bound)"
+  }
+}

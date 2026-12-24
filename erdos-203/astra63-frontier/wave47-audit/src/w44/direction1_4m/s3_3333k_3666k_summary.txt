@@ -1,0 +1,44 @@
+WAVE 44 PHASE-1 SPECIALIST W44-S3 SUMMARY — 100% UNCONDITIONAL CLOSURE
+Slice: 3,333,334 <= L <= 3,666,666 (333,333 integers)
+Parameters: L_max = 3,666,666, P = 8,000,000 (539,775 primes in [5, 8M], 336,672 with e_p <= 3,666,666)
+Status: 100% UNCONDITIONAL PASS for all 332,957 integers with S_known < 0.95 (0 breaches, 0 HOLD, 0 failed)
+Note: Erdos Problem #203 remains OPEN.
+
+EXACT PARTITION (184 + 192 + 305,947 + 20,610 + 5,168 + 530 + 702 == 333,333):
+  n_ge100     (S_known >= 1.00):             184  (max overall: L=3,603,600, exact S=359573/277200 = 1.297160894661)
+  n_in95_100  (S_known in [0.95, 1.00)):     192  (of which >= 0.98: 51; saved to w44_ge95.txt)
+  n_stageA    (R_{phi,AP} < 1 - 1e-10):  305,947  (91.89% of S_known < 0.95)
+    borderline (>= 0.99) certified mpq_class: 298 / 298 ok, 0 failed (w44_border_ap.txt)
+    worst Stage-A closed: L=3,530,128
+      S=1364117/3530128 (0.3864213989), R_ap=541453/882532 (0.6135222292)
+      upper=3529929/3530128 (0.9999436281), deficit=199/3530128 (0.0000563719)
+  n_stageA2   (Hybrid D_CUT=60k):         20,610  (of 27,010 Stage-A survivors; 16 nonzero cap_ff(e) verified exact GMP)
+    borderline (>= 0.99) certified mpq_class: 413 / 413 ok, 0 failed (w44_border_a2.txt)
+    worst Stage-A2 closed: L=3,388,920
+      S=2361493/3388920 (0.6968276029), R_sm=0, R_tl=171213659/564820000 (0.3031295970)
+      upper=1694387477/1694460000 (0.9999571999), deficit=72523/1694460000 (0.0000428001)
+  n_stageA2b  (Phi_d <= 120k, 260.0s):     5,168  (of 6,400 Stage-A2 survivors)
+    borderline (>= 0.99) inline exact mpq_class: 3,653 / 3,653 ok, 0 failed (w44_border_a2b.txt)
+    worst Stage-A2b closed: L=3,556,140
+      S=662581/889035 (0.7452811194), R_sm=0, R_tl=452906933/1778070000 (0.2547182805)
+      upper=1778068933/1778070000 (0.9999993999), deficit=1067/1778070000 (0.0000006001)
+  n_stageA2c  (Phi_d <= 200k, 187.6s):       530  (of 1,232 Stage-A2b survivors)
+    borderline (>= 0.99) inline exact mpq_class: 322 / 322 ok, 0 failed (w44_border_a2c.txt)
+    worst Stage-A2c closed: L=3,547,800
+      S=26222/29565 (0.8869271098), R_sm=1/21900, R_tl=40098613/354780000 (0.1130238824)
+      upper=354778813/354780000 (0.9999966543), deficit=1187/354780000 (0.0000033457)
+  n_stageB    (GMP G_L + factorfree 8M):     702  (702 / 702 closed, 0 border, 0 failed, 0 HOLD)
+    chunk sb0 [0, 351):   n=351, closed=351, border=0, failed=0, has_r=99, time=636.1s
+    chunk sb1 [351, 702): n=351, closed=351, border=0, failed=0, has_r=104, time=464.0s
+    worst Stage-B (exact Fraction): L=3,473,280
+      S=16411/17280 (0.9497106481), R_ff=0, upper=16411/17280 (0.9497106481), deficit=869/17280 (0.0502893519), bits=620, nz=[]
+    max R_ff overall / sb0 (direct Py GCD + Fraction): L=3,613,500
+      S=3431207/3613500 (0.9495522347), R_ff=1/21900 (0.0000456621), upper=857843/903375 (0.9495978968), deficit=45532/903375 (0.0504021032), bits=715, nz=[(21900, 1, 26)]
+    max R_ff sb1 (GMP): L=3,380,160
+      S=3041239/3380160 (0.8997322612), R_ff=0.0000207091, sum=0.8997529703, bits=460, nz=1, cap=1
+
+BOUNDARY CHECK (|S - 0.95| < 1e-5 or |S - 1.0| < 1e-5): 0 integers (w44_boundary_S.txt empty).
+CHECK SUM: 184 + 192 + 305,947 + 20,610 + 5,168 + 530 + 702 = 333,333.
+S_known < 0.95 CLOSED: 305,947 + 20,610 + 5,168 + 530 + 702 = 332,957 / 332,957 (100.00%).
+BORDERLINES >= 0.99 EXACT VERIFIED: 298 + 413 + 3,653 + 322 = 4,686 / 4,686 ok, 0 failed.
+BREACHES: 0. HOLD: 0. FAILED: 0.
