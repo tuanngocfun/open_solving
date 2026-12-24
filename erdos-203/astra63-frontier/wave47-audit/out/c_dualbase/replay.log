@@ -1,0 +1,4 @@
+N=1000000 P=2000000 primes=148933 joint_used=99775 SCALE=1000000000000 subdivisions=8
+base2_unresolved=67572 dual_unresolved=67572 new_exclusions=0 base3_strictly_better=12 equal=39
+layer_improved_residual_bound=5686 layer_new_excluded=94
+both TSV byte identical
