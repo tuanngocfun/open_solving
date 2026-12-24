@@ -1,0 +1,6 @@
+Final 55 pinned input = original 446 minus first 391; exact consolidated record equality PASS
+x_q31 175 {'ELIM': 174, 'LIVE': 1}
+x_q31_full 446 {'LIVE': 114, 'ELIM': 325, 'TIMEOUT': 7}
+x_q31_finals 55 {'ELIM': 55}
+734 census exact; 113 parity, all 7 timeouts exact witnesses; registry Counter({'NO COVER': 499, 'COVER': 235})
+source counts Counter({('x_q31_full', 'NO COVER'): 325, ('x_q31', 'NO COVER'): 174, ('x_q31_full', 'COVER'): 114, ('parity', 'COVER'): 113, ('cycle', 'COVER'): 7, ('x_q31', 'COVER'): 1})

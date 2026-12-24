@@ -1,0 +1,17 @@
+{
+  "H_blind": 734,
+  "prior_parity": 113,
+  "prior_moment_elim": 174,
+  "prior_moment_cover": 1,
+  "attempted_new": 446,
+  "moment_elim": 325,
+  "moment_cover": 114,
+  "moment_timeout": 7,
+  "moment_not_run": 0,
+  "distinct_cycle_witnesses": 52,
+  "new_cover_union": 121,
+  "unresolved": 0,
+  "full_elim": 499,
+  "full_cover": 235,
+  "remaining": []
+}
