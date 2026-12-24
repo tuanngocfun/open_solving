@@ -1,0 +1,14 @@
+Building exact prime table up to P = 4,000,000 ...
+Prime table ready in 17.9s.
+
+Exact integer/Fraction check of ALL 370 Stage-A borderline cases (upper >= 0.99):
+Stage-A exact check done in 762.7s.
+  Total checked: 370
+  Breaches (exact S+R_ap >= 1): 0
+  Worst exact closed Stage-A L: 1153032
+    S_known  = 909/1796 (0.506124721604)
+    R_phi_AP = 23727/48043 (0.493870074725)
+    upper    = 192171/192172 (0.999994796328)
+    deficit  = 1/192172 (0.000005203672)
+
+PASS: Done under python3 -B -O.

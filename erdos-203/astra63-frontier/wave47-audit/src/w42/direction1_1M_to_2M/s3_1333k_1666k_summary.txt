@@ -1,0 +1,40 @@
+WAVE 42 PHASE-1 SPECIALIST W42-S3 SUMMARY
+Slice: 1,333,334 <= L <= 1,666,666 (333,333 integers)
+Parameters: L_max = 2,000,000, P = 4,000,000 (283,144 primes in [5, 4M], 189,590 with e_p <= 2M)
+Status: UNCONDITIONAL PASS for all 332,946 integers with S_known < 0.95 (0 breaches, 0 failed)
+Note: Erdos Problem #203 remains OPEN.
+
+EXACT PARTITION (sum = 333,333):
+  S_known >= 1.00:      188  (max overall: L=1,441,440, exact S=260399/205920 = 1.264563908314)
+  S_known in [0.95,1):  199  (of which >= 0.98: 46)
+  S_known < 0.95:       332,946  (max < 0.95: L=1,454,640, exact S=15883/16720 = 0.949940191388)
+  Boundary |S-0.95|<1e-5 or |S-1.0|<1e-5: 0
+
+STAGE-BY-STAGE CLOSURE OF ALL 332,946 INTEGERS WITH S_known < 0.95:
+  Stage-A (R_{phi,AP} < 1 - 1e-10):          307,170  (92.26%)
+    borderline (>= 0.99) exact GMP verified: 493 / 493 ok, 0 failed
+    worst Stage-A closed: L=1,525,224
+      S=769115/1525224 (0.5042636360), R_ap=377983/762612 (0.4956426072)
+      upper=1525081/1525224 (0.9999062433), deficit=143/1525224 (0.0000937567)
+
+  Stage-A2 Hybrid (D_CUT=40,000, < 1 - 1e-9): 20,173  (of 25,776 Stage-A survivors; 19 nonzero cap_ff(e) verified in exact GMP)
+    borderline (>= 0.99) exact GMP verified: 332 / 332 ok, 0 failed
+    worst Stage-A2 closed: L=1,560,132
+      S=361901/520044 (0.6959045773), R_sm=0, R_tl=263564297/866740000 (0.3040869200)
+      upper=2600197891/2600220000 (0.9999914973), deficit=22109/2600220000 (0.0000085027)
+
+  Stage-B Exact GMP G_L + factorfree cap(R_e, e, 4M): 5,603 / 5,603 closed, 0 border, 0 failed
+    chunk 0 [0, 2802):    n=2,802, closed=2,802, border=0, failed=0, has_r=830, special=7, time=1860.8s
+    chunk 1 [2802, 5603): n=2,801, closed=2,801, border=0, failed=0, has_r=678, special=0, time=1851.4s
+    worst Stage-B (exact Fraction): L=1,454,640
+      S=15883/16720 (0.9499401914), R=1/363660 (0.0000027498)
+      upper=276365/290928 (0.9499429412), deficit=14563/290928 (0.0500570588), nz=[(363660, 1, 24)]
+    max R_ff chunk 0 (exact Fraction): L=1,342,320
+      S=26538/27965 (0.9489719292), R=1/3995 (0.0002503129)
+      upper=5309/5593 (0.9492222421), deficit=284/5593 (0.0507777579), nz=[(3995, 1, 24)]
+    max R_ff chunk 1 (exact Fraction): L=1,486,140
+      S=86116/123845 (0.6953530623), R=63/247690 (0.0002543502)
+      upper=2027/2914 (0.6956074125), deficit=887/2914 (0.3043925875), nz=[(3995, 1, 24), (247690, 1, 27)]
+
+CHECK SUM: 307,170 + 20,173 + 5,603 = 332,946.
+BREACHES: 0. FAILED: 0.

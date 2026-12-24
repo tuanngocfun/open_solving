@@ -1,0 +1,8 @@
+EXACT GMP mpq_class check [stage_a2] on border_hyb_1m_1333k.txt:
+  Total checked: 10143 (time=1395.6s)
+  Breaches (exact upper >= 1): 0
+  Worst exact closed L=1269504
+    S_known = 972323/1269504 (0.765907787608)
+    R       = 8255/35264 (0.234091424682)
+    upper   = 1269503/1269504 (0.999999212291)
+    deficit = 1/1269504 (0.000000787709)

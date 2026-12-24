@@ -1,0 +1,22 @@
+W42-S4 SUMMARY: 100% Unconditional Closure of S_known < 0.95 in [1666667, 2000000] (P = 4,000,000)
+Slice total: 333334
+  S_known >= 1.00:          184
+  S_known in [0.95, 1.00):  203
+  S_known < 0.95:           332947
+    Stage-A  (R_phi_AP):                    306472 (borderline >=0.99: 375, exact Fraction verified: 0 breaches)
+    Stage-A2 (cap_ff<=30k + AP tail):       19303 (borderline >=0.99: 460, exact Fraction verified: 0 breaches)
+    Stage-A2b (cap_ff<=30k + Phi_d<=60k):   5617 (borderline >=0.99: 4222, worst L=1805440 tot=0.99999722)
+    Stage-A2c (cap_ff<=30k + Phi_d<=120k):  931 (borderline >=0.99: 686, worst L=1960980 tot=0.99998572)
+    Stage-B  (Full GMP G_L):                624 (sb_f0: 312/312, sb_f1: 312/312, border=0, failed=0)
+Boundary exact Fraction checks (|S-0.95|<=1e-4 or |S-1.0|<=1e-4): 3/3 verified (0 misclassifications)
+  L=1722000: 818003/861000 (0.950061556330) -> [0.95, 1.0)
+  L=1827360: 867923/913680 (0.949920103318) -> < 0.95
+  L=1999200: 1999073/1999200 (0.999936474590) -> [0.95, 1.0)
+Stage-B worst cases:
+  sb_f0 max_sum/S: L=1827360 S=0.9499201033 R=0.0000054724 sum=0.9499255757 bits=646 nz=1 cap=1
+  sb_f0 max_R:     L=1807920 S=0.9439140006 R=0.0000597372 sum=0.9439737378 bits=717 nz=1 cap=1
+  sb_f1 max_sum/S: L=1677600 S=0.9468311874 R=0.0000000000 sum=0.9468311874 bits=524 nz=0 cap=0
+  sb_f1 max_R:     L=1686240 S=0.9009630895 R=0.0000486289 sum=0.9010117184 bits=230 nz=2 cap=2
+Breaches: 0
+Failed:   0
+Sum check: 184 + 203 + 306472 + 19303 + 5617 + 931 + 624 = 333334

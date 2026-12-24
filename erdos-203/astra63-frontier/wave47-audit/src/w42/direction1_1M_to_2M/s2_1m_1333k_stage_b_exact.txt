@@ -1,0 +1,18 @@
+Building exact prime table up to P = 4,000,000 ...
+Prime table ready in 11.2s.
+
+Exact verification of 28 unique Stage-B special cases:
+  Verified: 28 unique special cases, 0 failures.
+  WORST UPPER: L=1075200
+    S_known = 1021067/1075200 (0.949653087798)
+    R_ff    = 0 (0.000000000000)
+    upper   = 1021067/1075200 (0.949653087798)
+    deficit = 54133/1075200 (0.050346912202)
+    nz      = []
+  MAX R_ff:    L=1006740
+    S_known = 468889/503370 (0.931499692075)
+    R_ff    = 1/3995 (0.000250312891)
+    upper   = 93803/100674 (0.931750004967)
+    nz      = [(3995, 1, 24)]
+
+PASS: Done under python3 -B -O.

@@ -1,0 +1,25 @@
+W42-S2 Summary: (1,000,000, 1,333,333] (LMAX = 2,000,000, P = 4,000,000)
+Status: Erdos Problem #203 remains OPEN.
+Primes 5..4M: 283,144 (189,590 with e_p <= 2,000,000).
+
+Exact Partition (333,333 integers):
+  S_known >= 1.0:        189 (max L=1275120, S=1.2345096932; 0 within 1e-5 of 1.0)
+  S_known in [0.95,1.0): 200 (0 within 1e-5 of 0.95)
+  S_known < 0.95:        332,944 (189 + 200 + 332944 = 333333)
+    Stage-A R_{phi,AP}:  308,016 (92.51%)  -- 0 breaches (370 borderlines >=0.99 exact Fraction verified)
+    Stage-B rem:         24,928 (7.49%)    -- 0 breaches, 0 failed:
+      Stage-A2 D_CUT=25k: 21,671 (10,143 >=0.99; 113 >=0.9999 re-verified by full GMP)
+      Stage-A2 D_CUT=60k: 2,374  (1,929 >=0.99; 16 >=0.9999 re-verified by full GMP)
+      Full GMP Stage-B:   883    (883 <0.9999, 0 border, 0 failed, 230 with R_ff > 0, 581.0s)
+
+Additional Full GMP Checks:
+  S_known in [0.945, 0.95): 27/27 closed (0 border, 0 failed, 9 R_ff > 0, 19.8s)
+  Tight Stage-A2 (>=0.9999): 129/129 closed (0 border, 0 failed, 28 R_ff > 0, 52.5s)
+    (includes worst D_CUT=25k L=1194750 -> S=0.39769910, R_ff=0; worst D_CUT=60k L=1169640 -> S=0.86213279, R_ff=0.00000085)
+
+Exact Fraction Extremal Cases (python3 -B -O):
+  Stage-A borderline (370/370 verified, 0 breaches, 762.7s Python + 129.9s GMP mpq_class):
+    Worst L=1153032: S=909/1796 (0.506124721604), R_ap=23727/48043 (0.493870074725), upper=192171/192172 (0.999994796328), deficit=1/192172 (0.000005203672)
+  Stage-B special cases (28/28 unique verified, 0 failures):
+    Worst L=1075200: S=1021067/1075200 (0.949653087798), R_ff=0, upper=1021067/1075200, deficit=54133/1075200 (0.050346912202)
+    Max R_ff L=1006740 (full-GMP subset): S=468889/503370 (0.931499692075), R_ff=1/3995 (0.000250312891), upper=93803/100674 (0.931750004967), nz=[(3995, 1, 24)]
