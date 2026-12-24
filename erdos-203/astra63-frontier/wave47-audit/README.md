@@ -17,7 +17,7 @@ Read [the synthesis](W47_AUDIT_SYNTHESIS.md) first. It was written before this r
 
 - `src/w39` through `src/w46`: original supplied wave files, preserved byte for byte, including their own manifests. Their presence does not endorse every claim.
 - `out/r*`: replay audits; `out/d*`: deeper analyses; `out/x*`: exploratory work; `out/c*`: council checks. The numerical verdicts are in the accompanying reports.
-- `RELEASE_SHA256SUMS.txt`: original full review archive manifest, including bulk generated tables.
+- `RELEASE_SHA256SUMS.txt`: immutable original full review archive manifest, including bulk generated tables. Verify it against the original snapshot at commit [351ece7](https://github.com/tuanngocfun/open_solving/commit/351ece796d0a9de7bd4fcdd229656a32ec7ea285); later Markdown rendering-only edits are tracked by the current `SHA256SUMS.txt`.
 - `SHA256SUMS.txt`: files retained in this repository, including publication notes and replay script.
 - `REGENERATED_FILES.txt`: eight deterministic bulk tables omitted from version control to avoid redundant large data. The source data in `src/` is retained. Run the script below to restore byte-identical tables.
 - Original release ZIP SHA-256: `0161e05884263405cc4784c8748b2a788c338630815a469f3deb0cb15e7c6505`. The ZIP itself and compiled executables are not tracked.
@@ -29,7 +29,7 @@ From this directory, with Python 3, GNU C++17, and GNU coreutils:
 ```sh
 sha256sum -c SHA256SUMS.txt
 bash replay_period_tables.sh
-sha256sum -c RELEASE_SHA256SUMS.txt
+sha256sum -c REGENERATED_FILES.txt
 python3 -B -O out/c_q29full/registry.py
 python3 -B -O out/c_q31full/check.py
 ```

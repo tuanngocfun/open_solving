@@ -10,11 +10,11 @@ The simplest portable approach stores only canonical (decimal L, unprefixed lowe
 
 A second independent replay avoids even constructing 3^L:
 
-Write L=2^t*m, m odd. The identity 2^L-1=(2^m-1)*product_{j=0}^{t-1}(2^{2^j*m}+1) is exact, with all factors odd and pairwise coprime. For a lower plus factor A, 2^{2^j*m} is -1 modulo A and every later plus factor is 2 modulo A; the minus factor likewise yields residue 2 on every plus factor. Consequently gcd(A,B)=1 for distinct factors. Skip the trivial factor 1.
+Write $L=2^t m$, m odd. The identity $2^L-1=(2^m-1)\prod_{j=0}^{t-1}(2^{2^j m}+1)$ is exact, with all factors odd and pairwise coprime. For a lower plus factor A, $2^{2^j m}$ is -1 modulo A and every later plus factor is 2 modulo A; every plus factor likewise has residue 2 modulo the minus factor. Consequently gcd(A,B)=1 for distinct factors. Skip the trivial factor 1.
 
 For each factor A_j compute r_j=3^L mod A_j and g_j=gcd(A_j,r_j-1). The product of g_j over all factors equals G exactly. This uses only the independent factor sizes and modular exponentiation, never builds the full B. On both W46 spots this alternative gives precisely the same G, in 7.46s. Prefer direct replay for time. **Do not assume arbitrary cyclotomic factors are pairwise coprime**: cyclotomic evaluations can share prime divisors when index ratios are prime powers (e.g. Phi_2(2)=3, Phi_6(2)=3, or Phi_1(3)=2, Phi_2(3)=4). Dyadic factors after the above special partition are provably pairwise coprime specifically for base 2.
 
-A proof-carrying alternative is a per-factor positive divisor g_j | A_j, g_j | (r_j-1), and Bezout/inverse witness u_j*(r_j-1)/g_j == 1 modulo A_j/g_j (trivial if A_j/g_j=1). That proves quotient coprimality and thus exact gcd. It still needs the large modular exponent and often a large inverse, so no advantage claimed over Euclid. Factorwise certificates must include all factors and their exact product.
+A proof-carrying alternative is a per-factor positive divisor g_j | A_j, g_j | (r_j-1), and Bezout/inverse witness $u_j(r_j-1)/g_j\equiv1\pmod{A_j/g_j}$ (trivial if A_j/g_j=1). That proves quotient coprimality and thus exact gcd. It still needs the large modular exponent and often a large inverse, so no advantage claimed over Euclid. Factorwise certificates must include all factors and their exact product.
 
 ## Minimal registry and schema
 

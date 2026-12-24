@@ -2,11 +2,19 @@
 
 ## Interpolation derivation
 Write the survivor rectangle as A × B with sizes α=29−a and β=29−b, and diagonal hit sets C,D of sizes c,d. The line count 56 implies c+d=α+β−2. The polynomial
-P(X,Y)=∏_{t∈C}(X+Y−t)∏_{s∈D}(X+mY−s)
+
+$$
+P(X,Y)=\prod_{t\in C}(X+Y-t)\prod_{s\in D}(X+mY-s)
+$$
+
 vanishes on the rectangle iff the four families cover the plane.
 
-For a nonempty finite set A, let T_A(f)=Σ_{x∈A} f(x)/∏_{y∈A\{x}}(x−y). Lagrange interpolation, or partial fraction expansion of ∏(1−x t)^−1, gives T_A(X^j)=0 for j<α−1 and h_{j−(α−1)}(A) otherwise. The same is true for B. Consequently (T_A⊗T_B)(X^u Y^{w−u}P)=0 for every 0≤u≤w. Expanding P in elementary symmetric coefficients, only indices da+db+dc+dd=w survive. The coefficient contribution is
-(-1)^{dc+dd} [Z^{α−1−u+da}](Z+1)^{c−dc}(Z+m)^{d−dd} h_{da}(A)h_{db}(B)e_{dc}(C)e_{dd}(D).
+For a nonempty finite set A, let $`T_A(f)=\sum_{x\in A}\frac{f(x)}{\prod_{y\in A\setminus\{x\}}(x-y)}`$. Lagrange interpolation, or partial fraction expansion of ∏(1−x t)^−1, gives T_A(X^j)=0 for j<α−1 and h_{j−(α−1)}(A) otherwise. The same is true for B. Consequently (T_A⊗T_B)(X^u Y^{w−u}P)=0 for every 0≤u≤w. Expanding P in elementary symmetric coefficients, only indices da+db+dc+dd=w survive. The coefficient contribution is
+
+$$
+(-1)^{d_c+d_d}[Z^{\alpha-1-u+d_a}](Z+1)^{c-d_c}(Z+m)^{d-d_d}h_{d_a}(A)h_{d_b}(B)e_{d_c}(C)e_{d_d}(D).
+$$
+
 This is the candidate term formula; invalid degrees map to zero. Finite field interpolation is valid because roots are distinct and all denominators invertible. No need to claim the finite moment list is sufficient for coverage; it is necessary, which suffices for elimination. The five surviving root tuples are checked directly.
 
 ## Symmetry and recursion

@@ -10,7 +10,7 @@ For every nonnegative u,v, apply the necessary identity
 
     sum_(x in A,y in B) x^u y^v P(x,y)/(f'_A(x) f'_B(y)) = 0.
 
-By Lagrange interpolation, sum_(x in A) x^(alpha-1+k)/f'_A(x) equals the complete homogeneous symmetric polynomial h_k(A) for k>=0 and zero for -alpha+1<=k<0. This follows directly by the partial-fraction expansion of 1/f_A(z) at infinity. Write e_i for elementary symmetric coefficients, e_0=h_0=1, h_k=sum_{j=1}^k (-1)^(j+1)e_j h_(k-j), and all e_j beyond set size equal zero.
+By Lagrange interpolation, $\sum_{x\in A} x^{\alpha-1+k}/f_A^{\prime}(x)$ equals the complete homogeneous symmetric polynomial h_k(A) for k>=0 and zero for -alpha+1<=k<0. This follows directly by the partial-fraction expansion of 1/f_A(z) at infinity. Write e_i for elementary symmetric coefficients, e_0=h_0=1, $h_k=\sum_{j=1}^k(-1)^{j+1}e_j h_{k-j}$, and all e_j beyond set size equal zero.
 
 For w=u+v each equation is exactly the sum over nonnegative da+db+dc+dd=w of
 
@@ -18,7 +18,7 @@ For w=u+v each equation is exactly the sum over nonnegative da+db+dc+dd=w of
       * [X^(alpha-1-u+da) Y^(beta-1-v+db)]
          (X+Y)^(c-dc)(X+mY)^(d-dd).
 
-Note the sign h2=-e2, h3=e3, h4=e2^2-e4 (after centering), so w5 includes h5=e5-2e2e3; w7 includes h7=e7-2e2e5-2e3e4+3e2^2e3. This unified moment convolution includes all M2*M3 and M3*M4 interactions and avoids manually coding special-case mixed terms.
+Note the sign h2=-e2, h3=e3, h4=e2^2-e4 (after centering), so w5 includes h5=e5-2e2e3; w7 includes h7=e7-2e2e5-2e3e4+3e2^2e3. This unified moment convolution includes all $M_2M_3$ and $M_3M_4$ interactions and avoids manually coding special-case mixed terms.
 
 At fixed lower e coefficients, weight w is affine-linear in the e_w variables of the four sets, since one degree-w factor uses the entire weight. Solve each linear system over F29 exactly and enumerate every free parameter. Zero e2 is retained; the e2 vector is taken modulo actual simultaneous scaling t^2 for t in F29*, and e3 is taken modulo its t^3 action for the stabilizer of the chosen e2. This is legitimate because applying the same scaling to all four offset sets preserves vanishing on A×B and multiplies each e_w by t^w. At later weights there is no quotient.
 

@@ -4,7 +4,7 @@
 
 Reproduction: `python3 -B -O verify_q29.py`. Only Python stdlib. The explicit guard function remains effective under optimized Python. The census is generated from scratch from all positive line-count partitions of 56 with each count at most 28, with slopes 2..28; strict H-blindness is tested on each representative in the S4 orbit.
 
-Independent normalization: after permuting the four forms X, Y, X+Y, X+mY, let the first two forms be U,V. Write the third as lambda U+mu V and fourth as alpha U+beta V, with coefficients recovered by 2x2 determinants. The new coordinates X'=lambda U, Y'=mu V make the fourth slope beta*lambda/(alpha*mu). This independently reconstructs the S4 action instead of importing the author cross-ratio. Central coefficient computed directly by binomial convolution. Every cover witness is checked on all 841 grid points and has exactly 56 distinct lines with legal offsets in the four families; canonical orbit labels are recomputed.
+Independent normalization: after permuting the four forms X, Y, X+Y, X+mY, let the first two forms be U,V. Write the third as lambda U+mu V and fourth as alpha U+beta V, with coefficients recovered by 2x2 determinants. The new coordinates X'=lambda U, Y'=mu V make the fourth slope $\beta\lambda/(\alpha\mu)$. This independently reconstructs the S4 action instead of importing the author cross-ratio. Central coefficient computed directly by binomial convolution. Every cover witness is checked on all 841 grid points and has exactly 56 distinct lines with legal offsets in the four families; canonical orbit labels are recomputed.
 
 ## Observed results
 
