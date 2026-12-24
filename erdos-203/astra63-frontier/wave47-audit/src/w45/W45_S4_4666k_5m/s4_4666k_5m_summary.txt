@@ -1,0 +1,27 @@
+W45-S4 SUMMARY: 100% Unconditional All-Prime Closure of S_known < 0.95 in (4,666,666, 5,000,000] (P = 10,000,000)
+Slice total: 333334
+  n_ge100 (S_known >= 1.00):         185
+  n_in95_100 (S_known in [0.95, 1)): 194
+  S_known < 0.95:                    332955
+    n_stageA   (R_phi_AP):                   305160 (borderline >=0.99: 368, exact Fraction verified: bad=0, worst L=4959344 upper=1239835/1239836)
+    n_stageA2  (cap_ff<=30k + AP tail):       18164 (borderline >=0.99: 241, exact Fraction verified: bad=0, worst L=4910048 upper=1150768891/1150792500)
+    n_stageA2b (cap_ff<=30k + Phi_d<=60k):     5624 (borderline >=0.99: 4139, inline exact mpq_class verified ok=4139, bad=0, worst L=4944672 upper=4944671/4944672)
+    n_stageA2c (cap_ff<=30k + Phi_d<=120k):    2123 (borderline >=0.99: 1284, inline exact mpq_class verified ok=1284, bad=0, worst L=4672200 upper=116803/116805)
+    n_stageA2d (cap_ff<=30k + Phi_d<=240k):    1101 (borderline >=0.99: 792, inline exact mpq_class verified ok=792, bad=0, worst L=4896240 upper=2448119/2448120)
+    n_stageA2_total:                          27012
+    n_stageB   (Full GMP G_L):                  783 (c0: 196, c1: 196, c2: 196, c3: 195; closed=783, border=0, failed=0, has_r=254)
+Stage-B chunk worst cases (exact GMP mpq_class verified for all 783 items):
+  c0 [0,196):   max_sum L=4948560 S=0.9499159351 R=0.0000014146 sum=0.9499173497 exact_q=4700723/4948560 bits=683 nz=2 cap=2 | max_R L=4985760 exact_qR=1333/4985760 (R=0.0002673614) exact_q=4434721/4985760
+  c1 [196,392): max_sum L=4976640 S=0.9498659738 R=0.0000000000 sum=0.9498659738 exact_q=4727141/4976640 bits=651 nz=0 cap=0 | max_R L=4789620 exact_qR=83/4789620 (R=0.0000173291) exact_q=485257/532180
+  c2 [392,588): max_sum L=4701600 S=0.9426546282 R=0.0000000000 sum=0.9426546282 exact_q=886397/940320 bits=409 nz=0 cap=0 | max_R L=4827060 exact_qR=1/76620 (R=0.0000130514) exact_q=2151773/2413530
+  c3 [588,783): max_sum L=4960080 S=0.9127695521 R=0.0000002016 sum=0.9127697537 exact_q=1509137/1653360 bits=285 nz=1 cap=1 | max_R L=4825260 exact_qR=1/80421 (R=0.0000124346) exact_q=476419/536140
+Overall Stage-B extremes:
+  Worst Stage-B Fraction: L=4948560 exact_q=4700723/4948560 (~0.9499173497, S=1175179/1237140, R_ff=7/4948560 ~0.0000014146, bits=683, nz=2, cap=2)
+  Max Stage-B R_ff:       L=4985760 exact_qR=1333/4985760 (~0.0002673614, S=0.8892100703, exact_q=4434721/4985760, bits=780, nz=2, cap=2)
+Near boundary (|S-0.95|<=1e-4 or |S-1.0|<=1e-4): 1 (L=4948560, exact_S=1175179/1237140 ~0.949915935141, verified in lt95)
+Max S_known overall: L=4712400 S=1.2722039725
+Max S_known < 0.95:  L=4948560 S=0.9499159351
+Breaches: 0
+HOLD:     0
+Partition identity: 185 + 194 + 305160 + 27012 + 783 = 333334
+Erdos Problem #203 status: OPEN (RELEASE baselines untouched)

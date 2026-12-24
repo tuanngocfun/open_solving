@@ -1,0 +1,10449 @@
+{
+  "q": 29,
+  "N": 56,
+  "total_strictly_hblind_orbits": 562,
+  "even_rect_105_distinct_orbits": 98,
+  "w44_unexplained": 464,
+  "w44_killed": 266,
+  "w44_survivors": 198,
+  "w45_summary": {
+    "elim_a_odd_Mw_extended": 0,
+    "elim_b_m2_m4_pencil_and_roots": 11,
+    "elim_c_m4_m8": 1,
+    "elim_c_m3_m6": 0,
+    "remaining_open": 186
+  },
+  "stats": {
+    "total_w44_survivors": 198,
+    "all_odd_full_true": 119,
+    "all_odd_full_false": 79,
+    "active_null2_hist": {
+      "1": 150,
+      "2": 48
+    },
+    "full_null2_hist": {
+      "2": 104,
+      "1": 94
+    },
+    "category_counts": {
+      "a_odd_Mw_killed_extended": 0,
+      "b_m2_m4_zero_valid_lines": 11,
+      "b_m2_m4_all_lines_blocked_by_roots": 0,
+      "b_m2_m4_forced_e2_zero_by_null0": 0,
+      "c_m4_m8_killed": 1,
+      "c_m3_m6_killed": 0,
+      "d_open_with_odd_deficit": 79,
+      "d_open_with_valid_m2_m4_lines": 106,
+      "d_open_e2_zero_and_m4_m8_survives": 1
+    }
+  },
+  "new_2x_odd_d1_family_witnesses": [
+    {
+      "t": 1,
+      "alpha_beta_c_d_m": [
+        2,
+        3,
+        2,
+        1,
+        14
+      ],
+      "canon": [
+        27,
+        26,
+        2,
+        1,
+        14
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 2,
+      "alpha_beta_c_d_m": [
+        2,
+        5,
+        4,
+        1,
+        7
+      ],
+      "canon": [
+        27,
+        24,
+        4,
+        1,
+        7
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 3,
+      "alpha_beta_c_d_m": [
+        2,
+        7,
+        6,
+        1,
+        24
+      ],
+      "canon": [
+        27,
+        22,
+        6,
+        1,
+        24
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 4,
+      "alpha_beta_c_d_m": [
+        2,
+        9,
+        8,
+        1,
+        18
+      ],
+      "canon": [
+        27,
+        20,
+        8,
+        1,
+        18
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 5,
+      "alpha_beta_c_d_m": [
+        2,
+        11,
+        10,
+        1,
+        26
+      ],
+      "canon": [
+        27,
+        18,
+        10,
+        1,
+        26
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 6,
+      "alpha_beta_c_d_m": [
+        2,
+        13,
+        12,
+        1,
+        12
+      ],
+      "canon": [
+        27,
+        16,
+        12,
+        1,
+        12
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 7,
+      "alpha_beta_c_d_m": [
+        2,
+        15,
+        14,
+        1,
+        2
+      ],
+      "canon": [
+        27,
+        14,
+        14,
+        1,
+        2
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": true,
+      "in_198_w44_survivors": false
+    },
+    {
+      "t": 8,
+      "alpha_beta_c_d_m": [
+        2,
+        17,
+        16,
+        1,
+        9
+      ],
+      "canon": [
+        27,
+        16,
+        12,
+        1,
+        12
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 9,
+      "alpha_beta_c_d_m": [
+        2,
+        19,
+        18,
+        1,
+        8
+      ],
+      "canon": [
+        27,
+        18,
+        10,
+        1,
+        26
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 10,
+      "alpha_beta_c_d_m": [
+        2,
+        21,
+        20,
+        1,
+        13
+      ],
+      "canon": [
+        27,
+        20,
+        8,
+        1,
+        18
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 11,
+      "alpha_beta_c_d_m": [
+        2,
+        23,
+        22,
+        1,
+        25
+      ],
+      "canon": [
+        27,
+        22,
+        6,
+        1,
+        24
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 12,
+      "alpha_beta_c_d_m": [
+        2,
+        25,
+        24,
+        1,
+        6
+      ],
+      "canon": [
+        27,
+        24,
+        4,
+        1,
+        7
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    },
+    {
+      "t": 13,
+      "alpha_beta_c_d_m": [
+        2,
+        27,
+        26,
+        1,
+        10
+      ],
+      "canon": [
+        27,
+        26,
+        2,
+        1,
+        14
+      ],
+      "covered": 841,
+      "N": 56,
+      "in_105_even_rects": false,
+      "in_198_w44_survivors": true
+    }
+  ],
+  "extra_2xk_single_cycle_witnesses_in_198": [
+    {
+      "canon": [
+        27,
+        25,
+        3,
+        1,
+        19
+      ],
+      "perm": [
+        27,
+        25,
+        3,
+        1,
+        19
+      ],
+      "alpha_beta_c_d": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        24,
+        3,
+        2,
+        9
+      ],
+      "perm": [
+        27,
+        24,
+        2,
+        3,
+        13
+      ],
+      "alpha_beta_c_d": [
+        2,
+        5,
+        2,
+        3
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        23,
+        5,
+        1,
+        23
+      ],
+      "perm": [
+        27,
+        23,
+        5,
+        1,
+        23
+      ],
+      "alpha_beta_c_d": [
+        2,
+        6,
+        5,
+        1
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        23,
+        4,
+        2,
+        14
+      ],
+      "perm": [
+        27,
+        4,
+        2,
+        23,
+        3
+      ],
+      "alpha_beta_c_d": [
+        2,
+        25,
+        2,
+        23
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        22,
+        5,
+        2,
+        17
+      ],
+      "perm": [
+        27,
+        22,
+        2,
+        5,
+        12
+      ],
+      "alpha_beta_c_d": [
+        2,
+        7,
+        2,
+        5
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        22,
+        4,
+        3,
+        21
+      ],
+      "perm": [
+        27,
+        22,
+        3,
+        4,
+        18
+      ],
+      "alpha_beta_c_d": [
+        2,
+        7,
+        3,
+        4
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        21,
+        7,
+        1,
+        4
+      ],
+      "perm": [
+        27,
+        21,
+        7,
+        1,
+        4
+      ],
+      "alpha_beta_c_d": [
+        2,
+        8,
+        7,
+        1
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        21,
+        6,
+        2,
+        19
+      ],
+      "perm": [
+        27,
+        6,
+        21,
+        2,
+        22
+      ],
+      "alpha_beta_c_d": [
+        2,
+        23,
+        21,
+        2
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        21,
+        5,
+        3,
+        11
+      ],
+      "perm": [
+        27,
+        21,
+        3,
+        5,
+        8
+      ],
+      "alpha_beta_c_d": [
+        2,
+        8,
+        3,
+        5
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        20,
+        7,
+        2,
+        8
+      ],
+      "perm": [
+        27,
+        20,
+        7,
+        2,
+        8
+      ],
+      "alpha_beta_c_d": [
+        2,
+        9,
+        7,
+        2
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        20,
+        6,
+        3,
+        14
+      ],
+      "perm": [
+        27,
+        6,
+        3,
+        20,
+        3
+      ],
+      "alpha_beta_c_d": [
+        2,
+        23,
+        3,
+        20
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        20,
+        5,
+        4,
+        5
+      ],
+      "perm": [
+        27,
+        20,
+        4,
+        5,
+        6
+      ],
+      "alpha_beta_c_d": [
+        2,
+        9,
+        4,
+        5
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        19,
+        9,
+        1,
+        16
+      ],
+      "perm": [
+        27,
+        19,
+        1,
+        9,
+        20
+      ],
+      "alpha_beta_c_d": [
+        2,
+        10,
+        1,
+        9
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        19,
+        8,
+        2,
+        7
+      ],
+      "perm": [
+        27,
+        8,
+        19,
+        2,
+        6
+      ],
+      "alpha_beta_c_d": [
+        2,
+        21,
+        19,
+        2
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        19,
+        7,
+        3,
+        12
+      ],
+      "perm": [
+        27,
+        19,
+        7,
+        3,
+        12
+      ],
+      "alpha_beta_c_d": [
+        2,
+        10,
+        7,
+        3
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        18,
+        9,
+        2,
+        3
+      ],
+      "perm": [
+        27,
+        18,
+        9,
+        2,
+        3
+      ],
+      "alpha_beta_c_d": [
+        2,
+        11,
+        9,
+        2
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        18,
+        8,
+        3,
+        25
+      ],
+      "perm": [
+        27,
+        18,
+        8,
+        3,
+        25
+      ],
+      "alpha_beta_c_d": [
+        2,
+        11,
+        8,
+        3
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        18,
+        7,
+        4,
+        16
+      ],
+      "perm": [
+        27,
+        18,
+        4,
+        7,
+        20
+      ],
+      "alpha_beta_c_d": [
+        2,
+        11,
+        4,
+        7
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        18,
+        6,
+        5,
+        4
+      ],
+      "perm": [
+        27,
+        18,
+        6,
+        5,
+        4
+      ],
+      "alpha_beta_c_d": [
+        2,
+        11,
+        6,
+        5
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        17,
+        11,
+        1,
+        21
+      ],
+      "perm": [
+        27,
+        11,
+        17,
+        1,
+        17
+      ],
+      "alpha_beta_c_d": [
+        2,
+        18,
+        17,
+        1
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        17,
+        10,
+        2,
+        23
+      ],
+      "perm": [
+        27,
+        10,
+        2,
+        17,
+        6
+      ],
+      "alpha_beta_c_d": [
+        2,
+        19,
+        2,
+        17
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        17,
+        9,
+        3,
+        19
+      ],
+      "perm": [
+        27,
+        9,
+        17,
+        3,
+        22
+      ],
+      "alpha_beta_c_d": [
+        2,
+        20,
+        17,
+        3
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        17,
+        8,
+        4,
+        14
+      ],
+      "perm": [
+        27,
+        8,
+        17,
+        4,
+        10
+      ],
+      "alpha_beta_c_d": [
+        2,
+        21,
+        17,
+        4
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        17,
+        7,
+        5,
+        20
+      ],
+      "perm": [
+        27,
+        17,
+        7,
+        5,
+        20
+      ],
+      "alpha_beta_c_d": [
+        2,
+        12,
+        7,
+        5
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        16,
+        11,
+        2,
+        13
+      ],
+      "perm": [
+        27,
+        16,
+        11,
+        2,
+        13
+      ],
+      "alpha_beta_c_d": [
+        2,
+        13,
+        11,
+        2
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        16,
+        10,
+        3,
+        20
+      ],
+      "perm": [
+        27,
+        16,
+        10,
+        3,
+        20
+      ],
+      "alpha_beta_c_d": [
+        2,
+        13,
+        10,
+        3
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        16,
+        9,
+        4,
+        6
+      ],
+      "perm": [
+        27,
+        16,
+        9,
+        4,
+        6
+      ],
+      "alpha_beta_c_d": [
+        2,
+        13,
+        9,
+        4
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        16,
+        8,
+        5,
+        3
+      ],
+      "perm": [
+        27,
+        16,
+        5,
+        8,
+        10
+      ],
+      "alpha_beta_c_d": [
+        2,
+        13,
+        5,
+        8
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        15,
+        13,
+        1,
+        20
+      ],
+      "perm": [
+        27,
+        13,
+        1,
+        15,
+        14
+      ],
+      "alpha_beta_c_d": [
+        2,
+        16,
+        1,
+        15
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        15,
+        12,
+        2,
+        24
+      ],
+      "perm": [
+        27,
+        12,
+        15,
+        2,
+        25
+      ],
+      "alpha_beta_c_d": [
+        2,
+        17,
+        15,
+        2
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        15,
+        11,
+        3,
+        5
+      ],
+      "perm": [
+        27,
+        15,
+        11,
+        3,
+        5
+      ],
+      "alpha_beta_c_d": [
+        2,
+        14,
+        11,
+        3
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        15,
+        9,
+        5,
+        22
+      ],
+      "perm": [
+        27,
+        15,
+        5,
+        9,
+        4
+      ],
+      "alpha_beta_c_d": [
+        2,
+        14,
+        5,
+        9
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        14,
+        13,
+        2,
+        11
+      ],
+      "perm": [
+        27,
+        14,
+        13,
+        2,
+        11
+      ],
+      "alpha_beta_c_d": [
+        2,
+        15,
+        13,
+        2
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        14,
+        12,
+        3,
+        7
+      ],
+      "perm": [
+        27,
+        12,
+        3,
+        14,
+        5
+      ],
+      "alpha_beta_c_d": [
+        2,
+        17,
+        3,
+        14
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        14,
+        10,
+        5,
+        14
+      ],
+      "perm": [
+        27,
+        10,
+        14,
+        5,
+        10
+      ],
+      "alpha_beta_c_d": [
+        2,
+        19,
+        14,
+        5
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        14,
+        8,
+        7,
+        10
+      ],
+      "perm": [
+        27,
+        14,
+        7,
+        8,
+        3
+      ],
+      "alpha_beta_c_d": [
+        2,
+        15,
+        7,
+        8
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        13,
+        12,
+        4,
+        19
+      ],
+      "perm": [
+        27,
+        12,
+        13,
+        4,
+        22
+      ],
+      "alpha_beta_c_d": [
+        2,
+        17,
+        13,
+        4
+      ],
+      "covered": 841,
+      "N": 56
+    },
+    {
+      "canon": [
+        27,
+        12,
+        11,
+        6,
+        10
+      ],
+      "perm": [
+        27,
+        12,
+        11,
+        6,
+        10
+      ],
+      "alpha_beta_c_d": [
+        2,
+        17,
+        11,
+        6
+      ],
+      "covered": 841,
+      "N": 56
+    }
+  ],
+  "elapsed_seconds": 1.952,
+  "orbit_records": [
+    {
+      "canon": [
+        27,
+        26,
+        2,
+        1,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        3,
+        2,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [],
+      "rk4_active": 0,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            1,
+            4,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        25,
+        3,
+        1,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1
+      ],
+      "rk4_active": 1,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            22,
+            17,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        24,
+        4,
+        1,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        5,
+        4,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        24,
+        3,
+        2,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        5,
+        3,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1
+      ],
+      "rk4_active": 1,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "2/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 2,
+      "m2_m4_valid_lines_after_roots": 2,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            13
+          ],
+          "e2": [
+            1,
+            5,
+            1,
+            13
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            22
+          ],
+          "e2": [
+            22,
+            17,
+            1,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        23,
+        5,
+        1,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        6,
+        5,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            16,
+            9,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        23,
+        4,
+        2,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        6,
+        4,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            0,
+            1
+          ],
+          "e2": [
+            25,
+            9,
+            0,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            3
+          ],
+          "e2": [
+            3,
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            4
+          ],
+          "e2": [
+            28,
+            11,
+            1,
+            4
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            5
+          ],
+          "e2": [
+            24,
+            20,
+            1,
+            5
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            6
+          ],
+          "e2": [
+            20,
+            0,
+            1,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        22,
+        6,
+        1,
+        24
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        7,
+        6,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            5,
+            19,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        22,
+        5,
+        2,
+        17
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        7,
+        5,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            0,
+            1
+          ],
+          "e2": [
+            13,
+            4,
+            0,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            1
+          ],
+          "e2": [
+            24,
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            2
+          ],
+          "e2": [
+            8,
+            11,
+            1,
+            2
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            3
+          ],
+          "e2": [
+            21,
+            15,
+            1,
+            3
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            4
+          ],
+          "e2": [
+            5,
+            19,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        22,
+        4,
+        3,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        7,
+        4,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        21,
+        7,
+        1,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        8,
+        7,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            14,
+            16,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        21,
+        6,
+        2,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        8,
+        6,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            0,
+            1
+          ],
+          "e2": [
+            22,
+            12,
+            0,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            1
+          ],
+          "e2": [
+            4,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            2
+          ],
+          "e2": [
+            26,
+            12,
+            1,
+            2
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            3
+          ],
+          "e2": [
+            19,
+            24,
+            1,
+            3
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            5
+          ],
+          "e2": [
+            5,
+            19,
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        21,
+        5,
+        3,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        8,
+        5,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        20,
+        8,
+        1,
+        18
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        9,
+        8,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            19,
+            18,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        20,
+        7,
+        2,
+        8
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        9,
+        7,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            3
+          ],
+          "e2": [
+            19,
+            18,
+            1,
+            3
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            7
+          ],
+          "e2": [
+            4,
+            12,
+            1,
+            7
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            11
+          ],
+          "e2": [
+            18,
+            6,
+            1,
+            11
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            13
+          ],
+          "e2": [
+            25,
+            3,
+            1,
+            13
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            14
+          ],
+          "e2": [
+            14,
+            16,
+            1,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        20,
+        6,
+        3,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        9,
+        6,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        20,
+        5,
+        4,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        9,
+        5,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        19,
+        9,
+        1,
+        16
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        10,
+        9,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            22,
+            5,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        19,
+        8,
+        2,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        10,
+        8,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            0,
+            1
+          ],
+          "e2": [
+            20,
+            10,
+            0,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            1
+          ],
+          "e2": [
+            7,
+            12,
+            1,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            2
+          ],
+          "e2": [
+            27,
+            22,
+            1,
+            2
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            3
+          ],
+          "e2": [
+            18,
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            4
+          ],
+          "e2": [
+            9,
+            13,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        19,
+        7,
+        3,
+        12
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        10,
+        7,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        19,
+        6,
+        4,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        10,
+        6,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        18,
+        10,
+        1,
+        26
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        11,
+        10,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            16,
+            11,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        18,
+        9,
+        2,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        11,
+        9,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            0,
+            1
+          ],
+          "e2": [
+            4,
+            25,
+            0,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            1
+          ],
+          "e2": [
+            25,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            6
+          ],
+          "e2": [
+            16,
+            11,
+            1,
+            6
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            7
+          ],
+          "e2": [
+            20,
+            7,
+            1,
+            7
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            9
+          ],
+          "e2": [
+            28,
+            28,
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        18,
+        8,
+        3,
+        25
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        11,
+        8,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        18,
+        7,
+        4,
+        16
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        11,
+        7,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        18,
+        6,
+        5,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        11,
+        6,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        17,
+        11,
+        1,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        12,
+        11,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            12,
+            10,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        17,
+        10,
+        2,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        12,
+        10,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            1
+          ],
+          "e2": [
+            23,
+            20,
+            1,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            5
+          ],
+          "e2": [
+            25,
+            6,
+            1,
+            5
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            8
+          ],
+          "e2": [
+            12,
+            10,
+            1,
+            8
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            12
+          ],
+          "e2": [
+            14,
+            25,
+            1,
+            12
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            14
+          ],
+          "e2": [
+            15,
+            18,
+            1,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        17,
+        9,
+        3,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        12,
+        9,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        17,
+        8,
+        4,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        12,
+        8,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        17,
+        7,
+        5,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        12,
+        7,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        16,
+        12,
+        1,
+        12
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        13,
+        12,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            7,
+            25,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        16,
+        11,
+        2,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        13,
+        11,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            2
+          ],
+          "e2": [
+            17,
+            24,
+            1,
+            2
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            3
+          ],
+          "e2": [
+            2,
+            11,
+            1,
+            3
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            4
+          ],
+          "e2": [
+            16,
+            27,
+            1,
+            4
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            5
+          ],
+          "e2": [
+            1,
+            14,
+            1,
+            5
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            8
+          ],
+          "e2": [
+            14,
+            4,
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        16,
+        10,
+        3,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        13,
+        10,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        16,
+        9,
+        4,
+        6
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        13,
+        9,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        16,
+        8,
+        5,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        13,
+        8,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        16,
+        7,
+        6,
+        24
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        13,
+        7,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        15,
+        13,
+        1,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        14,
+        13,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            20,
+            23,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        15,
+        12,
+        2,
+        24
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        14,
+        12,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            1
+          ],
+          "e2": [
+            28,
+            24,
+            1,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            2
+          ],
+          "e2": [
+            10,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            3
+          ],
+          "e2": [
+            21,
+            5,
+            1,
+            3
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            6
+          ],
+          "e2": [
+            25,
+            20,
+            1,
+            6
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            7
+          ],
+          "e2": [
+            7,
+            25,
+            1,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        15,
+        11,
+        3,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        14,
+        11,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        15,
+        10,
+        4,
+        17
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        14,
+        10,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        15,
+        9,
+        5,
+        22
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        14,
+        9,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        15,
+        8,
+        6,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        14,
+        8,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        14,
+        13,
+        2,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        15,
+        13,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "14/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 30,
+      "m2_m4_valid_lines_after_roots": 14,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            1
+          ],
+          "e2": [
+            13,
+            10,
+            1,
+            1
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            2
+          ],
+          "e2": [
+            21,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            5
+          ],
+          "e2": [
+            16,
+            28,
+            1,
+            5
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            6
+          ],
+          "e2": [
+            24,
+            18,
+            1,
+            6
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            8
+          ],
+          "e2": [
+            11,
+            27,
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        27,
+        14,
+        12,
+        3,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        15,
+        12,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        14,
+        11,
+        4,
+        26
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        15,
+        11,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        14,
+        10,
+        5,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        15,
+        10,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        14,
+        9,
+        6,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        15,
+        9,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        14,
+        8,
+        7,
+        10
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        15,
+        8,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1,
+        "7": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5, 7]"
+    },
+    {
+      "canon": [
+        27,
+        13,
+        12,
+        4,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        16,
+        12,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        27,
+        13,
+        11,
+        5,
+        18
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        16,
+        11,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        13,
+        10,
+        6,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        16,
+        10,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        13,
+        9,
+        7,
+        25
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        16,
+        9,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1,
+        "7": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5, 7]"
+    },
+    {
+      "canon": [
+        27,
+        12,
+        11,
+        6,
+        10
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        17,
+        11,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5]"
+    },
+    {
+      "canon": [
+        27,
+        12,
+        10,
+        7,
+        8
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        17,
+        10,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1,
+        "7": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5, 7]"
+    },
+    {
+      "canon": [
+        27,
+        12,
+        9,
+        8,
+        12
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        17,
+        9,
+        8
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1,
+        "7": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5, 7]"
+    },
+    {
+      "canon": [
+        27,
+        11,
+        10,
+        8,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        2,
+        18,
+        10,
+        8
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1,
+        "5": 1,
+        "7": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3, 5, 7]"
+    },
+    {
+      "canon": [
+        26,
+        25,
+        4,
+        1,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        4,
+        4,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            12,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        25,
+        3,
+        2,
+        6
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        4,
+        3,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1
+      ],
+      "rk4_active": 1,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        25,
+        3,
+        2,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        4,
+        3,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1
+      ],
+      "rk4_active": 1,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        24,
+        5,
+        1,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        5,
+        5,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            6,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        24,
+        3,
+        3,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        5,
+        3,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1
+      ],
+      "rk4_active": 1,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        23,
+        6,
+        1,
+        17
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        6,
+        6,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            20,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        22,
+        7,
+        1,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        7,
+        7,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            27,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        22,
+        4,
+        4,
+        16
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        7,
+        4,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        21,
+        8,
+        1,
+        8
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        8,
+        8,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            18,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        21,
+        7,
+        2,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        8,
+        7,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        21,
+        7,
+        2,
+        6
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        8,
+        7,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        21,
+        6,
+        3,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        8,
+        6,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        21,
+        6,
+        3,
+        28
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        8,
+        6,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        20,
+        9,
+        1,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        9,
+        9,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        20,
+        8,
+        2,
+        2
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        9,
+        8,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        20,
+        8,
+        2,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        9,
+        8,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            4,
+            2,
+            27,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        20,
+        6,
+        4,
+        15
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        9,
+        6,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        20,
+        6,
+        4,
+        24
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        9,
+        6,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        20,
+        5,
+        5,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        9,
+        5,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        19,
+        10,
+        1,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        10,
+        10,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            6,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        19,
+        9,
+        2,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        10,
+        9,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        19,
+        9,
+        2,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        10,
+        9,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        18,
+        11,
+        1,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        11,
+        11,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            19,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        18,
+        9,
+        3,
+        8
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        11,
+        9,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        18,
+        9,
+        3,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        11,
+        9,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        18,
+        8,
+        4,
+        15
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        18,
+        8,
+        4,
+        17
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        17,
+        12,
+        1,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        12,
+        12,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            28,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        17,
+        8,
+        5,
+        18
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        12,
+        8,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        17,
+        8,
+        5,
+        22
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        12,
+        8,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        16,
+        13,
+        1,
+        24
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        13,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            22,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        16,
+        12,
+        2,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        12,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        16,
+        12,
+        2,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        12,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        16,
+        11,
+        3,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        11,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        16,
+        11,
+        3,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        11,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        16,
+        9,
+        5,
+        10
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        9,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        16,
+        9,
+        5,
+        25
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        9,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        16,
+        7,
+        7,
+        2
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        13,
+        7,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        15,
+        14,
+        1,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        14,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            6,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        26,
+        15,
+        13,
+        2,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        13,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        15,
+        13,
+        2,
+        27
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        13,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "ELIM_B_M2M4",
+      "reason": "e2=0 forced; impossible for distinct set of size in [3, 2]",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true
+    },
+    {
+      "canon": [
+        26,
+        15,
+        11,
+        4,
+        16
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        11,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        15,
+        11,
+        4,
+        18
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        11,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        15,
+        10,
+        5,
+        2
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        10,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        15,
+        10,
+        5,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        10,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        15,
+        8,
+        7,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        8,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        15,
+        8,
+        7,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        14,
+        8,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        13,
+        3,
+        6
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        13,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        13,
+        3,
+        8
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        13,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2
+      ],
+      "rk4_active": 2,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        12,
+        4,
+        25
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        12,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        12,
+        4,
+        27
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        12,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        11,
+        5,
+        6
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        11,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        11,
+        5,
+        22
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        11,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        10,
+        6,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        10,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        14,
+        10,
+        6,
+        28
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        15,
+        10,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        13,
+        13,
+        4,
+        17
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        16,
+        13,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        12,
+        12,
+        6,
+        24
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        17,
+        12,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        12,
+        11,
+        7,
+        18
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        17,
+        11,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        12,
+        11,
+        7,
+        27
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        17,
+        11,
+        7
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        11,
+        10,
+        9,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        18,
+        10,
+        9
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        26,
+        11,
+        10,
+        9,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        3,
+        18,
+        10,
+        9
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        25,
+        25,
+        4,
+        2,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        4,
+        4,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            16,
+            25,
+            13,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        24,
+        6,
+        1,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        5,
+        6,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            21,
+            13,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        23,
+        7,
+        1,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        6,
+        7,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            24,
+            26,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        22,
+        8,
+        1,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        7,
+        8,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            16,
+            20,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        22,
+        7,
+        2,
+        28
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        7,
+        7,
+        2
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            5,
+            14,
+            21,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        22,
+        5,
+        4,
+        25
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        7,
+        5,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            10,
+            7,
+            27,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        21,
+        9,
+        1,
+        12
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        8,
+        9,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            17,
+            21,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        20,
+        10,
+        1,
+        25
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        9,
+        10,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            15,
+            6,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        20,
+        7,
+        4,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        9,
+        7,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            12,
+            14,
+            24,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        19,
+        11,
+        1,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        10,
+        11,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            4,
+            8,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        19,
+        8,
+        4,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        10,
+        8,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            4,
+            12,
+            21,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        19,
+        6,
+        6,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        10,
+        6,
+        6
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            24,
+            20,
+            23,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        18,
+        12,
+        1,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        11,
+        12,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            12,
+            3,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        18,
+        9,
+        4,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            11,
+            12,
+            24,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        18,
+        9,
+        4,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            5,
+            23,
+            20,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        18,
+        9,
+        4,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            12,
+            7,
+            8,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        17,
+        13,
+        1,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        12,
+        13,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            26,
+            7,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        17,
+        8,
+        6,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        12,
+        8,
+        6
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            8,
+            1,
+            18,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        16,
+        14,
+        1,
+        7
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        13,
+        14,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            15,
+            24,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        16,
+        9,
+        6,
+        27
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        13,
+        9,
+        6
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            26,
+            11,
+            7,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        15,
+        11,
+        5,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        14,
+        11,
+        5
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            25,
+            22,
+            13,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        15,
+        9,
+        7,
+        15
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        14,
+        9,
+        7
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            12,
+            9,
+            9,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        15,
+        8,
+        8,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        14,
+        8,
+        8
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            13,
+            13,
+            7,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        14,
+        13,
+        4,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        15,
+        13,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            14,
+            17,
+            26,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        14,
+        12,
+        5,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        15,
+        12,
+        5
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            14,
+            2,
+            21,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        14,
+        12,
+        5,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        15,
+        12,
+        5
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            26,
+            27,
+            11,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        14,
+        12,
+        5,
+        28
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        15,
+        12,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        25,
+        14,
+        10,
+        7,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        15,
+        10,
+        7
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            5,
+            10,
+            19,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        13,
+        12,
+        6,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        16,
+        12,
+        6
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            8,
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        13,
+        11,
+        7,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        16,
+        11,
+        7
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            21,
+            5,
+            6,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        13,
+        10,
+        8,
+        2
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        16,
+        10,
+        8
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            10,
+            19,
+            8,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        13,
+        10,
+        8,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        16,
+        10,
+        8
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            13,
+            8,
+            4,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        13,
+        10,
+        8,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        16,
+        10,
+        8
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            28,
+            3,
+            24,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        13,
+        9,
+        9,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        16,
+        9,
+        9
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            5,
+            15,
+            16,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        12,
+        11,
+        8,
+        26
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        17,
+        11,
+        8
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            12,
+            9,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        12,
+        10,
+        9,
+        22
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        17,
+        10,
+        9
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            24,
+            16,
+            24,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        11,
+        11,
+        9,
+        10
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        18,
+        11,
+        9
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            27,
+            4,
+            22,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        25,
+        11,
+        10,
+        10,
+        8
+      ],
+      "sizes_alpha_beta_c_d": [
+        4,
+        18,
+        10,
+        10
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            17,
+            1,
+            18,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        23,
+        8,
+        1,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        6,
+        8,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            3,
+            27,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        22,
+        9,
+        1,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        7,
+        9,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            5,
+            14,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        22,
+        5,
+        5,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        7,
+        5,
+        5
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        24,
+        21,
+        10,
+        1,
+        16
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        8,
+        10,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            1,
+            10,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        21,
+        6,
+        5,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        8,
+        6,
+        5
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "2/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 2,
+      "m2_m4_valid_lines_after_roots": 2,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            2
+          ],
+          "e2": [
+            20,
+            6,
+            1,
+            2
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            27
+          ],
+          "e2": [
+            12,
+            16,
+            1,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        20,
+        11,
+        1,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        9,
+        11,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            8,
+            19,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        20,
+        7,
+        5,
+        16
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        9,
+        7,
+        5
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            26,
+            6,
+            16,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        19,
+        12,
+        1,
+        6
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        10,
+        12,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            24,
+            24,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        18,
+        13,
+        1,
+        17
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        11,
+        13,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            23,
+            21,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        17,
+        14,
+        1,
+        26
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        12,
+        14,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            1,
+            23,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        16,
+        15,
+        1,
+        19
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        13,
+        15,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            28,
+            5,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        15,
+        10,
+        7,
+        28
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        14,
+        10,
+        7
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            19,
+            17,
+            27,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        24,
+        13,
+        13,
+        6,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        16,
+        13,
+        6
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        24,
+        13,
+        10,
+        9,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        5,
+        16,
+        10,
+        9
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            18,
+            19,
+            17,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        23,
+        6,
+        4,
+        23
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        23,
+        22,
+        10,
+        1,
+        4
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        7,
+        10,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            9,
+            26,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        22,
+        7,
+        4,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        7,
+        7,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "ELIM_C_M4M8",
+      "reason": "e2=e4=0 forced; impossible for set size in [4]",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true,
+      "m4_m8_total_lines": 0,
+      "m4_m8_valid_lines": 0,
+      "e4_forced_zero": true
+    },
+    {
+      "canon": [
+        23,
+        21,
+        11,
+        1,
+        20
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        8,
+        11,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            14,
+            22,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        21,
+        8,
+        4,
+        16
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        8,
+        8,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            22,
+            8,
+            13,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        20,
+        12,
+        1,
+        3
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        9,
+        12,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            13,
+            28,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        19,
+        13,
+        1,
+        22
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        10,
+        13,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            4,
+            23,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        18,
+        14,
+        1,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        11,
+        14,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            9,
+            11,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        17,
+        15,
+        1,
+        18
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        12,
+        15,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            20,
+            6,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        23,
+        16,
+        14,
+        3,
+        28
+      ],
+      "sizes_alpha_beta_c_d": [
+        6,
+        13,
+        14,
+        3
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        22,
+        21,
+        12,
+        1,
+        24
+      ],
+      "sizes_alpha_beta_c_d": [
+        7,
+        8,
+        12,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            15,
+            8,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        22,
+        20,
+        13,
+        1,
+        21
+      ],
+      "sizes_alpha_beta_c_d": [
+        7,
+        9,
+        13,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            18,
+            22,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        22,
+        19,
+        14,
+        1,
+        9
+      ],
+      "sizes_alpha_beta_c_d": [
+        7,
+        10,
+        14,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            26,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        22,
+        18,
+        15,
+        1,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        7,
+        11,
+        15,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            3,
+            18,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        22,
+        17,
+        16,
+        1,
+        10
+      ],
+      "sizes_alpha_beta_c_d": [
+        7,
+        12,
+        16,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            11,
+            22,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        22,
+        15,
+        15,
+        4,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        7,
+        14,
+        15,
+        4
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        22,
+        14,
+        11,
+        9,
+        2
+      ],
+      "sizes_alpha_beta_c_d": [
+        7,
+        15,
+        11,
+        9
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            25,
+            21,
+            23,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        21,
+        20,
+        14,
+        1,
+        10
+      ],
+      "sizes_alpha_beta_c_d": [
+        8,
+        9,
+        14,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            10,
+            6,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        21,
+        19,
+        15,
+        1,
+        25
+      ],
+      "sizes_alpha_beta_c_d": [
+        8,
+        10,
+        15,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            19,
+            28,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        21,
+        18,
+        16,
+        1,
+        8
+      ],
+      "sizes_alpha_beta_c_d": [
+        8,
+        11,
+        16,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            2,
+            8,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        21,
+        18,
+        13,
+        4,
+        28
+      ],
+      "sizes_alpha_beta_c_d": [
+        8,
+        11,
+        13,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            3,
+            20,
+            13,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        21,
+        14,
+        12,
+        9,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        8,
+        15,
+        12,
+        9
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "2/30 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 2,
+      "m2_m4_valid_lines_after_roots": 2,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1,
+            24
+          ],
+          "e2": [
+            4,
+            20,
+            1,
+            24
+          ]
+        },
+        {
+          "coeffs": [
+            1,
+            25
+          ],
+          "e2": [
+            5,
+            4,
+            1,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        20,
+        19,
+        16,
+        1,
+        12
+      ],
+      "sizes_alpha_beta_c_d": [
+        9,
+        10,
+        16,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            7,
+            6,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        20,
+        18,
+        17,
+        1,
+        5
+      ],
+      "sizes_alpha_beta_c_d": [
+        9,
+        11,
+        17,
+        1
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2
+      ],
+      "rk2_active": 2,
+      "null2_active": 1,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2
+      ],
+      "rk4_active": 3,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            1,
+            26,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        19,
+        18,
+        15,
+        4,
+        14
+      ],
+      "sizes_alpha_beta_c_d": [
+        10,
+        11,
+        15,
+        4
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            19,
+            5,
+            6,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        19,
+        17,
+        14,
+        6,
+        2
+      ],
+      "sizes_alpha_beta_c_d": [
+        10,
+        12,
+        14,
+        6
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_M2M4_LIVE",
+      "reason": "1/1 M2->M4 projective lines survive",
+      "m2_m4_total_lines": 1,
+      "m2_m4_valid_lines": 1,
+      "m2_m4_valid_lines_after_roots": 1,
+      "e2_forced_zero": false,
+      "sample_valid_e2_lines": [
+        {
+          "coeffs": [
+            1
+          ],
+          "e2": [
+            6,
+            20,
+            25,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "canon": [
+        19,
+        16,
+        14,
+        7,
+        13
+      ],
+      "sizes_alpha_beta_c_d": [
+        10,
+        13,
+        14,
+        7
+      ],
+      "all_odd_full": true,
+      "odd_deficits": {},
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 2,
+      "null2_active": 2,
+      "null2_full": 2,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_E2_E4_ZERO",
+      "reason": "e2=0, e4=0 forced; higher weights needed",
+      "m2_m4_total_lines": 30,
+      "m2_m4_valid_lines": 0,
+      "m2_m4_valid_lines_after_roots": 0,
+      "e2_forced_zero": true,
+      "m4_m8_total_lines": 0,
+      "m4_m8_valid_lines": 0,
+      "e4_forced_zero": true
+    },
+    {
+      "canon": [
+        19,
+        14,
+        13,
+        10,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        10,
+        15,
+        13,
+        10
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    },
+    {
+      "canon": [
+        18,
+        15,
+        14,
+        9,
+        11
+      ],
+      "sizes_alpha_beta_c_d": [
+        11,
+        14,
+        14,
+        9
+      ],
+      "all_odd_full": false,
+      "odd_deficits": {
+        "3": 1
+      },
+      "active_cols2": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk2_active": 3,
+      "null2_active": 1,
+      "null2_full": 1,
+      "active_cols4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rk4_active": 4,
+      "status": "OPEN_ODD_DEFICIT",
+      "reason": "odd M_w deficits at [3]"
+    }
+  ]
+}

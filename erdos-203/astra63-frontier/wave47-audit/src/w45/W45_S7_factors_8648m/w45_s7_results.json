@@ -1,0 +1,280 @@
+{
+  "wave": "W45-S7",
+  "direction": "Direction 2: Advance 12.972B / 8.821B 3-split factors & verify/certify L > 5e9 G_L milestone",
+  "erdos_203_status": "OPEN",
+  "saved_files": [
+    "/working_dir/c_3a06cc978971b511/p_12972_f2_d143.txt",
+    "/working_dir/c_3a06cc978971b511/p_12972_f2_med.txt",
+    "/working_dir/c_3a06cc978971b511/f1_8821_12m_19m.txt",
+    "/working_dir/c_3a06cc978971b511/cert_8648m_v3.json",
+    "/working_dir/c_3a06cc978971b511/certify_8648m_v3.py",
+    "/working_dir/c_3a06cc978971b511/w45_s7_results.json"
+  ],
+  "L_12972m_advance": {
+    "L": 12972960000,
+    "L0": 4324320000,
+    "new_f2_factors_computed": 7,
+    "new_f2_d_values": [
+      35,
+      70,
+      55,
+      110,
+      65,
+      130,
+      143
+    ],
+    "new_f2_bits_product": 337,
+    "f2_total_done": 17,
+    "f2_total_needed": 32,
+    "f2_combined_bits": 1227,
+    "f3_done_carried": 30,
+    "f3_total_needed": 64,
+    "captures_p_23167_at_d143": true,
+    "lte_50k_new_primes_captured": "20/20 (19 in W44 + p=23167 at F2 d=143 in W45-S7)",
+    "checks": {
+      "gcd_G0_strip_F2_new": 1,
+      "gcd_F2_old_F2_new": 1,
+      "gcd_F3_old_F2_new": 1,
+      "gcd_F2_new_210": 1,
+      "pow2_L_eq_1_mod_F2_new": true,
+      "pow3_L_eq_1_mod_F2_new": true,
+      "pairwise_bad_pairs_in_new_F2": 0
+    },
+    "factors": [
+      {
+        "mode": "F2",
+        "d": 35,
+        "g_hex": "2b42381",
+        "abits": 20736001,
+        "gbits": 26,
+        "t_tot": 61.6553
+      },
+      {
+        "mode": "F2",
+        "d": 70,
+        "g_hex": "1",
+        "abits": 20736000,
+        "gbits": 1,
+        "t_tot": 61.4228
+      },
+      {
+        "mode": "F2",
+        "d": 55,
+        "g_hex": "26586e4b001b78cfdd",
+        "abits": 34560001,
+        "gbits": 70,
+        "t_tot": 106.209
+      },
+      {
+        "mode": "F2",
+        "d": 110,
+        "g_hex": "1",
+        "abits": 34560000,
+        "gbits": 1,
+        "t_tot": 115.073
+      },
+      {
+        "mode": "F2",
+        "d": 65,
+        "g_hex": "4585390edc67be36bca9cb00b",
+        "abits": 41472001,
+        "gbits": 99,
+        "t_tot": 128.813
+      },
+      {
+        "mode": "F2",
+        "d": 130,
+        "g_hex": "1",
+        "abits": 41472000,
+        "gbits": 1,
+        "t_tot": 134.864
+      },
+      {
+        "mode": "F2",
+        "d": 143,
+        "g_hex": "a81941cfed28dc0b10a9e24c852ea04c1363",
+        "abits": 103680001,
+        "gbits": 144,
+        "t_tot": 371.157
+      }
+    ]
+  },
+  "L_8821m_advance": {
+    "L": 8821612800,
+    "L0": 2940537600,
+    "new_f1_factors_computed": 9,
+    "new_f1_product": 1,
+    "f1_total_done": 120,
+    "f1_total_needed": 144,
+    "f23_total_done": 18,
+    "f23_total_needed": 36,
+    "overall_done": 138,
+    "overall_needed": 180,
+    "all_new_f1_trivial_1": true,
+    "factors": [
+      {
+        "a": 8,
+        "b": 1,
+        "m": 5,
+        "abits": 12446721,
+        "t_tot": 30.0393
+      },
+      {
+        "a": 4,
+        "b": 2,
+        "m": 35,
+        "abits": 14002560,
+        "t_tot": 33.2575
+      },
+      {
+        "a": 5,
+        "b": 3,
+        "m": 5,
+        "abits": 14002561,
+        "t_tot": 41.4298
+      },
+      {
+        "a": 6,
+        "b": 2,
+        "m": 7,
+        "abits": 14002561,
+        "t_tot": 42.1022
+      },
+      {
+        "a": 7,
+        "b": 3,
+        "m": 1,
+        "abits": 14002560,
+        "t_tot": 40.1524
+      },
+      {
+        "a": 6,
+        "b": 1,
+        "m": 35,
+        "abits": 18670080,
+        "t_tot": 53.5852
+      },
+      {
+        "a": 7,
+        "b": 0,
+        "m": 35,
+        "abits": 18670081,
+        "t_tot": 51.9065
+      },
+      {
+        "a": 7,
+        "b": 2,
+        "m": 5,
+        "abits": 18670081,
+        "t_tot": 52.283
+      },
+      {
+        "a": 8,
+        "b": 1,
+        "m": 7,
+        "abits": 18670081,
+        "t_tot": 50.8536
+      }
+    ]
+  },
+  "L_8648m_v3_certification": {
+    "L": 8648640000,
+    "L0_base": 2162160000,
+    "G_bits": 9287,
+    "G0_bits": 7161,
+    "gcd_G_6": 1,
+    "pow2_eq_1": true,
+    "pow3_eq_1": true,
+    "G0_divides_G": true,
+    "engine": "/working_dir/c_b76d92dfc7923259/core_cmax_joint_v3",
+    "lte_50k": {
+      "checked": 5131,
+      "dividing": 212,
+      "mismatches": 0,
+      "time_s": 0.16
+    },
+    "certifications": {
+      "C8_41_73_cut1000": {
+        "M_parts": [
+          360,
+          11
+        ],
+        "timed_out": 0,
+        "cv_min": "40103/71280",
+        "cv_max": "11287/17820",
+        "n_single_q": 437,
+        "n_pair_q": 659,
+        "cpp_s": 3.658,
+        "buckets_s": 0.104,
+        "total_s": 3.869,
+        "tot_joint_full": "632554296071/665945280000",
+        "tot_joint_float": 0.949859267823026,
+        "margin": "33390983929/665945280000",
+        "margin_float": 0.05014073217697406,
+        "excluded": true
+      },
+      "C9_41_73_61_cut1000": {
+        "M_parts": [
+          360,
+          11
+        ],
+        "timed_out": 0,
+        "cv_min": "40409/71280",
+        "cv_max": "22841/35640",
+        "n_single_q": 436,
+        "n_pair_q": 637,
+        "cpp_s": 13.132,
+        "buckets_s": 0.087,
+        "total_s": 13.286,
+        "tot_joint_full": "88722636161/93648555000",
+        "tot_joint_float": 0.9473999482533393,
+        "margin": "4925918839/93648555000",
+        "margin_float": 0.05260005174666069,
+        "excluded": true
+      },
+      "C8_41_73_cut5000": {
+        "M_parts": [
+          360,
+          11
+        ],
+        "timed_out": 0,
+        "cv_min": "40103/71280",
+        "cv_max": "11287/17820",
+        "n_single_q": 437,
+        "n_pair_q": 2150,
+        "cpp_s": 3.187,
+        "buckets_s": 0.047,
+        "total_s": 3.35,
+        "tot_joint_full": "135540968347/142702560000",
+        "tot_joint_float": 0.9498145537613341,
+        "margin": "7161591653/142702560000",
+        "margin_float": 0.050185446238665936,
+        "excluded": true
+      },
+      "C9_41_73_61_cut5000": {
+        "M_parts": [
+          360,
+          11
+        ],
+        "timed_out": 0,
+        "cv_min": "40409/71280",
+        "cv_max": "22841/35640",
+        "n_single_q": 436,
+        "n_pair_q": 2100,
+        "cpp_s": 12.531,
+        "buckets_s": 0.061,
+        "total_s": 12.747,
+        "tot_joint_full": "64075578601/67635067500",
+        "tot_joint_float": 0.9473721394748368,
+        "margin": "3559488899/67635067500",
+        "margin_float": 0.052627860525163224,
+        "excluded": true
+      }
+    }
+  },
+  "uncomputed_candidates_note": {
+    "L_6486480000_3x2162m": "NOT computed end-to-end: 3-split F2 factors at d=5005, 10010 are 1,244,160,000 bits each (~35+ min each at ~1.7 s/Mbit); d(L)=1,600 (2^7*3^4*5^4*7*11*13).",
+    "L_10810800000_5x2162m": "NOT computed: 5-split has 4*L0=8.65B bits total for F2, larger than 3-split.",
+    "L_8648640000_4x2162m": "Already existed as g_8648m.txt (Wave 43); freshly re-verified and re-certified with core_cmax_joint_v3 (C8_41_73 & C9_41_73_61 at cut=1000,5000, timed_out=0, 0/5,131 LTE mismatches <=50k)."
+  }
+}

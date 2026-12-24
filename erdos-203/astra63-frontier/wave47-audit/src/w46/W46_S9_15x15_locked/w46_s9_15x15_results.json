@@ -1,0 +1,649 @@
+{
+  "wave": "W46-S9",
+  "direction": "Direction 3 \u2014 15x15 H_15(m) = 0 Infinite Theorem",
+  "erdos_203_status": "OPEN",
+  "runtime_seconds": 69.55,
+  "H15": {
+    "expr": "m**14 + 196*m**13 + 8281*m**12 + 132496*m**11 + 1002001*m**10 + 4008004*m**9 + 9018009*m**8 + 11778624*m**7 + 9018009*m**6 + 4008004*m**5 + 1002001*m**4 + 132496*m**3 + 8281*m**2 + 196*m + 1",
+    "degree": 14,
+    "is_irreducible_Q": true,
+    "is_palindromic": true,
+    "H15_at_1": 40116600,
+    "H15_at_1_fac": {
+      "2": 3,
+      "3": 3,
+      "5": 2,
+      "17": 1,
+      "19": 1,
+      "23": 1
+    },
+    "H15_at_neg1": -3432,
+    "H15_at_neg1_fac": {
+      "2": 3,
+      "3": 1,
+      "11": 1,
+      "13": 1
+    },
+    "H15_at_0": 1
+  },
+  "odd_minor_resultants": {
+    "M1_CD_primes_ge15": [
+      17,
+      19,
+      23
+    ],
+    "M3_primes_ge15": [
+      17,
+      19,
+      23,
+      29,
+      59,
+      3373,
+      1624854422124096317140616552479
+    ],
+    "M5_primes_ge15": [
+      17,
+      19,
+      23
+    ],
+    "M7_primes_ge15": [
+      17,
+      19,
+      23
+    ],
+    "M9_primes_ge15": [
+      17,
+      19,
+      23
+    ],
+    "M11_primes_ge15": [
+      17,
+      19,
+      23
+    ],
+    "M13_primes_ge15": [
+      17,
+      19,
+      23
+    ],
+    "M15_AB_primes_ge15": [],
+    "all_candidate_primes_ge15": [
+      "17",
+      "19",
+      "23",
+      "29",
+      "59",
+      "3373",
+      "1624854422124096317140616552479"
+    ],
+    "all_isprime_true": true,
+    "prime_membership": {
+      "17": [
+        "M1",
+        "M3",
+        "M5",
+        "M7",
+        "M9",
+        "M11",
+        "M13"
+      ],
+      "19": [
+        "M1",
+        "M3",
+        "M5",
+        "M7",
+        "M9",
+        "M11",
+        "M13"
+      ],
+      "23": [
+        "M1",
+        "M3",
+        "M5",
+        "M7",
+        "M9",
+        "M11",
+        "M13"
+      ],
+      "29": [
+        "M3"
+      ],
+      "59": [
+        "M3"
+      ],
+      "3373": [
+        "M3"
+      ],
+      "1624854422124096317140616552479": [
+        "M3"
+      ]
+    }
+  },
+  "zero_root_primes": [
+    "29",
+    "3373",
+    "1624854422124096317140616552479"
+  ],
+  "prime_root_summary": {
+    "17": {
+      "frob_distinct_roots": 1,
+      "roots_with_mult": [
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    "19": {
+      "frob_distinct_roots": 3,
+      "roots_with_mult": [
+        [
+          1,
+          10
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ]
+    },
+    "23": {
+      "frob_distinct_roots": 1,
+      "roots_with_mult": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    "29": {
+      "frob_distinct_roots": 0,
+      "roots_with_mult": []
+    },
+    "59": {
+      "frob_distinct_roots": 8,
+      "roots_with_mult": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          36,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          51,
+          1
+        ]
+      ]
+    },
+    "3373": {
+      "frob_distinct_roots": 0,
+      "roots_with_mult": []
+    },
+    "1624854422124096317140616552479": {
+      "frob_distinct_roots": 0,
+      "roots_with_mult": []
+    }
+  },
+  "degen_m1_primes": [
+    17,
+    19,
+    23
+  ],
+  "nondeg_odd_full_roots": [
+    {
+      "q": 59,
+      "m": 4,
+      "mult": 1,
+      "ranks": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "q": 59,
+      "m": 5,
+      "mult": 1,
+      "ranks": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "q": 59,
+      "m": 12,
+      "mult": 1,
+      "ranks": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "q": 59,
+      "m": 15,
+      "mult": 1,
+      "ranks": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "q": 59,
+      "m": 22,
+      "mult": 1,
+      "ranks": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "q": 59,
+      "m": 51,
+      "mult": 1,
+      "ranks": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ]
+    }
+  ],
+  "nondeg_odd_drop_results": [
+    {
+      "q": 19,
+      "m": 7,
+      "ranks_1_to_15": [
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "nullity_M2": 1,
+      "nullity_M3": 1,
+      "nullity_M4": 0,
+      "M2_to_M4": {
+        "ns_M2_e": [
+          14,
+          17,
+          8,
+          1
+        ],
+        "ns_M2_h": [
+          5,
+          2,
+          8,
+          1
+        ],
+        "ok4_e": false,
+        "ok4_h": false,
+        "aug4_e": 5,
+        "aug4_h": 5,
+        "kills_v2_e": true,
+        "kills_v2_h": true
+      },
+      "M3_to_M6": {
+        "ns_M3_e": [
+          5,
+          14,
+          18,
+          1
+        ],
+        "ns_M3_h": [
+          14,
+          5,
+          18,
+          1
+        ],
+        "ok6_e": false,
+        "ok6_h": false,
+        "kills_v3_e": true,
+        "kills_v3_h": true
+      },
+      "M4_to_M8": {
+        "nullity_M4": 0,
+        "note": "M_4 is full rank 4/4 (trivial)"
+      },
+      "M2_M4_to_M6": {
+        "triggered_e": false,
+        "triggered_h": false
+      },
+      "killed_e_form": true,
+      "killed_h_form": true,
+      "unconditionally_killed": true
+    },
+    {
+      "q": 19,
+      "m": 11,
+      "ranks_1_to_15": [
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "nullity_M2": 1,
+      "nullity_M3": 1,
+      "nullity_M4": 0,
+      "M2_to_M4": {
+        "ns_M2_e": [
+          16,
+          2,
+          12,
+          1
+        ],
+        "ns_M2_h": [
+          3,
+          17,
+          12,
+          1
+        ],
+        "ok4_e": false,
+        "ok4_h": false,
+        "aug4_e": 5,
+        "aug4_h": 5,
+        "kills_v2_e": true,
+        "kills_v2_h": true
+      },
+      "M3_to_M6": {
+        "ns_M3_e": [
+          14,
+          5,
+          18,
+          1
+        ],
+        "ns_M3_h": [
+          5,
+          14,
+          18,
+          1
+        ],
+        "ok6_e": false,
+        "ok6_h": false,
+        "kills_v3_e": true,
+        "kills_v3_h": true
+      },
+      "M4_to_M8": {
+        "nullity_M4": 0,
+        "note": "M_4 is full rank 4/4 (trivial)"
+      },
+      "M2_M4_to_M6": {
+        "triggered_e": false,
+        "triggered_h": false
+      },
+      "killed_e_form": true,
+      "killed_h_form": true,
+      "unconditionally_killed": true
+    },
+    {
+      "q": 59,
+      "m": 36,
+      "ranks_1_to_15": [
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "nullity_M2": 1,
+      "nullity_M3": 1,
+      "nullity_M4": 0,
+      "M2_to_M4": {
+        "ns_M2_e": [
+          57,
+          23,
+          18,
+          1
+        ],
+        "ns_M2_h": [
+          2,
+          36,
+          18,
+          1
+        ],
+        "ok4_e": false,
+        "ok4_h": false,
+        "aug4_e": 5,
+        "aug4_h": 5,
+        "kills_v2_e": true,
+        "kills_v2_h": true
+      },
+      "M3_to_M6": {
+        "ns_M3_e": [
+          41,
+          5,
+          3,
+          1
+        ],
+        "ns_M3_h": [
+          18,
+          54,
+          3,
+          1
+        ],
+        "ok6_e": false,
+        "ok6_h": false,
+        "kills_v3_e": true,
+        "kills_v3_h": true
+      },
+      "M4_to_M8": {
+        "nullity_M4": 0,
+        "note": "M_4 is full rank 4/4 (trivial)"
+      },
+      "M2_M4_to_M6": {
+        "triggered_e": false,
+        "triggered_h": false
+      },
+      "killed_e_form": true,
+      "killed_h_form": true,
+      "unconditionally_killed": true
+    },
+    {
+      "q": 59,
+      "m": 41,
+      "ranks_1_to_15": [
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "nullity_M2": 1,
+      "nullity_M3": 1,
+      "nullity_M4": 0,
+      "M2_to_M4": {
+        "ns_M2_e": [
+          13,
+          4,
+          23,
+          1
+        ],
+        "ns_M2_h": [
+          46,
+          55,
+          23,
+          1
+        ],
+        "ok4_e": false,
+        "ok4_h": false,
+        "aug4_e": 5,
+        "aug4_h": 5,
+        "kills_v2_e": true,
+        "kills_v2_h": true
+      },
+      "M3_to_M6": {
+        "ns_M3_e": [
+          53,
+          57,
+          20,
+          1
+        ],
+        "ns_M3_h": [
+          6,
+          2,
+          20,
+          1
+        ],
+        "ok6_e": false,
+        "ok6_h": false,
+        "kills_v3_e": true,
+        "kills_v3_h": true
+      },
+      "M4_to_M8": {
+        "nullity_M4": 0,
+        "note": "M_4 is full rank 4/4 (trivial)"
+      },
+      "M2_M4_to_M6": {
+        "triggered_e": false,
+        "triggered_h": false
+      },
+      "killed_e_form": true,
+      "killed_h_form": true,
+      "unconditionally_killed": true
+    }
+  ],
+  "nondeg_survivors": [],
+  "Q0_excluding_degenerate_m1": 17,
+  "Q0_including_degenerate_m1": 29
+}

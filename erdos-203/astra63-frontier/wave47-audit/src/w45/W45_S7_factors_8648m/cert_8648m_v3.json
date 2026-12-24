@@ -1,0 +1,95 @@
+{
+  "L": 8648640000,
+  "L0_base": 2162160000,
+  "G_bits": 9287,
+  "G0_bits": 7161,
+  "gcd_G_6": 1,
+  "pow2_eq_1": true,
+  "pow3_eq_1": true,
+  "G0_divides_G": true,
+  "engine": "/working_dir/c_b76d92dfc7923259/core_cmax_joint_v3",
+  "lte_50k": {
+    "checked": 5131,
+    "dividing": 212,
+    "mismatches": 0,
+    "time_s": 0.16
+  },
+  "certifications": {
+    "C8_41_73_cut1000": {
+      "M_parts": [
+        360,
+        11
+      ],
+      "timed_out": 0,
+      "cv_min": "40103/71280",
+      "cv_max": "11287/17820",
+      "n_single_q": 437,
+      "n_pair_q": 659,
+      "cpp_s": 3.658,
+      "buckets_s": 0.104,
+      "total_s": 3.869,
+      "tot_joint_full": "632554296071/665945280000",
+      "tot_joint_float": 0.949859267823026,
+      "margin": "33390983929/665945280000",
+      "margin_float": 0.05014073217697406,
+      "excluded": true
+    },
+    "C9_41_73_61_cut1000": {
+      "M_parts": [
+        360,
+        11
+      ],
+      "timed_out": 0,
+      "cv_min": "40409/71280",
+      "cv_max": "22841/35640",
+      "n_single_q": 436,
+      "n_pair_q": 637,
+      "cpp_s": 13.132,
+      "buckets_s": 0.087,
+      "total_s": 13.286,
+      "tot_joint_full": "88722636161/93648555000",
+      "tot_joint_float": 0.9473999482533393,
+      "margin": "4925918839/93648555000",
+      "margin_float": 0.05260005174666069,
+      "excluded": true
+    },
+    "C8_41_73_cut5000": {
+      "M_parts": [
+        360,
+        11
+      ],
+      "timed_out": 0,
+      "cv_min": "40103/71280",
+      "cv_max": "11287/17820",
+      "n_single_q": 437,
+      "n_pair_q": 2150,
+      "cpp_s": 3.187,
+      "buckets_s": 0.047,
+      "total_s": 3.35,
+      "tot_joint_full": "135540968347/142702560000",
+      "tot_joint_float": 0.9498145537613341,
+      "margin": "7161591653/142702560000",
+      "margin_float": 0.050185446238665936,
+      "excluded": true
+    },
+    "C9_41_73_61_cut5000": {
+      "M_parts": [
+        360,
+        11
+      ],
+      "timed_out": 0,
+      "cv_min": "40409/71280",
+      "cv_max": "22841/35640",
+      "n_single_q": 436,
+      "n_pair_q": 2100,
+      "cpp_s": 12.531,
+      "buckets_s": 0.061,
+      "total_s": 12.747,
+      "tot_joint_full": "64075578601/67635067500",
+      "tot_joint_float": 0.9473721394748368,
+      "margin": "3559488899/67635067500",
+      "margin_float": 0.052627860525163224,
+      "excluded": true
+    }
+  }
+}

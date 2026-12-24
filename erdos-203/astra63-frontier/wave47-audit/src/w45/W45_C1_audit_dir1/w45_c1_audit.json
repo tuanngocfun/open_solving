@@ -1,0 +1,104 @@
+{
+  "council": "W45-C1",
+  "scope": "(4,000,000, 5,000,000] (P = 10,000,000)",
+  "erdos_203_status": "OPEN",
+  "checks": {
+    "partition": {
+      "slice_sizes": {
+        "S2": 333333,
+        "S3": 333333,
+        "S4": 333334,
+        "total": 1000000
+      },
+      "ge100": {
+        "S2": 187,
+        "S3": 184,
+        "S4": 185,
+        "total": 556
+      },
+      "in95_100": {
+        "S2": 180,
+        "S3": 194,
+        "S4": 194,
+        "total": 568
+      },
+      "S3_L_set_exact_match": true,
+      "S4_ge100_exact_match": true,
+      "S4_in95_exact_match": true
+    },
+    "gcd_and_ff": {
+      "gcd_verified": 1124,
+      "gcd_bad": 0,
+      "ff_verified": 1124,
+      "ff_excluded": 1124,
+      "ff_bad": 0,
+      "tightest_S1": {
+        "L": 4324320,
+        "upper": "255778031/259459200",
+        "deficit": "3681169/259459200"
+      }
+    },
+    "near_boundary_and_stageb": {
+      "near_boundary": {
+        "4255020": {
+          "in_S1_ge95": true,
+          "S_known": "4255109/4255020"
+        },
+        "4635540": {
+          "in_S1_ge95": true,
+          "S_known": "2202013/2317770"
+        },
+        "4948560": {
+          "in_S1_ge95": false,
+          "S_known": "< 0.95 (not in S1 >=0.95 TSV)"
+        }
+      },
+      "special_gcd_counts": {
+        "S2": 33,
+        "S3": 6,
+        "S4": 5
+      },
+      "special_gcd_bad": 0
+    },
+    "borderlines": {
+      "S2": {
+        "total": 1249,
+        "files": {
+          "border_ap_4m_4333k.txt": 355,
+          "border_hyb_4m_4333k.txt": 354,
+          "border_hyb2_4m_4333k.txt": 181,
+          "border_hyb3_4m_4333k.txt": 264,
+          "border_hyb4_4m_4333k.txt": 95
+        }
+      },
+      "S3": {
+        "total": 5321,
+        "files": {
+          "w45_s3_border_ap.txt": 354,
+          "w45_s3_border_a2.txt": 349,
+          "w45_s3_border_a2b.txt": 3993,
+          "w45_s3_border_a2c.txt": 625
+        }
+      },
+      "S4": {
+        "total": 6824,
+        "files": {
+          "w45_border_ap.txt": 368,
+          "w45_border_ap2.txt": 241,
+          "w45_border_ap2b.txt": 4139,
+          "w45_border_ap2c.txt": 1284,
+          "w45_border_ap2d.txt": 792
+        }
+      },
+      "grand_total": 13394,
+      "stage_b_rem": {
+        "S2": 844,
+        "S3": 881,
+        "S4": 783
+      }
+    }
+  },
+  "verdict": "PASS",
+  "issues": [],
+  "runtime_sec": 0.209
+}

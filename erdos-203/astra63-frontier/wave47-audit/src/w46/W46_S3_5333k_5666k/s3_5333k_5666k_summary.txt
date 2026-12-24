@@ -1,0 +1,48 @@
+WAVE 46 PHASE-1 SPECIALIST W46-S3 SUMMARY — 100% UNCONDITIONAL CLOSURE
+Slice: 5,333,334 <= L <= 5,666,666 (333,333 integers)
+Parameters: L_max = 5,666,666, P = 12,000,000 (788,058 primes in [5, 12M], 502,926 with e_p <= 5,666,666)
+Status: 100% UNCONDITIONAL PASS for all 332,956 integers with S_known < 0.95 (0 breaches, 0 HOLD, 0 failed)
+Note: Erdos Problem #203 remains OPEN.
+
+EXACT PARTITION (187 + 190 + 305,194 + 20,184 + 5,310 + 1,209 + 1,059 == 333,333):
+  n_ge100     (S_known >= 1.00):             187  (max overall: L=5,654,880, exact S=326729/257040 = 1.271121226268)
+  n_in95_100  (S_known in [0.95, 1.00)):     190  (of which >= 0.98: 45; saved to w46_s3_ge95.txt)
+  n_stageA    (R_{phi,AP} < 1 - 1e-10):  305,194  (91.66% of S_known < 0.95)
+    borderline (>= 0.99) certified mpq_class: 573 / 573 ok, 0 failed (w46_s3_border_ap.txt)
+    worst Stage-A closed: L=5,435,700
+      S=1238201/1811900 (0.6833715989), R_ap=344212/1087140 (0.3166215943)
+      upper=5435663/5435700 (0.9999931931), deficit=37/5435700 (0.0000068069)
+  n_stageA2   (Hybrid D_CUT=60k):         20,184  (of 27,762 Stage-A survivors; 12 nonzero cap_ff(e) verified exact GMP)
+    borderline (>= 0.99) certified mpq_class: 275 / 275 ok, 0 failed (w46_s3_border_a2.txt)
+    worst Stage-A2 closed: L=5,438,412
+      S=932662/1359603 (0.6859811283), R_sm=0, R_tl=243933331/776916000 (0.3139764543)
+      upper=5438181317/5438412000 (0.9999575827), deficit=230683/5438412000 (0.0000424173)
+  n_stageA2b  (Phi_d <= 120k, 482.2s):     5,310  (of 7,578 Stage-A2 survivors)
+    borderline (>= 0.99) inline exact mpq_class: 4,242 / 4,242 ok, 0 failed (w46_s3_border_a2b.txt)
+    worst Stage-A2b closed: L=5,463,640
+      S=1358391/2731820 (0.4972476225), R_sm=0, R_tl=1030070533/2048865000 (0.5027517835)
+      upper=2048863783/2048865000 (0.9999994060), deficit=1217/2048865000 (0.0000005940)
+  n_stageA2c  (Phi_d <= 200k, 487.7s):     1,209  (of 2,268 Stage-A2b survivors)
+    borderline (>= 0.99) inline exact mpq_class: 788 / 788 ok, 0 failed (w46_s3_border_a2c.txt)
+    worst Stage-A2c closed: L=5,516,940
+      S=376274/459745 (0.8184406573), R_sm=0, R_tl=77047/424380 (0.1815519110)
+      upper=5516899/5516940 (0.9999925683), deficit=41/5516940 (0.0000074317)
+  n_stageB    (GMP G_L + factorfree 12M):  1,059  (1,059 / 1,059 closed, 0 border, 0 failed, 0 HOLD, has_r=324)
+    chunk sb0  [0, 152):   n=152, closed=152, border=0, failed=0, has_r=47, special=6, time=425.3s
+    chunk sb1  [152, 304): n=152, closed=152, border=0, failed=0, has_r=45, special=2, time=294.1s
+    chunk sb2  [304, 456): n=152, closed=152, border=0, failed=0, has_r=51, special=0, time=292.9s
+    chunk sb3  [456, 656): n=200, closed=200, border=0, failed=0, has_r=68, special=0, time=456.2s
+    chunk sb4  [656, 856): n=200, closed=200, border=0, failed=0, has_r=54, special=0, time=452.4s
+    chunk sb5a [856, 958): n=102, closed=102, border=0, failed=0, has_r=30, special=0, time=227.9s
+    chunk sb5b [958, 1059): n=101, closed=101, border=0, failed=0, has_r=29, special=0, time=223.6s
+    worst Stage-B (exact Fraction): L=5,557,680
+      S=1759879/1852560 (0.9499713909), R_ff=0 (0.0000000000), upper=1759879/1852560 (0.9499713909), deficit=92681/1852560 (0.0500286091), bits=684, nz=[]
+    max R_ff overall (tied, direct Py GCD + Fraction):
+      L=5,520,900 (sb1): S=4993033/5520900 (0.9043875093), R_ff=1/13145 (0.0000760746), upper=4993453/5520900 (0.9044635838), deficit=527447/5520900 (0.0955364162), bits=648, nz=[(13145, 1, 24)]
+      L=5,363,160 (sb3): S=4560691/5363160 (0.8503738468), R_ff=1/13145 (0.0000760746), upper=4561099/5363160 (0.8504499213), deficit=802061/5363160 (0.1495500787), bits=479, nz=[(13145, 1, 24)]
+
+BOUNDARY CHECK (|S - 0.95| < 1e-5 or |S - 1.0| < 1e-5): 0 integers (w46_s3_boundary_S.txt empty).
+CHECK SUM: 187 + 190 + 305,194 + 20,184 + 5,310 + 1,209 + 1,059 = 333,333.
+S_known < 0.95 CLOSED: 305,194 + 20,184 + 5,310 + 1,209 + 1,059 = 332,956 / 332,956 (100.00%).
+BORDERLINES >= 0.99 EXACT VERIFIED: 573 + 275 + 4,242 + 788 = 5,878 / 5,878 ok, 0 failed.
+BREACHES: 0. HOLD: 0. FAILED: 0.

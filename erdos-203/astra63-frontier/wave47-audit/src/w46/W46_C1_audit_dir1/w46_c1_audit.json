@@ -1,0 +1,112 @@
+{
+  "audit": "W46-C1",
+  "direction": "Direction 1 \u2014 (5,000,000, 6,000,000] (P = 12,000,000)",
+  "verdict": "PASS",
+  "erdos_203_status": "OPEN",
+  "runtime_seconds": 0.22,
+  "partition": {
+    "S2": 333333,
+    "S3": 333333,
+    "S4": 333334,
+    "total": 1000000,
+    "ge100": {
+      "S2": 190,
+      "S3": 187,
+      "S4": 188,
+      "total": 565
+    },
+    "in95_100": {
+      "S2": 193,
+      "S3": 190,
+      "S4": 195,
+      "total": 578
+    },
+    "total_ge95": 1143
+  },
+  "s1_gcd_and_ff": {
+    "gcds_verified": 1143,
+    "ff_verified": 1143,
+    "breaches": 0,
+    "hold": 0,
+    "tightest_L": 5569200,
+    "tightest_upper": "165847469/167076000",
+    "tightest_deficit": "1228531/167076000"
+  },
+  "near_boundary_6": [
+    {
+      "L": 5076540,
+      "in_s1_ge95": true,
+      "exact_S": "178629/188020",
+      "float_S": 0.9500531858312945,
+      "class": "in[0.95,1)"
+    },
+    {
+      "L": 5336640,
+      "in_s1_ge95": false,
+      "exact_S": null,
+      "float_S": null,
+      "class": "lt095"
+    },
+    {
+      "L": 5339520,
+      "in_s1_ge95": false,
+      "exact_S": null,
+      "float_S": null,
+      "class": "lt095"
+    },
+    {
+      "L": 5557680,
+      "in_s1_ge95": false,
+      "exact_S": null,
+      "float_S": null,
+      "class": "lt095"
+    },
+    {
+      "L": 5703840,
+      "in_s1_ge95": true,
+      "exact_S": "23257/24480",
+      "float_S": 0.9500408496732026,
+      "class": "in[0.95,1)"
+    },
+    {
+      "L": 5761800,
+      "in_s1_ge95": true,
+      "exact_S": "720232/720225",
+      "float_S": 1.0000097191849768,
+      "class": "ge100"
+    }
+  ],
+  "special_hex_gcds_verified": {
+    "S2": 59,
+    "S3": 8,
+    "S4": 5
+  },
+  "borderline_counts": {
+    "S2": 1473,
+    "S3": 5878,
+    "S4": 6874,
+    "total": 14225,
+    "details": {
+      "S2": {
+        "border_ap_5m_5333k.txt": 322,
+        "border_hyb_5m_5333k.txt": 459,
+        "border_hyb2_5m_5333k.txt": 377,
+        "border_hyb3_5m_5333k.txt": 189,
+        "border_hyb4_5m_5333k.txt": 126
+      },
+      "S3": {
+        "w46_s3_border_ap.txt": 573,
+        "w46_s3_border_a2.txt": 275,
+        "w46_s3_border_a2b.txt": 4242,
+        "w46_s3_border_a2c.txt": 788
+      },
+      "S4": {
+        "w46_border_ap.txt": 595,
+        "w46_border_ap2.txt": 230,
+        "w46_border_ap2b.txt": 3781,
+        "w46_border_ap2c.txt": 1342,
+        "w46_border_ap2d.txt": 926
+      }
+    }
+  }
+}
