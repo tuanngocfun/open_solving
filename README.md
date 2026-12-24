@@ -11,3 +11,5 @@ Start with the [reader’s guide](erdos-203/READING_GUIDE.md) for a worked examp
 - [Wave 34–38 research audit](erdos-203/astra63-frontier/wave38-audit/README.md): 57 explicitly named finite pure-cover period exclusions, a sparse infinite-family theorem, and separately labeled conditional BBMST budget. Includes corrected affine-line and distortion arguments. The original problem remains open.
 
 [Markdown math rendering guide and checker](erdos-203/tools/README.md) (presentation only; proof pins and numerical data are unchanged).
+
+- [Wave 39–47 independent audit](erdos-203/astra63-frontier/wave47-audit/README.md): exact integer subset exclusions, complete local q29/q31 classifications, and explicitly unresolved certificate gaps. Erdős #203 remains open.
