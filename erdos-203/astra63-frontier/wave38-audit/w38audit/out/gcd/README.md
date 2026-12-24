@@ -1,13 +1,13 @@
 # Wave 38 independent GCD-direction producer and sparse-period theorem
 
 ## Scope
-All claims are about finite pure periodic covers of exponent pairs, where a prime row `p>3` has joint order $e=\operatorname{lcm}(\operatorname{ord}_p(2),\operatorname{ord}_p(3))$. A fixed candidate period L is a multiple of every e. No restriction on p or i_p is used. This does not exclude hybrids or arbitrary compositeness and does not solve Erdős #203.
+All claims are about finite pure periodic covers of exponent pairs, where a prime row `p>3` has joint order $e=\mathrm{lcm}(\mathrm{ord}_p(2),\mathrm{ord}_p(3))$. A fixed candidate period L is a multiple of every e. No restriction on p or i_p is used. This does not exclude hybrids or arbitrary compositeness and does not solve Erdős #203.
 
 ## Exact independent regeneration
 - `L=72072`: 36 actual order types; maximum 36036 (>35000); seven valid maximal-depth deletions, none left.
 - `L=330330`: 30 actual order types; maximum 330330; six valid deletions, none left.
 - `L=510510`: 34 actual order types; maximum 102102; five valid deletions, none left.
-These are second proofs of the three named claims, not proofs of all 7/15 unnamed claimed universes. The W34/35 structured verifier has a mathematical bug: it removes every row with q dividing e on merely checking their count $<2q-1$. $q$ parallel lines can cover $\operatorname{AG}(2,q)$; furthermore removal must operate on the maximal q-primary depth, where the lower-depth rows are constant. This independent exact proof does not use that invalid step.
+These are second proofs of the three named claims, not proofs of all 7/15 unnamed claimed universes. The W34/35 structured verifier has a mathematical bug: it removes every row with q dividing e on merely checking their count $<2q-1$. $q$ parallel lines can cover $\mathrm{AG}(2,q)$; furthermore removal must operate on the maximal q-primary depth, where the lower-depth rows are constant. This independent exact proof does not use that invalid step.
 
 Thresholds independently reproduced (scan includes first failure except the last two):
 | q | M | largest scanned B with no-cover witness |
@@ -36,7 +36,7 @@ All operations use integer GCD and modular powers, not a heuristic prime factori
 ## New parameter-uniform infinite sparse-period exclusion
 **Theorem.** Suppose no finite pure cover has all orders dividing an integer L0. For each odd prime q not dividing L0 with $q^2\ge3\cdot2^{L_0-1}$, no finite pure cover has all orders dividing q L0.
 
-**Proof.** Each q-active candidate prime $p>3$ has $q\mid e_p\mid qL_0$ and $e_p\mid(p-1)$; since q is odd and p odd, $p=1+2qh$ for positive $h$. All such p divide $2^{qL_0}-1$. If q distinct candidates existed, their sorted h values are at least 1,..,q, so the product of those primes exceeds $(2q)^q q!$. The classical integral lower bound $\log(q!)\ge\int_1^q\log x\,dx=q\log q-q+1$ implies $q!>(q/3)^q$ (because e<3). Consequently the product exceeds $(2q^2/3)^q\ge2^{qL_0}$, contradiction. Hence the total number of q-active candidates is $<q$. On the maximal q-fibre the nonactive rows are constant, and fewer than q active affine lines cannot fill $\mathbb{F}_q^2$. Thus every pure cover would remain a cover after all q-active rows are deleted. Its remaining e divide L0, contradiction.
+**Proof.** Each q-active candidate prime $p>3$ has $q\mid e_p\mid qL_0$ and $e_p\mid(p-1)$; since q is odd and p odd, $p=1+2qh$ for positive $h$. All such p divide $2^{qL_0}-1$. If q distinct candidates existed, their sorted h values are at least 1,..,q, so the product of those primes exceeds $(2q)^q q!$. The classical integral lower bound $`\log(q!)\ge\int_1^q\log x\,dx=q\log q-q+1`$ implies $q!>(q/3)^q$ (because e<3). Consequently the product exceeds $(2q^2/3)^q\ge2^{qL_0}$, contradiction. Hence the total number of q-active candidates is $<q$. On the maximal q-fibre the nonactive rows are constant, and fewer than q active affine lines cannot fill $\mathbb{F}_q^2$. Thus every pure cover would remain a cover after all q-active rows are deleted. Its remaining e divide L0, contradiction.
 
 This extends inductively: starting from an excluded L0, append any sequence of distinct odd primes q_j with $q_j^2\ge3\cdot2^{L_{j-1}-1}$, $L_j=q_jL_{j-1}$. Every period in this parameterized family is excluded. E.g. L0=6 is excluded because the only possible row is p=7 (joint order6, density1/6), so every L=6q with prime q>=11 is excluded. L0=12 is excluded by an exact density test ($G_{12}=5\cdot7\cdot13$, $e=4,6,12$, total $1/2$), so every L=12q for prime q>=79 is excluded. The sparse growth threshold is extremely restrictive; this is not all squarefree/smooth periods, and not enough to close unrestricted finite-cover or original questions. No novelty claim.
 

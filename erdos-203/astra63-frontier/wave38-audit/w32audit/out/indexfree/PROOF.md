@@ -4,7 +4,7 @@
 Let q be a prime appearing in an inclusion-minimal finite cover. Let $M=\max_p v_q(e_p)\ge1$. Fix all non-q CRT coordinates and the q-primary coordinates modulo $q^{M-1}$ in a fibre not covered by lower-depth rows; such a fibre exists by inclusion-minimality. Each maximal-depth hitting row is either empty or an affine line on the last-digit $\mathbb F_q^2$. Hence its direction multiset must be capable of covering $\mathbb F_q^2$. We give arithmetical capacity bounds on the number of possible rows in each direction when the maximal-layer orders have form $e=q^M s$ with $1\le s\le B$ and $\gcd(q,s)=1$.
 
 ## Primitive common-divisor support
-Put $G_e=\gcd(2^e-1,3^e-1)$. Every prime p dividing G_e exceeds 3, and its joint order e_p divides e. For each prime divisor r of e, repeatedly divide out the gcd with $G_{e/r}$ until coprime. Explicitly start P=G_e, and repeat $P\leftarrow P/\gcd(P,G_{e/r})$ while $\gcd>1$. The resulting positive integer $P_e$ has **exactly** the prime support $\{p>3:e_p=e\}$, because e_p<e iff e_p divides e/r for at least one prime $r\mid e$. No factorization of P_e or G_e is necessary, and e itself can be trial-divided. Every prime divisor of P_e satisfies p≡1 (mod e), in particular p≥e+1.
+Put $G_e=\gcd(2^e-1,3^e-1)$. Every prime p dividing G_e exceeds 3, and its joint order e_p divides e. For each prime divisor r of e, repeatedly divide out the gcd with $G_{e/r}$ until coprime. Explicitly start P=G_e, and repeat $P\leftarrow P/\gcd(P,G_{e/r})$ while $\gcd>1$. The resulting positive integer $P_e$ has **exactly** the prime support $`\{p\gt 3:e_p=e\}`$, because e_p<e iff e_p divides e/r for at least one prime $r\mid e$. No factorization of P_e or G_e is necessary, and e itself can be trial-divided. Every prime divisor of P_e satisfies p≡1 (mod e), in particular p≥e+1.
 
 The number of distinct primes of order e is bounded above by $\lfloor\log_{e+1}(P_e)\rfloor$. This is conservative when a prime factor appears with a higher exponent. Distinctness of rows follows from the pure model assigning only one congruence target for each p. There is no prime/index cutoff in the support construction.
 
@@ -19,10 +19,10 @@ Nonzero follows from unique prime factorization. Then $p\mid R$ iff the q-primar
 
 Define capacity
 
-$$
+```math
 C_\sigma(q,M,B)=\sum_{\substack{1\le s\le B\\q\nmid s}}
   \left\lfloor\log_{q^M s+1}\gcd(P_{q^Ms},R_{q^Ms,\sigma})\right\rfloor.
-$$
+```
 
 Each logarithm is computed by repeated integer division. The upper-enlarged histogram includes all genuine maximal-depth rows, even primes too large to enumerate.
 

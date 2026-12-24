@@ -12,9 +12,9 @@ $$
 
 This remains true regardless of dependence among offsets or active predecessor rows, since it is pointwise for fixed activation sets. Add the largest c residual caps over the seven eligible mixed rows and take minimum with the earlier mixed-only Hunter bound (survivor mixed union is a subset of the full mixed union). Then
 
-$$
+```math
 \alpha\le1-(1-\mathrm{upper}_{A_5})(1-\mathrm{upper}_{A_7})+\min(\mathrm{old\_mixed\_Hunter},\mathrm{sum\_c\_largest\_residual\_caps}),
-$$
+```
 
 clipped at 1. The product formula uses independence only of the uniform fresh q=5 and q=7 CRT coordinates, not of activations.
 

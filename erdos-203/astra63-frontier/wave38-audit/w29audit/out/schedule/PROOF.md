@@ -18,12 +18,12 @@ This follows by multiplying the density into $1_B+f$ and summing. Its derivative
 **Exact abstract fixture.** Two equally probable predecessor states. In both, X=F5² and B is a line of mass 1/5, delta=3/20. In state H let $f=2\cdot1_{B^c}$; in L let f=0. These can represent additive subsequent charges, not a probability of one event. Full clipping gives $V_H=33/17$ and $V_L=1/17$, mean 1. Skipping H and clipping L gives mean (9/5+1/17)/2=79/85<1. This is a numerical demonstration on abstract fibres, not a genuine arithmetic construction.
 
 ## Lemma 2: optimize a block without increasing prior-support caps
-Fix a contiguous block of stages $I=\{r_1,\ldots,r_k\}$ and a predecessor state x. On the product of fresh coordinate groups $Z_I$ take reference $u_I$=product of their uniform laws. Let $B_I(x)$ be the union of all bad sets charged in that block, including activation dependencies within it. Let the inherited per-coordinate caps be $D_r\ge1$.
+Fix a contiguous block of stages $`I=\{r_1,\ldots,r_k\}`$ and a predecessor state x. On the product of fresh coordinate groups $Z_I$ take reference $u_I$=product of their uniform laws. Let $B_I(x)$ be the union of all bad sets charged in that block, including activation dependencies within it. Let the inherited per-coordinate caps be $D_r\ge1$.
 
-A joint law $K_x$ on $Z_I$ is admissible if nonnegative, normalized, and for every nonempty subset $T\subseteq I$ and point $z_T$ of $Z_T$ it satisfies
+A joint law $K_x$ on $Z_I$ is admissible if nonnegative, normalized, and for every nonempty subset $T\subseteq I$ and point $z_T$ of $Z_T$ it satisfies (1):
 
 ```math
-K_x[Z_T=z_T]\le u_T(z_T)\prod_{r\in T}D_r.\tag{1}
+K_x[Z_T=z_T]\le u_T(z_T)\prod_{r\in T}D_r.
 ```
 
 In particular T=I bounds joint density. Each constraint is linear in the law, so minimize $K_x(B_I(x))$ by a finite linear program. The original sequential law is feasible: integrate its conditional transition kernels backwards, ignoring all future coordinates after the latest constrained one. At each constrained r apply its pointwise D_r density cap and sum unrestricted earlier coordinates with normalized kernels. Iterating gives (1), even when each transition depends on every earlier coordinate. Therefore the LP optimum is at most the sequential probability of B_I, itself at most the additive old block charge. Unlike clipping with just the full-density cap $D_{\mathrm{block}}=\prod D_r$, this LP respects every marginal support cap. Restricting to the full-density cap alone attains minimum $\max(0,1-D_{\mathrm{block}}u_I(B_I^c))$, but that relaxation is in general UNSAFE for downstream pair estimates that depend on only some of the stages.

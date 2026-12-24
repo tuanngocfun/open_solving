@@ -22,7 +22,7 @@ Use these target-specific guarantees as edges from every noncore vertex to the c
 
 To see this, traverse from the core or any component root, adding each noncore vertex once and discounting at most the guaranteed intersection with its already included parent. There is no double subtraction. Maximum spanning forest optimizes this particular family of allowed deductions. Different attaining offsets for separate target minima cause no problem because each minimum is a universally valid bound, not an assumption of jointly optimal offsets.
 
-Replays for six-core $\{5,7,11,13,19,23\}$, $M=180$ and independent component 11:
+Replays for six-core $`\{5,7,11,13,19,23\}`$, $M=180$ and independent component 11:
 - $L=720720$: upper 11758177/13213200, positive deficit 1455023/13213200.
 - $L=3603600$: upper 6304619/6860700, positive deficit 556081/6860700.
 These strengthen the former exact core + single-row Hunter edge bounds. The result needs no new factorization assumption beyond complete audited census at these two specific $L$. No change to global numeric BBMST ledger.

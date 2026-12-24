@@ -2,7 +2,7 @@
 
 **Scope:** conditional same-law Model B generic pair envelope (Wave 30); not a proof of Erdős #203 or the full global bound. The pilot is a reproducible, infinitude-covering alternative to adding finite smooth-order shells. The inherited `rho_table.json` is the only numerical law input.
 
-Let q be a stage prime, f a genuine admitted head order, and $v_r(f)=b_r$. Let e be a generic candidate order, with largest prime factor q and exponents $a_r=v_r(e)$, and $i\in\{1,2\}$ an allowed index branch. The inherited generic pair kernel is
+Let q be a stage prime, f a genuine admitted head order, and $v_r(f)=b_r$. Let e be a generic candidate order, with largest prime factor q and exponents $a_r=v_r(e)$, and $`i\in\{1,2\}`$ an allowed index branch. The inherited generic pair kernel is
 
 ```math
 \begin{aligned}

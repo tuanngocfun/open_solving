@@ -14,7 +14,7 @@ G_e=\gcd(G_L,2^e-1,3^e-1)=\gcd(G_L,(2^e\bmod G_L)-1,(3^e\bmod G_L)-1).
 
 Thus only one large integer GCD per period is required. Define $P_e$ by stripping from $G_e$ the entire prime-power support of $G_{e/q}$ for each prime $q\mid e$, by repeated GCD division. If $p$ divides $G_e$ and has smaller joint order $f<e$ dividing $e$, then $f\mid e/q$ for some $q$. Conversely, a prime of order $e$ divides none of these smaller GCDs. Hence the prime support of $P_e$ is precisely all primes of order $e$. Repeated powers are retained where harmless; we only use integer products to upper bound the number of distinct primes. The independent consumer uses all proper divisors instead of $e/q$.
 
-A complete trial-prime list only through a chosen cutoff $C$ (here $C=1000$) is enough to extract the known prime rows. Strip all powers of these known primes from $P_e$; write $R_e$ for the positive residual. Every unknown prime in $R_e$ is genuine, of exact order $e$, exceeds $C$, and satisfies $p\equiv1\pmod{\operatorname{lcm}(2,e)}$. The method never requires factoring any $R_e$.
+A complete trial-prime list only through a chosen cutoff $C$ (here $C=1000$) is enough to extract the known prime rows. Strip all powers of these known primes from $P_e$; write $R_e$ for the positive residual. Every unknown prime in $R_e$ is genuine, of exact order $e$, exceeds $C$, and satisfies $p\equiv1\pmod{\mathrm{lcm}(2,e)}$. The method never requires factoring any $R_e$.
 
 ### Direction partition and guaranteed intersection
 
@@ -26,7 +26,7 @@ Process known anchors in nondecreasing order of $f$. Partition each $R_e$ into r
 
 ### Distinct-prime capacity
 
-If $N$ distinct unknown primes are supported in a group integer $B$, their product divides $B$. Every such prime exceeds $C$ and lies in the residue $1\bmod d$ where $d=\operatorname{lcm}(2,e)$. Define $j_0=\lfloor(C-1)/d\rfloor+1$. The $i$-th smallest possible integer candidate is $1+d(j_0+i)$, so
+If $N$ distinct unknown primes are supported in a group integer $B$, their product divides $B$. Every such prime exceeds $C$ and lies in the residue $1\bmod d$ where $d=\mathrm{lcm}(2,e)$. Define $j_0=\lfloor(C-1)/d\rfloor+1$. The $i$-th smallest possible integer candidate is $1+d(j_0+i)$, so
 
 ```math
  \prod_{i=0}^{N-1}(1+d(j_0+i))\le B.
@@ -36,7 +36,7 @@ Taking the maximum such $N$ gives an exact integer upper bound on multiplicity. 
 
 ### Union certificate
 
-Bound the union of the known rows first. Its anchor core is one of $\{5,7,13,23\}$, $\{5,7,13,19,23\}$, $\{5,7,11,13,19,23\}$, $\{5,7,11,13,17,19,23\}$ according to availability; exact union maxima on respective small tori are enumerated after normalizing both offsets of independent $p=5,7$ to zero, and combining independent $p=23$ by CRT. The independent consumer enumerates actual finite multiplicative maps rather than copied gradient constants. A maximum-weight independent forest attaches the other known rows, one debit per new row.
+Bound the union of the known rows first. Its anchor core is one of $`\{5,7,13,23\}`$, $`\{5,7,13,19,23\}`$, $`\{5,7,11,13,19,23\}`$, $`\{5,7,11,13,17,19,23\}`$ according to availability; exact union maxima on respective small tori are enumerated after normalizing both offsets of independent $p=5,7$ to zero, and combining independent $p=23$ by CRT. The independent consumer enumerates actual finite multiplicative maps rather than copied gradient constants. A maximum-weight independent forest attaches the other known rows, one debit per new row.
 
 For each unknown group $B$ assigned to anchor $s$ with order $f$, the incremental contribution of each unknown row outside the already-covered known union is at most $1/e-1/(ef)$; if no independent anchor exists, use $1/e$. Multiply by the capacity $N(B)$, and sum over the disjoint groups and over all primitive support $e$. The bound is monotone for any actual subset (all weights nonnegative). For each $e$ we also have the alternative unsubtracted upper capacity $N(R_e)/e$; take the smaller of these two valid bounds. There is no debit for an unproved intersection, and no double counting of covered pairs: only each *new* unknown row pays one Hunter debit to a known row. The final sum strictly below one excludes all affine pure covers for that $L$.
 

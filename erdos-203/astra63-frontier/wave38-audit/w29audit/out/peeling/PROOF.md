@@ -5,7 +5,7 @@
 **Relation to existing work.** The elementary $N<q$ digit-layer peel already appears in the pinned repository’s `lean/ReversePeeling.lean` and `lean/PrimePowerPeeling.lean`, with sharpness at q parallel graphs. The useful addition here is the direction-multiplicity criterion, q+1 affine-line classification, and a precise activation-feasibility extension. This is not claimed as new mathematics in the literature.
 
 Let the rows be cosets $C_p$ of the kernel of the surjective homomorphism
-from $\mathbb Z^2$ to $H_p=\langle2,3\rangle\pmod p$, of order $e_p$. Rows with target not in $H_p$ are empty and can be discarded. The remaining row induces primitive affine linear congruences separately on each primary component of the exponent group $(\mathbb Z/L\mathbb Z)^2$, $L=\operatorname{lcm}_p e_p$.
+from $\mathbb Z^2$ to $H_p=\langle2,3\rangle\pmod p$, of order $e_p$. Rows with target not in $H_p$ are empty and can be discarded. The remaining row induces primitive affine linear congruences separately on each primary component of the exponent group $(\mathbb Z/L\mathbb Z)^2$, $L=\mathrm{lcm}_p e_p$.
 
 ## The maximal-depth fibre
 

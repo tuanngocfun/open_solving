@@ -22,9 +22,9 @@ holds pointwise for z>=0: below t the RHS is nonnegative; above t the difference
 
 Run `python3 -B -O w32audit/out/lambda/independent_tail.py /path/to/rho_table.json`. It uses only stdlib and no inherited producer import, no bare assert, no floats. For a prime q, represent every generic exponent with largest prime factor q as e=product(r^v), r<=q with v_q>=1. At each base index i=1,2, use exactly the necessary mod24 branch restrictions from the pinned model. Retain only gcd(ie+1,M)=1, M=35 at q11 and 385 at q13..23 (M's primes are all less than q so no genuine stage-q prime can equal a removed wheel prime). Weight
 
-$$
+```math
 W(e)=\left(\frac{20}{17}\right)^{[5\mid e\text{ or }7\mid e]}\frac{\displaystyle\prod_{11\le r<q,\,r\mid e}(20/17)}{e}.
-$$
+```
 
 This is the correct pooled support, not separate D factors on 5 and 7. In each coordinate, the state (r^v mod M,min(v,c)) has finite preperiod and period L. Its geometric mass is $r^{-v}$ for a preperiod state and $r^{-v}/(1-r^{-L})$ at the first occurrence of a periodic state. Enumerate these states explicitly until recurrence, convolve multiplicatively modulo M exactly, and apply the admissible i predicate using the clipped base exponents. For the 5/7 block, scale the convolution by D and restore 1-D at residue 1 to ensure weight one for v5=v7=0. This gives the entire infinite generic sum, no analytic cutoff remainder omitted. Re-enumerate the finite e<=5M set exactly once via a prime-coordinate recursion, trial-division primes through sqrt(10M+1), and test both 2^e=3^e=1 modulo p and minimal joint order by each prime divisor. Subtract the generic finite sum rather than genuine finite sum, leaving exactly the generic tail (genuine tail <= generic tail). Whole-line cap rho(min(v2,4),min(v3,2)) can be incorporated directly before summing, conditional on inherited rho table. This is more precise than multiplying by MAX_RHO=756/383 afterwards.
 

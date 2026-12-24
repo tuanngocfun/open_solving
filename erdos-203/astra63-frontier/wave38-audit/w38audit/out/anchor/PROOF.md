@@ -55,7 +55,7 @@ For $L=720720$, the clustered method gives three independently verified variants
 |5,7,11,13,19,23|180|17220/32400|2160|5165/144144|
 |5,7,11,13,17,19,23|720|294900/518400|34560|84275/1729728|
 
-Here $p=23$ has order $11$ coprime to $M$, so CRT gives exact combined anchor-union maximum $1-(1-\text{max\_core})(10/11)$. Translation of the torus makes $p=5,7$ offsets zero simultaneously since their joint map is surjective; every remaining offset is explicitly enumerated in independent bitsets. This makes all three core maxima exact under arbitrary offsets. A maximum-weight independent forest on the contracted core gives the listed deficits. The largest core yields the strongest checked deficit, about +0.04872.
+Here $p=23$ has order $11$ coprime to $M$, so CRT gives exact combined anchor-union maximum $`1-(1-\text{max\_core})(10/11)`$. Translation of the torus makes $p=5,7$ offsets zero simultaneously since their joint map is surjective; every remaining offset is explicitly enumerated in independent bitsets. This makes all three core maxima exact under arbitrary offsets. A maximum-weight independent forest on the contracted core gives the listed deficits. The largest core yields the strongest checked deficit, about +0.04872.
 
 These five cases are now rigorously excluded without relying on the invalid W35/36 two-fibre argument or the W37 $q/(2q-1)$ line-count step. The other W35–37 period exclusions must be individually validated, not inherited automatically. The new proof applies to fixed prescribed $L$; no extrapolation to all $L$ or infinite covers is justified. It is an independently verified alternative proof when a period is already known excluded by earlier results.
 
