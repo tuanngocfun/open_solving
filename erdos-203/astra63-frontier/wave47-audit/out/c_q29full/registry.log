@@ -1,0 +1,2 @@
+Counter({('W44', 'ELIM'): 266, ('W44', 'COVER'): 98, ('W46', 'COVER'): 56, ('NEW', 'ELIM'): 52, ('W45', 'COVER'): 44, ('W46', 'ELIM'): 29, ('W45', 'ELIM'): 12, ('NEW', 'COVER'): 5})
+PASS 562 strict-H-blind orbits: 203 direct covers, 359 moment eliminations replayed; disjoint complete registry

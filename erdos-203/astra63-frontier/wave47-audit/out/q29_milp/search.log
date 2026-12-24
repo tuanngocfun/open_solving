@@ -1,0 +1,8 @@
+./out/q29_milp/search.py:20: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  r=milp(np.zeros(n),integrality=np.ones(n),bounds=Bounds(np.zeros(n),ub),
+./out/q29_milp/search.py:20: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  r=milp(np.zeros(n),integrality=np.ones(n),bounds=Bounds(np.zeros(n),ub),
+./out/q29_milp/search.py:20: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  r=milp(np.zeros(n),integrality=np.ones(n),bounds=Bounds(np.zeros(n),ub),
+COVER [25, 25, 4, 2, 4]
+done

@@ -1,0 +1,111 @@
+5 3 3 4
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=130
+exit=0
+7 4 4 16
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=665
+exit=0
+8 6 3 23
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=1225
+exit=0
+8 6 3 28
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=28410
+exit=0
+9 8 2 14
+EXHAUSTED t=5 D=28 canonical-D across all t=70 C/candidate=2415
+exit=0
+9 6 4 15
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=4925
+exit=0
+9 6 4 24
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=2485
+exit=0
+9 5 5 14
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=22950
+exit=0
+11 9 3 8
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=3655
+exit=0
+11 9 3 13
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=2605
+exit=0
+11 8 4 15
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=14725
+exit=0
+11 8 4 17
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=13470
+exit=0
+12 8 5 18
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=31970
+exit=0
+12 8 5 22
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=29600
+exit=0
+13 11 3 4
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=6845
+exit=0
+13 11 3 7
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=15960
+exit=0
+13 9 5 10
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=69615
+exit=0
+13 9 5 25
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=52650
+exit=0
+13 7 7 2
+EXHAUSTED t=5 D=376740 canonical-D across all t=269100 C/candidate=171160
+exit=0
+14 11 4 16
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=33050
+exit=0
+14 11 4 18
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=33275
+exit=0
+14 10 5 2
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=111815
+exit=0
+14 10 5 13
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=102815
+exit=0
+14 8 7 13
+EXHAUSTED t=5 D=376740 canonical-D across all t=269100 C/candidate=450455
+exit=0
+14 8 7 14
+exit=124
+15 13 3 6
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=10465
+exit=0
+15 13 3 8
+EXHAUSTED t=5 D=378 canonical-D across all t=630 C/candidate=10035
+exit=0
+15 12 4 25
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=47390
+exit=0
+15 12 4 27
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=57940
+exit=0
+15 11 5 6
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=154055
+exit=0
+15 11 5 22
+EXHAUSTED t=5 D=20475 canonical-D across all t=20475 C/candidate=166590
+exit=0
+15 10 6 19
+EXHAUSTED t=5 D=98280 canonical-D across all t=81900 C/candidate=1050025
+exit=0
+15 10 6 28
+exit=124
+16 13 4 17
+EXHAUSTED t=5 D=3276 canonical-D across all t=4095 C/candidate=72495
+exit=0
+17 12 6 24
+EXHAUSTED t=5 D=98280 canonical-D across all t=81900 C/candidate=1102125
+exit=0
+17 11 7 18
+exit=124
+17 11 7 27
+exit=124
+18 10 9 7
+exit=124
+18 10 9 20
+exit=124

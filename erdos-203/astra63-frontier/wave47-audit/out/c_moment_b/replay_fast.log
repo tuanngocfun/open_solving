@@ -1,0 +1,115 @@
+direct independent root reconstruction: 5
+positive control 1 interpolation PASS
+positive control 2 interpolation PASS
+positive control 3 interpolation PASS
+positive control 4 interpolation PASS
+positive control 5 interpolation PASS
+positive control 6 interpolation PASS
+positive control 7 interpolation PASS
+positive control 8 interpolation PASS
+positive control 9 interpolation PASS
+positive control 10 interpolation PASS
+positive control 11 interpolation PASS
+positive control 12 interpolation PASS
+positive control 13 interpolation PASS
+positive control 14 interpolation PASS
+positive control 15 interpolation PASS
+positive control 16 interpolation PASS
+positive control 17 interpolation PASS
+positive control 18 interpolation PASS
+positive control 19 interpolation PASS
+positive control 20 interpolation PASS
+positive control 21 interpolation PASS
+positive control 22 interpolation PASS
+positive control 23 interpolation PASS
+positive control 24 interpolation PASS
+positive control 25 interpolation PASS
+positive control 26 interpolation PASS
+positive control 27 interpolation PASS
+positive control 28 interpolation PASS
+positive control 29 interpolation PASS
+positive control 30 interpolation PASS
+positive control 31 interpolation PASS
+positive control 32 interpolation PASS
+positive control 33 interpolation PASS
+positive control 34 interpolation PASS
+positive control 35 interpolation PASS
+positive control 36 interpolation PASS
+positive control 37 interpolation PASS
+positive control 38 interpolation PASS
+positive control 39 interpolation PASS
+positive control 40 interpolation PASS
+positive control 41 interpolation PASS
+positive control 42 interpolation PASS
+positive control 43 interpolation PASS
+positive control 44 interpolation PASS
+positive control 45 interpolation PASS
+positive control 46 interpolation PASS
+positive control 47 interpolation PASS
+positive control 48 interpolation PASS
+positive control 49 interpolation PASS
+positive control 50 interpolation PASS
+positive control 51 interpolation PASS
+positive control 52 interpolation PASS
+positive control 53 interpolation PASS
+positive control 54 interpolation PASS
+positive control 55 interpolation PASS
+positive control 56 interpolation PASS
+all controls tested
+replay [26, 24, 3, 3, 4] ELIM
+replay [26, 22, 4, 4, 16] ELIM
+replay [26, 21, 6, 3, 23] ELIM
+replay [26, 21, 6, 3, 28] ELIM
+replay [26, 20, 8, 2, 14] ELIM
+replay [26, 20, 6, 4, 15] ELIM
+replay [26, 20, 6, 4, 24] ELIM
+replay [26, 20, 5, 5, 14] ELIM
+replay [26, 18, 9, 3, 8] ELIM
+replay [26, 18, 9, 3, 13] ELIM
+replay [26, 18, 8, 4, 15] ELIM
+replay [26, 18, 8, 4, 17] ELIM
+replay [26, 17, 8, 5, 18] ELIM
+replay [26, 17, 8, 5, 22] ELIM
+replay [26, 16, 11, 3, 4] ELIM
+replay [26, 16, 11, 3, 7] ELIM
+replay [26, 16, 9, 5, 10] ELIM
+replay [26, 16, 9, 5, 25] ELIM
+replay [26, 16, 7, 7, 2] ELIM
+replay [26, 15, 11, 4, 16] ELIM
+replay [26, 15, 11, 4, 18] ELIM
+replay [26, 15, 10, 5, 2] ELIM
+replay [26, 15, 10, 5, 13] ELIM
+replay [26, 15, 8, 7, 13] ELIM
+replay [26, 15, 8, 7, 14] ELIM
+replay [26, 14, 13, 3, 6] ELIM
+replay [26, 14, 13, 3, 8] ELIM
+replay [26, 14, 12, 4, 25] ELIM
+replay [26, 14, 12, 4, 27] ELIM
+replay [26, 14, 11, 5, 6] ELIM
+replay [26, 14, 11, 5, 22] ELIM
+replay [26, 14, 10, 6, 19] ELIM
+replay [26, 14, 10, 6, 28] ELIM
+replay [26, 13, 13, 4, 17] ELIM
+replay [26, 12, 12, 6, 24] ELIM
+replay [26, 12, 11, 7, 18] ELIM
+replay [26, 12, 11, 7, 27] ELIM
+replay [26, 11, 10, 9, 7] ELIM
+replay [26, 11, 10, 9, 20] ELIM
+replay [25, 25, 4, 2, 4] LIVE
+replay [25, 22, 7, 2, 28] LIVE
+replay [25, 20, 7, 4, 21] ELIM
+replay [25, 15, 9, 7, 15] ELIM
+replay [25, 14, 12, 5, 28] ELIM
+replay [25, 13, 10, 8, 2] LIVE
+replay [24, 22, 5, 5, 23] ELIM
+replay [24, 15, 10, 7, 28] ELIM
+replay [24, 13, 13, 6, 5] ELIM
+replay [23, 23, 6, 4, 23] ELIM
+replay [23, 16, 14, 3, 28] ELIM
+replay [22, 15, 15, 4, 5] ELIM
+replay [22, 14, 11, 9, 2] ELIM
+replay [21, 18, 13, 4, 28] LIVE
+replay [19, 17, 14, 6, 2] LIVE
+replay [19, 16, 14, 7, 13] ELIM
+replay [19, 14, 13, 10, 11] ELIM
+replay [18, 15, 14, 9, 11] ELIM

@@ -1,0 +1,107 @@
+5 3 3 4
+EXHAUSTED t=5 D=378 C/candidate=390
+exit=0
+7 4 4 16
+EXHAUSTED t=5 D=3276 C/candidate=2660
+exit=0
+8 6 3 23
+EXHAUSTED t=5 D=378 C/candidate=3675
+exit=0
+8 6 3 28
+EXHAUSTED t=5 D=378 C/candidate=85230
+exit=0
+9 8 2 14
+EXHAUSTED t=5 D=28 C/candidate=4830
+exit=0
+9 6 4 15
+EXHAUSTED t=5 D=3276 C/candidate=19700
+exit=0
+9 6 4 24
+EXHAUSTED t=5 D=3276 C/candidate=9940
+exit=0
+9 5 5 14
+EXHAUSTED t=5 D=20475 C/candidate=114750
+exit=0
+11 9 3 8
+EXHAUSTED t=5 D=378 C/candidate=10965
+exit=0
+11 9 3 13
+EXHAUSTED t=5 D=378 C/candidate=7815
+exit=0
+11 8 4 15
+EXHAUSTED t=5 D=3276 C/candidate=58900
+exit=0
+11 8 4 17
+EXHAUSTED t=5 D=3276 C/candidate=53880
+exit=0
+12 8 5 18
+EXHAUSTED t=5 D=20475 C/candidate=159850
+exit=0
+12 8 5 22
+EXHAUSTED t=5 D=20475 C/candidate=148000
+exit=0
+13 11 3 4
+EXHAUSTED t=5 D=378 C/candidate=20535
+exit=0
+13 11 3 7
+EXHAUSTED t=5 D=378 C/candidate=47880
+exit=0
+13 9 5 10
+EXHAUSTED t=5 D=20475 C/candidate=348075
+exit=0
+13 9 5 25
+EXHAUSTED t=5 D=20475 C/candidate=263250
+exit=0
+13 7 7 2
+exit=124
+14 11 4 16
+EXHAUSTED t=5 D=3276 C/candidate=132200
+exit=0
+14 11 4 18
+EXHAUSTED t=5 D=3276 C/candidate=133100
+exit=0
+14 10 5 2
+EXHAUSTED t=5 D=20475 C/candidate=559075
+exit=0
+14 10 5 13
+EXHAUSTED t=5 D=20475 C/candidate=514075
+exit=0
+14 8 7 13
+exit=124
+14 8 7 14
+exit=124
+15 13 3 6
+EXHAUSTED t=5 D=378 C/candidate=31395
+exit=0
+15 13 3 8
+EXHAUSTED t=5 D=378 C/candidate=30105
+exit=0
+15 12 4 25
+EXHAUSTED t=5 D=3276 C/candidate=189560
+exit=0
+15 12 4 27
+EXHAUSTED t=5 D=3276 C/candidate=231760
+exit=0
+15 11 5 6
+EXHAUSTED t=5 D=20475 C/candidate=770275
+exit=0
+15 11 5 22
+EXHAUSTED t=5 D=20475 C/candidate=832950
+exit=0
+15 10 6 19
+exit=124
+15 10 6 28
+exit=124
+16 13 4 17
+EXHAUSTED t=5 D=3276 C/candidate=289980
+exit=0
+17 12 6 24
+exit=124
+17 11 7 18
+exit=124
+17 11 7 27
+exit=124
+18 10 9 7
+exit=124
+18 10 9 20
+exit=124
