@@ -8,3 +8,7 @@
 Arithmetic checks pass but the full replay and mathematical proof gates do not. No default-branch merge or external submission should occur until blockers are resolved.
 
 Open gates: [#3 finite replay](https://github.com/tuanngocfun/open_solving/issues/3), [#4 algebraic repairs](https://github.com/tuanngocfun/open_solving/issues/4). Exact regression countermodel tests: `python3 -B -O test_local_algebra_regressions.py` (3/3 passed). Original archive has two GFM math escape risks in WAVE_59_SYNTHESIS_AND_AUDIT.md; preserve the original hash and repair a separate rendered reading copy later.
+
+## Wave 64 follow-up
+
+[Wave 64 independent review](wave64/W64_H3_AUDIT.md), [finite replay](wave64/W64_FINITE_AUDIT.md), [matrix proof supplement](wave64/W64_MATRIX_AUDIT.md). Original consolidated source 393 files, SHA-256 `8b97000002e34b8475c56a4f8cead1dfb3d6ae3211fdcb2614325e24b017c5a0`; 392/392 hashes and 281 previous payload files unchanged. Full source/audit Git bundle contains 20 grouped commits (11 new Wave64 commits); this branch retains review notes, patch and independent regression scripts only. Row8 cofactor eliminated by all augmented minors, ten reported W6 survivors excluded in specified branch. #3 and #4 remain open pending full replay and documented scope. No theorem release.
