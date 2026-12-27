@@ -1,0 +1,11 @@
+--- a/certify_beta11_h3_repaired_48.py
++++ b/certify_beta11_h3_repaired_48.py
+@@ -1015,7 +1015,7 @@
+                         val = val + prem_z(prod * kp, fp)
+                     rhs6_z.append(prem_z(-val, fp))
+                 r6_j = 0
+-                for rows in list(combinations(range(7), nc6 + 1))[:6]:
++                for rows in combinations(range(7), nc6 + 1):
+                     aug6_det = ZERO_Z
+                     for pos, r in enumerate(rows):
+                         sub_d = [[m6_sub_d[rr][cc] for cc in range(nc6)] for rr in rows if rr != r]
