@@ -26,3 +26,7 @@ g++ -O3 direct_fullpow.cpp -lgmpxx -lgmp -o direct_fullpow
 It matched the complete stored G at the worst bound row, 687 bits (see direct_one.tsv).
 
 A fresh execution of the shipped producer regenerated the complete CNT_E census (mismatches=0, 100-target queue selected). The 100-row gcd replay exceeded the shared review time budget without a 50-row checkpoint and was interrupted (exit 130); it is **not** a completed rerun. A separate direct modular-power attempt was also interrupted before output; only the direct full-power single-row check above completed. The independent verifier and census were completed under separate processes.
+
+## Coordinating audit update
+
+The separate full producer replay run by the finite-ledger reviewer completed all 100 rows, zero open, after 399.242 s. The coordinating audit compared all 100 records with the supplied TSV: all mathematical fields, including G_hex, match exactly; only dt_ms differs (100 timing fields). See producer_replay_complete.log and producer_replay_complete.tsv. The partial log from the other run remains as historical evidence. This replay does not replace the complete independent stripped-GCD replay of earlier waves.
