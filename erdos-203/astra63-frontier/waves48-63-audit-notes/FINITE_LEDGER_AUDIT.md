@@ -23,3 +23,5 @@ Blockers:
 - Prior-stage closure counts must be backed by a duplicate-resistant complete per-period ledger and proof of the bounds. Spot checks are not full certification.
 
 Do not publish the historical 999,252 claim as an independently proved global result. Proposed Wave64 progress is not completed work.
+
+Additional sample-level full replay: exact GMP GCD equality passed for L=10,240,020, 10,547,460 and 10,843,560. An independent sieve of 1,389,259 primes from 5 to 22M reproduced qS exactly on these and L=10,322,928, with independently recomputed qR no greater than stored. These are four semantic spot checks, not verification of all 10,163 closed Stage B rows.
