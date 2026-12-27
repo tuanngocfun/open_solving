@@ -1,0 +1,50 @@
+{
+  "wave": 65,
+  "date": "2026-12-27",
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr2_head": "5c4719dc85ff9ff676b2da2653923707101e347a",
+  "bundle_head": "17c62b9595c19cc519275ee87cfc9b69d78686e1",
+  "erdos_203_status": "OPEN",
+  "merge_gate": "HOLD",
+  "issues": {
+    "issue_3": {
+      "status": "OPEN",
+      "adversarial_gate_passed": "18/18",
+      "shipped_bypassed": "14/18",
+      "replay_coverage": "15/63054",
+      "missing_s18_shards": 11,
+      "exhaustive_gmp_floor_cpu_hrs": 12.1
+    },
+    "issue_4": {
+      "status": "OPEN",
+      "h3_48_unfac_zero": "48/48",
+      "h3_live_invariant": 218,
+      "w6_survivors_h1_zero_eliminated": "10/10",
+      "adversarial_tests": "13/13",
+      "step4_unreduced_verified_k": "2..6"
+    }
+  },
+  "frontiers": {
+    "dir1_2M_2p5M": {
+      "closed": 28125,
+      "total": 32031,
+      "pct": "87.80%",
+      "wave65_added": 625,
+      "remaining": 3906
+    },
+    "dir2_S20": {
+      "closed": 326882,
+      "total": 333333,
+      "pct": "98.0647%",
+      "wave65_added": 100,
+      "remaining_sb": 6076
+    },
+    "dir3_symbolic_Zm_Qm": {
+      "beta_max": 20,
+      "beta20_added": 243,
+      "cumulative_certified": 1584,
+      "survivors": 0
+    }
+  }
+}
