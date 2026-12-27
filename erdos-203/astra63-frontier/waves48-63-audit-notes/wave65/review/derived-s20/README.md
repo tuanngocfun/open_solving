@@ -24,3 +24,5 @@ g++ -O3 direct_fullpow.cpp -lgmpxx -lgmp -o direct_fullpow
 ./direct_fullpow 11010384
 ```
 It matched the complete stored G at the worst bound row, 687 bits (see direct_one.tsv).
+
+A fresh execution of the shipped producer regenerated the complete CNT_E census (mismatches=0, 100-target queue selected). The 100-row gcd replay exceeded the shared review time budget without a 50-row checkpoint and was interrupted (exit 130); it is **not** a completed rerun. A separate direct modular-power attempt was also interrupted before output; only the direct full-power single-row check above completed. The independent verifier and census were completed under separate processes.
