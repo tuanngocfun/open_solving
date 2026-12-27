@@ -17,3 +17,10 @@ g++ -O3 direct.cpp -lgmpxx -lgmp -o direct
 ```
 
 The direct GMP program computes the full gcd without splitting, for selected periods. Its outputs must be compared against TSV G_hex. This audit does not solve the remaining intervals or discharge Issue #3 and does not imply a result beyond the fixed finite-period family.
+
+A second direct GMP method, using full exact powers instead of modular exponentiation, was actually run:
+```sh
+g++ -O3 direct_fullpow.cpp -lgmpxx -lgmp -o direct_fullpow
+./direct_fullpow 11010384
+```
+It matched the complete stored G at the worst bound row, 687 bits (see direct_one.tsv).
