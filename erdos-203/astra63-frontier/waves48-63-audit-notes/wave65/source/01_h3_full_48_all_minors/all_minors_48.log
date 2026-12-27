@@ -1,0 +1,68 @@
+certify_beta11_h3_repaired_48.py -- Erdos #203 W64-S1 (P0-1, P0-2, P0-3 REPAIRED)
+GUARDRAIL: Erdos Problem #203 remains OPEN; local F_q^2 results do NOT solve global #203.
+==============================================================================
+ORACLE SELF-CHECKS PASSED: P0-1 union, P0-2 proj roots (q in 5..17), P0-3 countermodel + RHS4/5/6 vs 4-poly oracle
+H_3 \ K_0 factors [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48] of 48
+   1. (4, 11, 10, 3)   deg= 4 nc4=3 W5=0,W6=0 | R4=  26d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p= 8 (max=212029) | unfac=0 | tested= 8 live=3 w6_q11=0
+   2. (4, 11, 9, 4)    deg= 6 nc4=4 W5=1,W6=1 | R4=  74d cof4= 23d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 9 (max=64747) | unfac=0 | tested=12 live=2 w6_q11=0
+   3. (4, 11, 8, 5)    deg= 6 nc4=4 W5=1,W6=1 | R4= 119d cof4= 32d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=1082699) | unfac=0 | tested= 9 live=2 w6_q11=0
+   4. (4, 11, 7, 6)    deg= 6 nc4=4 W5=1,W6=1 | R4= 141d cof4= 35d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 9 (max=44953) | unfac=0 | tested= 7 live=3 w6_q11=1
+   5. (5, 11, 11, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  47d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p= 8 (max=1848983) | unfac=0 | tested= 5 live=3 w6_q11=0
+   6. (5, 11, 10, 4)   deg= 8 nc4=4 W5=1,W6=1 | R4= 101d cof4= 41d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=405485021) | unfac=0 | tested= 8 live=3 w6_q11=0
+   7. (5, 11, 9, 5)    deg=10 nc4=4 W5=1,W6=1 | R4= 162d cof4= 63d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=1649801) | unfac=0 | tested=11 live=3 w6_q11=0
+   8. (5, 11, 8, 6)    deg=10 nc4=4 W5=1,W6=1 | R4= 246d cof4= 83d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=3385108344612349) | unfac=0 | tested=17 live=2 w6_q11=0
+   9. (5, 11, 7, 7)    deg=10 nc4=4 W5=1,W6=1 | R4= 274d cof4= 47d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=36759209) | unfac=0 | tested=14 live=2 w6_q11=0
+  10. (6, 11, 12, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  43d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p= 7 (max=29962496403341) | unfac=0 | tested= 5 live=2 w6_q11=0
+  11. (6, 11, 11, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 170d cof4= 94d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=2033458301597) | unfac=0 | tested=11 live=4 w6_q11=0
+  12. (6, 11, 10, 5)   deg=12 nc4=4 W5=1,W6=1 | R4= 217d cof4=110d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 9 (max=16869919170920981575775551261) | unfac=0 | tested= 9 live=3 w6_q11=0
+  13. (6, 11, 9, 6)    deg=14 nc4=4 W5=1,W6=1 | R4= 328d cof4=135d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=59828094454261606871636278343) | unfac=0 | tested= 9 live=4 w6_q11=0
+  14. (6, 11, 8, 7)    deg=14 nc4=4 W5=1,W6=1 | R4= 386d cof4=141d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 9 (max=79453006938284727109) | unfac=0 | tested=10 live=2 w6_q11=0
+  15. (7, 11, 13, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  45d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p=10 (max=2241917) | unfac=0 | tested= 5 live=4 w6_q11=0
+  16. (7, 11, 12, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 217d cof4=104d g_nz= 1d g_z= 1d g_u= 1d | bad_p=12 (max=377115692903) | unfac=0 | tested=13 live=5 w6_q11=0
+  17. (7, 11, 11, 5)   deg=14 nc4=4 W5=1,W6=1 | R4= 315d cof4=163d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=858623845063787955479) | unfac=0 | tested=11 live=4 w6_q11=0
+  18. (7, 11, 10, 6)   deg=16 nc4=4 W5=1,W6=1 | R4= 373d cof4=183d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=2245121852832003541453770170125621) | unfac=0 | tested=12 live=7 w6_q11=0
+  19. (7, 11, 9, 7)    deg=18 nc4=4 W5=1,W6=1 | R4= 494d cof4=203d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 9 (max=1473727683439910414983139325725549861) | unfac=0 | tested= 5 live=4 w6_q11=1
+  20. (7, 11, 8, 8)    deg=18 nc4=4 W5=1,W6=1 | R4= 486d cof4=201d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 8 (max=57529) | unfac=0 | tested= 6 live=2 w6_q11=0
+  21. (8, 11, 14, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  69d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p= 8 (max=29409956201) | unfac=0 | tested=11 live=5 w6_q11=0
+  22. (8, 11, 13, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 221d cof4=111d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 9 (max=7197140793893) | unfac=0 | tested= 9 live=4 w6_q11=0
+  23. (8, 11, 12, 5)   deg=14 nc4=4 W5=0,W6=0 | R4= 323d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p=11 (max=47778793478006777540502046835048230771302701319397758720141735312106947883646058230748370405945947271759064996758550008333829614524697010778904141971273846599758698683060939) | unfac=0 | tested=13 live=6 w6_q11=0
+  24. (8, 11, 11, 6)   deg=18 nc4=4 W5=1,W6=1 | R4= 467d cof4=212d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=16474902673007681513016254287078979) | unfac=0 | tested=10 live=4 w6_q11=0
+  25. (8, 11, 10, 7)   deg=20 nc4=4 W5=1,W6=1 | R4= 550d cof4=227d g_nz= 1d g_z= 1d g_u= 1d | bad_p=12 (max=12510235175852742917) | unfac=0 | tested=11 live=7 w6_q11=2
+  26. (8, 11, 9, 8)    deg=22 nc4=4 W5=1,W6=1 | R4= 654d cof4=264d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=5396323739242185730968803107) | unfac=0 | tested= 8 live=4 w6_q11=0
+  27. (9, 11, 15, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  67d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p=10 (max=85771897) | unfac=0 | tested= 5 live=3 w6_q11=0
+  28. (9, 11, 14, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 259d cof4=122d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=118493757457526218601) | unfac=0 | tested=10 live=5 w6_q11=0
+  29. (9, 11, 13, 5)   deg=14 nc4=4 W5=1,W6=1 | R4= 350d cof4=173d g_nz= 1d g_z= 1d g_u= 1d | bad_p=14 (max=46606369457) | unfac=0 | tested=18 live=8 w6_q11=0
+  30. (9, 11, 12, 6)   deg=18 nc4=4 W5=1,W6=1 | R4= 492d cof4=218d g_nz= 1d g_z= 1d g_u= 1d | bad_p=13 (max=189550489756524921529) | unfac=0 | tested=21 live=6 w6_q11=0
+  31. (9, 11, 11, 7)   deg=22 nc4=4 W5=1,W6=1 | R4= 715d cof4=253d g_nz= 1d g_z= 1d g_u= 1d | bad_p=17 (max=13769432072142833) | unfac=0 | tested=22 live=9 w6_q11=1
+  32. (9, 11, 10, 8)   deg=24 nc4=4 W5=1,W6=1 | R4= 751d cof4=294d g_nz= 1d g_z= 1d g_u= 1d | bad_p=12 (max=1760852006599762566813775639147537) | unfac=0 | tested=10 live=7 w6_q11=0
+  33. (9, 11, 9, 9)    deg=26 nc4=4 W5=1,W6=1 | R4= 713d cof4=242d g_nz= 1d g_z= 1d g_u= 1d | bad_p=12 (max=13123547023223920581751) | unfac=0 | tested=10 live=2 w6_q11=2
+  34. (10, 11, 16, 3)  deg= 6 nc4=3 W5=0,W6=0 | R4=  65d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p=12 (max=64879) | unfac=0 | tested= 7 live=6 w6_q11=0
+  35. (10, 11, 15, 4)  deg=10 nc4=4 W5=1,W6=1 | R4= 215d cof4=103d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=6134785846069408751) | unfac=0 | tested=10 live=6 w6_q11=0
+  36. (10, 11, 14, 5)  deg=14 nc4=4 W5=1,W6=1 | R4= 374d cof4=184d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=23514874810898013973242968171) | unfac=0 | tested= 3 live=3 w6_q11=0
+  37. (10, 11, 13, 6)  deg=18 nc4=4 W5=1,W6=1 | R4= 511d cof4=241d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=14862610202792385301218847407840247549) | unfac=0 | tested=14 live=3 w6_q11=0
+  38. (10, 11, 12, 7)  deg=22 nc4=4 W5=1,W6=1 | R4= 740d cof4=280d g_nz= 1d g_z= 1d g_u= 1d | bad_p=13 (max=169737384181514967100825931765864557) | unfac=0 | tested=10 live=5 w6_q11=0
+  39. (10, 11, 11, 8)  deg=26 nc4=4 W5=1,W6=1 | R4= 897d cof4=311d g_nz= 1d g_z= 1d g_u= 1d | bad_p=15 (max=12502881647937824629) | unfac=0 | tested=17 live=7 w6_q11=0
+  40. (10, 11, 10, 9)  deg=26 nc4=4 W5=1,W6=1 | R4= 757d cof4=236d g_nz= 1d g_z= 1d g_u= 1d | bad_p=12 (max=267983105144418587043289067829594088937) | unfac=0 | tested= 9 live=4 w6_q11=1
+  41. (11, 11, 17, 3)  deg= 6 nc4=3 W5=0,W6=0 | R4=  60d cof4=  1d g_nz= 0d g_z= 0d g_u= 0d | bad_p=10 (max=379) | unfac=0 | tested= 8 live=6 w6_q11=0
+  42. (11, 11, 16, 4)  deg=10 nc4=4 W5=1,W6=1 | R4= 203d cof4= 74d g_nz= 1d g_z= 1d g_u= 1d | bad_p=13 (max=774001) | unfac=0 | tested= 8 live=6 w6_q11=0
+  43. (11, 11, 15, 5)  deg=14 nc4=4 W5=1,W6=1 | R4= 343d cof4=145d g_nz= 1d g_z= 1d g_u= 1d | bad_p=12 (max=147939959) | unfac=0 | tested= 8 live=4 w6_q11=0
+  44. (11, 11, 14, 6)  deg=18 nc4=4 W5=1,W6=1 | R4= 546d cof4=256d g_nz= 1d g_z= 1d g_u= 1d | bad_p=11 (max=1751621012430827) | unfac=0 | tested=10 live=2 w6_q11=0
+  45. (11, 11, 13, 7)  deg=22 nc4=4 W5=1,W6=1 | R4= 728d cof4=268d g_nz= 1d g_z= 1d g_u= 1d | bad_p=10 (max=7446939174877907377) | unfac=0 | tested=14 live=6 w6_q11=0
+  46. (11, 11, 12, 8)  deg=26 nc4=4 W5=1,W6=1 | R4= 960d cof4=337d g_nz= 1d g_z= 1d g_u= 1d | bad_p=13 (max=584349321811) | unfac=0 | tested=14 live=4 w6_q11=0
+  47. (11, 11, 11, 9)  deg=28 nc4=4 W5=1,W6=1 | R4= 883d cof4=277d g_nz= 1d g_z= 1d g_u= 1d | bad_p= 9 (max=28996813845716382978910479383) | unfac=0 | tested=10 live=10 w6_q11=0
+  48. (11, 11, 10, 10) deg=26 nc4=4 W5=1,W6=1 | R4= 727d cof4=152d g_nz=12d g_z=54d g_u=54d | bad_p=20 (max=2119972645381) | unfac=0 | tested=24 live=12 w6_q11=2
+WROTE TSV: /working_dir/c_c6d5ec8aff93fe29/artifacts/file_generation/ttl=63d/intermediate/w65_pkg/01_h3_full_48_all_minors/beta11_h3_repaired_48_summary.tsv (48 rows)
+SUMMARY: 48 factors | unfac=0 | tested=511 | live=218 | w6_surv_q>=11=10 | status_hist={'LIVE_LOW_RK1': 172, 'LIVE_LOW_RK3': 2, 'LIVE_LOW_RK4': 22, 'LIVE_Q_ZERO': 2, 'LIVE_W4_FREE': 6, 'LIVE_W6_SURV': 14, 'W4_ELIM': 232, 'W6_ELIM': 59, 'W6_ELIM_FQ': 2}
+LIVE_W6_SURV (q >= 11, rk1 >= 2): 10
+  W6_SURV: (4, (4, 11, 7, 6), deg=6, q=13, m=2, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: LIVE_W8_SURV (w6_s=[0],w7_s=[0],w8_s=[(0, 'FREE_7')],rk=(3,3,4,4,4,3,2))
+  W6_SURV: (19, (7, 11, 9, 7), deg=18, q=17, m=9, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: W8_ELIM (w6_s=[0],w7_s=[0],rk=(3,3,4,4,4,4,3))
+  W6_SURV: (25, (8, 11, 10, 7), deg=20, q=17, m=9, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: W8_ELIM (w6_s=[0],w7_s=[0],rk=(3,3,4,4,4,4,3))
+  W6_SURV: (25, (8, 11, 10, 7), deg=20, q=19, m=10, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: W8_ELIM (w6_s=[0],w7_s=[0],rk=(3,3,4,4,4,4,3))
+  W6_SURV: (31, (9, 11, 11, 7), deg=22, q=19, m=10, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: W8_ELIM (w6_s=[0],w7_s=[0],rk=(3,3,4,4,4,4,3))
+  W6_SURV: (33, (9, 11, 9, 9), deg=26, q=19, m=2, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: W8_ELIM (w6_s=[0],w7_s=[0],rk=(3,3,4,4,4,4,4))
+  W6_SURV: (33, (9, 11, 9, 9), deg=26, q=19, m=10, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: W8_ELIM (w6_s=[0],w7_s=[0],rk=(3,3,4,4,4,4,4))
+  W6_SURV: (40, (10, 11, 10, 9), deg=26, q=19, m=10, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: W8_ELIM (w6_s=[0],w7_s=[0],rk=(3,3,4,4,4,4,4))
+  W6_SURV: (48, (11, 11, 10, 10), deg=26, q=13, m=3, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: LIVE_W8_SURV (w6_s=[0],w7_s=[0],w8_s=[0],rk=(3,3,4,4,4,4,4))
+  W6_SURV: (48, (11, 11, 10, 10), deg=26, q=13, m=9, LIVE_W6_SURV, rk=(2,3,3,4,4,4)) -> W7/W8: LIVE_W8_SURV (w6_s=[0],w7_s=[0],w8_s=[0],rk=(3,3,4,4,4,4,4))
+SELF-AST AUDIT (fl+oat / Assert / Div): 0/0/0
+==============================================================================
