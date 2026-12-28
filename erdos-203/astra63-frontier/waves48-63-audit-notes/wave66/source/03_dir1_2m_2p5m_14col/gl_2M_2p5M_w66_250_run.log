@@ -1,0 +1,6 @@
+CLI_HEADER binary=/tmp/gl_bypass_v3_bin P_cutoff=5000000 maxL=2500000 threads=2 specs=1
+CLI_HEADER binary=/tmp/gl_bypass_v3_bin P_cutoff=5000000 maxL=2500000 threads=2 specs=1
+CLI_SPEC idx=0 input=artifacts/file_generation/ttl=63d/intermediate/w66_pkg/03_dir1_2m_2p5m_14col/chunk_2m_w66_250_in.tsv output=artifacts/file_generation/ttl=63d/intermediate/w66_pkg/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_raw.tsv
+CLI_SPEC idx=0 input=artifacts/file_generation/ttl=63d/intermediate/w66_pkg/03_dir1_2m_2p5m_14col/chunk_2m_w66_250_in.tsv output=artifacts/file_generation/ttl=63d/intermediate/w66_pkg/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_raw.tsv
+Sieve done in 0.5s: 348513 primes <= 5000000, bucketed 233178 with e_p <= 2500000
+CHUNK artifacts/file_generation/ttl=63d/intermediate/w66_pkg/03_dir1_2m_2p5m_14col/chunk_2m_w66_250_in.tsv -> artifacts/file_generation/ttl=63d/intermediate/w66_pkg/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_raw.tsv P_cutoff=5000000 maxL=2500000 threads=2 total=250 G_L_free_eq_1=186 G_L_free_gt_1=64 L=[2430234..2434104] time=24.3s
