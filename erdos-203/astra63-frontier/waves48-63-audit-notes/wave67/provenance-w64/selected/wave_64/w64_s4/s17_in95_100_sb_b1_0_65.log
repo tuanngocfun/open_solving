@@ -1,0 +1,5 @@
+STAGE_B_S17_GMP prep done in 0.618s | PMAX=22000000 range=[0, 65) N=65 workers=2 cnt_e_nonzero=855465
+  [25/65] closed=25 open=0 el=55.211s avg=2.208s/L
+  [50/65] closed=50 open=0 el=113.840s avg=2.276s/L
+  [65/65] closed=65 open=0 el=156.214s avg=2.403s/L
+STAGE_B_S17_GMP CHUNK COMPLETE: [0, 65) closed=65 open=0 total_t=156.223s
