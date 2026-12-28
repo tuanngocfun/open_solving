@@ -19,3 +19,5 @@ Gate: original 10 exact members and 9/9 checksums, 13/13 archive negative contro
 ## Remaining blockers
 
 Issue #3: no new finite-period coverage. Upstream step is PIN_ONLY; 678 historical S18 delta targets, S17/S19 provenance and independently derived inherited debits remain. Issue #4: H3 normal forms, geometric-to-polynomial necessity, v2=0 pruning, rank exceptions and global compatible lift beyond verified scopes. Four toy models are not the five general bridge proofs. Default erdos-203-binomial-hybrids unchanged. Erdős #203 remains open.
+
+The original unified entrypoint also completed all eight steps live (exit 0); see [log](gate/original_gate.log). Its PASS is scoped, not proof that each advertised theorem was rederived.

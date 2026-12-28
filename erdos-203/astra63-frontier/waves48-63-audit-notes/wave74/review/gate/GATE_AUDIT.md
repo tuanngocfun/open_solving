@@ -22,3 +22,7 @@ Input SHA-256: `a50edfa2068efe4c0a84245edc116e9b5503288a235512b19d3df42e275a4eb8
 ## Recommendation
 
 Preserve the original ZIP contents unchanged as historical evidence and separate independent corrections. Use an external trusted archive and repository revision binding prior to execution. Bind transitive helpers and data and tighten archive schema before considering a proof-level gate. Maintain HOLD on draft PR #2 and keep Issues #3/#4 OPEN.
+
+## Full original entrypoint rerun
+
+After independent archive/checkout verification, root executed the actual release CLI (no mocks), with the original ZIP digest and the pinned repository content. Exit 0, all eight steps passed; see original_gate.log. This does not override the mathematical/scope defects above. Reproduce with `python3 -B -O source/05_byte_bound_gate_and_synthesis/run_w74_unified_gate.py --pkg-dir source --repo-dir REPO --zip-path ORIGINAL_ZIP --expected-zip-sha256 a50edfa2068efe4c0a84245edc116e9b5503288a235512b19d3df42e275a4eb8 --release` from the Wave74 directory.
