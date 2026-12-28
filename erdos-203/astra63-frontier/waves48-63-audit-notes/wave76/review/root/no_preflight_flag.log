@@ -1,0 +1,2 @@
+GATE FAIL: Step 0 requires invocation via external trusted preflight (--external-preflight-passed)
+exit=1

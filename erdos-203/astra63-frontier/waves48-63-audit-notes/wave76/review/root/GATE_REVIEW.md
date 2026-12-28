@@ -1,0 +1,11 @@
+# Independent Wave 76 gate audit
+
+Authenticated archive: 82,543 bytes, SHA-256 `e9b19c384db0f110cc118a8656e13ea1db73ffd486fb4daa727cc0b3ce0e6ce0`, CRC and 14/14 manifest member hashes checked on the original user-supplied ZIP before executing the package. The input's exact extracted bytes, 15 entries and 64 upstream pins at clean `6f0d55236d40769fbd259e2c689ec99a5e0363c3` passed the submitted preflight; 17/17 submitted negative archive checks rejected. See `preflight.log`. The source is archived as received, not endorsed.
+
+**HOLD for unified fail-closed certification.** Original gate now invokes T01-T09 and rejects omitted flags, but the process-level flag is not independent provenance verification. The external preflight digest is optional; a genuine release should require the pinned archive digest, run trusted preflight before package code, and bind actual files/checkouts to exact digest. The extracted-tree check compares files but ignores empty directories/non-file special entries. The submitted archive is clean.
+
+## Exact mock result acceptance test
+
+`check_gate_contract.py` tests the orchestration layer only: nine synthetic subprocess results all return status zero, contain the requested substrings, and explicitly say the mathematical result failed. Both release and dev mode nevertheless print the release success label. This is NOT numerical replay; live specialist logs are separate. The gate checks substring presence, not keyed semantic summaries or counts, and searches stderr too. A dev run with `--fast-skip-50m` still prints `W76_UNIFIED_GATE_RELEASE_11_OF_11_ALL_TRACKS` while its own skipped list is nonempty. T08 invocation omits `--run-d1-gmp` (the advertised 250-row full-power replay). T09 resolves source via historical environment-dependent paths rather than insisting on the exact bundled file. See `gate_contract.log`.
+
+Original no-flag rejection did work (exit 1). Do not claim full original release-gate replay from these mocks. Each specialist directly ran the corresponding actual track where feasible; full release command was not duplicated because the long T01/50M and GMP replays were allocated to separate specialists. Publish only verified scoped findings and record incomplete runs honestly.
