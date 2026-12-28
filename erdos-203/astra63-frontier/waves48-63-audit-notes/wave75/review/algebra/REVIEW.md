@@ -6,7 +6,7 @@ Pinned checkout: `d2f356e74a7061ca528047696392e9efad368655`. Source locations be
 
 The delivered `w75_t01_v2zero.py` does not agree with its synthesis or its own docstring:
 
-* At the generic weight-6 consistency step it takes 5-by-5 augmented minors regardless of how many independent columns remain. Whenever `d<6`, the D column of `M6` is identically zero. The fixed 5-column determinant vanishes automatically, and the script prints `IDENTICALLY ZERO aug6 5x5 minors mod fp!` and continues. A live unmodified run already confirmed 21 such rows by row 36. For instance (4,11,10,3) has only B,C independent at weight 6 after eliminating A via reciprocal recurrence, so 3-by-3 augmented minors are the appropriate necessary consistency test. The 0/48 "identically zero" statement does not describe this executable.
+* At the generic weight-6 consistency step it takes 5-by-5 augmented minors regardless of how many independent columns remain. Whenever `d<6`, the D column of `M6` is identically zero. The fixed 5-column determinant vanishes automatically, and the script prints `IDENTICALLY ZERO aug6 5x5 minors mod fp!` and continues. A live unmodified run reached row 46 and confirmed 24 such rows; captured partial output in t01_partial.log. This alone contradicts the 0/48 synthesis claim. For instance (4,11,10,3) has only B,C independent at weight 6 after eliminating A via reciprocal recurrence, so 3-by-3 augmented minors are the appropriate necessary consistency test. The 0/48 "identically zero" statement does not describe this executable.
 * `clear_vec_qq_to_zz([dp_q], M_SYM)[0]` removes the common integer content of a singleton determinant before `res_z_and_cont` is called; a numerator whose coefficients all vanish at a prime can therefore lose that prime. The exact numerator content must be preserved in necessary support calculations. The comment promises separate LC(fp) exceptional-prime handling, but `lc_fp` is merely printed. It never augments the candidate prime set.
 * In the finite field check, `rhs6_fq` is the original W65 mixed-term evaluator. It does not restore the A complete-homogeneous recurrence h6(A)=h3(A)^2 for short A and uses all four M6 columns, allowing an unconstrained A moment. Correct active columns remove A and B moments when their sizes are <6, and place the short A/B recurrence on the RHS. C/D are elementary polynomial coefficients, not A/B reciprocal moments, and vanish beyond cardinality. The test also labels `NO_V3` a surviving candidate by its condition `status != "W6_ELIM"`.
 * Actual main runs only W65's 48 factors. It does not implement the advertised all-61 M4 simultaneous minors, Sub-branch B diagnostics, or symbolic recurrence derivation. A list of open targets is not a newly certified census.
@@ -30,7 +30,7 @@ Boundary report incorrectly calls its 51 variable incidences 51 distinct pairs, 
 
 ## Reproduction
 
-Original t04 / t03 logs retained. Original t01 live output was obtained with `ERDOS_REPO_DIR=REPO python -B -O -u w75_t01_v2zero.py`; its partial/full status must be recorded explicitly if included. The independent checks use the pinned Wave65 generator and Wave73 root ledger.
+Original t04 / t03 logs retained. Original t01 live output was obtained with `ERDOS_REPO_DIR=REPO python -B -O -u w75_t01_v2zero.py`; t01_partial.log is a partial snapshot through row 46; no claim that the CLI finished. The independent checks use the pinned Wave65 generator and Wave73 root ledger.
 
 ```sh
 BASE=REPO/erdos-203/astra63-frontier/waves48-63-audit-notes

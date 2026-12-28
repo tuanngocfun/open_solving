@@ -40,4 +40,4 @@ Assume `r≥2`, positive `L,Q` with `r|L,Q|L`. A top-r fiber consists of `x0+k(L
 
 ## Governance and return
 
-The narrow theorem and repaired models warrant archival publication with this proof and reproducibility artifacts, but not merging the overall proof or closing Issues #3/#4. No external submission. Track06/09 do not establish necessary support for the entire H3 classification, finite certificate completeness, or a global unrestricted cutoff-free obstruction. 
+The narrow theorem and repaired models warrant archival publication with this proof and reproducibility artifacts, but not merging the overall proof or closing Issues #3/#4. No external submission. Track06/09 do not establish necessary support for the entire H3 classification, finite certificate completeness, or a global unrestricted cutoff-free obstruction.

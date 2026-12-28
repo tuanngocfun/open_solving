@@ -1,4 +1,4 @@
-/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning:
 
 Ordered comparisons with modular integers are deprecated.
 

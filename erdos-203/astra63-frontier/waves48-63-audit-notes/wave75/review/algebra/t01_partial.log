@@ -2,7 +2,7 @@
   Row  1 (4, 11, 10, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
   Row  2 (4, 11, 9, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
   Row  3 (4, 11, 8, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
-/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning:
 
 Ordered comparisons with modular integers are deprecated.
 

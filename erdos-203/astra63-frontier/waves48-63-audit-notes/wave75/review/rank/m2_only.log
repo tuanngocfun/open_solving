@@ -1,6 +1,6 @@
 MODE: W65-exact-active | shapes=61 | weights=[2] | old170=170
 ==========================================================================================
-/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning:
 
 Ordered comparisons with modular integers are deprecated.
 
