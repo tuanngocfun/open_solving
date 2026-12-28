@@ -1,0 +1,1 @@
+{"MR_boundaries": "PASS", "distinct_primes": 90, "large": 11, "max_prime_bits": 166, "max_row_bits": 371, "mutations_rejected": ["row deletion", "duplicate row", "factor exponent", "bits metadata", "witness substitution", "child mismatch", "missing subcert", "alias key", "float exponent", "certificate root drop"], "nodes": 100, "rows": 45, "small": 79, "status": "PASS"}
