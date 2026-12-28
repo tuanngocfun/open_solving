@@ -1,0 +1,4 @@
+Pinned known/saving and period set: 250/250. Exact residual primality and status preflight: 250/250.
+Inherited known/saving proof not independently derived by this verifier; historical pin only.
+exact replay 2/2
+SAMPLED_ONLY: 2/250 exact, worst=535378829351/1000000000000 at L=2434104, Erdos_203=OPEN
