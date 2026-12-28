@@ -21,3 +21,7 @@
 6. Existing overall blockers remain: 678 S18 delta targets outside approved public queue, and Issue #4 scope is incomplete. No private period queue materialized, embedded, or published in this review. Retain the source archive and findings on review branch only.
 
 The full four-track gate was not rerun here, to avoid duplicating the independently delegated expensive A1/A2, strict primality, D1 and B2 computations. The independent individual specialist results, not a synthetic marker-only combined run, establish actual live scope.
+
+## Cumulative public in95 union checked independently
+
+Using the original W66/W68/W69/W70 ZIPs and only the public queue/reference members in W64 archive, `check_public_in95_union.py` pins six exact member hashes and checks the ordered slices `[0,10)`, `[10,20)`, `[20,60)`, `[60,187)`. Actual replay: 187/187 exact distinct period union and 1,683/1,683 matching non-timing fields, plus all 187 recorded `qS+qR=qTot<1` and `closed=1`. See `public_in95_union.log`. This independently corroborates the cumulative public artifact accounting even though the shipped B2 gate does not itself check previous slices. It is not exhaustive independent direct GMP verification. The script does not read or publish the private delta queue.
