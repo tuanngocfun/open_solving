@@ -1,0 +1,5 @@
+CNT_E cross-check vs /working_dir/c_c6d5ec8aff93fe29/artifacts/file_generation/ttl=63d/intermediate/w64_archive/wave_64/w64_s5/s20_cnt_e.txt: mismatches=0
+STAGE_B_S20 prep done in 2553 ms | PMAX=22000000 range=[100, 200) N=100
+  [50/100] closed=50 open=0 el_ms=33196
+  [100/100] closed=100 open=0 el_ms=66977
+STAGE_B_S20 COMPLETE: [100, 200) closed=100 open=0 total_ms=66977
