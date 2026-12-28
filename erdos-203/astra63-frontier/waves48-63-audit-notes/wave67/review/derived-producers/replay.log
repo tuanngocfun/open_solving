@@ -1,0 +1,74 @@
+COMPILE PASS stage_b_s18 orig
+COMPILE PASS stage_b_s18 fixed
+COMPILE PASS stage_b_s20 orig
+COMPILE PASS stage_b_s20 fixed
+COMPILE PASS gl_bypass_v4 orig
+COMPILE PASS gl_bypass_v4 fixed
+NEG PASS s18_missing_input: rc=2; output=False
+NEG PASS s18_empty_input: rc=2; output=False
+NEG PASS s18_missing_ref: rc=2; output=False
+NEG PASS s18_start_oob: rc=2; output=False
+NEG PASS s18_count_zero: rc=2; output=False
+NEG PASS s18_malformed_token: rc=2; output=False
+NEG PASS s18_duplicate_L: rc=2; output=False
+NEG PASS s18_overflow_last_token: rc=2; output=False
+NEG PASS s18_invalid_start_token: rc=2; output=False
+NEG PASS s18_invalid_count_token: rc=2; output=False
+NEG PASS s18_negative_count: rc=2; output=False
+NEG PASS s18_count_overrequest: rc=2; output=False
+NEG PASS s18_empty_census: rc=2; output=False
+NEG PASS s18_trailing_bad_census: rc=2; output=False
+NEG PASS s18_dangling_census_token: rc=2; output=False
+NEG PASS s18_duplicate_census_index: rc=2; output=False
+NEG PASS s18_out_of_range_census_index: rc=2; output=False
+NEG PASS s20_missing_input: rc=2; output=False
+NEG PASS s20_empty_input: rc=2; output=False
+NEG PASS s20_missing_ref: rc=2; output=False
+NEG PASS s20_start_oob: rc=2; output=False
+NEG PASS s20_count_zero: rc=2; output=False
+NEG PASS s20_malformed_token: rc=2; output=False
+NEG PASS s20_duplicate_L: rc=2; output=False
+NEG PASS s20_overflow_last_token: rc=2; output=False
+NEG PASS s20_invalid_start_token: rc=2; output=False
+NEG PASS s20_invalid_count_token: rc=2; output=False
+NEG PASS s20_negative_count: rc=2; output=False
+NEG PASS s20_count_overrequest: rc=2; output=False
+NEG PASS s20_empty_census: rc=2; output=False
+NEG PASS s20_trailing_bad_census: rc=2; output=False
+NEG PASS s20_dangling_census_token: rc=2; output=False
+NEG PASS s20_duplicate_census_index: rc=2; output=False
+NEG PASS s20_out_of_range_census_index: rc=2; output=False
+NEG PASS gl_missing_input: rc=2; output=False
+NEG PASS gl_empty_input: rc=2; output=False
+NEG PASS gl_header_only: rc=2; output=False
+NEG PASS gl_truncated_row: rc=2; output=False
+NEG PASS gl_duplicate_L: rc=2; output=False
+NEG PASS gl_overflow_last_token: rc=2; output=False
+NEG PASS gl_wrong_header: rc=2; output=False
+NEG PASS gl_negative_unsigned: rc=2; output=False
+NEG PASS gl_zero_threads: rc=2; output=False
+NEG PASS gl_junk_threads: rc=2; output=False
+NEG PASS gl_cutoff_below_domain: rc=2; output=False
+NEG PASS gl_domain_max_gt_cutoff: rc=2; output=False
+ORIG FAIL-OPEN s18_malformed_start_duplicate_L: rc=0; output=True
+ORIG FAIL-OPEN s20_malformed_start_duplicate_L: rc=0; output=True
+ORIG FAIL-OPEN zero_threads: rc=0; output=True
+L	known_sum_ceil	saving	status	n_stripped	gfree_bits	G_L_free
+0	0	0	FREE_EQ_1	0	0
+ORIG FAIL-OPEN truncated_final_row: rc=0; output=True
+L	known_sum_ceil	saving	status	n_stripped	gfree_bits	G_L_free
+4	0	0	FREE_EQ_1	1	1	1
+ORIG FAIL-OPEN overflow_final_row: rc=0; output=True
+L	known_sum_ceil	saving	status	n_stripped	gfree_bits	G_L_free
+4	0	0	FREE_EQ_1	1	1	1
+ORIG FAIL-OPEN wrong_header: rc=0; output=True
+L	known_sum_ceil	saving	status	n_stripped	gfree_bits	G_L_free
+4	0	0	FREE_EQ_1	1	1	1
+VALID PASS s18_actual: rc=0; output=True
+EXACT s18 3 rows, 27 non-timing fields identical
+VALID PASS s20_actual: rc=0; output=True
+EXACT s20 3 rows, 27 non-timing fields identical
+VALID PASS gl_actual: rc=0; output=True
+EXACT GL 3 rows, 21 non-timing fields identical
+UNIT_TEST SUMMARY: 590/590 PASS (fail=0)
+TOTAL negative=46; valid rows=9; S18 tests=590
