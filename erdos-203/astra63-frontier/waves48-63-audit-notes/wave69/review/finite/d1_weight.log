@@ -1,0 +1,4 @@
+L=2430234 joint orders: [(5670547, 810078), (9720937, 1215117)] old= 15391484/55123030142539 correct= 5/2430234
+exact arithmetic: 250/250 pinned rows, misweighted 64 worst_correct (Fraction(796123552721, 1000000000000), 2433600) worst_old (Fraction(796123552721, 1000000000000), 2433600)
+W69 input accepted preflight: {'schema': 'd1_14', 'rows_verified': 250, 'exact_gmp_stripped_verified': 0, 'p_cutoff': 5000000}
+W69 rejects corrected authentic table: free_sum_frac mismatch at L=2430234

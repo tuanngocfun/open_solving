@@ -1,0 +1,9 @@
+# Issue #3 — exact GCD restored, incorrect weighting restored too
+
+Fresh W69 test suite under `python3 -B -O`: 13/13 negative tests, 78 exact residual-GCD and stripped-prime-count comparisons (all 64 nontrivial rows), 220 Stage B structural checks. The exact residual comparison repairs the narrow W68 divisor-only defect. **It does not repair closure semantics.**
+
+The gate deliberately selects the original Wave66 14-column input which records `sum(1/p)`, rather than the corrected Wave67 `d1_strict_corrected_w66_250.tsv`. At L=2430234, exact joint order of 5670547 is 810078 and of 9720937 is 1215117. The correct sum is 5/2430234, not 15391484/55123030142539. W69 checks the latter. The independent script `audit_d1_weight.py` checks pinned known-term inputs, distinct factor products, primality for the actual small factors and exact joint orders of all 250 rows. All 64 residual-bearing original rows are underweighted. Every corrected W67 row still passes; largest total is 796123552721/10^12. This is a verifier regression, not a retraction of the corrected result. Reuse the prior strict corrected table and checker, with exact stripped GCD equality and explicit sample/full scope.
+
+The legacy file's real 7-column schema ends in decimal `G_L_free`, not `G_hex`; the new positive legacy case is not the archived schema. The actual Stage B checker only checks internal identities; its `pmax` value is not used in a progression cap, and there is no GMP replay in the 220 row path. Do not cite these rows as independent exact closures. Stage B must recompute the census, gcd, divisor contributions, progression-product cap and total using frozen data and input scope. The W69 gate also omits its separately reported 191+40 S17/S18 track.
+
+HOLD #3: correct these semantics, pin inputs, and complete residual provenance/replay before closure. No private target queue is included.
