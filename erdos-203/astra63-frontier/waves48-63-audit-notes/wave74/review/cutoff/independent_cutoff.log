@@ -1,0 +1,31 @@
+q 5 t 13 low G12 {}
+  ANY_D2 [[3, 4, 6, 10, 12]] union 14/15 CRT uncovered 1/15 baseline_min 45
+  G1G2 [] union 0 CRT uncovered 1 baseline_min 52
+q 7 t 18 low G12 {}
+  ANY_D2 [[4, 10]] union 7/20 CRT uncovered 13/20 baseline_min 104
+  G1G2 [] union 0 CRT uncovered 1 baseline_min 108
+q 11 t 25 low G12 {}
+  ANY_D2 [[2, 6, 10, 12, 12], [11]] union 169/165 CRT uncovered 2/33 baseline_min 231
+  ANY_D2 strict CRT gain 2/33
+  G1G2 [] union 0 CRT uncovered 1 baseline_min 250
+q 13 t 59 low G12 {4057: 2, 28393: 42, 15887: 47}
+  ANY_D2 [[2, 4, 12, 24, 28, 28, 35, 40, 42, 54, 58], [11], [47, 47], [53]] union 364018003/300369762 CRT uncovered 0 baseline_min 652
+  G1G2 [[2, 42], [47]] union 538/987 CRT uncovered 460/987 baseline_min 679
+  G1G2 strict CRT gain 11/987
+ q13 K<=679 contradiction gaps 2/1239 16747/58233
+q 17 t 42 low G12 {6359: 11, 13873: 24}
+  ANY_D2 [[7, 9, 10, 12, 24, 24, 28], [11]] union 8971/13860 CRT uncovered 559/1386 baseline_min 653
+  ANY_D2 strict CRT gain 701/13860
+  G1G2 [[11], [24]] union 35/264 CRT uncovered 115/132 baseline_min 669
+  G1G2 strict CRT gain 1/264
+ q17 K<=669 none bound 223/14 strict gap 1/14
+ q17 K<=669 only11 bound 1055/66 strict gap 1/66
+ q17 K<=669 only24 bound 5357/336 strict gap 19/336
+ q17 K<=669 both_disjoint bound 59135/3696 strict gap 1/3696
+ q17 K<=669 both_shared bound 3694/231 strict gap 2/231
+ q17 K>=670 proved; K=670 not excluded by these estimates
+q 19 t 41 low G12 {}
+  ANY_D2 [[23], [27, 30, 36, 38]] union 39631/235980 CRT uncovered 98813/117990 baseline_min 737
+  ANY_D2 strict CRT gain 1277/235980
+  G1G2 [] union 0 CRT uncovered 1 baseline_min 738
+PASS all 192 exact products and prime factors; separate orders; independently derived CRT partitions and q13/q17 arithmetic
