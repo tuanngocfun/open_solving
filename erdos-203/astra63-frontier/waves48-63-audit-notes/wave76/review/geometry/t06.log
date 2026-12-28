@@ -1,0 +1,17 @@
+=== PER-KEY FIXED-CARDINALITY MOD-q^2 HENSEL VERIFICATION ===
+  PASS key=((4, 11, 7, 6), 13, 2): covers=6, orbits=1, strict_inc=0, double_inc=6, branch_trials=384
+  PASS key=((6, 11, 9, 6), 17, 9): covers=120, orbits=10, strict_inc=120, double_inc=0, branch_trials=0
+  PASS key=((8, 11, 11, 6), 17, 9): covers=120, orbits=10, strict_inc=120, double_inc=0, branch_trials=0
+  PASS key=((8, 11, 9, 8), 19, 10): covers=153, orbits=11, strict_inc=153, double_inc=0, branch_trials=0
+  PASS key=((10, 11, 11, 8), 19, 10): covers=153, orbits=11, strict_inc=153, double_inc=0, branch_trials=0
+PASS totals: covers=552, orbits=43, complement_reduced=22, strict_inc=546, double_covers=6, branch_trials=384
+
+=== Q=13, M=2 UNRESTRICTED INVERSE-IMAGE LIFT & INFLATION BOUNDARY ===
+  PASS unrestricted inverse-image lift mod 169: sizes=(52, 143, 91, 78), m'=2, |A'xB'|=7436, uncovered=0
+  PASS single-equation relaxation (|C'|=8 or |D'|=7): drop_1_strict_C_feasible=0 (of 1280), drop_1_strict_D_feasible=0 (of 1152)
+  PASS 3^6 double-pair relaxation profile: {0: 1} (keeping 1..6 double pairs is ALWAYS inconsistent)
+  PASS explicit C'-inflated cover mod 169: sizes=(4, 11, 11, 6), added_C=[92, 93, 102, 103], m'=2, uncovered=0
+  PASS explicit D'-inflated cover mod 169: sizes=(4, 11, 7, 12), added_D=[4, 5, 6, 20, 21, 22], m'=2, uncovered=0
+  NOTE |A'| > 4 or |B'| > 11 alone (with |C'|=7, |D'|=6 singletons): 0 lifts (any singleton section A'' subset A', B'' subset B' contradicts non-lifting on (4,11,7,6))
+
+ALL CHECKS PASSED (Wave 76 Track 6 fail-closed gate).
