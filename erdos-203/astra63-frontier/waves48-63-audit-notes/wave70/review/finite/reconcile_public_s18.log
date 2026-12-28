@@ -1,0 +1,8 @@
+5/5 upstream SHA-256 pins PASS
+Wave66 [0,10): 10 rows; 90 fields
+Wave68 [10,20): 10 rows; 90 fields
+Wave69 [20,60): 40 rows; 360 fields
+Wave70 [60,187): 127 rows; 1143 fields
+187/187 public rows, 1683/1683 non-timing fields, no duplicate/gap; all charges <1
+Wave70 maximum 527041/527373 L 10547460
+W70 default sample last included? False max included? True
