@@ -1,0 +1,8 @@
+CNT_E cross-check vs s18_cnt_e.txt: mismatches=0
+STAGE_B prep done in 3.3s | range=[0, 0) N=0
+STAGE_B CHUNK COMPLETE: [0, 0) closed=0 open=0 total_t=0.0s
+S18 exit=0 lines=1
+CNT_E cross-check vs w64/wave_64/w64_s5/s20_cnt_e.txt: mismatches=0
+STAGE_B_S20 prep done in 3045 ms | PMAX=22000000 range=[0, 0) N=0
+STAGE_B_S20 COMPLETE: [0, 0) closed=0 open=0 total_ms=0
+S20 exit=0 lines=1

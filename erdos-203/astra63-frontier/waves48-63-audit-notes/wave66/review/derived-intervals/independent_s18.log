@@ -1,0 +1,5 @@
+census 1 entries 877656, mismatches 0
+census 2 entries 914181, mismatches 0
+direct full GCD equal at L=10594260, bits=446
+direct full GCD equal at L=10337580, bits=709
+PASS 875 exact rational rows conditional on complete G; 2 full GCD equalities; worst 527041/527373 at L=10547460

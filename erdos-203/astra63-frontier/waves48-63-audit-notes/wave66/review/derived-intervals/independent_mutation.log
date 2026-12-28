@@ -1,0 +1,4 @@
+census 1 entries 877656, mismatches 0
+census 2 entries 914181, mismatches 0
+REJECT: claimed G omits known prime
+exit=1

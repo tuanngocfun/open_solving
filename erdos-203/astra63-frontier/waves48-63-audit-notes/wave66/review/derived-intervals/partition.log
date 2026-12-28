@@ -1,0 +1,7 @@
+S18 SB targets split (capff, earlier SB, W63 residual) [2864, 2675, 688] 6227
+S18 full period identity (StageA/C0 complement, capff, cumulative SB, in95, GE100) [326737, 2864, 3363, 187, 182] 333333
+S18 329601 = 326737 + 2864 (not StageA alone). Regeneration target set 688+187= 875
+S18 20/20 delivered samples match W63 non-timing fields
+S20 queue split (W64/W65/W66/rem) [200, 100, 100, 5976] 6376
+S20 full set partition (StageA,C0,W64,W65,W66,GE,in95,remaining SB) [304490, 22092, 200, 100, 100, 181, 194, 5976] 333333
+S20 exact ledger identity: closed 326982 remaining 6351
