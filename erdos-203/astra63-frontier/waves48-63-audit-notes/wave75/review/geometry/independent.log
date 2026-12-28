@@ -1,0 +1,12 @@
+q=5: normalized t1=2 equality families=1, all full pencil+translate
+q=7: normalized t1=2 equality families=1, all full pencil+translate
+q=11: normalized t1=2 equality families=1, all full pencil+translate
+q=13: normalized t1=2 equality families=1, all full pencil+translate
+q=17: normalized t1=2 equality families=1, all full pencil+translate
+q=19: normalized t1=2 equality families=1, all full pencil+translate
+q=23: normalized t1=2 equality families=1, all full pencil+translate
+q=31: normalized t1=2 equality families=1, all full pencil+translate
+q=43: normalized t1=2 equality families=1, all full pencil+translate
+pairwise support theorem checked for 968 normalized S, t<=5, q<=17
+fiber residue and escape membership iff tested 2954 triples (2<=L<=120)
+PASS
