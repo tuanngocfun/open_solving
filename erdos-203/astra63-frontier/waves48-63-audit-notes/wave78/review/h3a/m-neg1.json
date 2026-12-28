@@ -1,0 +1,1 @@
+{"total": 572, "exceptions": [{"shape": [11, 11, 15, 5], "w": 4, "residual": 0, "k0": 0}, {"shape": [11, 11, 13, 7], "w": 4, "residual": 0, "k0": 0}, {"shape": [11, 11, 13, 7], "w": 6, "residual": 67, "k0": 0}, {"shape": [11, 11, 11, 9], "w": 4, "residual": 0, "k0": 0}]}
