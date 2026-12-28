@@ -1,0 +1,8 @@
+PASS reverse D-mask graph count [(13, 3), (14, 7), (15, 35), (16, 54), (17, 157), (18, 138), (19, 5)]
+PASS arbitrary direct witness 44 C/D total 15
+PASS four-extra direct witness new C/D projection slots 1 44
+PASS four-extra direct witness new C/D projection slots 2 44
+PASS four-extra direct witness new C/D projection slots 3 44
+PASS four-extra direct witness new C/D projection slots 4 44
+PASS fixed four-extra direct witness (17, 9, 6, 11, 9, 6) 9 66 (6, 11, 13, 6)
+PASS fixed four-extra direct witness (17, 9, 6, 11, 9, 6) 145 66 (6, 11, 12, 7)

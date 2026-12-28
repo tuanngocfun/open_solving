@@ -1,0 +1,6 @@
+PASS 6 base covers verified, one dilation orbit, 44/44 direct positive witness pairs
+PASS 1 patterns, extra elements 0
+PASS 26 patterns, extra elements 1
+PASS 351 patterns, extra elements 2
+PASS 3276 patterns, extra elements 3
+PASS exact detailed counts [((0, 0), 1), ((1, 0), 13), ((1, 1), 13), ((2, 0), 91), ((2, 1), 182), ((2, 2), 78), ((3, 0), 455), ((3, 1), 1365), ((3, 2), 1170), ((3, 3), 286)]

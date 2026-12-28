@@ -1,0 +1,15 @@
+STRICT_EXHAUST (17, 9, 6, 11, 9, 6) covers 120 orbits 10 LB_capped4 {4: 9, 3: 1} slot_tests 5402
+STRICT_EXHAUST (17, 9, 8, 11, 11, 6) covers 120 orbits 10 LB_capped4 {4: 9, 3: 1} slot_tests 8233
+STRICT_EXHAUST (19, 10, 8, 11, 9, 8) covers 153 orbits 11 LB_capped4 {4: 11} slot_tests 9174
+STRICT_EXHAUST (19, 10, 10, 11, 11, 8) covers 153 orbits 11 LB_capped4 {4: 11} slot_tests 12760
+SPLIT_MIN (13, 7, 4, 11, 11, 2) min 2 tests_by_r [1, 13, 33] m_prime 85 lift ((2, 4, 165, 167), (0, 2, 4, 6, 8, 12, 157, 161, 163, 165, 167), (0, 2, 4, 6, 8, 10, 16, 153, 159, 161, 163, 165, 167), (8, 161))
+SPLIT_MIN (13, 3, 5, 11, 11, 3) min 2 tests_by_r [1, 14, 35] m_prime 42 lift ((0, 4, 8, 161, 165), (0, 4, 8, 12, 16, 20, 149, 153, 157, 161, 165), (0, 4, 8, 12, 16, 24, 28, 141, 145, 153, 157, 161, 165), (0, 5, 164))
+SPLIT_STRICT (13, 9, 6, 11, 11, 4) 3 314
+SPLIT_MIN (23, 2, 6, 11, 12, 3) min 1 tests_by_r [1, 13] m_prime 117 lift ((3, 4, 180, 181, 356, 357), (0, 1, 175, 176, 177, 178, 351, 352, 353, 354, 528), (2, 3, 4, 5, 179, 180, 181, 182, 355, 356, 357, 358), (23, 161, 337, 376))
+SPLIT_STRICT (13, 4, 7, 11, 11, 5) 4 697
+SPLIT_STRICT (13, 10, 8, 11, 11, 6) 4 834
+SPLIT_MIN (17, 5, 8, 11, 15, 2) min 1 tests_by_r [1, 1] m_prime 192 lift ((1, 3, 5, 7, 282, 284, 286, 288), (0, 2, 4, 6, 8, 10, 279, 281, 283, 285, 287), (1, 3, 5, 7, 9, 11, 13, 17, 272, 276, 278, 280, 282, 284, 286, 288), (98, 191))
+SPLIT_STRICT (13, 6, 9, 11, 11, 7) 4 988
+SPLIT_STRICT (13, 8, 10, 11, 11, 8) 3 320
+SPLIT_STRICT (19, 16, 10, 11, 17, 2) 4 1160
+PASS independent strict bounds and four witness minima
