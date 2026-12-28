@@ -1,0 +1,2 @@
+[PASS] pow3_mod_fermat(e=2, m=2, mod=5) got=4 expected=4 (2^m=4)
+UNIT_TEST SUMMARY: 590/590 PASS (fail=0)
