@@ -1,0 +1,18 @@
+PASS authentic schema regenerated fixture 48/511/218
+PASS rejected W67 actual schema (regression confirmed) tested[0] row/q/m must be ints
+CONFIRMED W67 accepts wrong layout plus 218 null LIVE records (with supplied digest)
+PASS rejected wrong schema invalid sharp tuple
+PASS rejected duplicate tested duplicate row/q/m
+PASS rejected wrong row id invalid row id
+PASS rejected malformed sharp tuple not sharp
+PASS rejected wrong bool field invalid field/slope
+PASS rejected omitted LIVE wrong LIVE count
+PASS rejected duplicated LIVE LIVE rows not the exact historical projection of tested
+PASS rejected forged LIVE LIVE rows not the exact historical projection of tested
+PASS rejected wrong detail type invalid status detail
+PASS rejected wrong external digest cache SHA-256 mismatch
+PASS rejected missing file missing/not a regular file
+PASS rejected digest trailing newline bad trusted SHA-256
+PASS rejected duplicate JSON key duplicate key tested
+PASS rejected tampering even if otherwise shape-valid cache SHA-256 mismatch
+PASS: 14 malformed/falsified-cache checks rejected by corrected guard; original guard actual-format compatibility fails
