@@ -1,0 +1,20 @@
+OK AST_0_0_0: 0 float literals, 0 assert, 0 ast.Div
+OK CANONICAL_SHAPES: 61 shapes
+OK DIV_PRIMES: [2, 3, 5, 7, 11, 13, 17]
+OK BOUNDARY_DEDUP: distinct_pairs=41 (trivial_full_diagonal=16, CD_nonempty_exclusions=25, overlaps_c_eq_q_and_ab_eq_q=8), variable_incidences=51 by_var={'a': 2, 'b': 33, 'c': 16, 'd': 0}
+OK BOUNDARY_OVERLAPS: [((4, 11, 11, 2), 11), ((5, 11, 11, 3), 11), ((6, 11, 11, 4), 11), ((7, 11, 11, 5), 11), ((8, 11, 11, 6), 11), ((9, 11, 11, 7), 11), ((10, 11, 11, 8), 11), ((11, 11, 11, 9), 11)]
+OK M1_CONTENT_ALL61: primes=[2, 5, 7, 11, 13, 17], primes_gt_max=[]
+OK M1_K0_GCD_Z_ALL61: common_Z_factors=[]
+OK M1_K0_LC_GCD_GT_MAX_ALL61: []
+OK ALL61_EXACT_RESULTANTS: checked=61, large_gt_140bits=8, max_res_bits=284, q_gt_max_primes_checked=61, bad_q_gt_max_roots=[]
+OK LARGE_8_RESULTANTS_CLOSED:
+  (8, 11, 10, 7) bits=172 max=11 cof=815730721 (30b) facs={13: 8} q_checks=[(13, 8, 5, '1', 0)]
+  (9, 11, 10, 8) bits=211 max=11 cof=39841104144361 (46b) facs={13: 10, 17: 2} q_checks=[(13, 10, 6, '1', 0), (17, 2, 2, '1', 0)]
+  (9, 11, 9, 9) bits=153 max=11 cof=39841104144361 (46b) facs={13: 10, 17: 2} q_checks=[(13, 10, 6, '1', 0), (17, 2, 2, '1', 0)]
+  (10, 11, 11, 8) bits=147 max=11 cof=1945879367514735601 (61b) facs={13: 12, 17: 4} q_checks=[(13, 12, 7, '1', 0), (17, 4, 3, '1', 0)]
+  (10, 11, 10, 9) bits=249 max=11 cof=1945879367514735601 (61b) facs={13: 12, 17: 4} q_checks=[(13, 12, 7, '1', 0), (17, 4, 3, '1', 0)]
+  (11, 11, 12, 8) bits=150 max=12 cof=34308968602152179737327201 (85b) facs={13: 14, 17: 6, 19: 2} q_checks=[(13, 14, 8, '1', 0), (17, 6, 4, '1', 0), (19, 2, 2, '1', 0)]
+  (11, 11, 11, 9) bits=193 max=11 cof=34308968602152179737327201 (85b) facs={13: 14, 17: 6, 19: 2} q_checks=[(13, 14, 8, '1', 0), (17, 6, 4, '1', 0), (19, 2, 2, '1', 0)]
+  (11, 11, 10, 10) bits=284 max=11 cof=34308968602152179737327201 (85b) facs={13: 14, 17: 6, 19: 2} q_checks=[(13, 14, 8, '1', 0), (17, 6, 4, '1', 0), (19, 2, 2, '1', 0)]
+OK LEDGER_511_M1_AUDIT: total=511, det_M1_zero=172, q>max=121, q>max_and_K0=0=0, q<=max_and_K0=0=40
+PASS: W76_T03_REPAIRED_CENTERING_ALL61_VERIFIED

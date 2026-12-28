@@ -1,0 +1,3 @@
+Exhaustive projective solver triples across 7 small prime fields: 15788 PASS
+degenerate zero cases rejected
+Pinned candidate keys and residues: 42 17 25 50 PASS
