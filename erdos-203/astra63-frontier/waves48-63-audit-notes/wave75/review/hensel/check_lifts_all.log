@@ -1,0 +1,8 @@
+(13, 2, 4, 11, 7, 6) covers 6 orbits 1 {'all_double_choices_inconsistent': 6}
+(17, 9, 6, 11, 9, 6) covers 120 orbits 10 {'strict_inconsistent': 120}
+(17, 9, 8, 11, 11, 6) covers 120 orbits 10 {'strict_inconsistent': 120}
+(19, 10, 8, 11, 9, 8) covers 153 orbits 11 {'strict_inconsistent': 153}
+(19, 10, 10, 11, 11, 8) covers 153 orbits 11 {'strict_inconsistent': 153}
+Total covers = 552 Total dilation orbits = 43 Double branch trials = 384
+PASS all 552 no bijective singleton-section lift mod q^2; 546 strict inconsistent, 6 all 64 choices inconsistent.
+Scope control: unrestricted inverse-image lift EXISTS, sizes (52, 143, 91, 78) mod 169
