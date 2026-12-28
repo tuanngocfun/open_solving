@@ -1,0 +1,4 @@
+CNT_E cross-check vs census.txt: mismatches=0
+STAGE_B prep done in 21.3s | range=[60, 92) N=32
+  [32/32] closed=32 open=0 el=189.4s avg=5.918s/L
+STAGE_B CHUNK COMPLETE: [60, 92) closed=32 open=0 total_t=189.4s

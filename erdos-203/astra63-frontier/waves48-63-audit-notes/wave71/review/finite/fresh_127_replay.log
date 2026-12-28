@@ -1,0 +1,5 @@
+shard 60 32 exit 0 seconds 210.76
+shard 92 32 exit 0 seconds 210.77
+shard 124 32 exit 0 seconds 213.03
+shard 156 31 exit 0 seconds 213.04
+NEW FRESH PRODUCER: 127/127 exact public rows, 1143/1143 fields, zero mismatches; elapsed 213.06
