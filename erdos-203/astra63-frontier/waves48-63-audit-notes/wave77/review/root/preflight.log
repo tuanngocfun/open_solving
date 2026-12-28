@@ -1,0 +1,5 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/zipfile/__init__.py:1650: UserWarning: Duplicate name: 'a.py'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+PASS TRANSITIVE_PINS: 140/140 match clean HEAD=ef8dc04d0bee3723553c899443fb08095dca5121
+PASS ZIP_AND_MANIFEST: sha256=67090710abdd40645ad977e775243d6138f7d0e59da4f8c80cb6562f1c149946 entries=14
+PASS NEG_TAMPER_TESTS: 17/17 rejected

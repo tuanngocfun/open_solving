@@ -1,0 +1,6 @@
+ACTUAL_GATE_ACCEPTS_INVALID missing_three_required_fields
+ACTUAL_GATE_ACCEPTS_INVALID failed_checks
+ACTUAL_GATE_ACCEPTS_INVALID contradictory_log
+MOCK release label: W77_UNIFIED_GATE_RELEASE_ALL_TRACKS calls: 9 accepted check=false, live_50m.executed=false, missing errors/skipped: True
+actual command T08 includes --run-50m: True
+any actual command includes --run-d1-gmp: False
