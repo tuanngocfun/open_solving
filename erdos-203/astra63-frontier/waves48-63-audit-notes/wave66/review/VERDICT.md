@@ -1,0 +1,37 @@
+# Wave66 independent review and correction
+
+**HOLD.** Six reviewers including the council reviewer, plus the coordinating audit agree that Issues #3 and #4 remain open. Erdős Problem #203 remains open; there is no global counterexample or proof in this package.
+
+## P0 mathematical correction: finite local moments
+
+**Withdraw the previous geometric interpretation of the W64–W66 active-slot H3 eliminations.** The finite local model has A,B complete homogeneous Lagrange moments (reciprocal power series); only C,D polynomial coefficients must vanish above their degrees. The old active-slot replay sets every A or B moment above its cardinality to zero. This is false.
+
+Exact witness at q=13, m=2, tuple (4,11,7,6), a previously reported W6 elimination:
+
+- A={1,2,11,12}; B=F13 excluding 6,7; C={0,1,2,6,7,11,12}; D={4,5,6,7,8,9}.
+- All 44 points in A×B satisfy x+y in C or x+2y in D.
+- The direct Lagrange moment check gives h1=0, v2=(5,3,11,1). At weight 6, the correct coefficient vector is (7,0,12,4); a row of the exact system forces 9 A6=11 modulo 13. The erroneous constraint A6=0 gives zero completions in an exhaustive 13^3 check.
+- Corrected independent reciprocal recurrence (all 12 raw v2 seeds) retains six distinct split normalized geometric covers, including the historical O1 witness, through W15. This is a genuine local counterexample to the prior elimination, not an Erdős global covering construction.
+- Other W64/W65/W66 finite active-slot exclusions are **not established** as geometric exclusions by those routines. Independent corrected replay of the ten prior cases found no normalized distinct-offset cover in 9/10, using both zero and raw nonzero v2 branches; Row4 has six normalized covers. The corrected 9/10 result is conditional on the documented normalization and complete moment equations. Do not treat every other candidate as a counterexample. Recompute with the exact reciprocal recurrence; for odd q, projective v2 normalization alone can also omit a nonsquare class. The earlier generic reciprocal-aware symbolic checks are separately scoped and unaffected.
+
+## Issue #4: progress and remaining scope
+
+Independent fresh pinned H3 accounting reproduces 511 tested/218 LIVE, 339 first-moment C,D minors nonzero, 14 a/b-divisibility flags. Those 14 are handled directly by cardinality or Cauchy–Davenport for nontrivial distinct-offset geometry. The five previously open non-RK1 q7/q17 cases are likewise handled by cardinality and complement-one geometry; this is independent of the invalid coefficient solver. Retain all original branch labels as historical only until corrected geometric scope is proved. Independently, the critical K0 coefficient is nonzero for 453/511. Combining direct cardinality/full-axis/diagonal geometry and the necessary K0=0 condition leaves only 10 candidates in this *pinned* 511-pair set (six historical LIVE and four historical W4/W6 eliminations), including the valid Row4 cover. See derived-h3 for the exact list and conditional nontrivial sharp-grid proof. This is not completeness over all candidate bad primes.
+
+ECPP: independent strict 23-link proof passes, terminal 2270707041304381. Together with 17 prior Pocklington maximum-prime certificates, all 18 distinct reported maxima above 2^64 are proved. The submitted affine routine has an actual mixed-CRT-sign defect at equal x (including a reachable scalar regression); a pinned left-to-right verifier rejects it and all six certificate mutations, while preserving the genuine proof. This does not certify every nonmaximum candidate prime. Cache audit: the original H3 accepts an empty unpinned cache as a successful empty calculation; no release gate.
+
+Generic symbolic: 271 beta21 cases, cumulative 1,855 canonical shapes through beta21; 12,236 additional rank witness checks and historical total 43,253 (counts witnesses, not distinct matrices). The reciprocal-aware independent modular verifier confirms the generic rational-function obstruction under the stated normalization. It does not establish all finite-characteristic slopes. First-weight C,D minor nonzero in 1,855/1,855 at both modular witnesses; this verifies generic rank preconditions conditional on correct geometric translation invariance.
+
+Matrix: submitted Step4 script checked a different odd family, printed an expected pole numerator without testing it, and did not check the claimed valuations. Independent replacement verifies all 10 cases for even and odd balanced families k=2..6, with all original coefficient rows, reciprocal recurrence, actual pole and Laurent coefficients. No all-k formal induction claimed.
+
+## Issue #3: finite replay
+
+P0: supplied D1 residual contribution 1/p is too small: the covering density is 1/e_p, where e_p is the joint order dividing p-1. All 250 supplied rows have independently corrected exact order sums below 1, worst 796123552721/10^12. IDs are exactly next 250 of the pinned W60 residual pool, disjoint from the prior 27,500. Corrected ledger is separate from submitted 14-column source. Full direct GMP stripped-GCD replay completed 250/250; root verified all factor products and corrected bounds from the output. 186 residual=1, 64 factored residuals (76 row/prime pairs); 8/8 strict targeted regressions PASS. This uses the old pinned known-sum/saving fields, not a regeneration of those previous proofs. Updated archived D1 count 27,750/32,031 (4,281 remain), with Wave65 reported +625 not added. The 5M strip cutoff is conservative relative to the known 20M base if the pinned base remains valid; exact 1/e_p may double-count already-known primes, never subtract them.
+
+The supplied unified gate passes 20 synthetic tests but falsely accepts G=1 and zero densities for a Stage B row whose full gcd is 5, and accepts 1/5 instead of 1/4 for D1 at L=4; it also accepts no tracks, per-track zero, and duplicate rows. Divisibility is not full stripped-GCD equality; qS/qR and pinned known terms require semantic verification. Real-fixture mutations of S20 L=11015280 (true GCD 225 bits, forged G=1) and a legacy D1 row with known bound >1 also pass. Both interval producers return success on a nonexistent input list (empty run). These are checker countermodels, not counterexamples to the actual finite-period results.
+
+S20: second 100 rows match exact disjoint queue, recomputed census and rational bounds; full producer rerun complete (100/100 rows, 0/900 non-timing discrepancies). Combined ledger 326,982/333,333, total unresolved 6,351 =181+194+5,976. S18: 875 recovered historical IDs correspond to 688 delta +187 in95, 875/875 stored-G conditional semantic arithmetic passes; 20 regenerated samples match non-timing math fields, 590/590 producer unit tests passed. Two direct full-GCD checks corroborate S18. The historical 11 raw shards remain missing, and not all 875 exact GCDs have been regenerated. Do not claim strict full provenance/semantic closure. The 329,601 complement includes 326,737 Stage A/C0 complement and 2,864 later caps.
+
+## Release decision
+
+Preserve source text and independent corrections/logs in separate directories. The ZIP passed 46/46 manifest checks, 47 entries, including one generated Python bytecode cache. The repository omits that binary, keeping the original manifest as an archive manifest, not a text-only repo manifest. Never run the bytecode. Withdraw outdated H3 geometric conclusions prominently in earlier audit notes. Keep PR #2 draft, leave Issues #3/#4 open. No submission or default-branch merge.
