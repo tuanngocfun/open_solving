@@ -1,0 +1,37 @@
+[
+  {
+    "name": "count_zero",
+    "rc": 1,
+    "stderr_expected": "count must be >= 1",
+    "stdout_empty": true,
+    "passed": true
+  },
+  {
+    "name": "count_over_public_gap",
+    "rc": 1,
+    "stderr_expected": "exceeds gap size 85",
+    "stdout_empty": true,
+    "passed": true
+  },
+  {
+    "name": "prime_cutoff_below_minimum",
+    "rc": 1,
+    "stderr_expected": "prime_cutoff must be >= 1000",
+    "stdout_empty": true,
+    "passed": true
+  },
+  {
+    "name": "duplicate_same_set_W64",
+    "rc": 1,
+    "stderr_expected": "W64 SHA mismatch",
+    "stdout_empty": true,
+    "passed": true
+  },
+  {
+    "name": "missing_W62",
+    "rc": 1,
+    "stderr_expected": "missing public W62 file",
+    "stdout_empty": true,
+    "passed": true
+  }
+]
