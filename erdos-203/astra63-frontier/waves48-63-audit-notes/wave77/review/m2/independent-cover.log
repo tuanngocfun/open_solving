@@ -1,0 +1,26 @@
+(4, 11, 10, 3) 73 33 nullities 1,1 then 0 failure weights 4 6 4 ELIMINATED
+(4, 11, 8, 5) 2111 357 nullities 1,1 then 0 failure weights 6 6 5 ELIMINATED
+(4, 11, 7, 6) 71 61 nullities 1,1 then 0 failure weights 6 6 5 ELIMINATED
+(4, 11, 7, 6) 17 9 HOLD_HIGHER_NULLITY states [289, 256, 40, 40, 32, 32, 32, 32, 32, 32] covers 32 ms 791
+(4, 11, 8, 5) 19 2 HOLD_HIGHER_NULLITY states [361, 324, 72, 45, 36, 36, 36, 36, 36, 36] covers 36 ms 1822
+(4, 11, 11, 2) 13 7 LOCAL_COVER states [36, 36, 30, 30, 30, 30, 30, 30, 30, 30] covers 30 ms 178
+(5, 11, 11, 3) 13 3 LOCAL_COVER states [36, 18, 12, 12, 12, 12, 12, 12, 12, 12] covers 12 ms 118
+(6, 11, 8, 7) 19 2 HOLD_HIGHER_NULLITY states [361, 361, 405, 153, 36, 36, 36, 36, 36, 36] covers 36 ms 1595
+(6, 11, 9, 6) 17 9 KNOWN_LOCAL_COVER_HIGHER_NULLITY states [289, 4880, 600, 192, 120, 120, 120, 120, 120, 120] covers 120 ms 9023
+(6, 11, 11, 4) 13 9 LOCAL_COVER states [36, 36, 24, 24, 24, 24, 24, 24, 24, 24] covers 24 ms 287
+(6, 11, 12, 3) 23 2 LOCAL_COVER states [506, 253, 88, 66, 22, 22, 22, 22, 22, 22, 22] covers 22 ms 6653
+(7, 11, 11, 5) 13 4 LOCAL_COVER states [36, 36, 18, 18, 18, 18, 18, 18, 18, 18] covers 18 ms 474
+(8, 11, 9, 8) 19 10 KNOWN_LOCAL_COVER_HIGHER_NULLITY states [361, 6859, 12168, 387, 153, 153, 153, 153, 153, 153] covers 153 ms 43888
+(8, 11, 11, 6) 13 10 LOCAL_COVER states [36, 36, 18, 18, 18, 18, 18, 18, 18, 18] covers 18 ms 472
+(8, 11, 11, 6) 17 9 KNOWN_LOCAL_COVER_HIGHER_NULLITY states [289, 4880, 600, 192, 120, 120, 120, 120, 120, 120] covers 120 ms 13399
+(8, 11, 12, 5) 23 2 HOLD_HIGHER_NULLITY states [529, 506, 1221, 330, 33, 33, 33, 33, 33, 33, 33] covers 33 ms 7646
+(8, 11, 15, 2) 17 5 LOCAL_COVER states [64, 64, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40] covers 40 ms 2854
+(9, 11, 11, 7) 13 6 LOCAL_COVER states [36, 36, 24, 24, 24, 24, 24, 24, 24, 24] covers 24 ms 872
+(9, 11, 15, 3) 17 12 HOLD_HIGHER_NULLITY states [128, 320, 136, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120] covers 120 ms 5555
+(10, 11, 11, 8) 13 8 LOCAL_COVER states [36, 18, 12, 12, 12, 12, 12, 12, 12, 12] covers 12 ms 416
+(10, 11, 11, 8) 19 10 KNOWN_LOCAL_COVER_HIGHER_NULLITY states [361, 6859, 12168, 387, 153, 153, 153, 153, 153, 153] covers 153 ms 69196
+(10, 11, 12, 7) 23 2 HOLD_HIGHER_NULLITY states [529, 529, 6556, 1452, 44, 44, 44, 44, 44, 44, 44] covers 44 ms 31379
+(10, 11, 13, 6) 17 9 HOLD_HIGHER_NULLITY states [289, 256, 40, 40, 32, 32, 32, 32, 32, 32, 32, 32] covers 32 ms 2054
+(10, 11, 15, 4) 17 4 HOLD_HIGHER_NULLITY states [136, 1016, 128, 104, 104, 104, 104, 104, 104, 104, 104, 104, 104, 104] covers 104 ms 6460
+(10, 11, 17, 2) 19 16 LOCAL_COVER states [81, 81, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45] covers 45 ms 1780
+SUMS {'HOLD_HIGHER_NULLITY': 437, 'LOCAL_COVER': 245, 'KNOWN_LOCAL_COVER_HIGHER_NULLITY': 546}
