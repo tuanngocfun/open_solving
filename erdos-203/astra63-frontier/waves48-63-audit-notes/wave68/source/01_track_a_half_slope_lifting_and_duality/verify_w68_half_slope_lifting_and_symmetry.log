@@ -1,0 +1,12 @@
+AST_HYGIENE: 0/0/0 PASS
+ODD_PRIMES_5_TO_101: 24 | ord_q(1/2)==ord_q(2): 24/24 | harmonic_orbit_3: 24/24
+HALF_SLOPE_FAMILY: pairs=542 incidences=512798 K0_primal=542/542 K0_dual=542/542 det_M1_nz=542/542 v2_all_zero=0
+DEPTH1_ESSENTIAL_CELL_OBSTRUCTION: origin_mult_eq_2=542/542 full_plane_min1_max4=142/142 (q<=47)
+H3_BETA11_MATCHES: ordered=4 [(17, 5, 'dual', 13, (6, 11, 9, 6)), (17, 5, 'primal', 24, (8, 11, 11, 6)), (19, 5, 'dual', 26, (8, 11, 9, 8)), (19, 5, 'primal', 39, (10, 11, 11, 8))] | unordered_row47_q_ge_13=21
+SYMMETRY_S4_SEPARATION: O1(13)_forb=[4, 6, 7, 11] orbit=24 vs HS17_forb=[6, 8, 11, 11] orbit=24 vs HS19_forb=[8, 10, 11, 11] orbit=24
+H3_511_S4_QUOTIENT: classes=440/511
+SUBGROUP_SPORADIC_HITS_t_gt_1_q_le_47: 1 [(17, 6, 'C', [('no0', 4)])]
+ADDITIVE_ENERGY: E_17_t5=512 (uniform_num=7744/17) | E_19_t5=728 (uniform_num=12100/19)
+CRT_PRODUCT_FAILURE_M323: uncovered=2956/9680 (formula=2956, onlyC1=52, onlyD1=22, onlyC2=54, onlyD2=34)
+MOD323_GENUINE_COLLAPSE: sizes=(314, 11, 11, 312) proj17=(17, 11, 11, 17) proj19=(19, 11, 11, 19)
+TRACK_A1_A2_A3_SUMMARY: ALL PASS | Erdos_203=OPEN
