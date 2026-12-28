@@ -1,0 +1,52 @@
+{
+  "wave": 67,
+  "base_repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr2_head": "ff8729152f2726d63f3c2c8f11883721ecc629a4",
+  "pr2_commit_count": 52,
+  "governance_verdict": "HOLD",
+  "erdos_203_status": "OPEN",
+  "open_issues": [3, 4],
+  "wave67_verified_deltas": {
+    "h3_10_residual_k0_candidates": {
+      "total": 10,
+      "eliminated": 5,
+      "eliminated_list": [
+        "Row 1 (4,11,10,3) q=73 m=33",
+        "Row 3 (4,11,8,5) q=2111 m=357",
+        "Row 4 (4,11,7,6) q=71 m=61",
+        "Row 21 (8,11,14,3) q=17 m=15",
+        "Row 21 (8,11,14,3) q=17 m=9 (NEW)"
+      ],
+      "surviving_local_covers": 5,
+      "total_directly_verified_normalized_covers": 552,
+      "o1_witness_A6": 7,
+      "v2_zero_surviving": 0
+    },
+    "ecpp_strict_verifier": {
+      "row23_links_passed": 23,
+      "terminal_base_prime": 2270707041304381,
+      "crt_and_mutation_tests_passed": "9/9"
+    },
+    "cache_guard": {
+      "negative_cases_rejected": "5/5",
+      "enforced_rows": 48,
+      "enforced_pairs": 511
+    },
+    "issue3_semantic_replay": {
+      "countermodel_and_d1_suite": "20/20 PASS",
+      "d1_corrected_1_over_ep_rows": "250/250 match ff87291",
+      "d1_worst_corrected_bound": "796123552721/1000000000000 at L=2433600",
+      "stratified_real_replay": "8/8 PASS across 4 tracks"
+    },
+    "issue3_hardened_cpp_producers": {
+      "compiled_zero_warnings": "3/3",
+      "s18_unit_tests": "590/590 PASS",
+      "negative_fail_closed_tests": "16/16 exit 2"
+    },
+    "dir3_symbolic_step4": {
+      "step4_exact_checks": "10/10 PASS (even & odd k=2..6)",
+      "beta_le_21_guarded": "1855/1855 (unaffected by active-slot bug)"
+    }
+  }
+}
