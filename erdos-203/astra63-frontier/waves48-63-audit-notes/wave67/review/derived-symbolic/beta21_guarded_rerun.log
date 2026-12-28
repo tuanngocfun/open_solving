@@ -1,0 +1,3 @@
+p=1000000007 m=1234567 beta=21..21 tuples=271 M2_rank3=271 histogram={4: 263, 6: 2, 8: 2, 10: 2, 12: 2} survivors=0
+optional first-nonzero rank checks: 6118 full-column-rank matrices
+PASS: generic normalized nonzero-v2 obstruction witnesses only
