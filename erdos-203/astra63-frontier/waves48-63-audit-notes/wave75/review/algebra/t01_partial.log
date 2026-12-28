@@ -1,0 +1,110 @@
+=== SUB-BRANCH A (v2=0, v3!=0): EXACT Q[m]/(fp) WEIGHT-6 AUDIT ACROSS ALL 48 W65 FACTORS ===
+  Row  1 (4, 11, 10, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row  2 (4, 11, 9, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row  3 (4, 11, 8, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+  Row  4 (4, 11, 7, 6) (a=4, skip_r=0, LC=120):
+    raw g_res primes (8): [2, 3, 5, 11, 13, 53, 21313, 887861053867735063957]
+    outside 187 (3): [53, 21313, 887861053867735063957]
+  Row  5 (5, 11, 11, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row  6 (5, 11, 10, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row  7 (5, 11, 9, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row  8 (5, 11, 8, 6) (a=5, skip_r=0, LC=3600):
+    raw g_res primes (8): [2, 3, 5, 7, 11, 13, 236063, 2450214209]
+    outside 187 (2): [236063, 2450214209]
+  Row  9 (5, 11, 7, 7) (a=5, skip_r=0, LC=480):
+    raw g_res primes (8): [2, 3, 5, 7, 11, 13, 41, 53]
+    outside 187 (1): [53]
+  Row 10 (6, 11, 12, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 11 (6, 11, 11, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 12 (6, 11, 10, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 13 (6, 11, 9, 6) (a=6, skip_r=0, LC=29700):
+    raw g_res primes (9): [2, 3, 5, 7, 11, 13, 17, 10273, 3898445081]
+    outside 187 (2): [10273, 3898445081]
+    SURVIVING v2=0,v3!=0 (K0=0, q>=11): [(17, 9, {'k0': 0, 'rk1': 2, 'rk3': 3, 'null3': 1, 'rk4': 3, 'rk5': 4, 'rk6': 4, 'status': 'W6_SURV'})]
+  Row 14 (6, 11, 8, 7) (a=6, skip_r=0, LC=3600):
+    raw g_res primes (10): [2, 3, 5, 7, 11, 13, 19, 29, 723529, 368321464669297]
+    outside 187 (2): [723529, 368321464669297]
+  Row 15 (7, 11, 13, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 16 (7, 11, 12, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 17 (7, 11, 11, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 18 (7, 11, 10, 6) (a=7, skip_r=0, LC=9900):
+    raw g_res primes (9): [2, 3, 5, 7, 11, 13, 17, 83273, 17836198858008325273]
+    outside 187 (2): [83273, 17836198858008325273]
+  Row 19 (7, 11, 9, 7) (a=7, skip_r=0, LC=19800):
+    raw g_res primes (9): [2, 3, 5, 7, 11, 13, 17, 27235120867, 50161722541671782772310538347]
+    outside 187 (2): [27235120867, 50161722541671782772310538347]
+  Row 20 (7, 11, 8, 8) (a=7, skip_r=0, LC=126):
+    raw g_res primes (11): [2, 3, 5, 7, 11, 13, 17, 67, 773, 3691, 7583]
+    outside 187 (3): [773, 3691, 7583]
+  Row 21 (8, 11, 14, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 22 (8, 11, 13, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 23 (8, 11, 12, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 24 (8, 11, 11, 6) (a=8, skip_r=0, LC=102960):
+    raw g_res primes (11): [2, 3, 5, 7, 11, 13, 17, 83, 484123, 15791819, 54449499159006331]
+    outside 187 (3): [484123, 15791819, 54449499159006331]
+    SURVIVING v2=0,v3!=0 (K0=0, q>=11): [(17, 9, {'k0': 0, 'rk1': 2, 'rk3': 3, 'null3': 1, 'rk4': 3, 'rk5': 4, 'rk6': 4, 'status': 'W6_SURV'})]
+  Row 25 (8, 11, 10, 7) (a=8, skip_r=0, LC=7920):
+    raw g_res primes (10): [2, 3, 5, 7, 11, 13, 17, 9051527, 140685737, 2508654242919168671]
+    outside 187 (3): [9051527, 140685737, 2508654242919168671]
+  Row 26 (8, 11, 9, 8) (a=8, skip_r=0, LC=1386):
+    raw g_res primes (10): [2, 3, 5, 7, 11, 13, 17, 19, 1043921, 33378560539475250080724147802603]
+    outside 187 (2): [1043921, 33378560539475250080724147802603]
+    SURVIVING v2=0,v3!=0 (K0=0, q>=11): [(19, 10, {'k0': 0, 'rk1': 2, 'rk3': 3, 'null3': 1, 'rk4': 3, 'rk5': 4, 'rk6': 4, 'status': 'W6_SURV'})]
+  Row 27 (9, 11, 15, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 28 (9, 11, 14, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 29 (9, 11, 13, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 30 (9, 11, 12, 6) (a=9, skip_r=0, LC=154440):
+    raw g_res primes (13): [2, 3, 5, 7, 11, 13, 17, 19, 31, 383, 856993, 14539387, 336449707171]
+    outside 187 (4): [383, 856993, 14539387, 336449707171]
+  Row 31 (9, 11, 11, 7) (a=9, skip_r=0, LC=205920):
+    raw g_res primes (12): [2, 3, 5, 7, 11, 13, 17, 19, 1039, 356981, 301321331, 556793329270773945979897]
+    outside 187 (4): [1039, 356981, 301321331, 556793329270773945979897]
+    SURVIVING v2=0,v3!=0 (K0=0, q>=11): [(11, 6, {'k0': 0, 'rk1': 1, 'rk3': 3, 'null3': 1, 'rk4': 3, 'rk5': 3, 'rk6': 3, 'status': 'W6_SURV'})]
+  Row 32 (9, 11, 10, 8) (a=9, skip_r=0, LC=2772):
+    raw g_res primes (14): [2, 3, 5, 7, 11, 13, 17, 19, 131, 2459, 10949, 252169, 478459, 23891776949797]
+    outside 187 (6): [131, 2459, 10949, 252169, 478459, 23891776949797]
+  Row 33 (9, 11, 9, 9) (a=9, skip_r=0, LC=2):
+    raw g_res primes (8): [2, 7, 11, 13, 17, 19, 43, 4133]
+    outside 187 (1): [4133]
+  Row 34 (10, 11, 16, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 35 (10, 11, 15, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 36 (10, 11, 14, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 37 (10, 11, 13, 6) (a=10, skip_r=0, LC=32175):
+    raw g_res primes (11): [2, 3, 5, 7, 11, 13, 17, 19, 23, 2351, 1953803]
+    outside 187 (2): [2351, 1953803]
+  Row 38 (10, 11, 12, 7) (a=10, skip_r=0, LC=51480):
+    raw g_res primes (11): [2, 3, 5, 7, 11, 13, 17, 19, 73, 10112747, 86752867]
+    outside 187 (2): [10112747, 86752867]
+  Row 39 (10, 11, 11, 8) (a=10, skip_r=0, LC=5148):
+    raw g_res primes (9): [2, 3, 5, 7, 11, 13, 17, 19, 1528415785407807092491]
+    outside 187 (1): [1528415785407807092491]
+    SURVIVING v2=0,v3!=0 (K0=0, q>=11): [(19, 10, {'k0': 0, 'rk1': 2, 'rk3': 3, 'null3': 1, 'rk4': 3, 'rk5': 4, 'rk6': 4, 'status': 'W6_SURV'})]
+  Row 40 (10, 11, 10, 9) (a=10, skip_r=0, LC=1):
+    raw g_res primes (9): [2, 3, 5, 7, 11, 13, 17, 19, 19791467]
+    outside 187 (1): [19791467]
+  Row 41 (11, 11, 17, 3): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 42 (11, 11, 16, 4): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 43 (11, 11, 15, 5): IDENTICALLY ZERO aug6 5x5 minors mod fp!
+  Row 44 (11, 11, 14, 6) (a=11, skip_r=0, LC=21450):
+    raw g_res primes (10): [2, 3, 5, 7, 11, 13, 17, 19, 137, 856942665263030581943548559947]
+    outside 187 (2): [137, 856942665263030581943548559947]
+  Row 45 (11, 11, 13, 7) (a=11, skip_r=0, LC=21450):
+    raw g_res primes (12): [2, 3, 5, 7, 11, 13, 17, 19, 3019, 10239829, 232155126836621, 2629141088367480191]
+    outside 187 (4): [3019, 10239829, 232155126836621, 2629141088367480191]
+    SURVIVING v2=0,v3!=0 (K0=0, q>=11): [(11, 2, {'k0': 0, 'rk1': 0, 'rk3': 3, 'null3': 1, 'rk4': 3, 'rk5': 3, 'rk6': 3, 'status': 'W6_SURV'}), (11, 6, {'k0': 0, 'rk1': 0, 'rk3': 3, 'null3': 1, 'rk4': 3, 'rk5': 3, 'rk6': 3, 'status': 'W6_SURV'})]
+  Row 46 (11, 11, 12, 8) (a=11, skip_r=0, LC=9009):
+    raw g_res primes (13): [2, 3, 5, 7, 11, 13, 17, 19, 23, 827, 1734023, 6885001, 39162737602934738488721300118816163]
+    outside 187 (4): [827, 1734023, 6885001, 39162737602934738488721300118816163]

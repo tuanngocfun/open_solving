@@ -1,0 +1,22 @@
+SYMBOLIC M2*v2 == 0 (mod fp): 144/144
+SYMBOLIC M3*u3 == 0 (mod fp): 768/768
+SYMBOLIC M4*v4_d4 == d4*rhs4_z (mod fp): 39/39
+SYMBOLIC rhs6_z identity (alpha>=6 direct match): 34/34
+BRANCH UNION lcm(g_nz,g_z)==gcd(cof4,lcm(S5,S6)): 39/39
+RECIP row 2 (4, 11, 9, 4) old_union=1 new_nz=1 new_z=1 new_union=1
+RECIP row 3 (4, 11, 8, 5) old_union=1 new_nz=1 new_z=1 new_union=1
+RECIP row 4 (4, 11, 7, 6) old_union=1 new_nz=1 new_z=1 new_union=1
+RECIP row 6 (5, 11, 10, 4) old_union=1 new_nz=1 new_z=1 new_union=1
+RECIP row 7 (5, 11, 9, 5) old_union=1 new_nz=1 new_z=1 new_union=1
+RECIP row 8 (5, 11, 8, 6) old_union=1 new_nz=1 new_z=1 new_union=1
+RECIP row 9 (5, 11, 7, 7) old_union=1 new_nz=1 new_z=1 new_union=1
+EXTRA SHAPES: total=13 (61 - 48), a<=5: 7, b<=5: 0, d<=5: 12
+  EXTRA a<=5: (3, 11, 10, 2)
+  EXTRA a<=5: (3, 11, 9, 3)
+  EXTRA a<=5: (3, 11, 8, 4)
+  EXTRA a<=5: (3, 11, 7, 5)
+  EXTRA a<=5: (3, 11, 6, 6)
+  EXTRA a<=5: (4, 11, 11, 2)
+  EXTRA a<=5: (5, 11, 12, 2)
+AST 0/0/0 CHECK: floats=0 asserts=0 divs=0
+STATUS: PASS elapsed_ms=211503
