@@ -1,0 +1,574 @@
+{
+  "wave": 67,
+  "scope": "All 10 residual K0=0 candidates from ff87291 511-pair H3 census",
+  "o1_witness_A6": 7,
+  "total_candidates": 10,
+  "eliminated": 5,
+  "surviving_parameter_tuples": 5,
+  "total_verified_normalized_covers": 552,
+  "erdos_203_status": "OPEN",
+  "candidates": [
+    {
+      "row": 1,
+      "tuple": [
+        4,
+        11,
+        10,
+        3
+      ],
+      "q": 73,
+      "m": 33,
+      "g_qnr": 5,
+      "det_M1_cd": 25,
+      "dim_ker_M2": 1,
+      "dim_ker_M3": 1,
+      "proof_mode": "ALGEBRAIC_W4_PLUS_V2ZERO_W6",
+      "fail_w_t1_s0": 4,
+      "fail_w_tg_s0": 4,
+      "fail_w_t0_s1": 6,
+      "fail_w_t1_s1": 4,
+      "full_normalized_covers": 0,
+      "status": "ELIMINATED",
+      "elapsed_ms": 1
+    },
+    {
+      "row": 3,
+      "tuple": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2111,
+      "m": 357,
+      "g_qnr": 7,
+      "det_M1_cd": 1455,
+      "dim_ker_M2": 1,
+      "dim_ker_M3": 1,
+      "proof_mode": "ALGEBRAIC_W5_TS_PLUS_W6_T3_S2",
+      "fail_w_t1_s0": 6,
+      "fail_w_tg_s0": 6,
+      "fail_w_t0_s1": 6,
+      "fail_w_t1_s1": 5,
+      "full_normalized_covers": 0,
+      "status": "ELIMINATED",
+      "elapsed_ms": 4
+    },
+    {
+      "row": 4,
+      "tuple": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 13,
+      "m": 2,
+      "g_qnr": 2,
+      "det_M1_cd": 7,
+      "dim_ker_M2": 1,
+      "v2_seed_count": 3,
+      "weight_counts": {
+        "2": 3,
+        "3": 39,
+        "4": 5,
+        "5": 5,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1
+      },
+      "surviving_reps": 1,
+      "full_normalized_covers": 6,
+      "orbit_count": 1,
+      "orbit_sizes": [
+        6
+      ],
+      "status": "SURVIVES",
+      "elapsed_ms": 9,
+      "sample_cover": [
+        [
+          1,
+          2,
+          11,
+          12
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7,
+          11,
+          12
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "row": 4,
+      "tuple": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 71,
+      "m": 61,
+      "g_qnr": 7,
+      "det_M1_cd": 41,
+      "dim_ker_M2": 1,
+      "dim_ker_M3": 1,
+      "proof_mode": "ALGEBRAIC_W5_TS_PLUS_W6_T3_S2",
+      "fail_w_t1_s0": 6,
+      "fail_w_tg_s0": 6,
+      "fail_w_t0_s1": 6,
+      "fail_w_t1_s1": 5,
+      "full_normalized_covers": 0,
+      "status": "ELIMINATED",
+      "elapsed_ms": 3
+    },
+    {
+      "row": 13,
+      "tuple": [
+        6,
+        11,
+        9,
+        6
+      ],
+      "q": 17,
+      "m": 9,
+      "g_qnr": 3,
+      "det_M1_cd": 11,
+      "dim_ker_M2": 2,
+      "v2_seed_count": 37,
+      "weight_counts": {
+        "2": 37,
+        "3": 629,
+        "4": 10693,
+        "5": 10693,
+        "6": 16,
+        "7": 16,
+        "8": 16,
+        "9": 15,
+        "10": 15,
+        "11": 15
+      },
+      "surviving_reps": 15,
+      "full_normalized_covers": 120,
+      "orbit_count": 10,
+      "orbit_sizes": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "status": "SURVIVES",
+      "elapsed_ms": 11126,
+      "sample_cover": [
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          14,
+          15
+        ]
+      ]
+    },
+    {
+      "row": 21,
+      "tuple": [
+        8,
+        11,
+        14,
+        3
+      ],
+      "q": 17,
+      "m": 9,
+      "g_qnr": 3,
+      "det_M1_cd": 16,
+      "dim_ker_M2": 1,
+      "v2_seed_count": 3,
+      "weight_counts": {
+        "2": 3,
+        "3": 5,
+        "4": 5,
+        "5": 5,
+        "6": 5,
+        "7": 5,
+        "8": 0
+      },
+      "surviving_reps": 0,
+      "full_normalized_covers": 0,
+      "orbit_count": 0,
+      "orbit_sizes": [],
+      "status": "ELIMINATED",
+      "elapsed_ms": 15,
+      "sample_cover": null
+    },
+    {
+      "row": 21,
+      "tuple": [
+        8,
+        11,
+        14,
+        3
+      ],
+      "q": 17,
+      "m": 15,
+      "g_qnr": 3,
+      "det_M1_cd": 14,
+      "dim_ker_M2": 1,
+      "v2_seed_count": 3,
+      "weight_counts": {
+        "2": 3,
+        "3": 5,
+        "4": 0
+      },
+      "surviving_reps": 0,
+      "full_normalized_covers": 0,
+      "orbit_count": 0,
+      "orbit_sizes": [],
+      "status": "ELIMINATED",
+      "elapsed_ms": 3,
+      "sample_cover": null
+    },
+    {
+      "row": 24,
+      "tuple": [
+        8,
+        11,
+        11,
+        6
+      ],
+      "q": 17,
+      "m": 9,
+      "g_qnr": 3,
+      "det_M1_cd": 9,
+      "dim_ker_M2": 2,
+      "v2_seed_count": 37,
+      "weight_counts": {
+        "2": 37,
+        "3": 629,
+        "4": 10693,
+        "5": 10693,
+        "6": 35,
+        "7": 33,
+        "8": 15,
+        "9": 15,
+        "10": 15,
+        "11": 15
+      },
+      "surviving_reps": 15,
+      "full_normalized_covers": 120,
+      "orbit_count": 10,
+      "orbit_sizes": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "status": "SURVIVES",
+      "elapsed_ms": 13649,
+      "sample_cover": [
+        [
+          1,
+          2,
+          3,
+          4,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          3,
+          4,
+          5,
+          12,
+          13,
+          14
+        ]
+      ]
+    },
+    {
+      "row": 26,
+      "tuple": [
+        8,
+        11,
+        9,
+        8
+      ],
+      "q": 19,
+      "m": 10,
+      "g_qnr": 2,
+      "det_M1_cd": 14,
+      "dim_ker_M2": 2,
+      "v2_seed_count": 41,
+      "weight_counts": {
+        "2": 41,
+        "3": 779,
+        "4": 14801,
+        "5": 14801,
+        "6": 14801,
+        "7": 14801,
+        "8": 18,
+        "9": 17,
+        "10": 17,
+        "11": 17
+      },
+      "surviving_reps": 17,
+      "full_normalized_covers": 153,
+      "orbit_count": 11,
+      "orbit_sizes": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "status": "SURVIVES",
+      "elapsed_ms": 72860,
+      "sample_cover": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          17
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          10,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          15
+        ]
+      ]
+    },
+    {
+      "row": 39,
+      "tuple": [
+        10,
+        11,
+        11,
+        8
+      ],
+      "q": 19,
+      "m": 10,
+      "g_qnr": 2,
+      "det_M1_cd": 8,
+      "dim_ker_M2": 2,
+      "v2_seed_count": 41,
+      "weight_counts": {
+        "2": 41,
+        "3": 779,
+        "4": 14801,
+        "5": 14801,
+        "6": 14801,
+        "7": 14801,
+        "8": 31,
+        "9": 31,
+        "10": 17,
+        "11": 17
+      },
+      "surviving_reps": 17,
+      "full_normalized_covers": 153,
+      "orbit_count": 11,
+      "orbit_sizes": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "status": "SURVIVES",
+      "elapsed_ms": 78048,
+      "sample_cover": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          15,
+          16
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          14,
+          16,
+          17,
+          18
+        ]
+      ]
+    }
+  ]
+}

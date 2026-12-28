@@ -1,0 +1,12 @@
+O1_WITNESS_CONTROL: PASS (44/44 points covered, A6=7 != 0, hA[0..6]=[1, 0, 5, 0, 8, 0, 7])
+ROW  4 ( 4,11, 7, 6) q=  13 m=  2 | SURVIVES   | covers=  6 | orbits= 1 [6] | 9ms
+ROW 13 ( 6,11, 9, 6) q=  17 m=  9 | SURVIVES   | covers=120 | orbits=10 [8, 8, 8, 8, 8, 16, 16, 16, 16, 16] | 11126ms
+ROW 21 ( 8,11,14, 3) q=  17 m=  9 | ELIMINATED | covers=  0 | orbits= 0 [] | 15ms
+ROW 21 ( 8,11,14, 3) q=  17 m= 15 | ELIMINATED | covers=  0 | orbits= 0 [] | 3ms
+ROW 24 ( 8,11,11, 6) q=  17 m=  9 | SURVIVES   | covers=120 | orbits=10 [8, 8, 8, 8, 8, 16, 16, 16, 16, 16] | 13649ms
+ROW 26 ( 8,11, 9, 8) q=  19 m= 10 | SURVIVES   | covers=153 | orbits=11 [9, 9, 9, 9, 9, 18, 18, 18, 18, 18, 18] | 72860ms
+ROW 39 (10,11,11, 8) q=  19 m= 10 | SURVIVES   | covers=153 | orbits=11 [9, 9, 9, 9, 9, 18, 18, 18, 18, 18, 18] | 78048ms
+ROW  1 ( 4,11,10, 3) q=  73 m= 33 | ELIMINATED | mode=ALGEBRAIC_W4_PLUS_V2ZERO_W6 | 1ms
+ROW  3 ( 4,11, 8, 5) q=2111 m=357 | ELIMINATED | mode=ALGEBRAIC_W5_TS_PLUS_W6_T3_S2 | 4ms
+ROW  4 ( 4,11, 7, 6) q=  71 m= 61 | ELIMINATED | mode=ALGEBRAIC_W5_TS_PLUS_W6_T3_S2 | 3ms
+ALL_10_SUMMARY: 10/10 classified | ELIMINATED=5 | SURVIVES=5 | verified_covers=552 | Erdos_203=OPEN
