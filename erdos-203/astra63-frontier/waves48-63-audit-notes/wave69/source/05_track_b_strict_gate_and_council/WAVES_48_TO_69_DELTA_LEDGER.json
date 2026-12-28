@@ -1,0 +1,88 @@
+{
+  "wave": 69,
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": {
+    "name": "erdos-203-binomial-hybrids",
+    "head": "b4437020f3761252f5f7538008176fa3496f2009",
+    "untouched": true
+  },
+  "pr2": {
+    "branch": "review/waves48-63-audit-notes-20261227",
+    "base_head": "b8a1bcdb8e24370d5dd39d56d56f694cbf9f9b2a",
+    "commits": 87
+  },
+  "pr2_verdict": "HOLD",
+  "issues_status": {
+    "issue_3": "OPEN",
+    "issue_4": "OPEN"
+  },
+  "erdos_203_status": "OPEN",
+  "h3_511_covector_classes": 431,
+  "d1_exact_stripped_p_cutoff": 5000000,
+  "s18_cumulative_verified": "70/875",
+  "s17_191_audit": {
+    "total_rows": 191,
+    "g_hex_bits_qS_closed_match": 191,
+    "exact_all_9_fields": 72,
+    "strictly_conservative_qR": 119,
+    "non_conservative": 0
+  },
+  "entries": [
+    {
+      "id": "W69-A1-A2",
+      "title": "Mod-q^2 (4q-4)-line geometric lift arithmetic realizability obstruction (PMAX=5,000,000)",
+      "status": "PROVED_COMPLETE",
+      "evidence": "01_track_a_mod_q2_arithmetic_realizability/verify_w69_mod_q2_realizability.log",
+      "summary": "Zero pure-q^2-order primes exist for q in {5,7,11,13,17,19}; real primes with -1 in <2,3> (303,416/348,511 = 87.06%) carry severe non-q CRT coupling (min a = L/q^2 in [2,30], median a in [5268,75058]), missing depth-2 tilts at q=17 (1) and q=19 (3) below 5M, and massive reciprocal-order density deficit (sum_d2 <= 0.0181 at q=5 down to 0.00032 at q=13). Origin fiber still leaves (q-1)^2 points in qZ^2 \\ q^2 Z^2 uncovered."
+    },
+    {
+      "id": "W69-A3",
+      "title": "Issue #4 P1 Fix: Exact covector cross-ratio quotient (431 classes), 1,225 private witnesses & 64-case mod-q^2 lift",
+      "status": "VERIFIED_EXACT",
+      "evidence": "02_track_a_covector_431_and_primality_scope/verify_w69_covector_431_and_q2_lift.log",
+      "summary": "Replaces W68's erroneous 440 projective-slope classes with 431 exact covector cross-ratio classes (hist {1:362, 2:63, 3:1, 4:5}, harmonic stabilizer 8, HS17/HS19 orbit 12, O1(13) orbit 24, 10 q>=11 W6_SURV -> 5 classes); verifies 1,225/1,225 odd (q,t) private witnesses (primal+dual) and 64-case mod-q^2 lift (26,756,368 grid points, 33,224 origin-only escapes)."
+    },
+    {
+      "id": "W69-A3-SUPERSEDED",
+      "title": "Wave 68 projective-slope 440-class quotient (Issue #4 P1)",
+      "status": "REFUTED_OR_SUPERSEDED",
+      "evidence": "02_track_a_covector_431_and_primality_scope/verify_w69_covector_431_and_q2_lift.log",
+      "summary": "Superseded by exact covector cross-ratio quotient (431 classes)."
+    },
+    {
+      "id": "W69-A4",
+      "title": "Portable 155/155 primality certification (no gp) and 254/523 scope boundary audit",
+      "status": "VERIFIED_EXACT",
+      "evidence": "02_track_a_covector_431_and_primality_scope/verify_w69_primality_scope.log",
+      "summary": "137/137 dual MR64 + 17/17 Pocklington (97 recursive nodes) + 1x 173d ECPP (23 links, terminal 2270707041304381) = 155/155 PRIME; 7/7 composites and 4/4 pin/schema tampers rejected. Explicitly documents 254/523 candidate (row,q) incidences absent from root-bearing cache across 48/48 rows (3 absent row maxima Rows 43, 44, 46 verified prime)."
+    },
+    {
+      "id": "W69-B1",
+      "title": "Issue #3 P0 Fix: Exact stripped-GCD D1 replay at P_cutoff=5,000,000",
+      "status": "VERIFIED_EXACT",
+      "evidence": "03_track_b_d1_exact_stripped_replay/test_replay_semantic_w69.log",
+      "summary": "Defeats b8a1bcd's forged G=1 at L=2430234 (actual stripped 55123030142539 = 5670547*9720937, n_stripped=12) plus 12 additional negative regressions (13/13 PASS), replays 250/250 pinned D1 rows (78 exact GMP stripped incl. 64/64 FREE_GT_1) and 220/220 Stage B rows."
+    },
+    {
+      "id": "W69-B1-SUPERSEDED",
+      "title": "Wave 68 divisor-only D1 replay accepting forged G=1 at L=2430234 (Issue #3 P0)",
+      "status": "REFUTED_OR_SUPERSEDED",
+      "evidence": "03_track_b_d1_exact_stripped_replay/test_replay_semantic_w69.log",
+      "summary": "Refuted by b8a1bcd audit and superseded by exact stripped-GCD equality in replay_semantic_w69.py."
+    },
+    {
+      "id": "W69-B2",
+      "title": "Exhaustive 191/191 S17 GMP audit & 40 NEW S18 rows [20,60) -> 70/875 cumulative",
+      "status": "VERIFIED_EXACT",
+      "evidence": "04_track_b_s17_191_audit_and_s18_batch40/verify_w69_s17_191_and_s18_40.log",
+      "summary": "Scratch s18_cnt_e.txt matches SHA-256 e3c4728f...893; 590/590 C++ unit tests PASS; S17 191/191 closed (72 exact 9-field, 119 strictly conservative qR over-bounds, 0 non-conservative); 40 NEW S18 rows [20,60) match 40/40 rows (360/360 non-timing fields) raising cumulative S18 regeneration to 70/875."
+    },
+    {
+      "id": "W69-OPEN-BLOCKERS",
+      "title": "Remaining blockers keeping PR #2 HOLD, Issues #3/#4 OPEN, and Erdos #203 OPEN",
+      "status": "OPEN_BLOCKER",
+      "evidence": "05_track_b_strict_gate_and_council/W69_SYNTHESIS_AND_AUDIT.md",
+      "summary": "805/875 public S18 rows remain un-regenerated (private 688-period W62 queue excluded for privacy); Issue #4 all-support factorization/geometry completeness remains open (254/523 candidate incidences absent from root-bearing cache); PR #2 commits need Wave 69 fixes merged before closing Issues #3/#4."
+    }
+  ]
+}
