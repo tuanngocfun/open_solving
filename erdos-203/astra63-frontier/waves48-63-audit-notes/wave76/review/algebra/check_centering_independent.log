@@ -1,0 +1,62 @@
+(3, 11, 10, 2) Kcont 1 Dcont 1 res_bits 13 factorization {3: 2, 5: 1, 11: 2}
+(3, 11, 9, 3) Kcont 3 Dcont 1 res_bits 11 factorization {2: 2, 3: 1, 11: 2}
+(3, 11, 8, 4) Kcont 2 Dcont 1 res_bits 13 factorization {2: 1, 3: 1, 7: 1, 11: 2}
+(3, 11, 7, 5) Kcont 1 Dcont 1 res_bits 15 factorization {2: 1, 3: 1, 5: 1, 7: 1, 11: 2}
+(3, 11, 6, 6) Kcont 3 Dcont 5 res_bits 7 factorization {11: 2}
+(4, 11, 11, 2) Kcont 11 Dcont 55 res_bits 8 factorization {2: 4, 3: 1, 5: 1}
+(4, 11, 10, 3) Kcont 1 Dcont 1 res_bits 34 factorization {2: 6, 3: 6, 5: 2, 11: 4}
+(4, 11, 9, 4) Kcont 2 Dcont 2 res_bits 30 factorization {2: 5, 3: 5, 7: 1, 11: 4}
+(4, 11, 8, 5) Kcont 2 Dcont 2 res_bits 31 factorization {2: 4, 5: 2, 7: 3, 11: 4}
+(4, 11, 7, 6) Kcont 1 Dcont 5 res_bits 32 factorization {2: 5, 3: 3, 5: 1, 7: 2, 11: 4}
+(5, 11, 12, 2) Kcont 11 Dcont 605 res_bits 13 factorization {2: 1, 3: 1, 5: 1, 13: 2}
+(5, 11, 11, 3) Kcont 11 Dcont 55 res_bits 23 factorization {2: 1, 3: 6, 5: 2, 13: 2}
+(5, 11, 10, 4) Kcont 1 Dcont 1 res_bits 63 factorization {2: 7, 3: 11, 5: 3, 7: 1, 11: 6, 13: 2}
+(5, 11, 9, 5) Kcont 1 Dcont 2 res_bits 63 factorization {2: 9, 3: 6, 5: 3, 7: 3, 11: 6, 13: 2}
+(5, 11, 8, 6) Kcont 1 Dcont 5 res_bits 59 factorization {2: 7, 3: 3, 5: 2, 7: 5, 11: 6, 13: 2}
+(5, 11, 7, 7) Kcont 7 Dcont 5 res_bits 43 factorization {3: 6, 5: 2, 11: 6, 13: 2}
+(6, 11, 13, 2) Kcont 143 Dcont 1573 res_bits 12 factorization {2: 3, 3: 2, 7: 2}
+(6, 11, 12, 3) Kcont 33 Dcont 121 res_bits 30 factorization {2: 4, 3: 3, 7: 2, 13: 4}
+(6, 11, 11, 4) Kcont 11 Dcont 11 res_bits 52 factorization {2: 11, 3: 11, 7: 3, 13: 4}
+(6, 11, 10, 5) Kcont 1 Dcont 1 res_bits 96 factorization {2: 17, 3: 14, 7: 5, 11: 8, 13: 4}
+(6, 11, 9, 6) Kcont 3 Dcont 1 res_bits 88 factorization {2: 19, 3: 4, 7: 7, 11: 8, 13: 4}
+(6, 11, 8, 7) Kcont 7 Dcont 7 res_bits 66 factorization {2: 12, 3: 7, 11: 8, 13: 4}
+(7, 11, 14, 2) Kcont 1001 Dcont 143143 res_bits 2 factorization {3: 1}
+(7, 11, 13, 3) Kcont 143 Dcont 1573 res_bits 24 factorization {2: 3, 3: 6, 7: 4}
+(7, 11, 12, 4) Kcont 22 Dcont 121 res_bits 52 factorization {2: 3, 3: 8, 7: 5, 13: 6}
+(7, 11, 11, 5) Kcont 11 Dcont 11 res_bits 78 factorization {2: 13, 3: 7, 5: 5, 7: 7, 13: 6}
+(7, 11, 10, 6) Kcont 1 Dcont 1 res_bits 133 factorization {2: 15, 3: 15, 5: 5, 7: 9, 11: 10, 13: 6}
+(7, 11, 9, 7) Kcont 7 Dcont 7 res_bits 93 factorization {2: 18, 3: 11, 11: 10, 13: 6}
+(7, 11, 8, 8) Kcont 28 Dcont 49 res_bits 57 factorization {11: 10, 13: 6}
+(8, 11, 15, 2) Kcont 143 Dcont 143143 res_bits 15 factorization {2: 8, 3: 1, 5: 1, 7: 1}
+(8, 11, 14, 3) Kcont 143 Dcont 20449 res_bits 26 factorization {2: 10, 3: 6, 7: 2}
+(8, 11, 13, 4) Kcont 286 Dcont 3146 res_bits 29 factorization {2: 11, 3: 11}
+(8, 11, 12, 5) Kcont 22 Dcont 242 res_bits 71 factorization {2: 13, 3: 10, 5: 5, 13: 8}
+(8, 11, 11, 6) Kcont 11 Dcont 55 res_bits 92 factorization {2: 27, 3: 15, 5: 5, 13: 8}
+(8, 11, 10, 7) Kcont 1 Dcont 1 res_bits 172 factorization {2: 30, 3: 23, 5: 6, 7: 7, 11: 12, 13: 8}
+(8, 11, 9, 8) Kcont 4 Dcont 28 res_bits 118 factorization {2: 8, 3: 12, 7: 7, 11: 12, 13: 8}
+(9, 11, 16, 2) Kcont 286 Dcont 204490 res_bits 19 factorization {2: 2, 3: 2, 5: 1, 7: 1, 17: 2}
+(9, 11, 15, 3) Kcont 429 Dcont 20449 res_bits 30 factorization {2: 4, 3: 3, 5: 2, 7: 3, 17: 2}
+(9, 11, 14, 4) Kcont 143 Dcont 20449 res_bits 40 factorization {2: 8, 3: 11, 7: 2, 17: 2}
+(9, 11, 13, 5) Kcont 143 Dcont 3146 res_bits 50 factorization {2: 8, 3: 14, 5: 5, 17: 2}
+(9, 11, 12, 6) Kcont 33 Dcont 605 res_bits 81 factorization {2: 9, 3: 9, 5: 5, 13: 10, 17: 2}
+(9, 11, 11, 7) Kcont 11 Dcont 55 res_bits 120 factorization {2: 4, 3: 23, 5: 6, 7: 7, 13: 10, 17: 2}
+(9, 11, 10, 8) Kcont 1 Dcont 1 res_bits 211 factorization {2: 20, 3: 26, 5: 7, 7: 14, 11: 14, 13: 10, 17: 2}
+(9, 11, 9, 9) Kcont 9 Dcont 4 res_bits 153 factorization {2: 20, 7: 14, 11: 14, 13: 10, 17: 2}
+(10, 11, 17, 2) Kcont 4862 Dcont 6952660 res_bits 7 factorization {2: 4, 5: 1}
+(10, 11, 16, 3) Kcont 286 Dcont 204490 res_bits 33 factorization {2: 4, 3: 3, 5: 2, 7: 1, 17: 4}
+(10, 11, 15, 4) Kcont 143 Dcont 20449 res_bits 54 factorization {2: 14, 3: 3, 5: 3, 7: 4, 17: 4}
+(10, 11, 14, 5) Kcont 143 Dcont 20449 res_bits 55 factorization {2: 18, 5: 5, 7: 3, 17: 4}
+(10, 11, 13, 6) Kcont 143 Dcont 7865 res_bits 59 factorization {2: 21, 3: 6, 5: 5, 17: 4}
+(10, 11, 12, 7) Kcont 11 Dcont 605 res_bits 121 factorization {2: 17, 3: 6, 5: 6, 7: 7, 13: 12, 17: 4}
+(10, 11, 11, 8) Kcont 11 Dcont 55 res_bits 147 factorization {2: 30, 5: 7, 7: 14, 13: 12, 17: 4}
+(10, 11, 10, 9) Kcont 1 Dcont 1 res_bits 249 factorization {2: 46, 3: 18, 5: 8, 7: 14, 11: 16, 13: 12, 17: 4}
+(11, 11, 18, 2) Kcont 4862 Dcont 23639044 res_bits 9 factorization {19: 2}
+(11, 11, 17, 3) Kcont 4862 Dcont 1390532 res_bits 18 factorization {2: 4, 3: 3, 19: 2}
+(11, 11, 16, 4) Kcont 572 Dcont 40898 res_bits 51 factorization {2: 2, 3: 6, 7: 2, 17: 6, 19: 2}
+(11, 11, 15, 5) Kcont 143 Dcont 20449 res_bits 71 factorization {2: 16, 3: 3, 7: 6, 17: 6, 19: 2}
+(11, 11, 14, 6) Kcont 143 Dcont 20449 res_bits 70 factorization {2: 16, 3: 6, 7: 4, 17: 6, 19: 2}
+(11, 11, 13, 7) Kcont 143 Dcont 1573 res_bits 90 factorization {2: 18, 3: 12, 7: 7, 17: 6, 19: 2}
+(11, 11, 12, 8) Kcont 22 Dcont 121 res_bits 150 factorization {2: 16, 3: 6, 7: 14, 13: 14, 17: 6, 19: 2}
+(11, 11, 11, 9) Kcont 11 Dcont 11 res_bits 193 factorization {2: 40, 3: 18, 7: 14, 13: 14, 17: 6, 19: 2}
+(11, 11, 10, 10) Kcont 1 Dcont 1 res_bits 284 factorization {2: 40, 3: 36, 7: 14, 11: 18, 13: 14, 17: 6, 19: 2}
+PASS 61 independent Bareiss resultants; 8 large; 284 bits; 61 proper prime/shape tests; content K0 primes [2, 3, 7, 11, 13, 17] det primes [2, 5, 7, 11, 13, 17]

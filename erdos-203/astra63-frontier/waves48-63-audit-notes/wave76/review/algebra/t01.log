@@ -1,0 +1,50 @@
+AST audit: floats=0 asserts=0 divs=0 (PASS 0/0/0)
+Generator SHA256: 69e502a9421bd3ee49f93fc7ab90af40e154787abad5921e55d15cc5145569cd (MATCH)
+Step 1 [Reciprocal H(t)=1/E(-t)]: PASS
+  Symbolic (e1=e2=e6=0): h1..h6 = ['0', '0', 'e3', '-e4', 'e5', 'e3**2']
+  Council F_13 counterexample A=[1, 5, 8, 12]: e=[1, 0, 0, 0, 12] -> h=[1, 0, 0, 0, 1, 0, 0] (direct h4=1)
+Step 2 [All 61 canonical H3 shapes]: 61 total
+  Shapes contributing >=1 of 48 outside-K0 W65 factors: 48
+  Shapes with NO outside-K0 H3 factor: 13
+  Shapes where gcd(K0, H3) has degree > 0 (or H3=0): 17 -> [((3, 11, 9, 3), 3, 3), ((3, 11, 8, 4), 4, 4), ((3, 11, 7, 5), 5, 5), ((3, 11, 6, 6), 6, 6), ((4, 11, 9, 4), 1, 4), ((4, 11, 8, 5), 2, 5), ((4, 11, 7, 6), 3, 6), ((5, 11, 9, 5), 1, 5), ((5, 11, 8, 6), 2, 6), ((5, 11, 7, 7), 3, 7), ((6, 11, 9, 6), 1, 6), ((6, 11, 8, 7), 2, 7), ((7, 11, 9, 7), 1, 7), ((7, 11, 8, 8), 2, 8), ((8, 11, 9, 8), 1, 8), ((9, 11, 9, 9), 1, 9), ((11, 11, 11, 9), 1, 9)]
+Step 3 [511-root ledger finite-field check (active cols + short A/B RHS)]:
+  total_roots=511 proper_q>max=413 K0=0_proper=10
+  status_counts={'W6_ELIM': 5, 'W6_SURV': 5}
+  W6_ELIM (5): [(1, (4, 11, 10, 3), 73, 33, [1, 2]), (3, (4, 11, 8, 5), 2111, 357, [1, 2]), (4, (4, 11, 7, 6), 13, 2, [1, 2, 3]), (4, (4, 11, 7, 6), 71, 61, [1, 2, 3]), (21, (8, 11, 14, 3), 17, 15, [0, 1, 2])]
+  W6_SURV (5): [(13, (6, 11, 9, 6), 17, 9, [0, 1, 2, 3]), (21, (8, 11, 14, 3), 17, 9, [0, 1, 2]), (24, (8, 11, 11, 6), 17, 9, [0, 1, 2, 3]), (26, (8, 11, 9, 8), 19, 10, [0, 1, 2, 3]), (39, (10, 11, 11, 8), 19, 10, [0, 1, 2, 3])]
+Step 4 [All 48 W65 factors, repaired active-col content-preserving QQ[m]/(fp) w6 aug] (209877 ms):
+  NO_GENERIC_RANK3 rows: 0 -> []
+  ZERO aug minors rows:  0 -> []
+  rows g == 1:           0
+  rows g > 1:            48
+  rows with residual > 1 after stripping primes <=19: 45
+  distinct LC(fp) exceptional primes: [2, 3, 5, 7, 11, 13]
+  distinct small (<1e6) minor-content primes seen: [2, 3, 5, 7, 11, 13, 17]
+    row  4 (4, 11, 7, 6) active=[1, 2, 3] LC=120 residual_bits=70
+    row  5 (5, 11, 11, 3) active=[1, 2] LC=1248 residual_bits=21
+    row  6 (5, 11, 10, 4) active=[1, 2] LC=924 residual_bits=27
+    row  7 (5, 11, 9, 5) active=[1, 2] LC=2970 residual_bits=38
+    row  8 (5, 11, 8, 6) active=[1, 2, 3] LC=3600 residual_bits=57
+    row  9 (5, 11, 7, 7) active=[1, 2, 3] LC=480 residual_bits=23
+    row 10 (6, 11, 12, 3) active=[0, 1, 2] LC=2184 residual_bits=24
+    row 11 (6, 11, 11, 4) active=[0, 1, 2] LC=12012 residual_bits=36
+    row 12 (6, 11, 10, 5) active=[0, 1, 2] LC=10395 residual_bits=76
+    row 13 (6, 11, 9, 6) active=[0, 1, 2, 3] LC=29700 residual_bits=87
+    row 14 (6, 11, 8, 7) active=[0, 1, 2, 3] LC=3600 residual_bits=54
+    row 15 (7, 11, 13, 3) active=[0, 1, 2] LC=1092 residual_bits=17
+    row 16 (7, 11, 12, 4) active=[0, 1, 2] LC=42042 residual_bits=88
+    row 17 (7, 11, 11, 5) active=[0, 1, 2] LC=90090 residual_bits=145
+    row 18 (7, 11, 10, 6) active=[0, 1, 2, 3] LC=9900 residual_bits=96
+    ... (30 more rows with residual > 1 after stripping <=19)
+Step 5 [Explicit Scope & Open Obligations]:
+  PROVED IN THIS RUN:
+    - AST 0/0/0 (zero floats, zero asserts, zero ast.Div).
+    - Exact H(t) = 1/E(-t) recurrence and F_13 A={1,5,8,12} -> h4=1 counterexample.
+    - 10/10 proper K0=0 ledger roots rechecked with active columns + short A/B RHS (5 W6_ELIM, 5 W6_SURV).
+    - All 48/48 W65 factors audited with active columns and content preservation (0 zero-minor rows).
+  EXPLICITLY OPEN (NOT ELIMINATED BY THIS SCRIPT):
+    - Complete factorization of large residuals (>19) and LC(fp) root checks for all 48 rows.
+    - Sub-branch B (v_2 = v_3 = 0): 75 M_4 suspect primes, (11,11,10,10) deg-14 H_4 factor, 178447 on M_5, 16963 on M_6.
+    - Shape (3,11,6,6): K_0 | det(M_3) (154 K_0=0 entries in Wave 75 ledger).
+    - Higher-weight (w>=7/w=8) exclusion for the 5 W6_SURV roots (separate obligation).
+TOTAL_ELAPSED_MS: 212242
