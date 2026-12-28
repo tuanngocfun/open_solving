@@ -1,0 +1,87 @@
+{
+  "repo_dir": "<pinned checkout>",
+  "primality_pins_passed": 7,
+  "live_replayed": {
+    "d1_exact_arithmetic": {
+      "pins_passed": 5,
+      "rows": 250,
+      "eq1": 186,
+      "gt1": 64,
+      "fixed_vs_old_1_over_p": 64,
+      "unique_residual_primes": 76,
+      "divisors_checked": 4590,
+      "witness_2430234_sumfree": "5/2430234",
+      "worst_total": "796123552721/1000000000000",
+      "worst_L": 2433600,
+      "elapsed_s": 0.246
+    },
+    "d1_full_gmp": {
+      "status": "PASS",
+      "elapsed_s": 153.13,
+      "tail": "complete 186 64 146.95"
+    }
+  },
+  "supplied_certificate_and_queue_accounting": {
+    "s18": {
+      "slice_counts": [
+        10,
+        10,
+        40,
+        127
+      ],
+      "public_in95_rows": 187,
+      "public_det_fields_matched": 1683,
+      "public_worst_qTot": "527041/527373",
+      "public_worst_L": 10547460,
+      "delta10_rows": 10,
+      "delta10_range": [
+        10594260,
+        10594980
+      ],
+      "delta10_worst_qTot": "9697057/10594584",
+      "delta10_worst_L": 10594584,
+      "ge100_rows": 182,
+      "w70_superseded_crlf_count": 128,
+      "s18_sb_remaining_w63_bytes": 0,
+      "historical_missing_shards": 875,
+      "historical_delta_total": 688,
+      "historical_delta_unreplayed": 678,
+      "elapsed_s": 0.052
+    },
+    "s17": {
+      "in95_rows": 191,
+      "ge100_rows": 183,
+      "worst_qTot": "10162793/10164960",
+      "worst_L": 10164960,
+      "w69_audit_rows": 191,
+      "w69_audit_crlf_count": 192,
+      "w69_audit_status_counts": {
+        "EXACT_9": 72,
+        "STRICTLY_CONSERVATIVE": 119
+      }
+    },
+    "s19": {
+      "w62_in95_rows": 106,
+      "w64_in95_rows": 191,
+      "missing_from_w62_count": 85,
+      "missing_from_w62_range": [
+        10668000,
+        10813680
+      ],
+      "ge100_rows": 192,
+      "w62_worst_qTot": "5417471/5421780",
+      "w62_worst_L": 10843560,
+      "s19_sb_remaining_w62_bytes": 0
+    }
+  },
+  "still_open_for_issue_3": {
+    "s18_historical_delta_unreplayed": 678,
+    "s18_ge100_unreplayed": 182,
+    "s17_ge100_unreplayed": 183,
+    "s19_in95_missing_from_w62": 85,
+    "s19_ge100_unreplayed": 192,
+    "inherited_known_savings_pin_only": true
+  },
+  "total_elapsed_s": 153.502,
+  "verdict": "STRUCTURAL_AUDIT_PASS__ISSUE_3_STILL_OPEN"
+}

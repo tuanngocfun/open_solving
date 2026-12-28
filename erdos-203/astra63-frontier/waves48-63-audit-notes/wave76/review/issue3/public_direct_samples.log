@@ -1,0 +1,5 @@
+public samples [('S17', '10000800'), ('S18', '10547460'), ('S19', '10843560')]
+S17 10000800 full GCD and direct joint orders PASS exact qS 2413867/2500200 exact qR 1/2000160 historical qR 17599/10000800 qTot 3218491/3333600 strict margin 115109/3333600 bins 144
+S18 10547460 full GCD and direct joint orders PASS exact qS 527041/527373 exact qR 0 historical qR 0 qTot 527041/527373 strict margin 332/527373 bins 144
+S19 10843560 full GCD and direct joint orders PASS exact qS 5417471/5421780 exact qR 0 historical qR 0 qTot 5417471/5421780 strict margin 4309/5421780 bins 192
+PASS 3/3 public samples, distinct divisor bins 420
