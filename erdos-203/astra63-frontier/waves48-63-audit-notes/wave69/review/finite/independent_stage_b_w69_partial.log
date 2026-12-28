@@ -1,0 +1,15 @@
+Archive comparison: S17 191/191 summary/ref arithmetic exact; S18 40/40 on exact [20,60) target list and 360/360 historical non-timing fields.
+S17 classification: EXACT_9=72, STRICTLY_CONSERVATIVE=119, NON_CONSERVATIVE=0; old and new max qTot=10162793/10164960.
+S18 max qTot=10364239/10384920.
+Independent progression primality & joint order census all relevant divisor bins CacheInfo(hits=0, misses=18838, maxsize=None, currsize=18838) elapsed 85.22
+direct GMP progress {17: 5, 18: 0} 110.36
+direct GMP progress {17: 10, 18: 0} 115.46
+direct GMP progress {17: 12, 18: 3} 121.46
+direct GMP progress {17: 12, 18: 8} 134.53
+DIRECT GMP exact nine-field checks complete {17: 12, 18: 10} elapsed 137.97
+Remaining set (excludes prior sample): direct GMP progress {17: 5, 18: 0} 154.64
+direct GMP progress {17: 10, 18: 0} 164.02
+direct GMP progress {17: 15, 18: 0} 176.51
+direct GMP progress {17: 20, 18: 0} 183.29
+direct GMP progress {17: 25, 18: 0} 194.37
+direct GMP progress {17: 30, 18: 0} 199.15

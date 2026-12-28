@@ -35,3 +35,12 @@ B2 does independently pin the regenerated CNT_E artifact.
   public; the 688 target queue is not approved for publication.
 
 This audit preserves original archive bytes and makes no external changes.
+
+## Original combined live gate rerun
+
+Exact original Wave69 gate executed under Python `-B -O` with
+`PYTHONOPTIMIZE=1` and prior public wave artifacts assembled into its required
+repository-relative layout. Exit code 0: 4/4 mandatory live checks passed
+(A1-A2, A3, A4, B1). B1's 220 Stage B rows underwent structural/rational
+preflight only, not GMP replay. B2 and archive completeness are separate
+checks, as noted above.
