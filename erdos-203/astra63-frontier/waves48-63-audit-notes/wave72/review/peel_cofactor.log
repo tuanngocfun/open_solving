@@ -1,0 +1,40 @@
+5 1 witness_groups 12091 removed 37336 remaining 11174
+5 2 witness_groups 35 removed 3582 remaining 7592
+5 3 witness_groups 2 removed 211 remaining 7381
+5 INITIAL 48510 SURVIVING 7381 ROUNDS 3
+5 DISTINCT_SURVIVOR_ORDERS 7280
+7 1 witness_groups 5177 removed 14207 remaining 3329
+7 2 witness_groups 22 removed 1019 remaining 2310
+7 3 witness_groups 5 removed 452 remaining 1858
+7 4 witness_groups 1 removed 79 remaining 1779
+7 INITIAL 17536 SURVIVING 1779 ROUNDS 4
+7 DISTINCT_SURVIVOR_ORDERS 1765
+11 1 witness_groups 1645 removed 3762 remaining 645
+11 2 witness_groups 13 removed 310 remaining 335
+11 3 witness_groups 3 removed 64 remaining 271
+11 4 witness_groups 3 removed 45 remaining 226
+11 5 witness_groups 1 removed 1 remaining 225
+11 6 witness_groups 1 removed 1 remaining 224
+11 INITIAL 4407 SURVIVING 224 ROUNDS 6
+11 DISTINCT_SURVIVOR_ORDERS 219
+13 1 witness_groups 1137 removed 2341 remaining 341
+13 2 witness_groups 9 removed 179 remaining 162
+13 3 witness_groups 3 removed 47 remaining 115
+13 4 witness_groups 1 removed 9 remaining 106
+13 5 witness_groups 1 removed 22 remaining 84
+13 6 witness_groups 1 removed 1 remaining 83
+13 INITIAL 2682 SURVIVING 83 ROUNDS 6
+13 DISTINCT_SURVIVOR_ORDERS 82
+17 1 witness_groups 587 removed 1105 remaining 158
+17 2 witness_groups 10 removed 106 remaining 52
+17 3 witness_groups 5 removed 30 remaining 22
+17 4 witness_groups 3 removed 15 remaining 7
+17 5 witness_groups 4 removed 7 remaining 0
+17 INITIAL 1263 SURVIVING 0 ROUNDS 5
+17 DISTINCT_SURVIVOR_ORDERS 0
+19 1 witness_groups 421 removed 755 remaining 96
+19 2 witness_groups 8 removed 59 remaining 37
+19 3 witness_groups 5 removed 22 remaining 15
+19 4 witness_groups 3 removed 15 remaining 0
+19 INITIAL 851 SURVIVING 0 ROUNDS 4
+19 DISTINCT_SURVIVOR_ORDERS 0

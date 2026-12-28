@@ -1,0 +1,6 @@
+q=5 candidates=48510 removed=41129 remain=7381 rounds=3 deficient_groups=12128
+q=7 candidates=17536 removed=15757 remain=1779 rounds=4 deficient_groups=5205
+q=11 candidates=4407 removed=4183 remain=224 rounds=6 deficient_groups=1666
+q=13 candidates=2682 removed=2599 remain=83 rounds=6 deficient_groups=1152
+q=17 candidates=1263 removed=1263 remain=0 rounds=5 deficient_groups=609
+q=19 candidates=851 removed=851 remain=0 rounds=4 deficient_groups=437
