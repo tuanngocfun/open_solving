@@ -1,0 +1,5 @@
+UserWarning: Duplicate name: '01_h3_algebraic_completeness/verify_w74_h3_algebraic_and_local.py'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+OK ARCHIVE_BIND: entries=10 zip_sha256=a50edfa2068efe4c0a84245edc116e9b5503288a235512b19d3df42e275a4eb8
+OK NEG_TAMPER_13: 13/13 exact-code negative tamper tests PASS
+PASS: W74_ARCHIVE_COMPLETENESS_AND_BYTE_BINDING_VERIFIED
