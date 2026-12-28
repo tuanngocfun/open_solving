@@ -1,0 +1,19 @@
+q=5 G1+G2 low=[] B_at_2q=10/13 K_min_dual=52
+q=5 ANY_DEPTH2 low=[3, 4, 6, 10, 12] B_at_2q=257/195 K_min_dual=45
+q=5 G1+G2 prime/order/slope tuples=[]; omitted orders >= 325
+q=7 G1+G2 low=[] B_at_2q=7/9 K_min_dual=108
+q=7 ANY_DEPTH2 low=[4, 10] B_at_2q=61/60 K_min_dual=104
+q=7 G1+G2 prime/order/slope tuples=[]; omitted orders >= 882
+q=11 G1+G2 low=[] B_at_2q=22/25 K_min_dual=250
+q=11 ANY_DEPTH2 low=[2, 6, 10, 11, 12, 12] B_at_2q=1373/825 K_min_dual=231
+q=11 G1+G2 prime/order/slope tuples=[]; omitted orders >= 3025
+q=13 G1+G2 low=[2, 42, 47] B_at_2q=54443/58233 K_min_dual=679
+q=13 ANY_DEPTH2 low=[2, 4, 11, 12, 24, 28, 28, 35, 40, 42, 47, 47, 53, 54, 58] B_at_2q=24781129559/17721815958 K_min_dual=652
+q=13 G1+G2 prime/order/slope tuples=[(4057, 338, 27), (15887, 7943, 143), (28393, 7098, 143)]; omitted orders >= 9971
+q=17 G1+G2 low=[11, 24] B_at_2q=551/616 K_min_dual=669
+q=17 ANY_DEPTH2 low=[7, 9, 10, 11, 12, 24, 24, 28] B_at_2q=17551/13860 K_min_dual=653
+q=17 G1+G2 prime/order/slope tuples=[(6359, 3179, 204), (13873, 6936, 86)]; omitted orders >= 12138
+q=19 G1+G2 low=[] B_at_2q=38/41 K_min_dual=738
+q=19 ANY_DEPTH2 low=[23, 27, 30, 36, 38] B_at_2q=9412211/9675180 K_min_dual=737
+q=19 G1+G2 prime/order/slope tuples=[]; omitted orders >= 14801
+PASS all 192 exact gcd factorizations
