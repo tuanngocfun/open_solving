@@ -1,0 +1,109 @@
+{
+  "wave": 78,
+  "generated_utc": "2026-12-28T21:45:00Z",
+  "repository": "https://github.com/tuanngocfun/open_solving",
+  "default_branch_erdos_203_binomial_hybrids": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr2_branch": "review/waves48-63-audit-notes-20261227",
+  "pr2_head": "4a97a66621d605f61afe2227a24a47e0d104b03d",
+  "governance": {
+    "pr2_verdict": "HOLD",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "erdos_203_status": "OPEN",
+    "no_private_queue_published": true,
+    "default_branch_untouched": true
+  },
+  "execution_accounting": {
+    "parallel_subagents_dispatched": 10,
+    "parallel_subagents_completed": 10,
+    "live_gate_tracks": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09"],
+    "transitive_sha256_pins_verified": 222,
+    "ast_invariant": {"floats": 0, "asserts": 0, "divs": 0}
+  },
+  "wave78_deltas": {
+    "T01_h3_resultant_subbranch_b": {
+      "outside_k0_factors": 48,
+      "w77_v3_nonzero_units": 47,
+      "w77_row46_intersection": 529,
+      "w78_subbranch_b_row_w_pairs_checked": 440,
+      "w78_subbranch_b_row_w_pairs_unit": 440,
+      "rows_eliminated_q_gt_19": 48,
+      "exceptions_q_gt_19": 0,
+      "small_proper_q_le_19_common_roots": 7,
+      "small_proper_q_le_19_eliminated_le_8": 7
+    },
+    "T02_h3_common_factors_and_m3": {
+      "canonical_shapes": 61,
+      "no_outside_k0_factor_shapes": 13,
+      "deg_gcd_k0_h3_gt_0_shapes": 17,
+      "trivial_only_common_factor_shapes": 13,
+      "nontrivial_a3_quadratic_shapes": 4,
+      "a3_v2zero_v3nonzero_survivors": 0,
+      "shape_3_11_6_6_aug9_res_gcd": "3^8*5^11*7^4",
+      "m3_char_only_content_primes_max": 19,
+      "new_q17_w6_consistent_points_for_followup": [
+        {"shape": [9, 11, 15, 3], "q": 17, "m": 12},
+        {"shape": [10, 11, 15, 4], "q": 17, "m": 4}
+      ]
+    },
+    "T03_m2_repaired_and_m_neg1_lift": {
+      "zero_weight2_bug_repaired": true,
+      "m2_rank_drop_keys_checked": 22,
+      "zero_weight2_covers_found": 0,
+      "deduplicated_normalized_local_covers": 1234,
+      "breakdown": {"hold_8_keys": 437, "local_10_keys": 245, "known_4_keys": 546, "extra_4_11_7_6_q13_m2": 6},
+      "digest_matches": "22/22",
+      "generic_m_neg1_shapes_verified_Z": 4,
+      "generic_m_neg1_mod_q_checks": "16/16",
+      "generic_m_neg1_mod_q2_q19_lifts_fixed_and_dilated": "4/4"
+    },
+    "T04_projection_necessity_q13": {
+      "inclusion_minimal_projected_covers": 399,
+      "arbitrary_cd_min_witness_K": 15,
+      "sum_le_13_alone_sufficient": false,
+      "sum_le_13_and_both_nonempty_forces_canonical_and_K_ge_17": true,
+      "each_projection_le_7_forces_canonical_and_K_ge_17": true
+    },
+    "T05_q17_q19_replacement_and_b1_b5": {
+      "fixed_orbits_verified": 42,
+      "fixed_exact_4_extras": 2,
+      "fixed_ge_5_extras": 40,
+      "replacement_strictly_drops_families": "4/4",
+      "sharp_drop_example": {"family": [17, 9, 6, 11, 9, 6], "orbit": 10, "fixed": 19, "replaced_exact_min": 16},
+      "bridge_obligations": {"B1": "OPEN", "B2": "OPEN", "B3": "OPEN", "B4": "OPEN", "B5": "OPEN"}
+    },
+    "T06_m6_dp_and_w1024_verify": {
+      "m6_dp_allow_drop_opt": "899209/75040",
+      "m6_dp_forced_all_cap_opt": "457060349/38795680",
+      "cofactor_defects": 0,
+      "capacity_1024_rows_verified": 6144,
+      "w1024_bounds": {"5": 3297, "7": 5431, "11": 9941, "13": 12096, "17": 16559, "19": 18752},
+      "scope": "pure_depth_ge_2_G1_G2"
+    },
+    "T07_s19_public_batch_gmp": {
+      "public_w64_minus_w62_gap_total": 85,
+      "closed_live_gmp_this_wave": 25,
+      "closed_range": [10668000, 10713600],
+      "remaining_public_gap": 60,
+      "worst_qTot": "2666579/2672670",
+      "worst_period": 10690680,
+      "private_w62_688_accessed": false
+    },
+    "T08_residual_primality_audit": {
+      "residuals_recomputed": 48,
+      "residuals_gt_1_completely_factored": 45,
+      "factored_partial": 0,
+      "distinct_primes_certified": 90,
+      "deterministic_mr_le_64bit": 79,
+      "pocklington_recursive_gt_64bit": 11,
+      "pocklington_tree_nodes": 100,
+      "bpsw_only_primes": 0
+    },
+    "T09_shared_production_gate_validator": {
+      "shared_module": "w78_gate_validator.py",
+      "zero_duplicate_validator_logic": true,
+      "selftest_negative_rejects": "31/31",
+      "selftest_positive_accepts": "9/9"
+    }
+  }
+}
