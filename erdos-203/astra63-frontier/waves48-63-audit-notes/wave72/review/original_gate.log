@@ -1,0 +1,44 @@
+[1/7] BYTECODE_AND_AST: 6/6 Python files AST 0/0/0; bytecode=0
+[2/7] SELECTED_TOKEN_SCAN: 9/9 text files clean (selected forbidden tokens)
+OK q= 5 tilts=10 hits=48510 (odd=6253) K1_ceil_1e9=194369827 Kinf_ceil_1e9=686850217 FarkasGap_floor_1e9=951407543
+OK q= 7 tilts=14 hits=17536 (odd=2289) K1_ceil_1e9=219284885 Kinf_ceil_1e9=509151698 FarkasGap_floor_1e9=963452519
+OK q=11 tilts=22 hits= 4407 (odd= 535) K1_ceil_1e9=89175565 Kinf_ceil_1e9=216952986 FarkasGap_floor_1e9=991082443
+OK q=13 tilts=26 hits= 2682 (odd= 386) K1_ceil_1e9=557627879 Kinf_ceil_1e9=691874489 FarkasGap_floor_1e9=953531010
+OK q=17 tilts=34 hits= 1263 (odd= 162) K1_ceil_1e9=182903895 Kinf_ceil_1e9=244140091 FarkasGap_floor_1e9=988568506
+OK q=19 tilts=38 hits=  851 (odd= 108) K1_ceil_1e9=71300103 Kinf_ceil_1e9=127401032 FarkasGap_floor_1e9=996038883
+PASS: W72_WEIGHTED_FIBER_AND_FARKAS_DUAL_VERIFIED 6/6
+[3/7] WEIGHTED_FIBER_AND_FARKAS_DUAL: LIVE PASS
+OK PIN wave67/source/02_ecpp_strict_and_cache/verify_ecpp_strict_w67.py sha=b891a90ca71aff31
+OK PIN wave65/review/derived-primality/verify_max_primes.py sha=4ffe600fc7151e1c
+OK PIN wave67/review/derived-ecpp/historical_cache_w66.json sha=b336a3e54c91337d
+OK PIN wave65/review/derived-h3/h3_full_pinned.tsv sha=62cac62ccee61cf2
+OK PIN wave65/review/derived-primality/max_primes.json sha=28d5a54e1b21d052
+OK PIN wave66/source/01_issue4_live_and_primality/p173_ecpp_cert.json sha=d91701512bcea764
+OK PIN wave70/source/02_track_a_consolidated_strict_primality_and_geometry/run_w70_strict_primality_and_geometry.py sha=ad399279a1ee7d72
+PASS: W72_PRIMALITY_7_OF_7_PINS_VERIFIED 7/7
+[4/7] PRIMALITY_7_OF_7_PINS: LIVE PASS
+OK PIN wave67/review/derived-finite/d1_strict_corrected_w66_250.tsv sha=af115f8341cbb0c9
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_14col.tsv sha=bea5052c7f2ec7c2
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_raw.tsv sha=2bf30c797151dde5
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/chunk_2m_w66_250_in.tsv sha=52d6329063129985
+OK PIN wave70/review/d1/independent_d1_full.py sha=9860ea7ba32faa58
+PASS: W72_D1_5_OF_5_PINS_AND_250_ROWS_VERIFIED
+[5/7] D1_5_OF_5_PINS_250_ROWS: LIVE PASS
+OK SLICE wave66/source/02_issue3_replay_and_s18/s18_regen_in95_10.tsv rows=10 crlf=0 sha=55934b36fd007fb7
+OK SLICE wave68/source/05_track_b_w64_provenance_and_s18_regen/s18_regen_in95_10_20_w68.tsv rows=10 crlf=0 sha=363af894ef14fdd7
+OK SLICE wave69/source/04_track_b_s17_191_audit_and_s18_batch40/s18_regen_in95_20_60_w69.tsv rows=40 crlf=0 sha=424cacf5f03f196b
+OK SLICE wave71/source/04_s18_fresh_replay_and_union/s18_fresh_in95_60_187_w71.tsv rows=127 crlf=0 sha=6a45fab3614fda22
+PASS: W72_S18_PUBLIC_UNION_187_VERIFIED rows=187/187 fields=1683/1683 crlf=0
+[6/7] S18_PUBLIC_UNION_187: LIVE PASS
+OK ARCHIVE_BIJECTIVE_AND_BYTE_MATCH entries=11/11
+OK NEG_REJECT missing_in_zip
+OK NEG_REJECT extra_in_zip
+OK NEG_REJECT corrupted_byte
+OK NEG_REJECT manifest_sha_mismatch
+OK NEG_REJECT manifest_missing_entry
+OK NEG_REJECT crlf_injection
+OK NEG_REJECT forbidden_token
+OK NEGATIVE_TAMPER_TESTS 7/7 rejected
+PASS: W72_ARCHIVE_COMPLETENESS_VERIFIED
+[7/7] ARCHIVE_COMPLETENESS_AND_7_NEG_TESTS: PASS
+PASS: W72_SELF_EXECUTING_UNIFIED_GATE_VERIFIED 7/7
