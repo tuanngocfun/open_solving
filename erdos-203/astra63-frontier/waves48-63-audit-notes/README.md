@@ -18,3 +18,8 @@ Open gates: [#3 finite replay](https://github.com/tuanngocfun/open_solving/issue
 ## Later follow-ups
 
 [Wave65 audit](wave65/README.md) and [Wave66 correction and audit](wave66/README.md) contain their corresponding supplied text snapshots and separate independent code and logs. Earlier full Waves48–64 source remains in a separate bundle.
+
+
+## Wave 67 follow-up
+
+[Wave 67 independent audit](wave67/README.md) classifies the ten pinned H3 residuals with independent geometry (552 local covers), proves a scoped half-slope family, diagnoses remaining semantic replay and cache/producer issues, and restores selected W64 provenance. The two broad issues remain open; no unconditional proof claim or default-branch merge.
