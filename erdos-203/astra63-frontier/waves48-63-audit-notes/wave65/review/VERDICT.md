@@ -1,3 +1,5 @@
+> **SUPERSEDED in part (Wave66):** prior finite H3 active-slot higher-weight geometric elimination claims are withdrawn. A/B are reciprocal Lagrange moments, not polynomial coefficients vanishing above cardinality. The explicit local F13 Row4 cover refutes the old W6 elimination; corrected replay and scope appear in [Wave66 independent correction](../../wave66/review/VERDICT.md). Other reported results retain only their documented, independently verified scope.
+
 # Independent Wave65 verdict
 
 **HOLD.** Six independent reviewers and the coordinating audit agree on preserving the research draft and leaving #3/#4 open. This is a finite-period/local-algebra project, not a solution to Erdős #203.

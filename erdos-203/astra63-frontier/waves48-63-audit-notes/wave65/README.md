@@ -1,3 +1,5 @@
+> **SUPERSEDED in part (Wave66):** prior finite H3 active-slot higher-weight geometric elimination claims are withdrawn. A/B are reciprocal Lagrange moments, not polynomial coefficients vanishing above cardinality. The explicit local F13 Row4 cover refutes the old W6 elimination; corrected replay and scope appear in [Wave66 independent correction](../wave66/review/VERDICT.md). Other reported results retain only their documented, independently verified scope.
+
 # Wave65 independent audit (HOLD)
 
 Erdős Problem #203 remains open. This directory separates the supplied Wave65 snapshot (under `source/`) from independently derived checks and corrections (under `review/`). The snapshot contains 28 regular UTF-8 files (27 checksum entries), 69,599 bytes as ZIP, SHA-256:
