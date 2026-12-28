@@ -1,0 +1,21 @@
+=== WAVE 69 TRACK B1: ISSUE #3 P0 REGRESSION & LIVE REPLAY SUITE ===
+  [NEG PASS] issue3_p0_forged_G1_at_L2430234: rejected (EXACT_STRIPPED_GCD_MISMATCH at L=2430234: claimed G_L_free=1, exact stripped G_L_free=55123030142539 (P_cutoff)
+  [NEG PASS] forged_partial_divisor_5670547_at_L2430234: rejected (EXACT_STRIPPED_GCD_MISMATCH at L=2430234: claimed G_L_free=5670547, exact stripped G_L_free=55123030142539 (P_)
+  [NEG PASS] forged_n_stripped_11_at_L2430234: rejected (EXACT_N_STRIPPED_MISMATCH at L=2430234: claimed n_stripped=11, exact n_stripped=12 (P_cutoff=5000000))
+  [NEG PASS] missing_period_vs_pinned_250_chunk: rejected (Period-set mismatch vs pinned 250-row chunk: got 249, expected 250)
+  [NEG PASS] tampered_known_sum_ceil_vs_pinned: rejected (L=2430234 known_sum_ceil/saving mismatch vs pinned chunk)
+  [NEG PASS] unstripped_factor_le_P_cutoff: rejected (Factor 5 <= P_cutoff=5000000 not stripped at L=2430234)
+  [NEG PASS] composite_factor_in_gt1_factors: rejected (Non-prime factor 55123030142539 in gt1_factors at L=2430234)
+  [NEG PASS] forged_legacy_d1_7_header: rejected (Invalid D1 header schema: ['L', 'a', 'b', 'c', 'd', 'e', 'f'])
+  [POS PASS] genuine_legacy_d1_7_exact_stripped: {'schema': 'd1_7_legacy', 'rows_verified': 1, 'exact_gmp_stripped_verified': 1, 'p_cutoff': 5000000}
+  [NEG PASS] legacy_d1_7_forged_G1_at_L2430234: rejected (EXACT_STRIPPED_GCD_MISMATCH at L=2430234: claimed G_L_free=1, exact stripped G_L_free=55123030142539 (P_cutoff)
+  [NEG PASS] stage_b_bits_mismatch: rejected (G_hex/bits mismatch at L=11009952)
+  [NEG PASS] stage_b_qtot_mismatch: rejected (qTot != qS + qR at L=11009952)
+  [NEG PASS] stage_b_nz0_nonzero_qR: rejected (nz==0 but tcap/qR non-zero at L=11009952)
+  [NEG PASS] stage_b_closed1_with_qTot_ge_1: rejected (Claimed closed=1 but qTot >= 1 at L=11009952)
+  [LIVE D1] 250/250 rows pinned & verified, exact GMP stripped replay on 78 rows (incl. ALL 64/64 FREE_GT_1 rows + 14 stratified FREE_EQ_1): PASS
+  [LIVE STAGE_B] s20_sb_w65_batch1_100.tsv: 100 rows PASS
+  [LIVE STAGE_B] s20_sb_w66_batch2_100_200.tsv: 100 rows PASS
+  [LIVE STAGE_B] s18_regen_in95_10.tsv: 10 rows PASS
+  [LIVE STAGE_B] s18_regen_in95_10_20_w68.tsv: 10 rows PASS
+PASS: TRACK_B1_ISSUE3_P0_FIXED neg_tests=13/13 d1_rows=250/250 d1_exact_gmp=78 stage_b_rows=220
