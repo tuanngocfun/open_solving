@@ -1,0 +1,8 @@
+OK PIN wave67/source/02_ecpp_strict_and_cache/verify_ecpp_strict_w67.py sha=b891a90ca71aff31
+OK PIN wave65/review/derived-primality/verify_max_primes.py sha=4ffe600fc7151e1c
+OK PIN wave67/review/derived-ecpp/historical_cache_w66.json sha=b336a3e54c91337d
+OK PIN wave65/review/derived-h3/h3_full_pinned.tsv sha=62cac62ccee61cf2
+OK PIN wave65/review/derived-primality/max_primes.json sha=28d5a54e1b21d052
+OK PIN wave66/source/01_issue4_live_and_primality/p173_ecpp_cert.json sha=d91701512bcea764
+OK PIN wave70/source/02_track_a_consolidated_strict_primality_and_geometry/run_w70_strict_primality_and_geometry.py sha=ad399279a1ee7d72
+PASS: W72_PRIMALITY_7_OF_7_PINS_VERIFIED 7/7
