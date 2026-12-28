@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "accepted": false,
+      "case": "explicit_failed_check",
+      "reason": "check_failed:exact_identity=False"
+    },
+    {
+      "accepted": false,
+      "case": "missing_required_field",
+      "reason": "missing_required_key:errors"
+    },
+    {
+      "accepted": true,
+      "case": "irrelevant_only_check_and_no_measured_count",
+      "result": {
+        "checks_passed": 1,
+        "elapsed_ms": 0,
+        "script": "w78_t07_s19_public_batch_gmp.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "accepted": true,
+      "case": "zero_completed_batch",
+      "result": {
+        "checks_passed": 1,
+        "elapsed_ms": 0,
+        "script": "w78_t07_s19_public_batch_gmp.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "accepted": true,
+      "case": "nonadjacent_flag_value",
+      "result": true
+    },
+    {
+      "accepted": true,
+      "case": "duplicate_executed_track",
+      "result": true
+    }
+  ],
+  "scope": "local mocked release-contract consistency; no actual track execution"
+}

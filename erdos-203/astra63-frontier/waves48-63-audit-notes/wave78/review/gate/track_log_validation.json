@@ -1,0 +1,48 @@
+{
+  "scope": "isolated track logs, not full unified dispatch",
+  "tracks": {
+    "T01": {
+      "accepted": true,
+      "checks": 9,
+      "path": "h3a/t01-live.json"
+    },
+    "T02": {
+      "accepted": true,
+      "checks": 9,
+      "path": "h3b/t02.json"
+    },
+    "T03": {
+      "accepted": false,
+      "reason": "full track interrupted, targeted branches passed"
+    },
+    "T04": {
+      "accepted": true,
+      "checks": 14,
+      "path": "local/T04.json"
+    },
+    "T05": {
+      "accepted": true,
+      "checks": 8,
+      "path": "lifts_tail/t05.log"
+    },
+    "T06": {
+      "accepted": true,
+      "checks": 13,
+      "path": "lifts_tail/t06.log"
+    },
+    "T07": {
+      "accepted": true,
+      "checks": 6,
+      "path": "finite/t07-live.json"
+    },
+    "T08": {
+      "accepted": false,
+      "reason": "source exit 1, gp unavailable; shipped certificate independently verified"
+    },
+    "T09": {
+      "accepted": true,
+      "checks": 8,
+      "path": "gate/selftest.json"
+    }
+  }
+}
