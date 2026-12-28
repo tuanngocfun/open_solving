@@ -1,0 +1,79 @@
+(3, 11, 10, 2) content 3 content_primes [3] pairresultant_suspects [2, 3, 11, 35837] outside170 [35837]
+EXTRA TEST (3, 11, 10, 2) 35837 root_count 1 K0_ZERO 1 poly m + 8592
+(3, 11, 9, 3) content 54 content_primes [2, 3] pairresultant_suspects [] outside170 []
+(3, 11, 8, 4) content 36 content_primes [2, 3] pairresultant_suspects [] outside170 []
+(3, 11, 7, 5) content 18 content_primes [2, 3] pairresultant_suspects [] outside170 []
+(3, 11, 6, 6) content 54 content_primes [2, 3] pairresultant_suspects [] outside170 []
+(4, 11, 11, 2) content 11 content_primes [11] pairresultant_suspects [2, 3, 7, 13, 43, 37463] outside170 [37463]
+EXTRA TEST (4, 11, 11, 2) 37463 root_count 1 K0_ZERO 0 poly m + 17939
+(4, 11, 10, 3) content 990 content_primes [2, 3, 5, 11] pairresultant_suspects [] outside170 []
+(4, 11, 9, 4) content 180 content_primes [2, 3, 5] pairresultant_suspects [] outside170 []
+(4, 11, 8, 5) content 60 content_primes [2, 3, 5] pairresultant_suspects [] outside170 []
+(4, 11, 7, 6) content 126 content_primes [2, 3, 7] pairresultant_suspects [] outside170 []
+(5, 11, 12, 2) content 33 content_primes [3, 11] pairresultant_suspects [2, 3, 5, 7, 11, 13, 367, 6091, 1239671] outside170 [367, 6091, 1239671]
+EXTRA TEST (5, 11, 12, 2) 367 root_count 1 K0_ZERO 0 poly m + 73
+EXTRA TEST (5, 11, 12, 2) 6091 root_count 1 K0_ZERO 0 poly m - 2628
+EXTRA TEST (5, 11, 12, 2) 1239671 root_count 1 K0_ZERO 0 poly m + 478545
+(5, 11, 11, 3) content 10890 content_primes [2, 3, 5, 11] pairresultant_suspects [] outside170 []
+(5, 11, 10, 4) content 4950 content_primes [2, 3, 5, 11] pairresultant_suspects [] outside170 []
+(5, 11, 9, 5) content 450 content_primes [2, 3, 5] pairresultant_suspects [] outside170 []
+(5, 11, 8, 6) content 90 content_primes [2, 3, 5] pairresultant_suspects [] outside170 []
+(5, 11, 7, 7) content 126 content_primes [2, 3, 7] pairresultant_suspects [] outside170 []
+(6, 11, 13, 2) content 429 content_primes [3, 11, 13] pairresultant_suspects [2, 3, 5, 7, 11, 13, 41, 181, 1513104651217] outside170 [181, 1513104651217]
+EXTRA TEST (6, 11, 13, 2) 181 root_count 1 K0_ZERO 0 poly m + 27
+EXTRA TEST (6, 11, 13, 2) 1513104651217 root_count 1 K0_ZERO 0 poly m - 582597286022
+(6, 11, 12, 3) content 254826 content_primes [2, 3, 11, 13] pairresultant_suspects [] outside170 []
+(6, 11, 11, 4) content 10890 content_primes [2, 3, 5, 11] pairresultant_suspects [] outside170 []
+(6, 11, 10, 5) content 2475 content_primes [3, 5, 11] pairresultant_suspects [] outside170 []
+(6, 11, 9, 6) content 135 content_primes [3, 5] pairresultant_suspects [] outside170 []
+(6, 11, 8, 7) content 126 content_primes [2, 3, 7] pairresultant_suspects [] outside170 []
+(7, 11, 14, 2) content 11011 content_primes [7, 11, 13] pairresultant_suspects [2, 3, 5, 13, 17, 1195589, 57868309] outside170 [1195589, 57868309]
+EXTRA TEST (7, 11, 14, 2) 1195589 root_count 1 K0_ZERO 0 poly m + 98703
+EXTRA TEST (7, 11, 14, 2) 57868309 root_count 1 K0_ZERO 0 poly m + 15985625
+(7, 11, 13, 3) content 12882870 content_primes [2, 3, 5, 7, 11, 13] pairresultant_suspects [] outside170 []
+(7, 11, 12, 4) content 56628 content_primes [2, 3, 11, 13] pairresultant_suspects [] outside170 []
+(7, 11, 11, 5) content 3630 content_primes [2, 3, 5, 11] pairresultant_suspects [] outside170 []
+(7, 11, 10, 6) content 3465 content_primes [3, 5, 7, 11] pairresultant_suspects [] outside170 []
+(7, 11, 9, 7) content 126 content_primes [2, 3, 7] pairresultant_suspects [] outside170 []
+(7, 11, 8, 8) content 840 content_primes [2, 3, 5, 7] pairresultant_suspects [] outside170 []
+(8, 11, 15, 2) content 9438 content_primes [2, 3, 11, 13] pairresultant_suspects [2, 3, 5, 7, 13, 17, 293, 433, 82632163189] outside170 [293, 433, 82632163189]
+EXTRA TEST (8, 11, 15, 2) 293 root_count 1 K0_ZERO 0 poly m - 31
+EXTRA TEST (8, 11, 15, 2) 433 root_count 1 K0_ZERO 0 poly m + 130
+EXTRA TEST (8, 11, 15, 2) 82632163189 root_count 1 K0_ZERO 0 poly m - 8580155800
+(8, 11, 14, 3) content 56684628 content_primes [2, 3, 7, 11, 13] pairresultant_suspects [] outside170 []
+(8, 11, 13, 4) content 736164 content_primes [2, 3, 11, 13] pairresultant_suspects [] outside170 []
+(8, 11, 12, 5) content 56628 content_primes [2, 3, 11, 13] pairresultant_suspects [] outside170 []
+(8, 11, 11, 6) content 2178 content_primes [2, 3, 11] pairresultant_suspects [] outside170 []
+(8, 11, 10, 7) content 1386 content_primes [2, 3, 7, 11] pairresultant_suspects [] outside170 []
+(8, 11, 9, 8) content 216 content_primes [2, 3] pairresultant_suspects [] outside170 []
+(9, 11, 16, 2) content 379236 content_primes [2, 3, 11, 13, 17] pairresultant_suspects [2, 3, 7, 11, 13, 17, 19, 2003, 1196567673209] outside170 [2003, 1196567673209]
+EXTRA TEST (9, 11, 16, 2) 2003 root_count 1 K0_ZERO 0 poly m - 486
+EXTRA TEST (9, 11, 16, 2) 1196567673209 root_count 1 K0_ZERO 0 poly m - 169158761275
+(9, 11, 15, 3) content 375443640 content_primes [2, 3, 5, 11, 13, 17] pairresultant_suspects [] outside170 []
+(9, 11, 14, 4) content 3680820 content_primes [2, 3, 5, 11, 13] pairresultant_suspects [] outside170 []
+(9, 11, 13, 5) content 167310 content_primes [2, 3, 5, 11, 13] pairresultant_suspects [] outside170 []
+(9, 11, 12, 6) content 7722 content_primes [2, 3, 11, 13] pairresultant_suspects [] outside170 []
+(9, 11, 11, 7) content 198 content_primes [2, 3, 11] pairresultant_suspects [] outside170 []
+(9, 11, 10, 8) content 270 content_primes [2, 3, 5] pairresultant_suspects [] outside170 []
+(9, 11, 9, 9) content 2430 content_primes [2, 3, 5] pairresultant_suspects [] outside170 []
+(10, 11, 17, 2) content 2149004 content_primes [2, 11, 13, 17] pairresultant_suspects [2, 3, 5, 7, 11, 13, 19, 373, 41716192873] outside170 [373, 41716192873]
+EXTRA TEST (10, 11, 17, 2) 373 root_count 1 K0_ZERO 0 poly m + 162
+EXTRA TEST (10, 11, 17, 2) 41716192873 root_count 1 K0_ZERO 0 poly m - 13482993437
+(10, 11, 16, 3) content 55315362960 content_primes [2, 3, 5, 11, 13, 17] pairresultant_suspects [] outside170 []
+(10, 11, 15, 4) content 625739400 content_primes [2, 3, 5, 11, 13, 17] pairresultant_suspects [] outside170 []
+(10, 11, 14, 5) content 3067350 content_primes [2, 3, 5, 11, 13] pairresultant_suspects [] outside170 []
+(10, 11, 13, 6) content 167310 content_primes [2, 3, 5, 11, 13] pairresultant_suspects [] outside170 []
+(10, 11, 12, 7) content 2574 content_primes [2, 3, 11, 13] pairresultant_suspects [] outside170 []
+(10, 11, 11, 8) content 330 content_primes [2, 3, 5, 11] pairresultant_suspects [] outside170 []
+(10, 11, 10, 9) content 7425 content_primes [3, 5, 11] pairresultant_suspects [] outside170 []
+(11, 11, 18, 2) content 9422556 content_primes [2, 3, 11, 13, 17, 19] pairresultant_suspects [2, 3, 5, 7, 13, 17, 19, 38196877] outside170 [38196877]
+EXTRA TEST (11, 11, 18, 2) 38196877 root_count 2 K0_ZERO 0 poly m**2 + 3454444*m + 1
+(11, 11, 17, 3) content 274874803632 content_primes [2, 3, 11, 13, 17, 19] pairresultant_suspects [] outside170 []
+(11, 11, 16, 4) content 8510055840 content_primes [2, 3, 5, 11, 13, 17] pairresultant_suspects [] outside170 []
+(11, 11, 15, 5) content 48133800 content_primes [2, 3, 5, 11, 13, 17] pairresultant_suspects [] outside170 []
+(11, 11, 14, 6) content 990990 content_primes [2, 3, 5, 7, 11, 13] pairresultant_suspects [] outside170 []
+(11, 11, 13, 7) content 18018 content_primes [2, 3, 7, 11, 13] pairresultant_suspects [] outside170 []
+(11, 11, 12, 8) content 396 content_primes [2, 3, 11] pairresultant_suspects [] outside170 []
+(11, 11, 11, 9) content 10890 content_primes [2, 3, 5, 11] pairresultant_suspects [] outside170 []
+(11, 11, 10, 10) content 27225 content_primes [3, 5, 11] pairresultant_suspects [] outside170 []
+Missing row-level M3 content/pairresultant primes: [(1, (4, 11, 10, 3), [5]), (4, (4, 11, 7, 6), [7])]

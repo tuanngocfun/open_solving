@@ -1,0 +1,12 @@
+PASS {'FULL_AXIS_CD_EXCL': 9, 'K0_NONZERO_EXCL': 397, 'NEAR_FULL_DIAG_EXCL': 6, 'SIZE_EXCEEDS_Q': 77, 'SURVIVES_GEOM_AND_K0': 10, 'TRIVIAL_FULL_DIAG_SCOPE': 12}
+(1, (4, 11, 10, 3), 73, 33) W67 covers= 0
+(3, (4, 11, 8, 5), 2111, 357) W67 covers= 0
+(4, (4, 11, 7, 6), 13, 2) W67 covers= 6
+(4, (4, 11, 7, 6), 71, 61) W67 covers= 0
+(13, (6, 11, 9, 6), 17, 9) W67 covers= 120
+(21, (8, 11, 14, 3), 17, 9) W67 covers= 0
+(21, (8, 11, 14, 3), 17, 15) W67 covers= 0
+(24, (8, 11, 11, 6), 17, 9) W67 covers= 120
+(26, (8, 11, 9, 8), 19, 10) W67 covers= 153
+(39, (10, 11, 11, 8), 19, 10) W67 covers= 153
+PASS: all ten W74 geometric/K0 survivors equal W67 residual candidates; W67 classified 5 eliminated / 5 surviving, 552 covers. Positive witness samples directly checked.
