@@ -1,0 +1,36 @@
+Independent D1 re-audit, python3 -B -O, direct run in two commands (canonical portable script reconstructed with same algorithms, plus SHA checks).
+Pinned files:
+corrected af115f8341cbb0c9097883f286fecd8fe0db6913ade2c67e1659186a2f96f22e
+old bea5052c7f2ec7c2b96bf7059c4958fb5225e9dce37576387fc7c46e0fb057d5
+raw 2bf30c797151dde559f3b5e443c15c01ed1d5fe3e249b9f18ed0ba33b9830111
+known 52d6329063129985f45be42b182a0f49281ec727be385189f0fda51e5aac0e2c
+witness [(5670547, 810078), (9720937, 1215117)] sumfree 5/2430234
+independent exact arithmetic 250 fixed 64 unique primes 76 worst (Fraction(796123552721, 1000000000000), 2433600)
+prime census 348511 segments 2723
+direct independent GMP/segmented sieve 10 /250 7 3 elapsed 2.77
+direct independent GMP/segmented sieve 20 /250 14 6 elapsed 4.29
+direct independent GMP/segmented sieve 30 /250 22 8 elapsed 7.98
+direct independent GMP/segmented sieve 40 /250 29 11 elapsed 9.58
+direct independent GMP/segmented sieve 50 /250 35 15 elapsed 11.3
+direct independent GMP/segmented sieve 60 /250 44 16 elapsed 12.82
+direct independent GMP/segmented sieve 70 /250 53 17 elapsed 14.3
+direct independent GMP/segmented sieve 80 /250 60 20 elapsed 18.11
+direct independent GMP/segmented sieve 90 /250 64 26 elapsed 19.39
+direct independent GMP/segmented sieve 100 /250 73 27 elapsed 21.6
+direct independent GMP/segmented sieve 110 /250 82 28 elapsed 24.37
+direct independent GMP/segmented sieve 120 /250 90 30 elapsed 26.56
+direct independent GMP/segmented sieve 130 /250 98 32 elapsed 28.1
+direct independent GMP/segmented sieve 140 /250 104 36 elapsed 30.7
+direct independent GMP/segmented sieve 150 /250 110 40 elapsed 35.11
+direct independent GMP/segmented sieve 160 /250 118 42 elapsed 40.02
+direct independent GMP/segmented sieve 170 /250 125 45 elapsed 47.36
+direct independent GMP/segmented sieve 180 /250 129 51 elapsed 56.02
+direct independent GMP/segmented sieve 190 /250 136 54 elapsed 64.6
+direct independent GMP/segmented sieve 200 /250 145 55 elapsed 79.96
+direct independent GMP/segmented sieve 210 /250 150 60 elapsed 89.06
+direct independent GMP/segmented sieve 220 /250 160 60 elapsed 93.62
+direct independent GMP/segmented sieve 230 /250 169 61 elapsed 97.98
+direct independent GMP/segmented sieve 240 /250 179 61 elapsed 100.69
+direct independent GMP/segmented sieve 250 /250 186 64 elapsed 102.56
+complete 186 64 102.57
+Exit code 0, no mismatches.
