@@ -35,7 +35,7 @@ def extend(basis,row,rhs):
     return basis if rhs==0 else None
 def solve(basis,n):
     sol=[0]*n
-    for j in sorted(basis,reverse=True): 
+    for j in sorted(basis,reverse=True):
         rr,rhs=basis[j];sol[j]=(rhs-sum(v*sol[i] for i,v in rr.items() if i!=j))%q
     return sol
 def check(S,dup):
