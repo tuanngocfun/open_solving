@@ -1,0 +1,5 @@
+COVECTOR classes= 431  rows= 511  distribution= {1: 362, 2: 63, 3: 1, 4: 5}
+orbit 17 9 (8, 11, 11, 6) 12
+orbit 19 10 (10, 11, 11, 8) 12
+orbit 13 2 (4, 11, 7, 6) 24
+COVECTOR_QUOTIENT: PASS (count/slope orbits only)

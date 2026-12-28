@@ -1,0 +1,10 @@
+prime=5: cases=1 lines=16 origin-only escapes/case=16 PASS
+prime=7: cases=2 lines=24 origin-only escapes/case=36 PASS
+prime=11: cases=4 lines=40 origin-only escapes/case=100 PASS
+prime=13: cases=5 lines=48 origin-only escapes/case=144 PASS
+prime=17: cases=7 lines=64 origin-only escapes/case=256 PASS
+prime=19: cases=8 lines=72 origin-only escapes/case=324 PASS
+prime=23: cases=10 lines=88 origin-only escapes/case=484 PASS
+prime=29: cases=13 lines=112 origin-only escapes/case=784 PASS
+prime=31: cases=14 lines=120 origin-only escapes/case=900 PASS
+EXACT_Q2_LIFT cases=64 grid_points=26756368 escapes=33224 PASS
