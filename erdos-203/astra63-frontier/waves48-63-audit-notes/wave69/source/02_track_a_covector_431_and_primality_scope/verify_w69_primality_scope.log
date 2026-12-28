@@ -1,0 +1,10 @@
+=== WAVE 69 TRACK A4: PORTABLE 155/155 PRIMALITY & SCOPE BOUNDARY ===
+[1] PINS: cache & ecpp SHA-256 VERIFIED (portable, zero gp dependency)
+[2] MR64_DUAL: 137/137 moduli < 2^64 PRIME PASS
+[3] POCKLINGTON: 17/17 moduli >= 2^64 PRIME PASS (recursive_nodes=97)
+[4] ECPP_173D: links=23 terminal=2270707041304381 min_gap=2268992688399492 PRIME PASS
+[5] EXACT_TARGET_SET: 155/155 root-bearing tested moduli PRIME PASS
+[6] NEGATIVE_CONTROLS: composites=7/7 pin_schema=4/4 REJECTED PASS
+[7] SCOPE_BOUNDARY: h3_bad_prime_count=523 cache_row_q=269 absent=254 rows_with_gap=48/48
+    absent_row_maxima=[(43, 147939959), (44, 1751621012430827), (46, 584349321811)] (3/3 < 2^64 & dual MR64 PRIME)
+PASS: TRACK_A4_PRIMALITY_AND_SCOPE_VERIFIED
