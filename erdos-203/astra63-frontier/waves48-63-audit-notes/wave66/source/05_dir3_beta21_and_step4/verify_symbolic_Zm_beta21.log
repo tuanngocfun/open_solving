@@ -1,0 +1,24 @@
+verify_symbolic_Zm_beta21.py — Erdos Problem #203 Wave 66 (Direction 3 — beta = 21)
+GUARDRAIL: Erdos Problem #203 remains OPEN; local F_q^2 results do NOT solve global #203.
+Enumerated 271 canonical tuples at beta = 21.
+  beta=21 w=4 Z[m] minors: 263/271 (max deg=196 at (20, 21, 20, 19), LC=141964838400, P(m0) mod p0=39525108)
+  beta=21 higher-weight candidates (w > 4): 8 -> [(3, 21, 18, 4), (3, 21, 17, 5), (3, 21, 16, 6), (3, 21, 15, 7), (3, 21, 14, 8), (3, 21, 13, 9), (3, 21, 12, 10), (3, 21, 11, 11)]
+  [Z[m] w= 6] (3, 21, 18, 4): rk=2 vs aug=3, rows=(4, 5, 6), num_deg=26, LC=6114213564480, den_deg=0, P(m0) mod p0=411494536
+  [Z[m] w= 6] (3, 21, 17, 5): rk=2 vs aug=3, rows=(4, 5, 6), num_deg=29, LC=4813639488000, den_deg=0, P(m0) mod p0=10617190
+  [Z[m] w= 8] (3, 21, 16, 6): rk=2 vs aug=3, rows=(6, 7, 8), num_deg=37, LC=9625628208000000, den_deg=0, P(m0) mod p0=320635438
+  [Z[m] w= 8] (3, 21, 15, 7): rk=2 vs aug=3, rows=(6, 7, 8), num_deg=40, LC=2106622801920000, den_deg=0, P(m0) mod p0=115149385
+  [Z[m] w=10] (3, 21, 14, 8): rk=2 vs aug=3, rows=(8, 9, 10), num_deg=48, LC=260630925601921875, den_deg=0, P(m0) mod p0=776168917
+  [Z[m] w=10] (3, 21, 13, 9): rk=2 vs aug=3, rows=(8, 9, 10), num_deg=51, LC=1768817617608801760, den_deg=0, P(m0) mod p0=225644904
+  [Z[m] w=12] (3, 21, 12, 10): rk=2 vs aug=3, rows=(10, 11, 12), num_deg=59, LC=187239884243734196875, den_deg=0, P(m0) mod p0=854910649
+  [Z[m] w=12] (3, 21, 11, 11): rk=1 vs aug=2, rows=(10, 11), num_deg=51, LC=-1153313183016225000000, den_deg=0, P(m0) mod p0=547158541
+  [beta=21] total=271, hist={4: 263, 6: 2, 8: 2, 10: 2, 12: 2}, survivors=0
+  [beta=21 tightest] tup=(3, 21, 12, 10), w=12, num_deg=59, LC=187239884243734196875, den_deg=0, P(m0) mod p0=854910649
+  [CUMULATIVE beta<=21] total=1855 (1584 + 271), survivors=0
+PASS: 100% of beta=21 certified over Z[m]/Q(m)
+
+========================================================================
+AST AUDIT: floats=0 bare_asserts=0 truedivs=0
+SHA-256: b18a71250f2c9089c5e9d06997aef1234b66424ea8540c412715c77cb84db474
+ELAPSED_SEC: 5
+ALL BETA=21 CERTIFICATES PASSED.
+========================================================================

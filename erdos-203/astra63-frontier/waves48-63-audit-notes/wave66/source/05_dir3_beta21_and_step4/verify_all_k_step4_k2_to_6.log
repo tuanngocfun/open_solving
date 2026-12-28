@@ -1,0 +1,11 @@
+verify_all_k_step4_k2_to_6.py — Erdos Problem #203 Wave 66 (Direction 3)
+GUARDRAIL: Erdos Problem #203 remains OPEN; local Q(m) obstructions do NOT solve global #203.
+  [k=2] tuple=(3, 9, 5, 5) w_elim=6 rk=2->aug=3 rows=(0, 4, 5) eps_order=1 6*C(4k+1,4)=756 PASS
+  [k=3] tuple=(3, 13, 7, 7) w_elim=8 rk=2->aug=3 rows=(0, 6, 7) eps_order=0 6*C(4k+1,4)=4290 PASS
+  [k=4] tuple=(3, 17, 9, 9) w_elim=10 rk=2->aug=3 rows=(0, 8, 9) eps_order=1 6*C(4k+1,4)=14280 PASS
+  [k=5] tuple=(3, 21, 11, 11) w_elim=12 rk=2->aug=3 rows=(0, 10, 11) eps_order=0 6*C(4k+1,4)=35910 PASS
+  [k=6] tuple=(3, 25, 13, 13) w_elim=14 rk=2->aug=3 rows=(0, 12, 13) eps_order=1 6*C(4k+1,4)=75900 PASS
+AST_AUDIT: floats=0 bare_asserts=0 truedivs=0
+SHA256: 01e47e8627c21e5295c0841f960ba7e19b845c8e76bda0f63c2c6150d2368096
+ELAPSED_SEC: 3
+ALL_K_STEP4_K2_TO_6: ALL PASS
