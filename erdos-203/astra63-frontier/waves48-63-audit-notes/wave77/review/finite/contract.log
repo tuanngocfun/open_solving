@@ -1,0 +1,5 @@
+W77 parser independently reran pinned W76 raw 66 rows 858 integer fields
+FAIL conditional live semantic gate accepted live_50m.executed=False independently of requested full flag
+T09 selftest command contract rejects actual W77 command T08 t08_missing_run_d1_gmp
+T09 selftest command contract rejects actual W77 command T09 t09_missing_run_50m
+worst-overall typo confirmed exact difference 736561/249038400
