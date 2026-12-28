@@ -1,0 +1,4 @@
+Row4 all six exact covers are the dilation orbit of archived O1 witness
+4 (4, 11, 7, 6) 13 2 COMPLETE_NORMALIZED 11 states [13, 169, 169, 25, 13, 13, 13, 13, 13, 13] split 6 covers 6 example ((1, 2, 11, 12), (0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12), (0, 1, 2, 6, 7, 11, 12), (4, 5, 6, 7, 8, 9))
+
+PARTIAL: interrupted by reviewer during subsequent lower-rank case (exit 130). No further result.

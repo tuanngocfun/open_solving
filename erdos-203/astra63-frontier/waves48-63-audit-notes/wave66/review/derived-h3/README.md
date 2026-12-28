@@ -77,3 +77,5 @@ Among the 218 historically LIVE statuses, the geometry filters account for 80 (i
     python3 -B -O replay_k0_small.py
 
 Reproduce with the Wave65 derived pinned checker (not the Wave66 unvalidated optional cache). The source and logs in this directory preserve exact results. No default merge should proceed on claimed active-slot geometric exclusions. Re-derive the coupled moment method, revise symbolic/generic proof scopes and use necessary filters before extending computational searches.
+
+The optional `replay_k0_small.py` run produced the known Row4 result and was then stopped during the next (lower-rank, larger state-space) case. It is explicitly **PARTIAL** (exit 130); no exclusion is claimed from that run for the other five historical LIVE or four historical W4/W6 cases. A safe next acceleration is weighted scaling with both square classes on nonzero v2, or exact reciprocal constraints plus early finite-field split-root checks. Larger-q branches need a separate exact symbolic argument or carefully bounded replay, not extrapolation from the known witness.
