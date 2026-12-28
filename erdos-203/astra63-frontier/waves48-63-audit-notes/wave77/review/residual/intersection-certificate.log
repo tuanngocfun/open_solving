@@ -1,0 +1,5 @@
+LC primes [2, 3, 5, 7, 11, 13] all within <=19; primitive f content 48/48
+48/48 exact intersections: 47 units, row46=23^2
+small proper q<=19 common roots [(4, 4, 11, 7, 6, 13, 2), (13, 6, 11, 9, 6, 17, 9), (21, 8, 11, 14, 3, 17, 9), (21, 8, 11, 14, 3, 17, 15), (24, 8, 11, 11, 6, 17, 9), (26, 8, 11, 9, 8, 19, 10), (39, 10, 11, 11, 8, 19, 10)] all 7 covered by 20-branch replay
+q23 common roots [(29, 9, 11, 13, 5, 23, 8), (36, 10, 11, 14, 5, 23, 16)] both noncandidate rows; row46 none
+PASS scoped v2=0,v3!=0 all proper q specializing one of 48 outside-K0 factors
