@@ -24,4 +24,3 @@ The full low-order ANY_DEPTH2 list has residual moduli [2,6,10,11,12,12]. Partit
 The submitted checker really invokes pinned 192-order script and verifies its successful return. However its summary check only enforces B<1 and monotonicity peeled >= baseline; it does not parse/bind those printed values, derive the 680 case split, verify the CRT example, or regenerate finite census sums. The independent checker beside this note supplies those arithmetic checks and compares with the regenerated hit stream. The cofactor and geometric assumptions have separate proof obligations.
 
 Reproduce by passing the pinned Wave72 certificate and Wave73 summary to verify_w73_fiber.py; use --hits with the regenerated census output for optional live-census comparisons.
-
