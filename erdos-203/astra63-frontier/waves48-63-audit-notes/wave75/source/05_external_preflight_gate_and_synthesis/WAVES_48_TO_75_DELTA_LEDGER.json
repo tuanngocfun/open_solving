@@ -1,0 +1,79 @@
+{
+  "wave": 75,
+  "generated_utc": "2026-12-28T14:25:00Z",
+  "repo_url": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": {
+    "name": "erdos-203-binomial-hybrids",
+    "head_sha": "b4437020f3761252f5f7538008176fa3496f2009",
+    "untouched": true
+  },
+  "pr2": {
+    "branch": "review/waves48-63-audit-notes-20261227",
+    "head_sha": "d2f356e74a7061ca528047696392e9efad368655",
+    "commit_count": 167,
+    "status": "HOLD"
+  },
+  "issue_3_status": "OPEN",
+  "issue_4_status": "OPEN",
+  "erdos_203_status": "OPEN",
+  "no_private_queue_published": true,
+  "swarm_accounting": {
+    "dispatched_subagents": 10,
+    "completed_subagents": 10,
+    "blocked_subagents": 0
+  },
+  "tracks": {
+    "01_h3_all61_v2zero_and_algebra": {
+      "canonical_shapes": 61,
+      "v2_zero_subbranch_a_48_surviving_rk1_eq_2": 5,
+      "v2_zero_h6_identity_a_le_5": "h6 = h3^2",
+      "m1_to_m6_new_primes_outside_187": 144,
+      "m2_new_k0_zero_survivors_eliminated": "42/42",
+      "symbolic_identities_live": "144/144 M2, 768/768 M3, 39/39 M4, 34/34 rhs6_z, 39/39 R4_union, 7/7 reciprocal_gcd1",
+      "centering_proper_sharp_grid_invertible": true,
+      "reconciled_roots": 529,
+      "normalized_covers": 552,
+      "affine_orbits": 43,
+      "complement_reduced_families": 22,
+      "mod_q2_hensel_lifts": "0/552"
+    },
+    "02_corrected_escape_and_strict_66_census": {
+      "escape_refuted_bound": "n < (q-1) + t",
+      "escape_universal_sharp_bound": "n >= q - 2 + t (1 <= t < q-1)",
+      "escape_axis_aligned_bound": "n >= q - 1 + t",
+      "escape_new_theorem_q_ge_5": "n == q and t1 == 2 implies t2 == 1",
+      "fiber_projection_lemma": "Q | (L // r)",
+      "census_rows_verified": 66,
+      "all_d2_w74_t2_drops": {
+        "q5": "33691 -> 33684 (-7)",
+        "q17": "2259 -> 2236 (-23)"
+      }
+    },
+    "03_dynamic_cutoff_free_192_and_crt": {
+      "exact_gcd_orders": 192,
+      "dynamic_derivation_zero_hardcoded_fractions": true,
+      "k_min_dual": {
+        "q5": 52,
+        "q7": 108,
+        "q11": 250,
+        "q13": 680,
+        "q17": 670,
+        "q19": 738
+      },
+      "cofactor_model_tightness_proved": true,
+      "crt_component_gains": 5
+    },
+    "04_global_lifting_models_and_bridges": {
+      "corrected_models_verified": 5,
+      "bridge_obligations_open": ["B1", "B2", "B3", "B4", "B5"]
+    },
+    "05_external_preflight_gate_and_synthesis": {
+      "external_preflight_supported": true,
+      "inline_step0_bind_first": true,
+      "live_git_head_and_clean_check": true,
+      "transitive_upstream_pins": 42,
+      "negative_tamper_tests": 17,
+      "ast_policy": "0_floats_0_asserts_0_ast_div"
+    }
+  }
+}
