@@ -1,0 +1,11 @@
+PASS strict 23-link ECPP; terminal=2270707041304381 (< 2^64); min_conservative_hasse_gap=2268992688399492; elapsed_ms=296
+PASS REG_mixed_crt_sign_equal_x_N35: Mixed CRT sign detected at equal x: gcd(y1+y2, N)=7
+PASS REG_mod7_inverse_is_O: None
+PASS REG_reachable_scalar_mul_130_N35: Non-unit denominator mod N: gcd=7
+PASS MUT_step0_corrupt_a: Step 1: q * (s * P) != O
+PASS MUT_step0_corrupt_t: Step 1: s does not divide m = N + 1 - t
+PASS MUT_step0_corrupt_s: Step 1: s does not divide m = N + 1 - t
+PASS MUT_target_prime_35: prime_decimal does not match pinned Row 23 target
+PASS MUT_pop_last_step: step_count mismatch
+PASS MUT_step0_corrupt_P_x: Step 1: q * (s * P) != O
+SUMMARY: 9/9 checks passed (3 CRT/scalar regressions + 6 ff87291 mutations)
