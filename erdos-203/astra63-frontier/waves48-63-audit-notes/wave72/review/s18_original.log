@@ -1,0 +1,5 @@
+OK SLICE wave66/source/02_issue3_replay_and_s18/s18_regen_in95_10.tsv rows=10 crlf=0 sha=55934b36fd007fb7
+OK SLICE wave68/source/05_track_b_w64_provenance_and_s18_regen/s18_regen_in95_10_20_w68.tsv rows=10 crlf=0 sha=363af894ef14fdd7
+OK SLICE wave69/source/04_track_b_s17_191_audit_and_s18_batch40/s18_regen_in95_20_60_w69.tsv rows=40 crlf=0 sha=424cacf5f03f196b
+OK SLICE wave71/source/04_s18_fresh_replay_and_union/s18_fresh_in95_60_187_w71.tsv rows=127 crlf=0 sha=6a45fab3614fda22
+PASS: W72_S18_PUBLIC_UNION_187_VERIFIED rows=187/187 fields=1683/1683 crlf=0

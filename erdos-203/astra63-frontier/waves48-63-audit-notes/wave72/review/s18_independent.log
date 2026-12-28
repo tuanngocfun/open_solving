@@ -1,0 +1,3 @@
+PASS: 187/187 public targets, sorted distinct; 1683/1683 non-timing fields; exact closure 187/187; G bit lengths 187/187
+Worst exact qTot=527041/527373, L=10547460
+Scope: supplied certificates, not fresh producer or exhaustive GCD; 688 delta rows outside public in95 family not certified by this run.
