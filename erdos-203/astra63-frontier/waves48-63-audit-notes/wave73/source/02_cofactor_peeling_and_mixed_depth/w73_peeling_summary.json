@@ -1,0 +1,81 @@
+{
+  "wave": 73,
+  "repo_head": "327c643a78b4ab858b620848adef8b23682fc62a",
+  "cutoff_p": 50000000,
+  "scale": 1000000000,
+  "note": "Exact projective log-normal |H|==r peeling (Pool A) + mixed-depth Pools B (A+d1) and C (A+d1+d0) at P=50M.",
+  "primes_q": {
+    "5": {
+      "init_g12": 48510,
+      "pool_a_count_surv": 7381,
+      "pool_a_count_rounds": 3,
+      "pool_a_exact_surv": 7202,
+      "pool_a_exact_rounds": 4,
+      "pool_a_exact_d2_charge_floor_1e9": 474345799,
+      "pool_b_exact_g12_surv": 16394,
+      "pool_b_exact_d2_charge_floor_1e9": 559154000,
+      "pool_c_exact_g12_surv": 21582,
+      "pool_c_exact_d2_charge_floor_1e9": 597819000
+    },
+    "7": {
+      "init_g12": 17536,
+      "pool_a_count_surv": 1779,
+      "pool_a_count_rounds": 4,
+      "pool_a_exact_surv": 1774,
+      "pool_a_exact_rounds": 4,
+      "pool_a_exact_d2_charge_floor_1e9": 346428665,
+      "pool_b_exact_g12_surv": 6246,
+      "pool_b_exact_d2_charge_floor_1e9": 432400000,
+      "pool_c_exact_g12_surv": 8714,
+      "pool_c_exact_d2_charge_floor_1e9": 457709000
+    },
+    "11": {
+      "init_g12": 4407,
+      "pool_a_count_surv": 224,
+      "pool_a_count_rounds": 6,
+      "pool_a_exact_surv": 142,
+      "pool_a_exact_rounds": 7,
+      "pool_a_exact_d2_charge_floor_1e9": 65609629,
+      "pool_b_exact_g12_surv": 1844,
+      "pool_b_exact_d2_charge_floor_1e9": 173785000,
+      "pool_c_exact_g12_surv": 2613,
+      "pool_c_exact_d2_charge_floor_1e9": 196013000
+    },
+    "13": {
+      "init_g12": 2682,
+      "pool_a_count_surv": 83,
+      "pool_a_count_rounds": 6,
+      "pool_a_exact_surv": 0,
+      "pool_a_exact_rounds": 10,
+      "pool_a_exact_d2_charge_floor_1e9": 0,
+      "pool_b_exact_g12_surv": 1105,
+      "pool_b_exact_d2_charge_floor_1e9": 659686887,
+      "pool_c_exact_g12_surv": 1619,
+      "pool_c_exact_d2_charge_floor_1e9": 675290484
+    },
+    "17": {
+      "init_g12": 1263,
+      "pool_a_count_surv": 0,
+      "pool_a_count_rounds": 5,
+      "pool_a_exact_surv": 0,
+      "pool_a_exact_rounds": 5,
+      "pool_a_exact_d2_charge_floor_1e9": 0,
+      "pool_b_exact_g12_surv": 546,
+      "pool_b_exact_d2_charge_floor_1e9": 222039302,
+      "pool_c_exact_g12_surv": 834,
+      "pool_c_exact_d2_charge_floor_1e9": 233568169
+    },
+    "19": {
+      "init_g12": 851,
+      "pool_a_count_surv": 0,
+      "pool_a_count_rounds": 4,
+      "pool_a_exact_surv": 0,
+      "pool_a_exact_rounds": 4,
+      "pool_a_exact_d2_charge_floor_1e9": 0,
+      "pool_b_exact_g12_surv": 395,
+      "pool_b_exact_d2_charge_floor_1e9": 109480722,
+      "pool_c_exact_g12_surv": 597,
+      "pool_c_exact_d2_charge_floor_1e9": 120054928
+    }
+  }
+}
