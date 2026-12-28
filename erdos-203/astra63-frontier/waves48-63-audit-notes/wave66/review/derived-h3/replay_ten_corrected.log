@@ -1,0 +1,11 @@
+Row4 all six exact covers are the dilation orbit of archived O1 witness
+4 (4, 11, 7, 6) 13 2 COMPLETE_NORMALIZED 11 states [13, 169, 169, 25, 13, 13, 13, 13, 13, 13] split 6 covers 6 example ((1, 2, 11, 12), (0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12), (0, 1, 2, 6, 7, 11, 12), (4, 5, 6, 7, 8, 9))
+19 (7, 11, 9, 7) 17 9 COMPLETE_NORMALIZED 11 states [17, 289, 289, 289, 17, 17, 1, 1, 1, 1] split 0 covers 0 example None
+25 (8, 11, 10, 7) 17 9 COMPLETE_NORMALIZED 11 states [17, 289, 289, 289, 17, 17, 1, 1, 1, 1] split 0 covers 0 example None
+25 (8, 11, 10, 7) 19 10 COMPLETE_NORMALIZED 11 states [19, 361, 361, 361, 19, 19, 1, 1, 1, 1] split 0 covers 0 example None
+31 (9, 11, 11, 7) 19 10 COMPLETE_NORMALIZED 11 states [19, 361, 361, 361, 19, 19, 1, 1, 1, 1] split 0 covers 0 example None
+33 (9, 11, 9, 9) 19 2 COMPLETE_NORMALIZED 11 states [19, 361, 361, 361, 19, 19, 1, 1, 1, 1] split 0 covers 0 example None
+33 (9, 11, 9, 9) 19 10 COMPLETE_NORMALIZED 11 states [19, 361, 361, 361, 19, 19, 1, 1, 1, 1] split 0 covers 0 example None
+40 (10, 11, 10, 9) 19 10 COMPLETE_NORMALIZED 11 states [19, 361, 361, 361, 19, 19, 1, 1, 1, 1] split 0 covers 0 example None
+48 (11, 11, 10, 10) 13 3 COMPLETE_NORMALIZED 11 states [13, 169, 169, 25, 13, 13, 13, 13, 13, 13] split 6 covers 0 example None
+48 (11, 11, 10, 10) 13 9 COMPLETE_NORMALIZED 11 states [13, 169, 169, 25, 13, 13, 13, 13, 13, 13] split 6 covers 0 example None

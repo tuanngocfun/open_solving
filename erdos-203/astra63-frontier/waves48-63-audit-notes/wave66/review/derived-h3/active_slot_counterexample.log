@@ -1,0 +1,19 @@
+q,m,tuple 13 2 (4, 11, 7, 6) uncovered 0
+direct Lagrange moments agree at 32 values
+w 1 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 2 v (5, 3, 11, 1) nonzero falsely-inactive A/B []
+w 3 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 4 v (8, 0, 2, 4) nonzero falsely-inactive A/B []
+w 5 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 6 v (7, 0, 12, 4) nonzero falsely-inactive A/B [0]
+W6 restricted completions with A6=0: 0 of 2197 ; actual A6: 7
+w 7 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 8 v (3, 0, 0, 0) nonzero falsely-inactive A/B [0]
+w 9 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 10 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 11 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 12 v (1, 1, 0, 0) nonzero falsely-inactive A/B [0, 1]
+w 13 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+w 14 v (5, 3, 0, 0) nonzero falsely-inactive A/B [0, 1]
+w 15 v (0, 0, 0, 0) nonzero falsely-inactive A/B []
+PASS: valid normalized local cover; truncated A/B slots exclude it.

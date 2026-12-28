@@ -1,0 +1,16 @@
+raw nonzero v2 seeds 12
+weight 3 states 156
+weight 4 states 156
+weight 5 states 12
+weight 6 states 12
+weight 7 states 12
+weight 8 states 12
+weight 9 states 12
+weight 10 states 12
+weight 11 states 12
+weight 12 states 12
+weight 13 states 12
+weight 14 states 12
+weight 15 states 12
+distinct split geometric covers 6 archived O1 witness retained
+PASS: corrected moment recurrence retains the known geometric cover
