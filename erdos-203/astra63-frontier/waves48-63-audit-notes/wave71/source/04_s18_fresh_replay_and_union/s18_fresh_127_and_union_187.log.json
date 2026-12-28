@@ -1,0 +1,56 @@
+{
+  "mode": "fresh_producer_replay_merged_lf",
+  "fresh_rows": 127,
+  "fresh_nontiming_fields_matched": "1143/1143",
+  "fresh_tsv_sha256_lf": "6a45fab3614fda22a42d476ceaddf047c9cd46ce638f4b709b8cbaf9833c0b62",
+  "fresh_tsv_crlf_count": 0,
+  "fresh_first_L": 10428660,
+  "fresh_last_L": 10665600,
+  "fresh_max_qtot": "527041/527373",
+  "fresh_max_qtot_L": 10547460,
+  "slices": [
+    {
+      "slice": "W66 [0,10)",
+      "rows": 10,
+      "sha256": "55934b36fd007fb7e6e756fd7b4af648f0129e5d1e443a053db36f0535bd1ad0",
+      "lf_only": true
+    },
+    {
+      "slice": "W68 [10,20)",
+      "rows": 10,
+      "sha256": "363af894ef14fdd795e4ccddd9fdf53d3ce8323a905a78b8089945f8e7d66b2c",
+      "lf_only": true
+    },
+    {
+      "slice": "W69 [20,60)",
+      "rows": 40,
+      "sha256": "424cacf5f03f196bf58ff13768c3461eb2d0c4eeb003f8e963c6e479aeb279e5",
+      "lf_only": true
+    },
+    {
+      "slice": "W71_fresh [60,187)",
+      "rows": 127,
+      "sha256": "6a45fab3614fda22a42d476ceaddf047c9cd46ce638f4b709b8cbaf9833c0b62",
+      "lf_only": true
+    }
+  ],
+  "cumulative_public_union_rows": "187/187",
+  "cumulative_nontiming_fields_matched": "1683/1683",
+  "cumulative_mismatches": 0,
+  "endpoint_preserving_sample_12": [
+    10428660,
+    10434060,
+    10466400,
+    10486800,
+    10505040,
+    10536240,
+    10547460,
+    10571400,
+    10595760,
+    10622700,
+    10663380,
+    10665600
+  ],
+  "mandatory_endpoints_present": true,
+  "no_private_queue_published": true
+}
