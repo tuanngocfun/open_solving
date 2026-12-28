@@ -1,0 +1,8 @@
+Independent check all six base covers equal one dilation orbit
+Direct witness: 44/44 pairs, same projections, cardinalities (4,11,11,6), m=2
+PASS 1 multisets of 0 extra slots infeasible
+PASS 13 multisets of 1 extra slots infeasible
+PASS 91 multisets of 2 extra slots infeasible
+PASS 455 multisets of 3 extra slots infeasible
+PASS M6 relaxed charge; omitted cofactor count failures: {7: 1, 11: 3, 47: 1}
+PASS full independent council scope check
