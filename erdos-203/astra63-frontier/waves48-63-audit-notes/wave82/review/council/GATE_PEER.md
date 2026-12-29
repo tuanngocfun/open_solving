@@ -1,0 +1,13 @@
+# Council independent report reconciliation — Wave 82
+
+**Scoped PASS, governance HOLD.** Executed the standalone `gate_peer.py` on the actual recorded preflight payload; output `gate_peer.json`. It validates exact expected track inventory, baseline head, source payload accounting, all live Boolean check maps, arithmetic totals, reported errors/skips, and original three pilot exact-fraction charge arithmetic. It is deliberately a reconciliation of the existing live record, not an independent rerun of nine expensive tracks.
+
+- Baseline `914d2112fdab9a8c60398037a4931aeabf639b46`; 15 archive entries (14 payload hashes plus manifest), 577/577 transitive pins.
+- Nine dispatched tracks; actual check counts 10+18+13+8+10+11+18+9+6 = **103**. All reported check entries true. Overall errors empty; explicit per-track errors/skips empty where present. Some tracks do not emit these fields.
+- Actual archive negative controls 17/17; T08 synthetic negative controls 134/134 and positive controls 9/9; T09 cert-schema negative controls 24/24. These are independent categories of checks, not 175 independently proved mathematical theorems; no unsupported aggregation.
+- T03 source charge arithmetic reproduces <1 known-only, >=1 with the coarse original tail in each of three pilots. The independent overlap council's fresh GMP computations and residual-order certificates are distinct, new evidence for the three scoped full finite-period exclusions. Do not attribute them to the original gate run.
+- T02's live report labels the q=17 calculation `base_76_rows`, and the original 22 forcing-rectangle assertion passes. This is a concrete example why green execution is not universal validity: corrected modular enumeration finds 74 genuinely mandatory equations / 16 rectangles at q=17. The independent corrected proof preserves the scoped singleton-ABC conclusion; use that proof and corrected counts, not the original check names.
+- Source's `W82_UNIFIED_GATE_RELEASE_ALL_TRACKS` is an internal execution label. Reader-facing reports should say "all nine scoped computations ran and returned PASS on pinned inputs", not "release approved".
+- Confirmed by reading validator: it checks declared track count and IDs and each record but does not reconcile `total_checks_passed` or the unified `errors` list. T03 subrecords may be empty in synthetic positive controls. Our actual-record reconciliation exceeds those limited interface requirements; neither establishes all details of every mathematical claim.
+
+Recommendation: preserve the immutable source, add these audit records and corrected mathematical scope. Retain PR #2 draft and issues #3/#4 open. No external action.
