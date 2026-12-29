@@ -1,0 +1,684 @@
+{
+  "track": "T02",
+  "status": "PASS",
+  "repo": "CHECKOUT",
+  "elapsed_ms": 3215,
+  "checks": {
+    "ref_bridge_peer_present": true,
+    "template_lines_and_exclusive_cells_match": true,
+    "k_min_all_16_match_w83": true,
+    "k500_totals_match_w83_council": true,
+    "k500_per_direction_match_w83_council": true,
+    "k1000_all_16000_cases_computed": true,
+    "k1000_monotone_ge_k500_all_dirs": true,
+    "nondiv_first_5_all_fibers_uniform": true,
+    "nondiv_attenuation_factor_equals_q": true
+  },
+  "errors": [],
+  "skipped": [],
+  "template_geometry": {
+    "17": {
+      "lines_by_dir": {
+        "0": 9,
+        "inf": 6,
+        "1": 13,
+        "-1": 4
+      },
+      "total_lines": 32,
+      "exclusive_cells": 120
+    },
+    "19": {
+      "lines_by_dir": {
+        "0": 11,
+        "inf": 8,
+        "1": 13,
+        "-1": 4
+      },
+      "total_lines": 36,
+      "exclusive_cells": 150
+    },
+    "23": {
+      "lines_by_dir": {
+        "0": 15,
+        "inf": 12,
+        "1": 13,
+        "-1": 4
+      },
+      "total_lines": 44,
+      "exclusive_cells": 218
+    },
+    "29": {
+      "lines_by_dir": {
+        "0": 21,
+        "inf": 18,
+        "1": 13,
+        "-1": 4
+      },
+      "total_lines": 56,
+      "exclusive_cells": 332
+    }
+  },
+  "k_min_verified": {
+    "17": {
+      "0": 84,
+      "inf": 79,
+      "1": 210,
+      "-1": 200
+    },
+    "19": {
+      "0": 108,
+      "inf": 29,
+      "1": 160,
+      "-1": 156
+    },
+    "23": {
+      "0": 254,
+      "inf": 224,
+      "1": 120,
+      "-1": 72
+    },
+    "29": {
+      "0": 240,
+      "inf": 55,
+      "1": 70,
+      "-1": 82
+    }
+  },
+  "cutoff_k500": {
+    "17": {
+      "cutoff": 500,
+      "directions": {
+        "0": {
+          "lines": 9,
+          "cap_nonzero_count": 11,
+          "total_capped_slots": 11,
+          "delta_fraction": "480497364329527/16639716497481000",
+          "minimum_prime_count": 4495
+        },
+        "inf": {
+          "lines": 6,
+          "cap_nonzero_count": 7,
+          "total_capped_slots": 7,
+          "delta_fraction": "190359793012777/6134254848122940",
+          "minimum_prime_count": 2991
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 7,
+          "total_capped_slots": 7,
+          "delta_fraction": "19054957751/2320504072656",
+          "minimum_prime_count": 6509
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 2,
+          "total_capped_slots": 2,
+          "delta_fraction": "132419/31963800",
+          "minimum_prime_count": 2002
+        }
+      },
+      "minimum_prime_count": 15997
+    },
+    "19": {
+      "cutoff": 500,
+      "directions": {
+        "0": {
+          "lines": 11,
+          "cap_nonzero_count": 5,
+          "total_capped_slots": 5,
+          "delta_fraction": "25499191/1358471520",
+          "minimum_prime_count": 5502
+        },
+        "inf": {
+          "lines": 8,
+          "cap_nonzero_count": 5,
+          "total_capped_slots": 5,
+          "delta_fraction": "89827397378/2279150635699",
+          "minimum_prime_count": 3989
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 5,
+          "total_capped_slots": 5,
+          "delta_fraction": "24870852273/2865198612640",
+          "minimum_prime_count": 6509
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 3,
+          "total_capped_slots": 3,
+          "delta_fraction": "9556667/1439503260",
+          "minimum_prime_count": 2001
+        }
+      },
+      "minimum_prime_count": 18001
+    },
+    "23": {
+      "cutoff": 500,
+      "directions": {
+        "0": {
+          "lines": 15,
+          "cap_nonzero_count": 2,
+          "total_capped_slots": 2,
+          "delta_fraction": "3445/1633093",
+          "minimum_prime_count": 7514
+        },
+        "inf": {
+          "lines": 12,
+          "cap_nonzero_count": 2,
+          "total_capped_slots": 2,
+          "delta_fraction": "2117/710752",
+          "minimum_prime_count": 6011
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 5,
+          "total_capped_slots": 5,
+          "delta_fraction": "836437561/63071110440",
+          "minimum_prime_count": 6507
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 4,
+          "total_capped_slots": 4,
+          "delta_fraction": "2282645/127811112",
+          "minimum_prime_count": 1996
+        }
+      },
+      "minimum_prime_count": 22028
+    },
+    "29": {
+      "cutoff": 500,
+      "directions": {
+        "0": {
+          "lines": 21,
+          "cap_nonzero_count": 4,
+          "total_capped_slots": 4,
+          "delta_fraction": "74063/11549720",
+          "minimum_prime_count": 10518
+        },
+        "inf": {
+          "lines": 18,
+          "cap_nonzero_count": 2,
+          "total_capped_slots": 2,
+          "delta_fraction": "13844/799095",
+          "minimum_prime_count": 9010
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 4,
+          "total_capped_slots": 4,
+          "delta_fraction": "375684901/26240052020",
+          "minimum_prime_count": 6506
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 5,
+          "total_capped_slots": 5,
+          "delta_fraction": "2762388953/149235842600",
+          "minimum_prime_count": 1995
+        }
+      },
+      "minimum_prime_count": 28029
+    }
+  },
+  "cutoff_k1000": {
+    "17": {
+      "cutoff": 1000,
+      "directions": {
+        "0": {
+          "lines": 9,
+          "cap_nonzero_count": 15,
+          "total_capped_slots": 15,
+          "delta_fraction": "3428531250975652841/82604335366500948000",
+          "minimum_prime_count": 8968
+        },
+        "inf": {
+          "lines": 6,
+          "cap_nonzero_count": 10,
+          "total_capped_slots": 10,
+          "delta_fraction": "64337453830562672159/1632992048992776752280",
+          "minimum_prime_count": 5967
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 14,
+          "total_capped_slots": 14,
+          "delta_fraction": "7752442372331359/450654216894367200",
+          "minimum_prime_count": 12996
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 7,
+          "total_capped_slots": 7,
+          "delta_fraction": "1878209987917/198000788385400",
+          "minimum_prime_count": 3995
+        }
+      },
+      "minimum_prime_count": 31926
+    },
+    "19": {
+      "cutoff": 1000,
+      "directions": {
+        "0": {
+          "lines": 11,
+          "cap_nonzero_count": 11,
+          "total_capped_slots": 11,
+          "delta_fraction": "57267405138696671/2157683915870132832",
+          "minimum_prime_count": 10985
+        },
+        "inf": {
+          "lines": 8,
+          "cap_nonzero_count": 10,
+          "total_capped_slots": 10,
+          "delta_fraction": "25083154916733259795/552684880250575154901",
+          "minimum_prime_count": 7963
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 10,
+          "total_capped_slots": 10,
+          "delta_fraction": "87764471452468819/5991255512376282720",
+          "minimum_prime_count": 12999
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 5,
+          "total_capped_slots": 5,
+          "delta_fraction": "73190371619/6787563873090",
+          "minimum_prime_count": 3994
+        }
+      },
+      "minimum_prime_count": 35941
+    },
+    "23": {
+      "cutoff": 1000,
+      "directions": {
+        "0": {
+          "lines": 15,
+          "cap_nonzero_count": 8,
+          "total_capped_slots": 8,
+          "delta_fraction": "824228663975/135094234556736",
+          "minimum_prime_count": 15009
+        },
+        "inf": {
+          "lines": 12,
+          "cap_nonzero_count": 6,
+          "total_capped_slots": 6,
+          "delta_fraction": "747899417/104428003680",
+          "minimum_prime_count": 12005
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 9,
+          "total_capped_slots": 9,
+          "delta_fraction": "352406132386882039/18358013972507849640",
+          "minimum_prime_count": 12994
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 8,
+          "total_capped_slots": 8,
+          "delta_fraction": "467007685337/20465111426760",
+          "minimum_prime_count": 3982
+        }
+      },
+      "minimum_prime_count": 43990
+    },
+    "29": {
+      "cutoff": 1000,
+      "directions": {
+        "0": {
+          "lines": 21,
+          "cap_nonzero_count": 4,
+          "total_capped_slots": 4,
+          "delta_fraction": "3391/326040",
+          "minimum_prime_count": 21011
+        },
+        "inf": {
+          "lines": 18,
+          "cap_nonzero_count": 4,
+          "total_capped_slots": 4,
+          "delta_fraction": "61937401/3077654580",
+          "minimum_prime_count": 17998
+        },
+        "1": {
+          "lines": 13,
+          "cap_nonzero_count": 6,
+          "total_capped_slots": 6,
+          "delta_fraction": "18622375939/981723622880",
+          "minimum_prime_count": 12995
+        },
+        "-1": {
+          "lines": 4,
+          "cap_nonzero_count": 6,
+          "total_capped_slots": 6,
+          "delta_fraction": "20292045013/855201804600",
+          "minimum_prime_count": 3981
+        }
+      },
+      "minimum_prime_count": 55985
+    }
+  },
+  "marginal_gain_k1000_over_k500": {
+    "17": {
+      "total_gain": 15929,
+      "by_dir": {
+        "0": 4473,
+        "inf": 2976,
+        "1": 6487,
+        "-1": 1993
+      }
+    },
+    "19": {
+      "total_gain": 17940,
+      "by_dir": {
+        "0": 5483,
+        "inf": 3974,
+        "1": 6490,
+        "-1": 1993
+      }
+    },
+    "23": {
+      "total_gain": 21962,
+      "by_dir": {
+        "0": 7495,
+        "inf": 5994,
+        "1": 6487,
+        "-1": 1986
+      }
+    },
+    "29": {
+      "total_gain": 27956,
+      "by_dir": {
+        "0": 10493,
+        "inf": 8988,
+        "1": 6489,
+        "-1": 1986
+      }
+    }
+  },
+  "nondiv_uniform_fiber_law": {
+    "theorem": "For prime p > 3 with e_p = lcm(ord_p(2), ord_p(3)) and prime q not dividing e_p, CRT gives (Z/(q*e_p)Z)^2 = (Z/qZ)^2 x (Z/e_p Z)^2. The map (x, y) mod (q*e_p) -> ((x, y) mod q, 2^x 3^y mod p) is product-independent, so every target coset c in <2,3> mod p has exact uniform count e_p out of e_p^2 (exact relative mass Fraction(1, e_p)) on every one of the q^2 fibers mod q, compared with Fraction(q, e_p) on one line and 0 on q-1 lines when q | e_p.",
+    "by_q": {
+      "17": {
+        "primes_scanned_limit": 50000,
+        "total_primes_gt_3": 5131,
+        "nondiv_prime_count": 4812,
+        "div_prime_count": 319,
+        "min_ep_prime": 5,
+        "min_ep": 4,
+        "nondiv_uniform_mass_at_min_ep": "1/4",
+        "div_line_mass_at_same_ep": "17/4",
+        "attenuation_factor_q": 17,
+        "first_5_nondiv_verified": [
+          {
+            "p": 5,
+            "e_p": 4,
+            "gcd_q_ep": 1,
+            "subgroup_size": 4,
+            "fibers_checked": 289,
+            "expected_count_per_coset_per_fiber": 4,
+            "total_per_fiber": 16,
+            "relative_mass_per_fiber": "1/4",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 7,
+            "e_p": 6,
+            "gcd_q_ep": 1,
+            "subgroup_size": 6,
+            "fibers_checked": 289,
+            "expected_count_per_coset_per_fiber": 6,
+            "total_per_fiber": 36,
+            "relative_mass_per_fiber": "1/6",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 11,
+            "e_p": 10,
+            "gcd_q_ep": 1,
+            "subgroup_size": 10,
+            "fibers_checked": 289,
+            "expected_count_per_coset_per_fiber": 10,
+            "total_per_fiber": 100,
+            "relative_mass_per_fiber": "1/10",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 13,
+            "e_p": 12,
+            "gcd_q_ep": 1,
+            "subgroup_size": 12,
+            "fibers_checked": 289,
+            "expected_count_per_coset_per_fiber": 12,
+            "total_per_fiber": 144,
+            "relative_mass_per_fiber": "1/12",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 17,
+            "e_p": 16,
+            "gcd_q_ep": 1,
+            "subgroup_size": 16,
+            "fibers_checked": 289,
+            "expected_count_per_coset_per_fiber": 16,
+            "total_per_fiber": 256,
+            "relative_mass_per_fiber": "1/16",
+            "all_fibers_uniform": true
+          }
+        ]
+      },
+      "19": {
+        "primes_scanned_limit": 50000,
+        "total_primes_gt_3": 5131,
+        "nondiv_prime_count": 4849,
+        "div_prime_count": 282,
+        "min_ep_prime": 5,
+        "min_ep": 4,
+        "nondiv_uniform_mass_at_min_ep": "1/4",
+        "div_line_mass_at_same_ep": "19/4",
+        "attenuation_factor_q": 19,
+        "first_5_nondiv_verified": [
+          {
+            "p": 5,
+            "e_p": 4,
+            "gcd_q_ep": 1,
+            "subgroup_size": 4,
+            "fibers_checked": 361,
+            "expected_count_per_coset_per_fiber": 4,
+            "total_per_fiber": 16,
+            "relative_mass_per_fiber": "1/4",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 7,
+            "e_p": 6,
+            "gcd_q_ep": 1,
+            "subgroup_size": 6,
+            "fibers_checked": 361,
+            "expected_count_per_coset_per_fiber": 6,
+            "total_per_fiber": 36,
+            "relative_mass_per_fiber": "1/6",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 11,
+            "e_p": 10,
+            "gcd_q_ep": 1,
+            "subgroup_size": 10,
+            "fibers_checked": 361,
+            "expected_count_per_coset_per_fiber": 10,
+            "total_per_fiber": 100,
+            "relative_mass_per_fiber": "1/10",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 13,
+            "e_p": 12,
+            "gcd_q_ep": 1,
+            "subgroup_size": 12,
+            "fibers_checked": 361,
+            "expected_count_per_coset_per_fiber": 12,
+            "total_per_fiber": 144,
+            "relative_mass_per_fiber": "1/12",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 17,
+            "e_p": 16,
+            "gcd_q_ep": 1,
+            "subgroup_size": 16,
+            "fibers_checked": 361,
+            "expected_count_per_coset_per_fiber": 16,
+            "total_per_fiber": 256,
+            "relative_mass_per_fiber": "1/16",
+            "all_fibers_uniform": true
+          }
+        ]
+      },
+      "23": {
+        "primes_scanned_limit": 50000,
+        "total_primes_gt_3": 5131,
+        "nondiv_prime_count": 4910,
+        "div_prime_count": 221,
+        "min_ep_prime": 5,
+        "min_ep": 4,
+        "nondiv_uniform_mass_at_min_ep": "1/4",
+        "div_line_mass_at_same_ep": "23/4",
+        "attenuation_factor_q": 23,
+        "first_5_nondiv_verified": [
+          {
+            "p": 5,
+            "e_p": 4,
+            "gcd_q_ep": 1,
+            "subgroup_size": 4,
+            "fibers_checked": 529,
+            "expected_count_per_coset_per_fiber": 4,
+            "total_per_fiber": 16,
+            "relative_mass_per_fiber": "1/4",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 7,
+            "e_p": 6,
+            "gcd_q_ep": 1,
+            "subgroup_size": 6,
+            "fibers_checked": 529,
+            "expected_count_per_coset_per_fiber": 6,
+            "total_per_fiber": 36,
+            "relative_mass_per_fiber": "1/6",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 11,
+            "e_p": 10,
+            "gcd_q_ep": 1,
+            "subgroup_size": 10,
+            "fibers_checked": 529,
+            "expected_count_per_coset_per_fiber": 10,
+            "total_per_fiber": 100,
+            "relative_mass_per_fiber": "1/10",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 13,
+            "e_p": 12,
+            "gcd_q_ep": 1,
+            "subgroup_size": 12,
+            "fibers_checked": 529,
+            "expected_count_per_coset_per_fiber": 12,
+            "total_per_fiber": 144,
+            "relative_mass_per_fiber": "1/12",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 17,
+            "e_p": 16,
+            "gcd_q_ep": 1,
+            "subgroup_size": 16,
+            "fibers_checked": 529,
+            "expected_count_per_coset_per_fiber": 16,
+            "total_per_fiber": 256,
+            "relative_mass_per_fiber": "1/16",
+            "all_fibers_uniform": true
+          }
+        ]
+      },
+      "29": {
+        "primes_scanned_limit": 50000,
+        "total_primes_gt_3": 5131,
+        "nondiv_prime_count": 4949,
+        "div_prime_count": 182,
+        "min_ep_prime": 5,
+        "min_ep": 4,
+        "nondiv_uniform_mass_at_min_ep": "1/4",
+        "div_line_mass_at_same_ep": "29/4",
+        "attenuation_factor_q": 29,
+        "first_5_nondiv_verified": [
+          {
+            "p": 5,
+            "e_p": 4,
+            "gcd_q_ep": 1,
+            "subgroup_size": 4,
+            "fibers_checked": 841,
+            "expected_count_per_coset_per_fiber": 4,
+            "total_per_fiber": 16,
+            "relative_mass_per_fiber": "1/4",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 7,
+            "e_p": 6,
+            "gcd_q_ep": 1,
+            "subgroup_size": 6,
+            "fibers_checked": 841,
+            "expected_count_per_coset_per_fiber": 6,
+            "total_per_fiber": 36,
+            "relative_mass_per_fiber": "1/6",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 11,
+            "e_p": 10,
+            "gcd_q_ep": 1,
+            "subgroup_size": 10,
+            "fibers_checked": 841,
+            "expected_count_per_coset_per_fiber": 10,
+            "total_per_fiber": 100,
+            "relative_mass_per_fiber": "1/10",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 13,
+            "e_p": 12,
+            "gcd_q_ep": 1,
+            "subgroup_size": 12,
+            "fibers_checked": 841,
+            "expected_count_per_coset_per_fiber": 12,
+            "total_per_fiber": 144,
+            "relative_mass_per_fiber": "1/12",
+            "all_fibers_uniform": true
+          },
+          {
+            "p": 17,
+            "e_p": 16,
+            "gcd_q_ep": 1,
+            "subgroup_size": 16,
+            "fibers_checked": 841,
+            "expected_count_per_coset_per_fiber": 16,
+            "total_per_fiber": 256,
+            "relative_mass_per_fiber": "1/16",
+            "all_fibers_uniform": true
+          }
+        ]
+      }
+    }
+  },
+  "scope_boundaries": [
+    "Part A bounds are necessary lower bounds in the restricted model: fixed four-family template {0, inf, +1, -1}, exclusive-line coverage, one coset per distinct prime, and all selected primes satisfying q | e_p.",
+    "Part A uses conservative AP product caps for k <= K and conservative tail Fraction(1, K+1) for k > K; no primes with k > 1000 are assumed absent.",
+    "Part B proves and verifies that q not-dividing e_p primes spread uniform relative mass Fraction(1, e_p) across ALL q^2 fibers simultaneously (including exclusive and non-exclusive fibers); a general unrestricted lower bound must still account for q not-dividing e_p primes.",
+    "NOT a global proof or counterexample for Erdos #203; Issue #4 remains OPEN."
+  ]
+}
