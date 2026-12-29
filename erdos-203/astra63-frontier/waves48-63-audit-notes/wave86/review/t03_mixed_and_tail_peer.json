@@ -1,0 +1,45 @@
+{
+  "mixed": [
+    {
+      "q": 3,
+      "background": [
+        23
+      ],
+      "p": 7,
+      "L": 66,
+      "U": "1/11",
+      "conditional": [
+        "1/2"
+      ],
+      "bound": "11/20"
+    },
+    {
+      "q": 3,
+      "background": [
+        5,
+        17
+      ],
+      "p": 7,
+      "L": 48,
+      "U": "19/64",
+      "conditional": [
+        "7/15"
+      ],
+      "bound": "32/45"
+    },
+    {
+      "q": 5,
+      "background": [
+        23
+      ],
+      "p": 31,
+      "L": 330,
+      "U": "1/11",
+      "conditional": [
+        "1/6"
+      ],
+      "bound": "11/60"
+    }
+  ],
+  "direction_tail_random_exact": 1300
+}
