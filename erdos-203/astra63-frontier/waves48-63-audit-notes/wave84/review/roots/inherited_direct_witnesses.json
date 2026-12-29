@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "source": "pinned Wave83 T04",
+  "partitions": [
+    {
+      "total": 78,
+      "eliminated": 74,
+      "covers": 4,
+      "undecided": 0
+    },
+    {
+      "total": 8,
+      "eliminated": 4,
+      "covers": 4,
+      "undecided": 0
+    }
+  ],
+  "covers": [
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 17,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 28,
+      "diff_only": 14,
+      "both": 2,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 19,
+      "m": 2,
+      "rank": 2,
+      "sum_only": 28,
+      "diff_only": 12,
+      "both": 4,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 13,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 20,
+      "diff_only": 18,
+      "both": 6,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 17,
+      "m": 9,
+      "rank": 2,
+      "sum_only": 22,
+      "diff_only": 20,
+      "both": 2,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        6,
+        11,
+        11,
+        4
+      ],
+      "q": 19,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 44,
+      "diff_only": 16,
+      "both": 6,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        6,
+        11,
+        9,
+        6
+      ],
+      "q": 13,
+      "m": 12,
+      "rank": 3,
+      "sum_only": 32,
+      "diff_only": 18,
+      "both": 16,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        7,
+        11,
+        9,
+        7
+      ],
+      "q": 13,
+      "m": 7,
+      "rank": 3,
+      "sum_only": 32,
+      "diff_only": 20,
+      "both": 25,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        10,
+        11,
+        15,
+        4
+      ],
+      "q": 23,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 82,
+      "diff_only": 16,
+      "both": 12,
+      "uncovered": 0
+    }
+  ]
+}

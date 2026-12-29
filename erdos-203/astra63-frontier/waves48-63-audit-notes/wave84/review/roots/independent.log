@@ -1,0 +1,36 @@
+{
+  "specialization78": {
+    "nonzero2": {
+      "('eliminated', 6)": 56,
+      "('eliminated', 7)": 8,
+      "('eliminated', 8)": 7,
+      "('survived', 14)": 2,
+      "('eliminated', 4)": 2,
+      "('rank2', 0)": 2,
+      "('eliminated', 10)": 1
+    },
+    "zero2_nonzero3": {
+      "('eliminated', 6)": 16,
+      "('eliminated', 9)": 5,
+      "('impossible_nonzero3', 3)": 57
+    },
+    "zero2_zero3": {
+      "('all_roots_zero', 14)": 74,
+      "('nonunique', 4)": 2,
+      "('rank2', 0)": 2
+    }
+  },
+  "exceptions8": {
+    "nonzero2": {
+      "('eliminated', 12)": 4,
+      "('survived', 14)": 4
+    },
+    "zero2_nonzero3": {
+      "('impossible_nonzero3', 3)": 6,
+      "('eliminated', 12)": 2
+    },
+    "zero2_zero3": {
+      "('all_roots_zero', 14)": 8
+    }
+  }
+}
