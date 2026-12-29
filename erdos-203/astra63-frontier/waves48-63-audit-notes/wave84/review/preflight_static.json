@@ -1,0 +1,16 @@
+{
+  "ast_all_0_0_0": true,
+  "elapsed_ms": 1711,
+  "errors": [],
+  "head": "9bc26314f58b79f950fc30ef8277b8be8708ad64",
+  "neg_tests_rejected": 17,
+  "neg_tests_total": 17,
+  "payload_hashes_verified": 14,
+  "pins_total": 766,
+  "pins_verified": 766,
+  "semantic_contracts_enforced": true,
+  "status": "PASS",
+  "wave": 84,
+  "zip_entries": 15,
+  "zip_sha256": "56e5ffdd56970f82e36f0a9045f940ca111e86657bc4815da1e27922988879a0"
+}

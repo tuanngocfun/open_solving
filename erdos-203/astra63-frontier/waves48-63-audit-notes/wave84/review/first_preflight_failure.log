@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/w84/source/external_preflight_w84.py", line 1104, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/tmp/w84/source/external_preflight_w84.py", line 1070, in main
+    raise PreflightError(f"unified_gate_failed:rc={proc.returncode}:{proc.stderr.strip()[:200]}")
+PreflightError: unified_gate_failed:rc=1:
