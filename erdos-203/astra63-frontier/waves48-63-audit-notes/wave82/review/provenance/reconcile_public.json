@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "group_counts": {
+    "s17_in95_100.txt": 191,
+    "s17_ge100.txt": 183,
+    "s18_in95_100.txt": 187,
+    "s18_ge100.txt": 182,
+    "s19_in95_100.txt": 191,
+    "s19_ge100.txt": 192
+  },
+  "disjoint_checks": 15,
+  "public_total": 1126,
+  "s19_old_count": 106,
+  "s19_gap_count": 85,
+  "s19_gmp_pinned_matches": 85,
+  "s19_distinct_primes": 2633,
+  "known": 6045,
+  "residual": 36,
+  "occurrences": 6081,
+  "total_valuation": 6328,
+  "max_valuation": 6,
+  "worst_mass": "194447/194796",
+  "worst_L": 10713780,
+  "ge100_pinned_triage_peer_matching": {
+    "digest": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+    "total": 557,
+    "orders": 10157,
+    "occurrences": 49240,
+    "shards": {
+      "17": {
+        "count": 183,
+        "known_mass_ge1": 183,
+        "occurrences": 16047,
+        "min_L": 10057320,
+        "min_mass": "47893/47892",
+        "max_L": 10090080,
+        "max_mass": "322417/252252"
+      },
+      "18": {
+        "count": 182,
+        "known_mass_ge1": 182,
+        "occurrences": 16039,
+        "min_L": 10515600,
+        "min_mass": "5258677/5257800",
+        "max_L": 10533600,
+        "max_mass": "4420793/3511200"
+      },
+      "19": {
+        "count": 192,
+        "known_mass_ge1": 192,
+        "occurrences": 17154,
+        "min_L": 10932480,
+        "min_mass": "2733779/2733120",
+        "max_L": 10810800,
+        "max_mass": "14341843/10810800"
+      }
+    }
+  }
+}
