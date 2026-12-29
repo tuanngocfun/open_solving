@@ -27,3 +27,5 @@ python3 -B -O ../../source/w84_t05_roots_74_4_0_and_canonical_m3_m2.py --repo "$
 python3 -B -O reconcile.py --repo "$ERDOS_REPO_DIR" --dir .
 ```
 Peer commands omit -O to retain assertions (where present); SymPy printed only modular integer comparison deprecation notices.
+
+Coordinator follow-up: source standalone T05 completed PASS 9/9. The actual track JSON is included, and reconcile.py re-executed PASS with reconcile.json.

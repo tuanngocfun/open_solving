@@ -36,3 +36,5 @@ python3 -B -O CHECKOUT/erdos-203/astra63-frontier/waves48-63-audit-notes/wave83/
 ```
 
 Keep PR #2 HOLD and #4 OPEN; the all-depth AP theorem is a restricted local arithmetic result, not global compatibility or an all-k historical proof.
+
+Coordinator follow-up: source T04 completed PASS 10/10 inside the standalone unified retry; included t04_live.json.
