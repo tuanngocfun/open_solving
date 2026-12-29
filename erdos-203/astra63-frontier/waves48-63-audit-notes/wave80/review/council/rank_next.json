@@ -1,0 +1,1291 @@
+{
+  "q_max": 149,
+  "counts": {
+    "w4_inconsistent": 1403,
+    "w4_consistent": 218
+  },
+  "shapes": [
+    {
+      "shape": [
+        3,
+        11,
+        6,
+        6
+      ],
+      "result": "w4_consistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 26
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "result": "w4_consistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        3,
+        11,
+        9,
+        3
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        3,
+        11,
+        9,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 25
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 23
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "result": "w4_consistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "result": "w4_consistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        4,
+        11,
+        10,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 27
+    },
+    {
+      "shape": [
+        4,
+        11,
+        11,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        5,
+        11,
+        7,
+        7
+      ],
+      "result": "w4_inconsistent",
+      "n": 26
+    },
+    {
+      "shape": [
+        5,
+        11,
+        8,
+        6
+      ],
+      "result": "w4_consistent",
+      "n": 3
+    },
+    {
+      "shape": [
+        5,
+        11,
+        8,
+        6
+      ],
+      "result": "w4_inconsistent",
+      "n": 27
+    },
+    {
+      "shape": [
+        5,
+        11,
+        9,
+        5
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        5,
+        11,
+        10,
+        4
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        5,
+        11,
+        10,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 23
+    },
+    {
+      "shape": [
+        5,
+        11,
+        11,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 30
+    },
+    {
+      "shape": [
+        5,
+        11,
+        12,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        6,
+        11,
+        8,
+        7
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        6,
+        11,
+        8,
+        7
+      ],
+      "result": "w4_inconsistent",
+      "n": 20
+    },
+    {
+      "shape": [
+        6,
+        11,
+        9,
+        6
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        6,
+        11,
+        9,
+        6
+      ],
+      "result": "w4_inconsistent",
+      "n": 30
+    },
+    {
+      "shape": [
+        6,
+        11,
+        10,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        6,
+        11,
+        10,
+        5
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        6,
+        11,
+        11,
+        4
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        6,
+        11,
+        11,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 23
+    },
+    {
+      "shape": [
+        6,
+        11,
+        12,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 21
+    },
+    {
+      "shape": [
+        6,
+        11,
+        13,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 30
+    },
+    {
+      "shape": [
+        7,
+        11,
+        8,
+        8
+      ],
+      "result": "w4_inconsistent",
+      "n": 14
+    },
+    {
+      "shape": [
+        7,
+        11,
+        9,
+        7
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        7,
+        11,
+        9,
+        7
+      ],
+      "result": "w4_inconsistent",
+      "n": 25
+    },
+    {
+      "shape": [
+        7,
+        11,
+        10,
+        6
+      ],
+      "result": "w4_inconsistent",
+      "n": 17
+    },
+    {
+      "shape": [
+        7,
+        11,
+        11,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        7,
+        11,
+        11,
+        5
+      ],
+      "result": "w4_inconsistent",
+      "n": 27
+    },
+    {
+      "shape": [
+        7,
+        11,
+        12,
+        4
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        7,
+        11,
+        12,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 26
+    },
+    {
+      "shape": [
+        7,
+        11,
+        13,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        7,
+        11,
+        14,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 58
+    },
+    {
+      "shape": [
+        8,
+        11,
+        9,
+        8
+      ],
+      "result": "w4_inconsistent",
+      "n": 46
+    },
+    {
+      "shape": [
+        8,
+        11,
+        10,
+        7
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        8,
+        11,
+        10,
+        7
+      ],
+      "result": "w4_inconsistent",
+      "n": 29
+    },
+    {
+      "shape": [
+        8,
+        11,
+        11,
+        6
+      ],
+      "result": "w4_inconsistent",
+      "n": 21
+    },
+    {
+      "shape": [
+        8,
+        11,
+        12,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        8,
+        11,
+        12,
+        5
+      ],
+      "result": "w4_inconsistent",
+      "n": 27
+    },
+    {
+      "shape": [
+        8,
+        11,
+        13,
+        4
+      ],
+      "result": "w4_consistent",
+      "n": 29
+    },
+    {
+      "shape": [
+        8,
+        11,
+        13,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        8,
+        11,
+        14,
+        3
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        8,
+        11,
+        14,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        8,
+        11,
+        15,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 20
+    },
+    {
+      "shape": [
+        9,
+        11,
+        9,
+        9
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        9,
+        11,
+        10,
+        8
+      ],
+      "result": "w4_consistent",
+      "n": 2
+    },
+    {
+      "shape": [
+        9,
+        11,
+        10,
+        8
+      ],
+      "result": "w4_inconsistent",
+      "n": 27
+    },
+    {
+      "shape": [
+        9,
+        11,
+        11,
+        7
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        9,
+        11,
+        11,
+        7
+      ],
+      "result": "w4_inconsistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        9,
+        11,
+        12,
+        6
+      ],
+      "result": "w4_inconsistent",
+      "n": 27
+    },
+    {
+      "shape": [
+        9,
+        11,
+        13,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        9,
+        11,
+        13,
+        5
+      ],
+      "result": "w4_inconsistent",
+      "n": 23
+    },
+    {
+      "shape": [
+        9,
+        11,
+        14,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 30
+    },
+    {
+      "shape": [
+        9,
+        11,
+        15,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        9,
+        11,
+        16,
+        2
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        9,
+        11,
+        16,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 21
+    },
+    {
+      "shape": [
+        10,
+        11,
+        10,
+        9
+      ],
+      "result": "w4_inconsistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        10,
+        11,
+        11,
+        8
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        10,
+        11,
+        12,
+        7
+      ],
+      "result": "w4_inconsistent",
+      "n": 21
+    },
+    {
+      "shape": [
+        10,
+        11,
+        13,
+        6
+      ],
+      "result": "w4_consistent",
+      "n": 2
+    },
+    {
+      "shape": [
+        10,
+        11,
+        13,
+        6
+      ],
+      "result": "w4_inconsistent",
+      "n": 23
+    },
+    {
+      "shape": [
+        10,
+        11,
+        14,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 1
+    },
+    {
+      "shape": [
+        10,
+        11,
+        14,
+        5
+      ],
+      "result": "w4_inconsistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        10,
+        11,
+        15,
+        4
+      ],
+      "result": "w4_consistent",
+      "n": 3
+    },
+    {
+      "shape": [
+        10,
+        11,
+        15,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        10,
+        11,
+        16,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 27
+    },
+    {
+      "shape": [
+        10,
+        11,
+        17,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 26
+    },
+    {
+      "shape": [
+        11,
+        11,
+        10,
+        10
+      ],
+      "result": "w4_inconsistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        11,
+        11,
+        11,
+        9
+      ],
+      "result": "w4_inconsistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        11,
+        11,
+        12,
+        8
+      ],
+      "result": "w4_inconsistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        11,
+        11,
+        13,
+        7
+      ],
+      "result": "w4_consistent",
+      "n": 2
+    },
+    {
+      "shape": [
+        11,
+        11,
+        13,
+        7
+      ],
+      "result": "w4_inconsistent",
+      "n": 30
+    },
+    {
+      "shape": [
+        11,
+        11,
+        14,
+        6
+      ],
+      "result": "w4_consistent",
+      "n": 2
+    },
+    {
+      "shape": [
+        11,
+        11,
+        14,
+        6
+      ],
+      "result": "w4_inconsistent",
+      "n": 22
+    },
+    {
+      "shape": [
+        11,
+        11,
+        15,
+        5
+      ],
+      "result": "w4_consistent",
+      "n": 2
+    },
+    {
+      "shape": [
+        11,
+        11,
+        15,
+        5
+      ],
+      "result": "w4_inconsistent",
+      "n": 20
+    },
+    {
+      "shape": [
+        11,
+        11,
+        16,
+        4
+      ],
+      "result": "w4_inconsistent",
+      "n": 28
+    },
+    {
+      "shape": [
+        11,
+        11,
+        17,
+        3
+      ],
+      "result": "w4_inconsistent",
+      "n": 24
+    },
+    {
+      "shape": [
+        11,
+        11,
+        18,
+        2
+      ],
+      "result": "w4_inconsistent",
+      "n": 26
+    }
+  ],
+  "witnesses": [
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 13,
+      "m": 2,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        12,
+        4,
+        3
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 13,
+      "m": 12,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        12,
+        5,
+        12
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 17,
+      "m": 2,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        16,
+        16,
+        8
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 17,
+      "m": 7,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        6,
+        10,
+        3
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 19,
+      "m": 14,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        1,
+        17,
+        0
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 23,
+      "m": 7,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          21,
+          9
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        20,
+        16,
+        19
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 23,
+      "m": 13,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        22,
+        9,
+        21
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 47,
+      "m": 12,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          42
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        1,
+        13,
+        3
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 47,
+      "m": 45,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          36,
+          20
+        ],
+        [
+          0,
+          37
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        45,
+        1,
+        7
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    },
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 67,
+      "m": 18,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          60,
+          37
+        ],
+        [
+          0,
+          52
+        ]
+      ],
+      "rhs": [
+        0,
+        0,
+        58,
+        54,
+        40
+      ],
+      "r": 2,
+      "augmented_rank": 3
+    }
+  ]
+}
