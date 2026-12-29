@@ -1,0 +1,8 @@
+{"q": 13, "k": 4, "configs": 180, "necessary": 108, "covers": 0, "examples": [], "elapsed_ms": 367}
+{"q": 17, "k": 2, "configs": 1456, "necessary": 400, "covers": 0, "examples": [], "elapsed_ms": 5416}
+{"q": 17, "k": 3, "configs": 1456, "necessary": 0, "covers": 0, "examples": [], "elapsed_ms": 2997}
+{"q": 17, "k": 4, "configs": 1456, "necessary": 0, "covers": 0, "examples": [], "elapsed_ms": 5404}
+{"q": 19, "k": 1, "configs": 2754, "necessary": 594, "covers": 18, "examples": [{"pair": [["C", 9], ["C", 10]], "t": 1, "witness": {"A": [128, 148, 168, 188, 208, 228, 248, 268, 288, 308, 328], "B": [223, 243, 263, 283, 303, 323, 343, 2, 22, 42, 62], "C": [30, 50, 70, 90, 110, 130, 150, 170, 190, 210, 230, 250, 270, 290, 310, 330, 350, 351, 10], "D": [341, 0, 1], "m": 18}}, {"pair": [["C", 9], ["C", 10]], "t": 2, "witness": {"A": [71, 110, 149, 188, 227, 266, 305, 344, 22, 61, 100], "B": [261, 300, 339, 17, 56, 95, 134, 173, 212, 251, 290], "C": [49, 88, 127, 166, 205, 244, 283, 322, 0, 39, 78, 117, 156, 195, 234, 273, 312, 332, 10], "D": [322, 0, 1], "m": 37}}], "elapsed_ms": 29690}
+{"q": 19, "k": 2, "configs": 2754, "necessary": 0, "covers": 0, "examples": [], "elapsed_ms": 4071}
+{"q": 19, "k": 3, "configs": 2754, "necessary": 0, "covers": 0, "examples": [], "elapsed_ms": 3472}
+{"q": 19, "k": 4, "configs": 2754, "necessary": 0, "covers": 0, "examples": [], "elapsed_ms": 2595}
