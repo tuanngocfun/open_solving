@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "orders_checked": 2000,
+  "nontrivial_bins": 18,
+  "results": {
+    "17,19": {
+      "line_pairs": 1152,
+      "exclusive_cells": 18000,
+      "bound": 577143
+    },
+    "17,23": {
+      "line_pairs": 1408,
+      "exclusive_cells": 26160,
+      "bound": 705399
+    },
+    "19,23": {
+      "line_pairs": 1584,
+      "exclusive_cells": 32700,
+      "bound": 793583
+    }
+  }
+}
