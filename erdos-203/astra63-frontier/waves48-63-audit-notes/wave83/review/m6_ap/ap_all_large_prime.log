@@ -1,0 +1,19 @@
+{
+  "active_configurations": 1016,
+  "cover_families": 4,
+  "contradictions": 1012,
+  "absolute_rhs_values": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10
+  ],
+  "exceptional_primes": [
+    2,
+    3,
+    5,
+    7
+  ]
+}

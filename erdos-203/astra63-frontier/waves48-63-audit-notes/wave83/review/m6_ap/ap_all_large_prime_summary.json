@@ -1,0 +1,135 @@
+{
+  "active_configurations": 1016,
+  "cover_families": 4,
+  "contradictions": 1012,
+  "absolute_rhs_values": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10
+  ],
+  "exceptional_primes": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "generated_full_certificate_sha256": "b9502e23be9019b482f2a58198ae7ba9201803a931d3d478b941d8c92c51c9a7",
+  "generated_full_certificate_bytes": 212914,
+  "cover_families_details": [
+    {
+      "k": 1,
+      "extra": [
+        [
+          "C",
+          -10
+        ],
+        [
+          "C",
+          -9
+        ]
+      ],
+      "status": "cover_all_depth",
+      "missing_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "k": 1,
+      "extra": [
+        [
+          "C",
+          -10
+        ],
+        [
+          "C",
+          9
+        ]
+      ],
+      "status": "cover_all_depth",
+      "missing_pairs": [
+        [
+          -5,
+          -4
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "k": 1,
+      "extra": [
+        [
+          "C",
+          -9
+        ],
+        [
+          "C",
+          10
+        ]
+      ],
+      "status": "cover_all_depth",
+      "missing_pairs": [
+        [
+          -5,
+          -5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "k": 1,
+      "extra": [
+        [
+          "C",
+          9
+        ],
+        [
+          "C",
+          10
+        ]
+      ],
+      "status": "cover_all_depth",
+      "missing_pairs": [
+        [
+          -5,
+          -5
+        ],
+        [
+          -5,
+          -4
+        ],
+        [
+          -4,
+          -5
+        ]
+      ]
+    }
+  ]
+}
