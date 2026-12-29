@@ -1,0 +1,208 @@
+{
+  "status": "PASS",
+  "source": "pinned W83 T04/T06; fresh direct product-polynomial matrix and h4 peer",
+  "partitions": [
+    {
+      "total": 78,
+      "eliminated": 74,
+      "covers": 4,
+      "undecided": 0
+    },
+    {
+      "total": 8,
+      "eliminated": 4,
+      "covers": 4,
+      "undecided": 0
+    }
+  ],
+  "ledger_overlap": 0,
+  "covers": [
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 17,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 28,
+      "diff_only": 14,
+      "both": 2,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 19,
+      "m": 2,
+      "rank": 2,
+      "sum_only": 28,
+      "diff_only": 12,
+      "both": 4,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 13,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 20,
+      "diff_only": 18,
+      "both": 6,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 17,
+      "m": 9,
+      "rank": 2,
+      "sum_only": 22,
+      "diff_only": 20,
+      "both": 2,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        6,
+        11,
+        11,
+        4
+      ],
+      "q": 19,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 44,
+      "diff_only": 16,
+      "both": 6,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        6,
+        11,
+        9,
+        6
+      ],
+      "q": 13,
+      "m": 12,
+      "rank": 3,
+      "sum_only": 32,
+      "diff_only": 18,
+      "both": 16,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        7,
+        11,
+        9,
+        7
+      ],
+      "q": 13,
+      "m": 7,
+      "rank": 3,
+      "sum_only": 32,
+      "diff_only": 20,
+      "both": 25,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        10,
+        11,
+        15,
+        4
+      ],
+      "q": 23,
+      "m": 2,
+      "rank": 3,
+      "sum_only": 82,
+      "diff_only": 16,
+      "both": 12,
+      "uncovered": 0
+    }
+  ],
+  "singular_branches": [
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 73,
+      "m": 57,
+      "h4zero": [
+        "all_roots_zero",
+        14
+      ],
+      "h4nonzero": [
+        "eliminated",
+        8
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 4859273,
+      "m": 4178242,
+      "h4zero": [
+        "all_roots_zero",
+        14
+      ],
+      "h4nonzero": [
+        "eliminated",
+        8
+      ]
+    }
+  ],
+  "total_pairs": 495,
+  "integer_witness_pairs": 88,
+  "canonical_rank": {
+    "M2_rank_distribution": {
+      "2": 75
+    },
+    "M3_unique_legal_rank_drop_roots": 112
+  },
+  "certs": {
+    "residuals": 57,
+    "primes": 92,
+    "cert_nodes": 117,
+    "large_roots": 4,
+    "proper_res_with_f_denominator_count": 0,
+    "proper_denominator_residuals": [],
+    "generic_factor_products": {
+      "3893": {
+        "17": 1,
+        "229": 1
+      },
+      "126619": {
+        "127": 1,
+        "997": 1
+      },
+      "6531666539": {
+        "6531666539": 1
+      }
+    }
+  }
+}

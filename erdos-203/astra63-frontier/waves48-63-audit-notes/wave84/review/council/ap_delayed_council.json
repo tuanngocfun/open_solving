@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "counts": {
+    "configurations": 1016,
+    "certificate_terms": 8009,
+    "contradictions": 1012,
+    "excluded_size_0": 4,
+    "supplementary_unit_checks": 22264,
+    "excluded_size_1": 88,
+    "construction_checks": 136,
+    "constructive_families": 4,
+    "excluded_size_2": 920
+  },
+  "unit_distribution": {
+    "1": 664,
+    "2": 45,
+    "7": 5,
+    "8": 24,
+    "9": 235,
+    "10": 39
+  },
+  "families": [
+    [
+      -10,
+      -9
+    ],
+    [
+      -10,
+      9
+    ],
+    [
+      -9,
+      10
+    ],
+    [
+      9,
+      10
+    ]
+  ]
+}
