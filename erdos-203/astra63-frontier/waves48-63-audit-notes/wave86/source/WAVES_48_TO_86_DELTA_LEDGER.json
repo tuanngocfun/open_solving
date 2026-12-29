@@ -1,0 +1,75 @@
+{
+  "wave": "W86",
+  "gate_label": "W86_UNIFIED_GATE_AUDIT_ALL_TRACKS",
+  "repo_head": "a433e534a5a64e7676dff765343410f8248e9124",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "waves_span": "48..86",
+  "parallel_subagents_wave86": 3,
+  "governance": {
+    "pr_2": "HOLD",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "erdos_203": "OPEN",
+    "no_private_queue_published": true,
+    "private_w62_688_accessed": false,
+    "no_global_proof_claim": true
+  },
+  "transitive_pins": {
+    "wave82": 577,
+    "wave83": 664,
+    "wave84": 766,
+    "wave85": 871,
+    "wave86": 970,
+    "delta_w85_to_w86": 99
+  },
+  "ge100_public_exclusions": {
+    "total_public_targets": 557,
+    "wave82_w83": 13,
+    "wave84_source": 10,
+    "wave84_council_mw_promoted": 2,
+    "wave85_t01": 10,
+    "wave85_council_promoted": 4,
+    "wave85_total": 39,
+    "wave86_t01_promoted_12": 12,
+    "wave86_cumulative_excluded": 51,
+    "wave86_remaining_open": 506,
+    "wave86_uncertified_mr_count": 0
+  },
+  "noncartesian_triples_and_packing_known_only": {
+    "hard_targets_tested": 242,
+    "cartesian_triples": 23056,
+    "noncartesian_full_pair_triples": 20595,
+    "quads": 7222,
+    "cartesian_only_screens": 98,
+    "enhanced_noncartesian_screens": 133,
+    "new_noncartesian_flips": 35,
+    "note": "Known-only screen (p <= 22000000), NOT full exclusions without GMP GCD + residuals"
+  },
+  "directional_conditional_obstruction": {
+    "fix1_pilot_L": 10057320,
+    "fix1_pilot_result": "INFEASIBLE",
+    "fix1_pilot_nodes": 7,
+    "fix2_fiber_law_cases": 15,
+    "fix2_mixed_background_cases": 3,
+    "regression_controls_verified": 35,
+    "new_exclusions_from_regression": 0,
+    "open_518_known_only_directional_screens": 473,
+    "disjoint_from_cart98": 375,
+    "note": "Known-only directional screens are NOT full exclusions"
+  },
+  "ap_delayed_tilt_and_duplicate_label": {
+    "active_configs": 1016,
+    "contradiction_certs": 1012,
+    "certificate_terms": 8009,
+    "constructive_families": 4,
+    "duplicate_label_certs": 80,
+    "duplicate_label_terms": 570,
+    "duplicate_label_zero_one_certs": 92,
+    "duplicate_label_peer_construction_checks": 9356
+  },
+  "gate_selftest_and_reconciliation": {
+    "t08_negative_mocks_passed": 177,
+    "t08_negative_mocks_total": 177,
+    "t09_reconciliation_checks_passed": 8
+  }
+}
