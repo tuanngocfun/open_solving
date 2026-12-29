@@ -1,0 +1,1 @@
+{"K": 1412, "mass": "8063663/671580", "rows": {"2": {"count": 2, "max_power": 8}, "3": {"count": 7, "max_power": 9}, "5": {"count": 5, "max_power": 125}, "7": {"count": 7, "max_power": 7}, "13": {"count": 13, "max_power": 13}, "41": {"count": 1383, "max_power": 41}}, "scope": "low capped, unrestricted tail abstract mass/cofactor only", "status": "PASS", "surplus": "4703/671580"}
