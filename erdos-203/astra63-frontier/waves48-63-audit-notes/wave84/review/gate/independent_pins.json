@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "pinned_head": "9bc26314f58b79f950fc30ef8277b8be8708ad64",
+  "git_and_worktree_pins": 766,
+  "public_shard_counts": [
+    183,
+    182,
+    192
+  ],
+  "public_total": 557,
+  "prior_count": 13,
+  "new_count": 10,
+  "union_count": 23,
+  "outside_pilot": 534,
+  "manifests": {
+    "wave82_source": 14,
+    "wave82_review": 71,
+    "wave83_source": 14,
+    "wave83_review": 86
+  },
+  "cert_residuals": 45,
+  "prime_roots": 90,
+  "small": 79,
+  "large": 11,
+  "recursive_nodes": 100
+}
