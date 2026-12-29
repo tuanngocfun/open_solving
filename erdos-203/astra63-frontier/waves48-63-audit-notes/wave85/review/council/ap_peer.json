@@ -1,0 +1,1 @@
+{"construction_missing_pairs":{"-9":[[-5,-5],[4,5],[5,4],[5,5]],"9":[[-5,-5],[-5,-4],[-4,-5],[5,5]]},"construction_samples":9356,"duplicate_cases":80,"duplicate_terms":570,"duplicate_units":{"1":59,"8":1,"9":20},"status":"PASS","zero_and_one_new_cases":92,"zero_and_one_new_terms":692}
