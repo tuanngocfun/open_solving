@@ -1,0 +1,9 @@
+# T03 independent peer council
+
+**PASS in stated canonical local scope, HOLD global/Issue #4.**
+
+Reviewed canonical patched T03 and independent_t03.py, direct_rank.py, and live logs in ../m3m2. Separately recomputed the reciprocal coefficient identities with symbolic formal inversion of H (h1=h2=0): E6=h3²−h6, E8=2h3h5+h4²−h8, E9=−h3³+2h3h6+2h4h5−h9. Above the degree a these vanish, while active slots remain free. Since W5 has no nonzero lower-weight product and its active kernel is trivial, h5=0; W8 has only 4+4 contributions besides its unknowns; W9 with forced zero h4/h5 has 3+6 and 3+3+3 contributions. Hence the step order and modifications are sound for a≥3, b=11, centered v2=0. Nonzero v3 can be factored out by weighted degree (not a square-class assumption).
+
+Certificate code independently checks complete products of 57 residuals, strict recursive factor tree keys and decreasing integer nodes, 92 distinct roots and 117 nodes. Lucas proof uses complete n−1 factorization and per-prime gcd, Fermat witnesses; small n uses deterministic SymPy primality within 64 bits. Actual lookup census equals set of all certified residuals. Independent wrapper also checks denominator smoothness before resultants; the original's separate three small generic factorint calls are deterministic at discovered primes and independent complete-product reconstruction succeeds. Explicit product check in canonical source would clarify that limited residual branch. No claim that literally every factorization is certificate-only.
+
+Direct rank report gives exactly 112 unique M3 rank-drop roots and active nullity one on all; 75 M2 finite keys all rank two. Counts and source live records agree with scoped zero finite survivors. Canonical whole-factor analysis is not a proof of v2≠0, arbitrary shapes, lifts, or global noncovering. No justification to close Issue #4; the remaining generic rank-three family in W56 and rank-two branches are separate.
