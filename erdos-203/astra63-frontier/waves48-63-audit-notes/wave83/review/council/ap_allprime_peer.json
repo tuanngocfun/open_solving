@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "contradictions": 1012,
+    "cover_samples": 240,
+    "cover_families": 4,
+    "active_configurations": 1016
+  },
+  "absolute_rhs_values": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10
+  ],
+  "witness_families": [
+    [
+      -10,
+      -9
+    ],
+    [
+      -10,
+      9
+    ],
+    [
+      -9,
+      10
+    ],
+    [
+      9,
+      10
+    ]
+  ]
+}

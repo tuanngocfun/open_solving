@@ -1,0 +1,11 @@
+# Independent council review: all-prime AP extension
+
+**Scoped PASS.** The independent verifier `ap_allprime_peer.py` imports none of the generator's algebra. It reconstructed the exact 254 active subsets for each k=1..4 (1016 total), checked complete duplicate-free coverage of the four certificate shards, rebuilt every mandatory C-only or D-only pair equation from the original projections, and verified each named integer linear combination has identically zero coefficients and the stated nonzero RHS. All 1012 exclusions passed; absolute RHS values 1,2,7,8,9,10 are nonzero modulo every prime q>=23. Four other subsets have k=1, both additions in C, and are exactly (-10,-9),(-10,9),(-9,10),(9,10). Independently checked the missing-pair list and all 121 input pairs in 240 explicit construction cases (q=23,29,31,101, r=2,3,4, t in {0,1,q-1,q,q^2+1}).
+
+**Why this scope is rigorous.** Sums and differences of the signed representatives [-5,5] lie in [-10,10]. For q>=23 these 21 labels are pairwise distinct modulo q, and the base combined C+D cardinality is 20, leaving exactly 22 active additional output labels, indexed by family. Any other projected label cannot cover a pair, so removing such a label leaves its projected covering condition unchanged. At q² write singleton lifts using signed representatives a+qx_a, b+qy_b and output representatives c+qz_c, d+qz_d. The mandatory C-only equation is x_a+y_b-z_c=0, and D-only is x_a-y_b-z_d=-tb because m=-1+qt. Nonzero t can be divided out by rescaling all high digits, so the exact t=1 integer contradictions exclude every t != 0 mod q. A deeper cover with nonzero first digit would project to q² and contradict the same certificate. The four constructive families work at arbitrary depth r with any m congruent -1 mod q: keep A,B and C at the signed integer representatives; the exactly three missing-sum pairs yield D values a+mb with distinct projected values -1,0,1, and all other pairs lie in C. Thus four projected extension families for each nonzero t, not a count of possible lifted assignments. No exclusion asserted for t=0 with higher digits nonzero; no statement for arbitrary replacements, non-singleton A/B/C/D slots or actual-prime arithmetic realization. Issue #4 remains OPEN, PR HOLD.
+
+Replay, from council folder:
+
+```sh
+python3 -B -O ap_allprime_peer.py > ap_allprime_peer.json
+```
