@@ -1,0 +1,1 @@
+{"zero_remainder": true, "nonzero_remainder_terms": 0, "squarefree": true, "definition": "P_C(x+y)P_D(x-y) mod (P_A(x),P_B(y))"}
