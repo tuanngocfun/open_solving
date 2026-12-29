@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "accepted": false,
+      "case": "T06 rejects zero completed count",
+      "reason": "metric_below_floor:T06:periods_closed=0<85"
+    },
+    {
+      "accepted": true,
+      "case": "T02 inconsistent summary contradicts mathematical outcome",
+      "output": {
+        "checks_passed": 4,
+        "elapsed_ms": 0,
+        "script": "w79_t02_q17_224_covers_and_mod289_lift.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "accepted": true,
+      "case": "T04 reported classification omits all strict drops and no-drop proofs",
+      "output": {
+        "checks_passed": 4,
+        "elapsed_ms": 0,
+        "script": "w79_t04_projection_containment_and_2orbits.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "accepted": true,
+      "case": "T07 reported residuals partial and over64 primes uncertified",
+      "output": {
+        "checks_passed": 4,
+        "elapsed_ms": 0,
+        "script": "w79_t07_pure_python_45_factor_and_90_certs.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "accepted": true,
+      "case": "T08 reported negative and positive control totals inconsistent",
+      "output": {
+        "checks_passed": 4,
+        "elapsed_ms": 0,
+        "script": "w79_t08_gate_selftest.py",
+        "status": "PASS"
+      }
+    },
+    {
+      "accepted": true,
+      "case": "outer preflight fails to reject failure summary",
+      "output": {
+        "errors": [
+          "fixture failure"
+        ],
+        "executed_tracks": [],
+        "status": "FAIL"
+      }
+    }
+  ],
+  "scope": "local synthetic summary consistency tests only"
+}
