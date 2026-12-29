@@ -1,0 +1,98 @@
+{
+  "wave": 79,
+  "generated_utc": "2026-12-29T00:16:00Z",
+  "repository": "https://github.com/tuanngocfun/open_solving",
+  "default_branch_erdos_203_binomial_hybrids": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr2_branch": "review/waves48-63-audit-notes-20261227",
+  "pr2_head": "70c6167b38ffe2e745abfa824d304f129e0824e9",
+  "governance": {
+    "pr2_verdict": "HOLD",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "erdos_203_status": "OPEN",
+    "no_private_queue_published": true,
+    "default_branch_untouched": true
+  },
+  "execution_accounting": {
+    "parallel_subagents_dispatched": 10,
+    "parallel_subagents_completed": 10,
+    "live_gate_tracks": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09"],
+    "transitive_sha256_pins_verified": 301,
+    "ast_invariant": {"floats": 0, "asserts": 0, "divs": 0}
+  },
+  "council_hold_blockers_closed": {
+    "hold_1_t03_full_1234_fast_replay": true,
+    "hold_2_t07_pure_python_pari_free_45_factor_and_90_certs": true,
+    "hold_3_t08_semantic_per_track_gate_contracts_and_54_neg_tests": true
+  },
+  "wave79_deltas": {
+    "T01_h3_61_subbranch_b_and_centering": {
+      "shapes_checked": 61,
+      "centered_eliminated": 61,
+      "proper_prime_v1_nonzero_exceptions": 0,
+      "unconditional_centering_all_61_proper_primes_m_ne_0_1": true
+    },
+    "T02_q17_224_covers_and_mod289_lift": {
+      "q17_covers_verified": 224,
+      "mod289_strict_lifts_checked": 224,
+      "mod289_strict_consistent": 0,
+      "mod289_strict_c_only_inconsistent": 224,
+      "mod289_disjunctive_fixed_proj_feasible": 0
+    },
+    "T03_fast_m2_1234_and_ap_rigidity": {
+      "m2_keys_zero_w2_checked": 22,
+      "zero_weight2_covers_found": 0,
+      "covers_verified": 1234,
+      "digest_matches": 22,
+      "ap_symbolic_certs": 4,
+      "ap_prime_power_checks": 48
+    },
+    "T04_projection_containment_and_2orbits": {
+      "q13_cases_checked": 1400,
+      "q17_q19_orbits_checked": 42,
+      "strict_drop_orbits": 40,
+      "exact_sharp_no_drop_orbits": 2,
+      "orbit_q17_orb6_exact_sharp_min": 20,
+      "orbit_q19_orb6_exact_sharp_min": 22,
+      "b1_b5_all_open": true
+    },
+    "T05_m6_k771_and_tail_audit": {
+      "m6_abstract_bound_w8_unfiltered": 771,
+      "m6_abstract_bound_w8_primitive": 772,
+      "m6_abstract_bound_w16_unfiltered": 860,
+      "m6_abstract_bound_w16_primitive": 863,
+      "m6_abstract_bound_w32_trivial_unfiltered": 1032,
+      "m6_abstract_bound_w32_trivial_primitive": 1045,
+      "capacity_rows_verified": 6144
+    },
+    "T06_s19_all85_public_gmp_verify": {
+      "periods_closed": 85,
+      "total_divisor_bins": 16548,
+      "known_prime_occurrences": 6045,
+      "residual_prime_products_certified": 36,
+      "worst_period": 10713780,
+      "worst_qtot": "194447/194796",
+      "worst_margin": "349/194796",
+      "private_w62_688_accessed": false,
+      "issue_3": "OPEN"
+    },
+    "T07_pure_python_45_factor_and_90_certs": {
+      "residuals_factored_from_scratch": 45,
+      "primes_certified": 90,
+      "malformed_certs_rejected": 12,
+      "pari_gp_used": false,
+      "bpsw_only_gt64": 0,
+      "pocklington_tree_nodes": 100
+    },
+    "T08_hardened_gate_validator": {
+      "shared_module": "w79_gate_validator.py",
+      "neg_tests_rejected": 54,
+      "positive_controls_accepted": 9
+    },
+    "T09_council_scope_and_provenance": {
+      "prior_pins_unchanged": 222,
+      "review_manifest_entries": 78,
+      "private_queue_leaks": 0
+    }
+  }
+}
