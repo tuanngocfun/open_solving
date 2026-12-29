@@ -1,0 +1,106 @@
+{
+  "gate_label": "W85_UNIFIED_GATE_AUDIT_ALL_TRACKS",
+  "status": "PASS",
+  "repo_head": "3c8d5de9b4fe4302ebfb6fded8e3049ca567d705",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "workers": 3,
+  "timeout_seconds": 600,
+  "elapsed_ms": 220343,
+  "tracks_total": 9,
+  "tracks_passed": 9,
+  "failed_tracks": [],
+  "transitive_pins_verified": 871,
+  "tracks": {
+    "T01": {
+      "track": "T01",
+      "script": "w85_t01_ge100_batch10_r21_30.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 216845,
+      "validator_errors": []
+    },
+    "T02": {
+      "track": "T02",
+      "script": "w85_t02_expanded_overlap_and_blocks.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 94405,
+      "validator_errors": []
+    },
+    "T03": {
+      "track": "T03",
+      "script": "w85_t03_mixed_fiber_and_integer_offset_pilot.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 8976,
+      "validator_errors": []
+    },
+    "T04": {
+      "track": "T04",
+      "script": "w85_t04_delayed_tilt_ap_and_regressions.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 167112,
+      "validator_errors": []
+    },
+    "T05": {
+      "track": "T05",
+      "script": "w85_t05_roots_74_4_0_and_canonical.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 95824,
+      "validator_errors": []
+    },
+    "T06": {
+      "track": "T06",
+      "script": "w85_t06_provenance_and_w84_manifests.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 16223,
+      "validator_errors": []
+    },
+    "T07": {
+      "track": "T07",
+      "script": "w85_t07_certs_schema_and_governance.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 4471,
+      "validator_errors": []
+    },
+    "T08": {
+      "track": "T08",
+      "script": "w85_t08_gate_selftest.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 1911,
+      "validator_errors": []
+    },
+    "T09": {
+      "track": "T09",
+      "script": "w85_t09_cross_track_reconciler.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 1445,
+      "validator_errors": []
+    }
+  },
+  "gate_validator_errors": []
+}
