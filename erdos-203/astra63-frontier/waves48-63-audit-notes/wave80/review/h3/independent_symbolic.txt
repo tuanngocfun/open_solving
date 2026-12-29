@@ -1,0 +1,2 @@
+Symbolic minors, kernel and m=-1 identity: PASS
+gcd support verified 4096 balanced shapes a,b=3..18, c,d>=2
