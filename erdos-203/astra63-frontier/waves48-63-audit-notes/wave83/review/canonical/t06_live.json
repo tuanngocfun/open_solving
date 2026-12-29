@@ -1,0 +1,396 @@
+{
+  "track": "T06",
+  "wave": "wave83",
+  "status": "PASS",
+  "repo": "CHECKOUT",
+  "repo_head": "035e23d5e6073bad03737d4460c7500e370c69a0",
+  "script_sha256": "70072283e4999fd0453a1359bba22e3fa9189069c34935045efea83c351795aa",
+  "elapsed_ms": 13758,
+  "t03_elapsed_ms": 8158,
+  "t04_elapsed_ms": 4648,
+  "ast_audit": {
+    "floats": 0,
+    "asserts": 0,
+    "divs": 0,
+    "crlf": 0,
+    "bare_cr": 0
+  },
+  "subprocess_stderr": {
+    "t03": {
+      "returncode": 0,
+      "stderr_chars": 0,
+      "stderr_preview": ""
+    },
+    "t04": {
+      "returncode": 0,
+      "stderr_chars": 507,
+      "stderr_preview": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: \n\nOrdered comparisons with modular integers are deprecated.\n\n            Use e.g. int(a) < int(b) instead of a < b.\n\nSee https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare\nfor details.\n\nThis has been deprecated sin"
+    }
+  },
+  "errors": [],
+  "branch_scope": {
+    "char0_rank3_scope": "v_2 != 0 (normalized to t=1 over algebraic closure); excludes v_2 = 0 branch",
+    "generic_rank2_separate_from_rank3_denominator": true,
+    "rank3_denominator": 63,
+    "rank3_breakdown": "63 = 56 (W4) + 6 (W5-W8) + 1 (sole survivor)",
+    "generic_rank2_loci_count": 4,
+    "sole_generic_rank3_survivor": {
+      "shape": [
+        8,
+        11,
+        13,
+        4
+      ],
+      "f": "m + 1",
+      "m": -1
+    },
+    "v2zero_v3nonzero_scope": "61 canonical beta=11 shapes, proper prime q > max(shape), legal m != 0, 1; excludes v_2 = v_3 = 0",
+    "b_tail_note": "Recurrence stops at W11 where B degree is 11, so only A reciprocal tail activates",
+    "m2_scope_note": "General M2 equivalence requires q > max(a+1, b+1, c, d); canonical beta=11 shapes satisfy q > 12 automatically"
+  },
+  "counts": {
+    "t03_shapes_audited": 61,
+    "t03_survivors": 0,
+    "t03_certified_residuals": 57,
+    "t03_distinct_primes": 92,
+    "t03_cert_nodes": 117,
+    "t03_large_roots_ge_2p64": 4,
+    "t03_finite_roots_eliminated": 112,
+    "t03_generic_drops_eliminated": 5,
+    "t04_exhaustive_keys": 75,
+    "t04_generic_rank2_shapes": 4,
+    "t04_max_cubic_resultant_bits": 77,
+    "t04_distinct_resultant_primes": 56,
+    "t04_largest_resultant_prime": 25120079551667,
+    "total_strata": 67,
+    "rank3_strata": 63,
+    "rank3_w4_eliminated": 56,
+    "rank3_w5_to_w8_eliminated": 6,
+    "rank3_generically_eliminated": 62,
+    "rank3_generic_survivors": 1,
+    "generic_rank2_strata": 4
+  },
+  "t03_cert_verification": {
+    "ok": true,
+    "residuals": 57,
+    "primes": 92,
+    "nodes": 117,
+    "large_roots": 4
+  },
+  "char0_w4_w11_results": [
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "eliminated_at": 6,
+      "weights": [
+        {
+          "w": 4,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 5,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": 1
+        },
+        {
+          "w": 6,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": 0
+        }
+      ],
+      "f": "14*m**2 + 16*m + 3"
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "eliminated_at": 7,
+      "weights": [
+        {
+          "w": 4,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 5,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 6,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": 2
+        },
+        {
+          "w": 7,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": 0
+        }
+      ],
+      "f": "21*m**2 + 35*m + 10"
+    },
+    {
+      "shape": [
+        3,
+        11,
+        6,
+        6
+      ],
+      "eliminated_at": 8,
+      "weights": [
+        {
+          "w": 4,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 5,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 6,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 7,
+          "active": 1,
+          "rank": 1,
+          "gcd_deg": 1
+        },
+        {
+          "w": 8,
+          "active": 1,
+          "rank": 1,
+          "gcd_deg": 0
+        }
+      ],
+      "f": "5*m**2 + 12*m + 5"
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "eliminated_at": 6,
+      "weights": [
+        {
+          "w": 4,
+          "active": 4,
+          "rank": 4,
+          "gcd_deg": -1
+        },
+        {
+          "w": 5,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": -1
+        },
+        {
+          "w": 6,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": 0
+        }
+      ],
+      "f": "42*m**3 + 72*m**2 + 27*m + 2"
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "eliminated_at": 6,
+      "weights": [
+        {
+          "w": 4,
+          "active": 4,
+          "rank": 4,
+          "gcd_deg": -1
+        },
+        {
+          "w": 5,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 6,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": 0
+        }
+      ],
+      "f": "28*m**3 + 70*m**2 + 40*m + 5"
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "eliminated_at": 6,
+      "weights": [
+        {
+          "w": 4,
+          "active": 4,
+          "rank": 4,
+          "gcd_deg": -1
+        },
+        {
+          "w": 5,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 6,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": 0
+        }
+      ],
+      "f": "35*m**3 + 126*m**2 + 105*m + 20"
+    },
+    {
+      "shape": [
+        8,
+        11,
+        13,
+        4
+      ],
+      "eliminated_at": null,
+      "weights": [
+        {
+          "w": 4,
+          "active": 4,
+          "rank": 4,
+          "gcd_deg": -1
+        },
+        {
+          "w": 5,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 6,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 7,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 8,
+          "active": 3,
+          "rank": 3,
+          "gcd_deg": -1
+        },
+        {
+          "w": 9,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": -1
+        },
+        {
+          "w": 10,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": -1
+        },
+        {
+          "w": 11,
+          "active": 2,
+          "rank": 2,
+          "gcd_deg": -1
+        }
+      ],
+      "f": "m + 1"
+    }
+  ],
+  "generic_rank2_shapes": [
+    [
+      11,
+      11,
+      17,
+      3
+    ],
+    [
+      11,
+      11,
+      15,
+      5
+    ],
+    [
+      11,
+      11,
+      13,
+      7
+    ],
+    [
+      11,
+      11,
+      11,
+      9
+    ]
+  ],
+  "integer_cover_witness": {
+    "pairs_checked": 88,
+    "missed_pairs": 0,
+    "sum_a": 0,
+    "sum_b": 0,
+    "sum_c": 0,
+    "sum_d": 0,
+    "sum_sq_a": 60,
+    "sizes": [
+      8,
+      11,
+      13,
+      4
+    ]
+  },
+  "checks": {
+    "ast_0_0_0": true,
+    "zero_crlf_and_bare_cr": true,
+    "repo_head_matched": true,
+    "t03_canonical_pass": true,
+    "t03_cert_tree_57_92_117": true,
+    "t04_canonical_pass": true,
+    "strata_counts_63_eq_56_6_1_and_4_rank2": true,
+    "char0_w7_w8_eliminations_verified": true,
+    "char0_matches_w81_council_artifacts": true,
+    "only_survivor_is_8_11_13_4_m_neg1": true,
+    "integer_cover_witness_88_pairs_verified": true,
+    "char0_scope_explicitly_v2nonzero_and_separate": true,
+    "subprocesses_exit_zero": true
+  }
+}
