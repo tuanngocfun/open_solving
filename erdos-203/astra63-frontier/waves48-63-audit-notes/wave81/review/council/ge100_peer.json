@@ -1,0 +1,34 @@
+{
+  "digest": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+  "orders": 10157,
+  "occurrences": 49240,
+  "shards": {
+    "17": {
+      "count": 183,
+      "known_mass_ge1": 183,
+      "occurrences": 16047,
+      "min_L": 10057320,
+      "min_mass": "47893/47892",
+      "max_L": 10090080,
+      "max_mass": "322417/252252"
+    },
+    "18": {
+      "count": 182,
+      "known_mass_ge1": 182,
+      "occurrences": 16039,
+      "min_L": 10515600,
+      "min_mass": "5258677/5257800",
+      "max_L": 10533600,
+      "max_mass": "4420793/3511200"
+    },
+    "19": {
+      "count": 192,
+      "known_mass_ge1": 192,
+      "occurrences": 17154,
+      "min_L": 10932480,
+      "min_mass": "2733779/2733120",
+      "max_L": 10810800,
+      "max_mass": "14341843/10810800"
+    }
+  }
+}
