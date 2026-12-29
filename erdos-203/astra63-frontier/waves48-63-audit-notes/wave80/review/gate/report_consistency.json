@@ -1,0 +1,53 @@
+[
+  {
+    "track": "T02",
+    "field": "exhaustive_proper_prime_rank_drop_keys",
+    "changed_to": 0,
+    "accepted": true
+  },
+  {
+    "track": "T02",
+    "field": "missing_vs_w76_keys",
+    "changed_to": 75,
+    "accepted": true
+  },
+  {
+    "track": "T03",
+    "field": "v2zero_v3nonzero_survivors",
+    "changed_to": 1,
+    "accepted": true
+  },
+  {
+    "track": "T05",
+    "field": "strict_drop_below_fixed_lb_orbits",
+    "changed_to": 0,
+    "accepted": true
+  },
+  {
+    "track": "T06",
+    "field": "m6_w64_unfiltered_w80_bound",
+    "changed_to": 0,
+    "accepted": true
+  },
+  {
+    "track": "T07",
+    "field": "sum_of_exponents",
+    "changed_to": 0,
+    "accepted": true
+  },
+  {
+    "track": "T08",
+    "field": "neg_tests_total",
+    "changed_to": null,
+    "accepted": true
+  },
+  {
+    "track": "T09",
+    "field": "negative_schema_tests_rejected",
+    "changed_to": 0,
+    "accepted": true
+  },
+  {
+    "outer_nested_contradiction_accepted": true
+  }
+]
