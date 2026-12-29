@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "prior_ids": 35,
+  "promoted_ids": 3,
+  "union_ids": 38,
+  "population_ids": 557,
+  "remaining": 519,
+  "rows": [
+    {
+      "L": 10339560,
+      "known_primes": 70,
+      "residual_factors": {
+        "41358241": 2584890,
+        "31018681": 5169780
+      },
+      "Cartesian_image_sizes": [
+        180,
+        5808,
+        9240,
+        336,
+        1080,
+        1512,
+        2400
+      ],
+      "bound": "311760401/324957600",
+      "strict": true
+    },
+    {
+      "L": 10173240,
+      "known_primes": 62,
+      "residual_factors": {
+        "30519721": 2543310
+      },
+      "Cartesian_image_sizes": [
+        180,
+        5808,
+        9240,
+        336,
+        1080,
+        1512,
+        2400
+      ],
+      "bound": "238728137/248679200",
+      "strict": true
+    },
+    {
+      "L": 10852380,
+      "known_primes": 109,
+      "residual_factors": {},
+      "Cartesian_image_sizes": [
+        180,
+        2088,
+        2520,
+        7128,
+        9240,
+        336,
+        1080
+      ],
+      "bound": "13899691/14469840",
+      "strict": true
+    }
+  ]
+}
