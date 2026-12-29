@@ -1,0 +1,101 @@
+{
+  "schema_version": "w84.delta_ledger.v1",
+  "wave": 84,
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": {
+    "name": "erdos-203-binomial-hybrids",
+    "head": "b4437020f3761252f5f7538008176fa3496f2009",
+    "untouched": true
+  },
+  "pr2": {
+    "branch": "review/waves48-63-audit-notes-20261227",
+    "head": "9bc26314f58b79f950fc30ef8277b8be8708ad64",
+    "status": "HOLD"
+  },
+  "governance": {
+    "pr2_status": "HOLD",
+    "issue3_status": "OPEN",
+    "issue4_status": "OPEN",
+    "erdos_203_status": "OPEN",
+    "no_private_queue_published": true,
+    "private_w62_688_accessed": false,
+    "wave84_parallel_subagents": 3
+  },
+  "hygiene": {
+    "ast_floats": 0,
+    "ast_asserts": 0,
+    "ast_divs": 0,
+    "crlf": 0,
+    "bare_cr": 0,
+    "pycache": 0,
+    "python_flags": "-B -O"
+  },
+  "transitive_pins": {
+    "prior_w83": 664,
+    "wave83_source_added": 15,
+    "wave83_review_added": 87,
+    "total_w84": 766
+  },
+  "unified_gate_w84": {
+    "gate_label": "W84_UNIFIED_GATE_AUDIT_ALL_TRACKS",
+    "tracks_passed": 9,
+    "tracks_total": 9,
+    "total_checks_passed": 81,
+    "t08_negative_mocks_rejected": 162,
+    "t08_negative_mocks_total": 162,
+    "preflight_neg_tests_rejected": 17,
+    "preflight_neg_tests_total": 17
+  },
+  "wave84_deltas": {
+    "direction_1_ge100_batch10_failclosed": {
+      "track": "T01",
+      "public_ge100_total": 557,
+      "prior_excluded_reverified": 13,
+      "w84_batch10_newly_excluded": 10,
+      "w84_batch10_excluded_under_pure_ap_cap": 10,
+      "uncertified_mr_probable_primes_charged": 0,
+      "cumulative_excluded": 23,
+      "remaining_open": 534,
+      "mw_matching_248_flipped_to_positive_known_margin": 2,
+      "mw_matching_flipped_ids": [
+        {"shard": "S19", "id": 10805760, "known_net": "2700221/2701440", "margin": "1219/2701440"},
+        {"shard": "S19", "id": 10783080, "known_net": "474374611/474455520", "margin": "80909/474455520"}
+      ],
+      "newly_excluded_ids": [
+        {"shard": "S19", "id": 10879920, "bound": "17936057/18921600", "residual_status": "trivial_one"},
+        {"shard": "S17", "id": 10068480, "bound": "429488657/453081600", "residual_status": "certified_prime_factored", "residual_prime": 40273921},
+        {"shard": "S17", "id": 10044000, "bound": "19042493/20088000", "residual_status": "trivial_one"},
+        {"shard": "S19", "id": 10728900, "bound": "45774341/48280050", "residual_status": "trivial_one"},
+        {"shard": "S18", "id": 10350000, "bound": "706644727/745200000", "residual_status": "trivial_one"},
+        {"shard": "S19", "id": 10838880, "bound": "61672031/65033280", "residual_status": "trivial_one"},
+        {"shard": "S17", "id": 10174500, "bound": "86841113/91570500", "residual_status": "certified_prime_factored", "residual_prime": 40698001},
+        {"shard": "S18", "id": 10532160, "bound": "59942573/63192960", "residual_status": "certified_prime_factored", "residual_prime": 60852481},
+        {"shard": "S18", "id": 10592400, "bound": "120595459/127108800", "residual_status": "trivial_one"},
+        {"shard": "S18", "id": 10627200, "bound": "37357/39360", "residual_status": "certified_prime_factored", "residual_prime": 201916801}
+      ]
+    },
+    "direction_2_arithmetic_bridge_and_crt": {
+      "tracks": ["T02", "T03"],
+      "k500_bounds": {"17": 15997, "19": 18001, "23": 22028, "29": 28029},
+      "k1000_bounds": {"17": 31926, "19": 35941, "23": 43990, "29": 55985},
+      "k1000_gains_over_k500": {"17": 15929, "19": 17940, "23": 21962, "29": 27956},
+      "k1000_exact_cases_computed": 16000,
+      "nondiv_uniform_fiber_attenuation_factor": "q",
+      "multiplicity_22_necessary_only": true,
+      "two_moduli_crt_p_limit": 200000,
+      "two_moduli_template_hits": {"13,17": 3, "17,19": 2, "17,23": 3, "19,23": 1}
+    },
+    "direction_3_ap_provenance_and_gate": {
+      "tracks": ["T04", "T05", "T06", "T07", "T08", "T09"],
+      "ap_all_large_prime_q_ge_23": {"active": 1016, "contradictions": 1012, "cover_families": 4, "samples_verified": 240},
+      "q17_membership_closure": {"covers": 224, "cert_terms_verified_c_only": 4330, "bad_count": 0},
+      "m6_width128_k_min": 2136,
+      "ge100_distinct_prime_order_pairs": 10157,
+      "ge100_distinct_order_values_e": 9169,
+      "historical_s19_originals_missing": 85,
+      "historical_s18_delta_rows_unresolved": 678,
+      "git_tracked_files_scanned": 3749,
+      "private_queue_files_found": 0
+    }
+  }
+}
