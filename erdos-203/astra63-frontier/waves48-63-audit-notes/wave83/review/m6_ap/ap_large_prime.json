@@ -1,0 +1,776 @@
+[
+  {
+    "q": 23,
+    "k": 1,
+    "active_labels": 22,
+    "inactive_labels": 4,
+    "necessary_by_active": [
+      0,
+      0,
+      4
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      [
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            -9
+          ]
+        ],
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            9
+          ]
+        ],
+        [
+          [
+            "C",
+            -9
+          ],
+          [
+            "C",
+            10
+          ]
+        ],
+        [
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ]
+        ]
+      ]
+    ],
+    "full_configs1": 572,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 7150,
+    "full_necessary2": 88,
+    "full_covers2": 88
+  },
+  {
+    "q": 23,
+    "k": 2,
+    "active_labels": 22,
+    "inactive_labels": 4,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 572,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 7150,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 23,
+    "k": 3,
+    "active_labels": 22,
+    "inactive_labels": 4,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 572,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 7150,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 23,
+    "k": 4,
+    "active_labels": 22,
+    "inactive_labels": 4,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 572,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 7150,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 29,
+    "k": 1,
+    "active_labels": 22,
+    "inactive_labels": 16,
+    "necessary_by_active": [
+      0,
+      0,
+      4
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      [
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            -9
+          ]
+        ],
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            9
+          ]
+        ],
+        [
+          [
+            "C",
+            -9
+          ],
+          [
+            "C",
+            10
+          ]
+        ],
+        [
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ]
+        ]
+      ]
+    ],
+    "full_configs1": 1064,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 19684,
+    "full_necessary2": 112,
+    "full_covers2": 112
+  },
+  {
+    "q": 29,
+    "k": 2,
+    "active_labels": 22,
+    "inactive_labels": 16,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1064,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 19684,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 29,
+    "k": 3,
+    "active_labels": 22,
+    "inactive_labels": 16,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1064,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 19684,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 29,
+    "k": 4,
+    "active_labels": 22,
+    "inactive_labels": 16,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1064,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 19684,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 31,
+    "k": 1,
+    "active_labels": 22,
+    "inactive_labels": 20,
+    "necessary_by_active": [
+      0,
+      0,
+      4
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      [
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            -9
+          ]
+        ],
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            9
+          ]
+        ],
+        [
+          [
+            "C",
+            -9
+          ],
+          [
+            "C",
+            10
+          ]
+        ],
+        [
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ]
+        ]
+      ]
+    ],
+    "full_configs1": 1260,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 25830,
+    "full_necessary2": 120,
+    "full_covers2": 120
+  },
+  {
+    "q": 31,
+    "k": 2,
+    "active_labels": 22,
+    "inactive_labels": 20,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1260,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 25830,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 31,
+    "k": 3,
+    "active_labels": 22,
+    "inactive_labels": 20,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1260,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 25830,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 31,
+    "k": 4,
+    "active_labels": 22,
+    "inactive_labels": 20,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1260,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 25830,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 37,
+    "k": 1,
+    "active_labels": 22,
+    "inactive_labels": 32,
+    "necessary_by_active": [
+      0,
+      0,
+      4
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      [
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            -9
+          ]
+        ],
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            9
+          ]
+        ],
+        [
+          [
+            "C",
+            -9
+          ],
+          [
+            "C",
+            10
+          ]
+        ],
+        [
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ]
+        ]
+      ]
+    ],
+    "full_configs1": 1944,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 51516,
+    "full_necessary2": 144,
+    "full_covers2": 144
+  },
+  {
+    "q": 37,
+    "k": 2,
+    "active_labels": 22,
+    "inactive_labels": 32,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1944,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 51516,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 37,
+    "k": 3,
+    "active_labels": 22,
+    "inactive_labels": 32,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1944,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 51516,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 37,
+    "k": 4,
+    "active_labels": 22,
+    "inactive_labels": 32,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 1944,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 51516,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 41,
+    "k": 1,
+    "active_labels": 22,
+    "inactive_labels": 40,
+    "necessary_by_active": [
+      0,
+      0,
+      4
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      [
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            -9
+          ]
+        ],
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            9
+          ]
+        ],
+        [
+          [
+            "C",
+            -9
+          ],
+          [
+            "C",
+            10
+          ]
+        ],
+        [
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ]
+        ]
+      ]
+    ],
+    "full_configs1": 2480,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 75640,
+    "full_necessary2": 160,
+    "full_covers2": 160
+  },
+  {
+    "q": 41,
+    "k": 2,
+    "active_labels": 22,
+    "inactive_labels": 40,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 2480,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 75640,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 41,
+    "k": 3,
+    "active_labels": 22,
+    "inactive_labels": 40,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 2480,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 75640,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 41,
+    "k": 4,
+    "active_labels": 22,
+    "inactive_labels": 40,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 2480,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 75640,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 101,
+    "k": 1,
+    "active_labels": 22,
+    "inactive_labels": 160,
+    "necessary_by_active": [
+      0,
+      0,
+      4
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      [
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            -9
+          ]
+        ],
+        [
+          [
+            "C",
+            -10
+          ],
+          [
+            "C",
+            9
+          ]
+        ],
+        [
+          [
+            "C",
+            -9
+          ],
+          [
+            "C",
+            10
+          ]
+        ],
+        [
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ]
+        ]
+      ]
+    ],
+    "full_configs1": 18200,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 1647100,
+    "full_necessary2": 400,
+    "full_covers2": 400
+  },
+  {
+    "q": 101,
+    "k": 2,
+    "active_labels": 22,
+    "inactive_labels": 160,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 18200,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 1647100,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 101,
+    "k": 3,
+    "active_labels": 22,
+    "inactive_labels": 160,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 18200,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 1647100,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  },
+  {
+    "q": 101,
+    "k": 4,
+    "active_labels": 22,
+    "inactive_labels": 160,
+    "necessary_by_active": [
+      0,
+      0,
+      0
+    ],
+    "sat_by_active": [
+      [],
+      [],
+      []
+    ],
+    "full_configs1": 18200,
+    "full_necessary1": 0,
+    "full_covers1": 0,
+    "full_configs2": 1647100,
+    "full_necessary2": 0,
+    "full_covers2": 0
+  }
+]
