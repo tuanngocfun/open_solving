@@ -1,0 +1,1155 @@
+{
+  "track": "W83-T03",
+  "status": "PASS",
+  "title": "Actual Prime-Label & Joint-Order Arithmetic/CRT Bridge",
+  "repo": "CHECKOUT",
+  "elapsed_ms": 319,
+  "checks": {
+    "integer_cover_valid_over_Z": true,
+    "integer_cover_valid_mod_17_19_23_29": true,
+    "q17_modular_classification_60_14_14_74": true,
+    "q19_23_29_classification_60_16_12_76": true,
+    "spec78_4_covers_valid": true,
+    "exceptions8_4_covers_valid": true,
+    "finite_covers_8_distinct_keys": true,
+    "crt_diagonal_6_pairs_valid": true,
+    "crt_naive_product_fails_all_6_pairs": true,
+    "actual_primes_realize_all_projective_slopes": true,
+    "actual_primes_realize_m_neg1_all_q": true,
+    "actual_primes_realize_m_pos1_all_q": true
+  },
+  "all_checks_passed": true,
+  "inventory": {
+    "integer_cover_family": {
+      "shape": [
+        8,
+        11,
+        13,
+        4
+      ],
+      "m": -1,
+      "valid_for": "all primes q >= 17 (and over Z)",
+      "over_Z": {
+        "shape": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "q": null,
+        "m": -1,
+        "pairs_total": 88,
+        "uncovered_pairs": 0,
+        "valid": true
+      },
+      "mod_q_checks": {
+        "17": {
+          "shape": [
+            8,
+            11,
+            13,
+            4
+          ],
+          "q": 17,
+          "m": 16,
+          "pairs_total": 88,
+          "uncovered_pairs": 0,
+          "valid": true
+        },
+        "19": {
+          "shape": [
+            8,
+            11,
+            13,
+            4
+          ],
+          "q": 19,
+          "m": 18,
+          "pairs_total": 88,
+          "uncovered_pairs": 0,
+          "valid": true
+        },
+        "23": {
+          "shape": [
+            8,
+            11,
+            13,
+            4
+          ],
+          "q": 23,
+          "m": 22,
+          "pairs_total": 88,
+          "uncovered_pairs": 0,
+          "valid": true
+        },
+        "29": {
+          "shape": [
+            8,
+            11,
+            13,
+            4
+          ],
+          "q": 29,
+          "m": 28,
+          "pairs_total": 88,
+          "uncovered_pairs": 0,
+          "valid": true
+        }
+      },
+      "q_residue_classification": {
+        "17": {
+          "q": 17,
+          "c_only": 60,
+          "d_only": 14,
+          "both": 14,
+          "mandatory_equations": 74,
+          "wrap_pairs": [
+            [
+              -4,
+              -5,
+              8,
+              1
+            ],
+            [
+              4,
+              5,
+              -8,
+              -1
+            ]
+          ]
+        },
+        "19": {
+          "q": 19,
+          "c_only": 60,
+          "d_only": 16,
+          "both": 12,
+          "mandatory_equations": 76,
+          "wrap_pairs": []
+        },
+        "23": {
+          "q": 23,
+          "c_only": 60,
+          "d_only": 16,
+          "both": 12,
+          "mandatory_equations": 76,
+          "wrap_pairs": []
+        },
+        "29": {
+          "q": 29,
+          "c_only": 60,
+          "d_only": 16,
+          "both": 12,
+          "mandatory_equations": 76,
+          "wrap_pairs": []
+        }
+      }
+    },
+    "specialization_78_roots_ledger": {
+      "ledger_total_candidates": 78,
+      "witnessed_cover_count": 4,
+      "covers": [
+        {
+          "shape": [
+            4,
+            11,
+            9,
+            4
+          ],
+          "q": 17,
+          "m": 2,
+          "pairs_total": 44,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-3",
+          "source": "t01_replay.json:specialization_78_partition"
+        },
+        {
+          "shape": [
+            4,
+            11,
+            7,
+            6
+          ],
+          "q": 13,
+          "m": 2,
+          "pairs_total": 44,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-3",
+          "source": "t01_replay.json:specialization_78_partition"
+        },
+        {
+          "shape": [
+            4,
+            11,
+            8,
+            5
+          ],
+          "q": 19,
+          "m": 2,
+          "pairs_total": 44,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-2",
+          "source": "rank2_search.json"
+        },
+        {
+          "shape": [
+            4,
+            11,
+            7,
+            6
+          ],
+          "q": 17,
+          "m": 9,
+          "pairs_total": 44,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-2",
+          "source": "rank2_search.json"
+        }
+      ]
+    },
+    "w4_w6_exceptions_8_ledger": {
+      "ledger_total_candidates": 8,
+      "witnessed_cover_count": 4,
+      "covers": [
+        {
+          "shape": [
+            6,
+            11,
+            11,
+            4
+          ],
+          "q": 19,
+          "m": 2,
+          "pairs_total": 66,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-3",
+          "source": "t01_replay.json:exceptions_8_partition"
+        },
+        {
+          "shape": [
+            6,
+            11,
+            9,
+            6
+          ],
+          "q": 13,
+          "m": 12,
+          "pairs_total": 66,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-3",
+          "source": "t01_replay.json:exceptions_8_partition"
+        },
+        {
+          "shape": [
+            7,
+            11,
+            9,
+            7
+          ],
+          "q": 13,
+          "m": 7,
+          "pairs_total": 77,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-3",
+          "source": "t01_replay.json:exceptions_8_partition"
+        },
+        {
+          "shape": [
+            10,
+            11,
+            15,
+            4
+          ],
+          "q": 23,
+          "m": 2,
+          "pairs_total": 110,
+          "uncovered_pairs": 0,
+          "valid": true,
+          "rank_class": "rank-3",
+          "source": "t01_replay.json:exceptions_8_partition"
+        }
+      ]
+    },
+    "deduplication_note": "Ledgers are reported separately and NOT naively summed without key deduplication. Across the two finite ledgers, there are 8 distinct (shape, q, m) keys plus the separate integer cover family (8,11,13,4), m=-1.",
+    "distinct_finite_cover_keys": 8
+  },
+  "crt_boundary": [
+    {
+      "q1": 17,
+      "q2": 19,
+      "modulus": 323,
+      "diagonal_embedding": {
+        "shape": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "q": 323,
+        "m": 322,
+        "pairs_total": 88,
+        "uncovered_pairs": 0,
+        "valid": true
+      },
+      "naive_product": {
+        "total_pairs": 7744,
+        "failed_pairs": 1800,
+        "formula_c1d2_plus_d1c2": 1800,
+        "formula_matches": true,
+        "counterexample_coord1_C_only_coord2_D_only": {
+          "coord1_pair": [
+            -4,
+            -4
+          ],
+          "coord2_pair": [
+            -4,
+            -3
+          ],
+          "a_mod_n": 319,
+          "b_mod_n": 149,
+          "sum_mod_q1_in_C": true,
+          "sum_mod_q2_in_C": false,
+          "diff_mod_q1_in_D": false,
+          "diff_mod_q2_in_D": true,
+          "fails_global_sum": true,
+          "fails_global_diff": true
+        }
+      }
+    },
+    {
+      "q1": 17,
+      "q2": 23,
+      "modulus": 391,
+      "diagonal_embedding": {
+        "shape": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "q": 391,
+        "m": 390,
+        "pairs_total": 88,
+        "uncovered_pairs": 0,
+        "valid": true
+      },
+      "naive_product": {
+        "total_pairs": 7744,
+        "failed_pairs": 1800,
+        "formula_c1d2_plus_d1c2": 1800,
+        "formula_matches": true,
+        "counterexample_coord1_C_only_coord2_D_only": {
+          "coord1_pair": [
+            -4,
+            -4
+          ],
+          "coord2_pair": [
+            -4,
+            -3
+          ],
+          "a_mod_n": 387,
+          "b_mod_n": 319,
+          "sum_mod_q1_in_C": true,
+          "sum_mod_q2_in_C": false,
+          "diff_mod_q1_in_D": false,
+          "diff_mod_q2_in_D": true,
+          "fails_global_sum": true,
+          "fails_global_diff": true
+        }
+      }
+    },
+    {
+      "q1": 17,
+      "q2": 29,
+      "modulus": 493,
+      "diagonal_embedding": {
+        "shape": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "q": 493,
+        "m": 492,
+        "pairs_total": 88,
+        "uncovered_pairs": 0,
+        "valid": true
+      },
+      "naive_product": {
+        "total_pairs": 7744,
+        "failed_pairs": 1800,
+        "formula_c1d2_plus_d1c2": 1800,
+        "formula_matches": true,
+        "counterexample_coord1_C_only_coord2_D_only": {
+          "coord1_pair": [
+            -4,
+            -4
+          ],
+          "coord2_pair": [
+            -4,
+            -3
+          ],
+          "a_mod_n": 489,
+          "b_mod_n": 200,
+          "sum_mod_q1_in_C": true,
+          "sum_mod_q2_in_C": false,
+          "diff_mod_q1_in_D": false,
+          "diff_mod_q2_in_D": true,
+          "fails_global_sum": true,
+          "fails_global_diff": true
+        }
+      }
+    },
+    {
+      "q1": 19,
+      "q2": 23,
+      "modulus": 437,
+      "diagonal_embedding": {
+        "shape": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "q": 437,
+        "m": 436,
+        "pairs_total": 88,
+        "uncovered_pairs": 0,
+        "valid": true
+      },
+      "naive_product": {
+        "total_pairs": 7744,
+        "failed_pairs": 1920,
+        "formula_c1d2_plus_d1c2": 1920,
+        "formula_matches": true,
+        "counterexample_coord1_C_only_coord2_D_only": {
+          "coord1_pair": [
+            -4,
+            -4
+          ],
+          "coord2_pair": [
+            -4,
+            -3
+          ],
+          "a_mod_n": 433,
+          "b_mod_n": 319,
+          "sum_mod_q1_in_C": true,
+          "sum_mod_q2_in_C": false,
+          "diff_mod_q1_in_D": false,
+          "diff_mod_q2_in_D": true,
+          "fails_global_sum": true,
+          "fails_global_diff": true
+        }
+      }
+    },
+    {
+      "q1": 19,
+      "q2": 29,
+      "modulus": 551,
+      "diagonal_embedding": {
+        "shape": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "q": 551,
+        "m": 550,
+        "pairs_total": 88,
+        "uncovered_pairs": 0,
+        "valid": true
+      },
+      "naive_product": {
+        "total_pairs": 7744,
+        "failed_pairs": 1920,
+        "formula_c1d2_plus_d1c2": 1920,
+        "formula_matches": true,
+        "counterexample_coord1_C_only_coord2_D_only": {
+          "coord1_pair": [
+            -4,
+            -4
+          ],
+          "coord2_pair": [
+            -4,
+            -3
+          ],
+          "a_mod_n": 547,
+          "b_mod_n": 490,
+          "sum_mod_q1_in_C": true,
+          "sum_mod_q2_in_C": false,
+          "diff_mod_q1_in_D": false,
+          "diff_mod_q2_in_D": true,
+          "fails_global_sum": true,
+          "fails_global_diff": true
+        }
+      }
+    },
+    {
+      "q1": 23,
+      "q2": 29,
+      "modulus": 667,
+      "diagonal_embedding": {
+        "shape": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "q": 667,
+        "m": 666,
+        "pairs_total": 88,
+        "uncovered_pairs": 0,
+        "valid": true
+      },
+      "naive_product": {
+        "total_pairs": 7744,
+        "failed_pairs": 1920,
+        "formula_c1d2_plus_d1c2": 1920,
+        "formula_matches": true,
+        "counterexample_coord1_C_only_coord2_D_only": {
+          "coord1_pair": [
+            -4,
+            -4
+          ],
+          "coord2_pair": [
+            -4,
+            -3
+          ],
+          "a_mod_n": 663,
+          "b_mod_n": 548,
+          "sum_mod_q1_in_C": true,
+          "sum_mod_q2_in_C": false,
+          "diff_mod_q1_in_D": false,
+          "diff_mod_q2_in_D": true,
+          "fails_global_sum": true,
+          "fails_global_diff": true
+        }
+      }
+    }
+  ],
+  "prime_label_joint_order_bridge": {
+    "prime_bound": 200000,
+    "total_primes_5_to_bound": 17982,
+    "by_q": {
+      "13": {
+        "q": 13,
+        "prime_bound": 200000,
+        "primes_q_div_p_minus_1": 1498,
+        "primes_q_div_e_p": 1488,
+        "primes_q_not_div_e_p": 10,
+        "all_q_plus_1_projective_slopes_realized": true,
+        "realized_slope_count": 14,
+        "slope_counts": {
+          "0": 102,
+          "1": 93,
+          "2": 99,
+          "3": 114,
+          "4": 105,
+          "5": 118,
+          "6": 113,
+          "7": 118,
+          "8": 97,
+          "9": 111,
+          "10": 118,
+          "11": 103,
+          "12": 99,
+          "inf": 98
+        },
+        "slope_density_sum_1_over_ep": {
+          "0": "0.0096825805",
+          "1": "0.0083058865",
+          "2": "0.0148256677",
+          "3": "0.0046813470",
+          "4": "0.0300123833",
+          "5": "0.0089182056",
+          "6": "0.0102286687",
+          "7": "0.0125676918",
+          "8": "0.0044452679",
+          "9": "0.0091482561",
+          "10": "0.0170247776",
+          "11": "0.0145762696",
+          "12": "0.0037918014",
+          "inf": "0.0033506745"
+        },
+        "total_density_sum_1_over_ep": "0.1515594781",
+        "m_neg1_mod_q": {
+          "slope_label": "12",
+          "prime_count": 99,
+          "pm1_criterion_count": 99,
+          "density_sum_1_over_ep": "0.0037918014",
+          "fraction_of_q_div_ep_primes": "0.066532",
+          "fraction_of_density": "0.025019",
+          "sample_primes": [
+            {
+              "p": 1171,
+              "ord2": 1170,
+              "ord3": 234,
+              "e_p": 1170,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 4889,
+              "ord2": 2444,
+              "ord3": 4888,
+              "e_p": 4888,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 9829,
+              "ord2": 1404,
+              "ord3": 2457,
+              "e_p": 9828,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 11831,
+              "ord2": 5915,
+              "ord3": 5915,
+              "e_p": 5915,
+              "p_minus_1_div_ep": 2
+            },
+            {
+              "p": 13781,
+              "ord2": 2756,
+              "ord3": 2756,
+              "e_p": 2756,
+              "p_minus_1_div_ep": 5
+            }
+          ]
+        },
+        "m_pos1_mod_q": {
+          "slope_label": "1",
+          "prime_count": 93,
+          "pm1_criterion_count": 93,
+          "density_sum_1_over_ep": "0.0083058865",
+          "fraction_of_q_div_ep_primes": "0.062500",
+          "fraction_of_density": "0.054803",
+          "sample_primes": [
+            {
+              "p": 2341,
+              "ord2": 780,
+              "ord3": 195,
+              "e_p": 780,
+              "p_minus_1_div_ep": 3
+            },
+            {
+              "p": 2393,
+              "ord2": 598,
+              "ord3": 2392,
+              "e_p": 2392,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 3121,
+              "ord2": 156,
+              "ord3": 1560,
+              "e_p": 1560,
+              "p_minus_1_div_ep": 2
+            },
+            {
+              "p": 4057,
+              "ord2": 169,
+              "ord3": 338,
+              "e_p": 338,
+              "p_minus_1_div_ep": 12
+            },
+            {
+              "p": 5227,
+              "ord2": 5226,
+              "ord3": 1742,
+              "e_p": 5226,
+              "p_minus_1_div_ep": 1
+            }
+          ]
+        }
+      },
+      "17": {
+        "q": 17,
+        "prime_bound": 200000,
+        "primes_q_div_p_minus_1": 1118,
+        "primes_q_div_e_p": 1115,
+        "primes_q_not_div_e_p": 3,
+        "all_q_plus_1_projective_slopes_realized": true,
+        "realized_slope_count": 18,
+        "slope_counts": {
+          "0": 64,
+          "1": 69,
+          "2": 50,
+          "3": 63,
+          "4": 61,
+          "5": 66,
+          "6": 54,
+          "7": 68,
+          "8": 68,
+          "9": 67,
+          "10": 74,
+          "11": 64,
+          "12": 50,
+          "13": 35,
+          "14": 79,
+          "15": 55,
+          "16": 65,
+          "inf": 63
+        },
+        "slope_density_sum_1_over_ep": {
+          "0": "0.0038244458",
+          "1": "0.0027276585",
+          "2": "0.0015412351",
+          "3": "0.0052992201",
+          "4": "0.0044795339",
+          "5": "0.0055598123",
+          "6": "0.0015305937",
+          "7": "0.0040049123",
+          "8": "0.0131182466",
+          "9": "0.0125083316",
+          "10": "0.0063036568",
+          "11": "0.0074276490",
+          "12": "0.0162822777",
+          "13": "0.0032511767",
+          "14": "0.0119424501",
+          "15": "0.0015894380",
+          "16": "0.0016770957",
+          "inf": "0.0037756444"
+        },
+        "total_density_sum_1_over_ep": "0.1068433782",
+        "m_neg1_mod_q": {
+          "slope_label": "16",
+          "prime_count": 65,
+          "pm1_criterion_count": 65,
+          "density_sum_1_over_ep": "0.0016770957",
+          "fraction_of_q_div_ep_primes": "0.058296",
+          "fraction_of_density": "0.015697",
+          "sample_primes": [
+            {
+              "p": 9011,
+              "ord2": 9010,
+              "ord3": 901,
+              "e_p": 9010,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 9419,
+              "ord2": 9418,
+              "ord3": 4709,
+              "e_p": 9418,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 10303,
+              "ord2": 1717,
+              "ord3": 10302,
+              "e_p": 10302,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 10847,
+              "ord2": 5423,
+              "ord3": 5423,
+              "e_p": 5423,
+              "p_minus_1_div_ep": 2
+            },
+            {
+              "p": 10949,
+              "ord2": 10948,
+              "ord3": 10948,
+              "e_p": 10948,
+              "p_minus_1_div_ep": 1
+            }
+          ]
+        },
+        "m_pos1_mod_q": {
+          "slope_label": "1",
+          "prime_count": 69,
+          "pm1_criterion_count": 69,
+          "density_sum_1_over_ep": "0.0027276585",
+          "fraction_of_q_div_ep_primes": "0.061883",
+          "fraction_of_density": "0.025530",
+          "sample_primes": [
+            {
+              "p": 3571,
+              "ord2": 3570,
+              "ord3": 3570,
+              "e_p": 3570,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 5237,
+              "ord2": 748,
+              "ord3": 5236,
+              "e_p": 5236,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 5849,
+              "ord2": 2924,
+              "ord3": 5848,
+              "e_p": 5848,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 7549,
+              "ord2": 7548,
+              "ord3": 3774,
+              "e_p": 7548,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 8161,
+              "ord2": 408,
+              "ord3": 1360,
+              "e_p": 4080,
+              "p_minus_1_div_ep": 2
+            }
+          ]
+        }
+      },
+      "19": {
+        "q": 19,
+        "prime_bound": 200000,
+        "primes_q_div_p_minus_1": 987,
+        "primes_q_div_e_p": 984,
+        "primes_q_not_div_e_p": 3,
+        "all_q_plus_1_projective_slopes_realized": true,
+        "realized_slope_count": 20,
+        "slope_counts": {
+          "0": 52,
+          "1": 54,
+          "2": 56,
+          "3": 63,
+          "4": 37,
+          "5": 44,
+          "6": 52,
+          "7": 65,
+          "8": 45,
+          "9": 50,
+          "10": 46,
+          "11": 36,
+          "12": 62,
+          "13": 47,
+          "14": 40,
+          "15": 38,
+          "16": 48,
+          "17": 47,
+          "18": 58,
+          "inf": 44
+        },
+        "slope_density_sum_1_over_ep": {
+          "0": "0.0026135993",
+          "1": "0.0019871310",
+          "2": "0.0027103982",
+          "3": "0.0048363299",
+          "4": "0.0065980841",
+          "5": "0.0049209329",
+          "6": "0.0024013055",
+          "7": "0.0027555792",
+          "8": "0.0039392657",
+          "9": "0.0117980930",
+          "10": "0.0021479539",
+          "11": "0.0015395649",
+          "12": "0.0027086159",
+          "13": "0.0123452921",
+          "14": "0.0019461463",
+          "15": "0.0015724725",
+          "16": "0.0010676395",
+          "17": "0.0024964616",
+          "18": "0.0016255486",
+          "inf": "0.0034835198"
+        },
+        "total_density_sum_1_over_ep": "0.0754939337",
+        "m_neg1_mod_q": {
+          "slope_label": "18",
+          "prime_count": 58,
+          "pm1_criterion_count": 58,
+          "density_sum_1_over_ep": "0.0016255486",
+          "fraction_of_q_div_ep_primes": "0.058943",
+          "fraction_of_density": "0.021532",
+          "sample_primes": [
+            {
+              "p": 8171,
+              "ord2": 8170,
+              "ord3": 4085,
+              "e_p": 8170,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 8893,
+              "ord2": 2964,
+              "ord3": 494,
+              "e_p": 2964,
+              "p_minus_1_div_ep": 3
+            },
+            {
+              "p": 9767,
+              "ord2": 4883,
+              "ord3": 4883,
+              "e_p": 4883,
+              "p_minus_1_div_ep": 2
+            },
+            {
+              "p": 13757,
+              "ord2": 13756,
+              "ord3": 13756,
+              "e_p": 13756,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 19267,
+              "ord2": 1482,
+              "ord3": 19266,
+              "e_p": 19266,
+              "p_minus_1_div_ep": 1
+            }
+          ]
+        },
+        "m_pos1_mod_q": {
+          "slope_label": "1",
+          "prime_count": 54,
+          "pm1_criterion_count": 54,
+          "density_sum_1_over_ep": "0.0019871310",
+          "fraction_of_q_div_ep_primes": "0.054878",
+          "fraction_of_density": "0.026322",
+          "sample_primes": [
+            {
+              "p": 3041,
+              "ord2": 1520,
+              "ord3": 3040,
+              "e_p": 3040,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 8627,
+              "ord2": 8626,
+              "ord3": 4313,
+              "e_p": 8626,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 11971,
+              "ord2": 3990,
+              "ord3": 570,
+              "e_p": 3990,
+              "p_minus_1_div_ep": 3
+            },
+            {
+              "p": 14327,
+              "ord2": 551,
+              "ord3": 247,
+              "e_p": 7163,
+              "p_minus_1_div_ep": 2
+            },
+            {
+              "p": 14479,
+              "ord2": 2413,
+              "ord3": 14478,
+              "e_p": 14478,
+              "p_minus_1_div_ep": 1
+            }
+          ]
+        }
+      },
+      "23": {
+        "q": 23,
+        "prime_bound": 200000,
+        "primes_q_div_p_minus_1": 812,
+        "primes_q_div_e_p": 810,
+        "primes_q_not_div_e_p": 2,
+        "all_q_plus_1_projective_slopes_realized": true,
+        "realized_slope_count": 24,
+        "slope_counts": {
+          "0": 42,
+          "1": 34,
+          "2": 28,
+          "3": 30,
+          "4": 41,
+          "5": 31,
+          "6": 32,
+          "7": 38,
+          "8": 42,
+          "9": 29,
+          "10": 34,
+          "11": 28,
+          "12": 40,
+          "13": 28,
+          "14": 29,
+          "15": 34,
+          "16": 35,
+          "17": 31,
+          "18": 36,
+          "19": 31,
+          "20": 33,
+          "21": 25,
+          "22": 40,
+          "inf": 39
+        },
+        "slope_density_sum_1_over_ep": {
+          "0": "0.0011563430",
+          "1": "0.0016797749",
+          "2": "0.0013340657",
+          "3": "0.0050589173",
+          "4": "0.0026199113",
+          "5": "0.0026429407",
+          "6": "0.0012007794",
+          "7": "0.0013063715",
+          "8": "0.0049429185",
+          "9": "0.0018892093",
+          "10": "0.0011238638",
+          "11": "0.0020221250",
+          "12": "0.0009215502",
+          "13": "0.0021782496",
+          "14": "0.0037845997",
+          "15": "0.0012729615",
+          "16": "0.0019433514",
+          "17": "0.0025751230",
+          "18": "0.0084518392",
+          "19": "0.0470060223",
+          "20": "0.0020094671",
+          "21": "0.0021634257",
+          "22": "0.0018332089",
+          "inf": "0.0009314344"
+        },
+        "total_density_sum_1_over_ep": "0.1020484534",
+        "m_neg1_mod_q": {
+          "slope_label": "22",
+          "prime_count": 40,
+          "pm1_criterion_count": 40,
+          "density_sum_1_over_ep": "0.0018332089",
+          "fraction_of_q_div_ep_primes": "0.049383",
+          "fraction_of_density": "0.017964",
+          "sample_primes": [
+            {
+              "p": 3037,
+              "ord2": 3036,
+              "ord3": 1518,
+              "e_p": 3036,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 3313,
+              "ord2": 828,
+              "ord3": 1656,
+              "e_p": 1656,
+              "p_minus_1_div_ep": 2
+            },
+            {
+              "p": 10259,
+              "ord2": 10258,
+              "ord3": 5129,
+              "e_p": 10258,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 17389,
+              "ord2": 17388,
+              "ord3": 8694,
+              "e_p": 17388,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 18493,
+              "ord2": 18492,
+              "ord3": 1541,
+              "e_p": 18492,
+              "p_minus_1_div_ep": 1
+            }
+          ]
+        },
+        "m_pos1_mod_q": {
+          "slope_label": "1",
+          "prime_count": 34,
+          "pm1_criterion_count": 34,
+          "density_sum_1_over_ep": "0.0016797749",
+          "fraction_of_q_div_ep_primes": "0.041975",
+          "fraction_of_density": "0.016461",
+          "sample_primes": [
+            {
+              "p": 5521,
+              "ord2": 2760,
+              "ord3": 460,
+              "e_p": 2760,
+              "p_minus_1_div_ep": 2
+            },
+            {
+              "p": 5981,
+              "ord2": 460,
+              "ord3": 5980,
+              "e_p": 5980,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 7039,
+              "ord2": 3519,
+              "ord3": 7038,
+              "e_p": 7038,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 9293,
+              "ord2": 9292,
+              "ord3": 9292,
+              "e_p": 9292,
+              "p_minus_1_div_ep": 1
+            },
+            {
+              "p": 12973,
+              "ord2": 4324,
+              "ord3": 2162,
+              "e_p": 4324,
+              "p_minus_1_div_ep": 3
+            }
+          ]
+        }
+      }
+    },
+    "finite_cover_slope_checks": [
+      {
+        "q": 13,
+        "m": 2,
+        "count": 99,
+        "density": "0.0148256677"
+      },
+      {
+        "q": 13,
+        "m": 7,
+        "count": 118,
+        "density": "0.0125676918"
+      },
+      {
+        "q": 13,
+        "m": 12,
+        "count": 99,
+        "density": "0.0037918014"
+      },
+      {
+        "q": 17,
+        "m": 2,
+        "count": 50,
+        "density": "0.0015412351"
+      },
+      {
+        "q": 17,
+        "m": 9,
+        "count": 67,
+        "density": "0.0125083316"
+      },
+      {
+        "q": 19,
+        "m": 2,
+        "count": 56,
+        "density": "0.0027103982"
+      },
+      {
+        "q": 23,
+        "m": 2,
+        "count": 28,
+        "density": "0.0013340657"
+      }
+    ],
+    "interpretation": "Individual slope congruences m = +1, m = -1, and every witnessed finite-cover slope m mod q ARE arithmetically realized by many actual primes p <= 200,000 with q | e_p (all q+1 projective slopes in P^1(F_q) occur for q in {13,17,19,23}). Thus local slope congruence alone does NOT obstruct either (8,11,13,4) or the 8 finite covers. However, this does NOT establish a global prime-covering witness: each real prime p covers only a single residue class modulo e_p (contributing density 1/e_p, not 1/q), and simultaneous assignment of distinct actual primes to all required (a,b) lines with matching joint orders and offsets remains open."
+  }
+}
