@@ -1,3 +1,5 @@
+> Planning note: subsequent fresh W90 A/B/C replays established all 45 exclusions; the conditional 130/557 baseline discussed below is now numerically certified.
+
 # Wave 91 research priorities (independent ranking)
 
 Scope: W90 proposed 45 additions to the audited W89 baseline of 85 within the canonical 557 GE100 periods. The membership reconciliation is exact, but use **130/557** only once every fresh per-ID mathematical replay passes. If any reconstruction remains pending or fails, replace 130 and 427 by the actual verified union and its complement. Neither the finite-period count nor a local algebraic cover solves Erdős #203.
