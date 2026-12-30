@@ -1,0 +1,37 @@
+{
+  "wave": "W90",
+  "track": "T09",
+  "status": "PASS",
+  "producer_status": "PASS",
+  "schema_status": "PASS",
+  "math_replay_status": "PASS",
+  "repo_head": "366e539b86d83561a62ef86555ddc678398558d2",
+  "counts": {
+    "pins_verified": 1090,
+    "pins_cache_loaded": true,
+    "pins_exact_ref_dict_match": true,
+    "pycache_count": 0,
+    "cumulative_verified": 130,
+    "remaining_open": 427,
+    "outside45_cleared": 45
+  },
+  "governance": {
+    "pr_2": "HOLD",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "erdos_203": "OPEN",
+    "no_private_queue_published": true,
+    "private_w62_688_accessed": false,
+    "no_global_proof_claim": true,
+    "unrestricted_all_k_resolved": false,
+    "issue_3_resolved": false
+  },
+  "checks": {
+    "pins_1090_exact_ref_verified": true,
+    "cross_track_per_id_exact": true,
+    "all_prior_tracks_pass": true,
+    "zero_pycache": true
+  },
+  "errors": [],
+  "skipped": []
+}
