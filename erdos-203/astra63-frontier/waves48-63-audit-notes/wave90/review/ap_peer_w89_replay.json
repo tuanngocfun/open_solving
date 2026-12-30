@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "counts": {
+    "contradictions": 1012,
+    "terms": 8009,
+    "zero_one": 92,
+    "zero_one_terms": 692,
+    "families": 4,
+    "configurations": 1016,
+    "duplicates": 80,
+    "duplicate_terms": 570,
+    "q17_pairs": 23320,
+    "q17_terms": 4330,
+    "q17_covers": 224
+  },
+  "families": [
+    [
+      -10,
+      -9
+    ],
+    [
+      -10,
+      9
+    ],
+    [
+      -9,
+      10
+    ],
+    [
+      9,
+      10
+    ]
+  ]
+}
