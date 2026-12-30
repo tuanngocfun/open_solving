@@ -1,0 +1,25 @@
+{
+  "wave": "W90",
+  "track": "T08",
+  "status": "PASS",
+  "producer_status": "PASS",
+  "schema_status": "PASS",
+  "math_replay_status": "PASS",
+  "repo_head": "366e539b86d83561a62ef86555ddc678398558d2",
+  "counts": {
+    "negative_mocks_total": 204,
+    "negative_mocks_rejected": 204,
+    "false_accepts": 0,
+    "math_replay_tampers_total": 12,
+    "math_replay_tampers_rejected": 12,
+    "live_baselines_loaded": 7
+  },
+  "checks": {
+    "live_baselines_all_7_loaded": true,
+    "all_schema_mocks_rejected": true,
+    "all_math_replay_tampers_rejected": true,
+    "mock_floor_ge_200": true
+  },
+  "errors": [],
+  "skipped": []
+}
