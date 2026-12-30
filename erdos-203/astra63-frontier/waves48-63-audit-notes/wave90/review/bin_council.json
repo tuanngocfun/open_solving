@@ -1,0 +1,708 @@
+{
+  "status": "PASS_RESIDUAL_ARITHMETIC_CONDITIONAL_ON_FULL_GCD",
+  "counts": {
+    "rows": 45,
+    "nontrivial_residual_rows": 25,
+    "bins": 33,
+    "distinct_prime_incidences": 34,
+    "valuation_sum": 34
+  },
+  "max_prime": 1276704001,
+  "rows": [
+    {
+      "L": 10117800,
+      "residual": "38368801",
+      "tail": "1/4380",
+      "bins": [
+        {
+          "d": 21900,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              38368801,
+              1
+            ]
+          ],
+          "contribution": "1/4380"
+        }
+      ]
+    },
+    {
+      "L": 10133760,
+      "residual": "3115023938091521",
+      "tail": "1/337792",
+      "bins": [
+        {
+          "d": 2533440,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              131738881,
+              1
+            ]
+          ],
+          "contribution": "1/506688"
+        },
+        {
+          "d": 3377920,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              23645441,
+              1
+            ]
+          ],
+          "contribution": "1/1013376"
+        }
+      ]
+    },
+    {
+      "L": 10161360,
+      "residual": "317542501",
+      "tail": "1/254034",
+      "bins": [
+        {
+          "d": 2540340,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              317542501,
+              1
+            ]
+          ],
+          "contribution": "1/254034"
+        }
+      ]
+    },
+    {
+      "L": 10193040,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10221120,
+      "residual": "858574081",
+      "tail": "1/1022112",
+      "bins": [
+        {
+          "d": 10221120,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              858574081,
+              1
+            ]
+          ],
+          "contribution": "1/1022112"
+        }
+      ]
+    },
+    {
+      "L": 10224720,
+      "residual": "35786521",
+      "tail": "1/127809",
+      "bins": [
+        {
+          "d": 1278090,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              35786521,
+              1
+            ]
+          ],
+          "contribution": "1/127809"
+        }
+      ]
+    },
+    {
+      "L": 10239600,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10261680,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10272240,
+      "residual": "4132824287683081",
+      "tail": "13/513612",
+      "bins": [
+        {
+          "d": 428010,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              80465881,
+              1
+            ]
+          ],
+          "contribution": "1/42801"
+        },
+        {
+          "d": 5136120,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              51361201,
+              1
+            ]
+          ],
+          "contribution": "1/513612"
+        }
+      ]
+    },
+    {
+      "L": 10281600,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10293360,
+      "residual": "123520321",
+      "tail": "2/128667",
+      "bins": [
+        {
+          "d": 1286670,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              123520321,
+              1
+            ]
+          ],
+          "contribution": "2/128667"
+        }
+      ]
+    },
+    {
+      "L": 10296000,
+      "residual": "65724723248184001",
+      "tail": "1/772200",
+      "bins": [
+        {
+          "d": 5148000,
+          "capacity": 2,
+          "distinct_primes": 2,
+          "factors": [
+            [
+              51480001,
+              1
+            ],
+            [
+              1276704001,
+              1
+            ]
+          ],
+          "contribution": "1/772200"
+        }
+      ]
+    },
+    {
+      "L": 10303920,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10311840,
+      "residual": "20203468838673121",
+      "tail": "1/343728",
+      "bins": [
+        {
+          "d": 1031184,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              51559201,
+              1
+            ]
+          ],
+          "contribution": "1/515592"
+        },
+        {
+          "d": 10311840,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              391849921,
+              1
+            ]
+          ],
+          "contribution": "1/1031184"
+        }
+      ]
+    },
+    {
+      "L": 10316880,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10319760,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10335600,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10367280,
+      "residual": "1871312269751101",
+      "tail": "2/129591",
+      "bins": [
+        {
+          "d": 370260,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              48133801,
+              1
+            ]
+          ],
+          "contribution": "1/74052"
+        },
+        {
+          "d": 2591820,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              38877301,
+              1
+            ]
+          ],
+          "contribution": "1/518364"
+        }
+      ]
+    },
+    {
+      "L": 10383120,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10398960,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10417680,
+      "residual": "36461881",
+      "tail": "1/86814",
+      "bins": [
+        {
+          "d": 651105,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              36461881,
+              1
+            ]
+          ],
+          "contribution": "1/86814"
+        }
+      ]
+    },
+    {
+      "L": 10422720,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10432800,
+      "residual": "2340131390541001",
+      "tail": "1/96600",
+      "bins": [
+        {
+          "d": 217350,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              37384201,
+              1
+            ]
+          ],
+          "contribution": "1/108675"
+        },
+        {
+          "d": 1738800,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              62596801,
+              1
+            ]
+          ],
+          "contribution": "1/869400"
+        }
+      ]
+    },
+    {
+      "L": 10450440,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10478160,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10483200,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10501920,
+      "residual": "63011521",
+      "tail": "1/2625480",
+      "bins": [
+        {
+          "d": 3500640,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              63011521,
+              1
+            ]
+          ],
+          "contribution": "1/2625480"
+        }
+      ]
+    },
+    {
+      "L": 10548720,
+      "residual": "28129921",
+      "tail": "1/1758120",
+      "bins": [
+        {
+          "d": 3516240,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              28129921,
+              1
+            ]
+          ],
+          "contribution": "1/1758120"
+        }
+      ]
+    },
+    {
+      "L": 10589040,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10614240,
+      "residual": "2343371585825089",
+      "tail": "1/265356",
+      "bins": [
+        {
+          "d": 707616,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              55194049,
+              1
+            ]
+          ],
+          "contribution": "1/353808"
+        },
+        {
+          "d": 10614240,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              42456961,
+              1
+            ]
+          ],
+          "contribution": "1/1061424"
+        }
+      ]
+    },
+    {
+      "L": 10644480,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10699920,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10710000,
+      "residual": "107100001",
+      "tail": "1/714000",
+      "bins": [
+        {
+          "d": 3570000,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              107100001,
+              1
+            ]
+          ],
+          "contribution": "1/714000"
+        }
+      ]
+    },
+    {
+      "L": 10727640,
+      "residual": "110852281",
+      "tail": "1/178794",
+      "bins": [
+        {
+          "d": 893970,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              110852281,
+              1
+            ]
+          ],
+          "contribution": "1/178794"
+        }
+      ]
+    },
+    {
+      "L": 10745280,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10755360,
+      "residual": "10410999540590881",
+      "tail": "1/119504",
+      "bins": [
+        {
+          "d": 1344420,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              32266081,
+              1
+            ]
+          ],
+          "contribution": "1/134442"
+        },
+        {
+          "d": 10755360,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              322660801,
+              1
+            ]
+          ],
+          "contribution": "1/1075536"
+        }
+      ]
+    },
+    {
+      "L": 10780560,
+      "residual": "7066205002247329",
+      "tail": "1/269514",
+      "bins": [
+        {
+          "d": 2156112,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              51746689,
+              1
+            ]
+          ],
+          "contribution": "1/1078056"
+        },
+        {
+          "d": 3593520,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              136553761,
+              1
+            ]
+          ],
+          "contribution": "1/359352"
+        }
+      ]
+    },
+    {
+      "L": 10795680,
+      "residual": "129548161",
+      "tail": "1/308448",
+      "bins": [
+        {
+          "d": 1542240,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              129548161,
+              1
+            ]
+          ],
+          "contribution": "1/308448"
+        }
+      ]
+    },
+    {
+      "L": 10838520,
+      "residual": "46063711",
+      "tail": "1/812889",
+      "bins": [
+        {
+          "d": 2709630,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              46063711,
+              1
+            ]
+          ],
+          "contribution": "1/812889"
+        }
+      ]
+    },
+    {
+      "L": 10866240,
+      "residual": "108662401",
+      "tail": "1/2173248",
+      "bins": [
+        {
+          "d": 10866240,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              108662401,
+              1
+            ]
+          ],
+          "contribution": "1/2173248"
+        }
+      ]
+    },
+    {
+      "L": 10876320,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10886400,
+      "residual": "55987201",
+      "tail": "1/311040",
+      "bins": [
+        {
+          "d": 1555200,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              55987201,
+              1
+            ]
+          ],
+          "contribution": "1/311040"
+        }
+      ]
+    },
+    {
+      "L": 10921680,
+      "residual": "54608401",
+      "tail": "1/546084",
+      "bins": [
+        {
+          "d": 5460840,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              54608401,
+              1
+            ]
+          ],
+          "contribution": "1/546084"
+        }
+      ]
+    },
+    {
+      "L": 10929600,
+      "residual": "1",
+      "tail": "0",
+      "bins": []
+    },
+    {
+      "L": 10977120,
+      "residual": "329313601",
+      "tail": "1/1097712",
+      "bins": [
+        {
+          "d": 5488560,
+          "capacity": 1,
+          "distinct_primes": 1,
+          "factors": [
+            [
+              329313601,
+              1
+            ]
+          ],
+          "contribution": "1/1097712"
+        }
+      ]
+    }
+  ]
+}
