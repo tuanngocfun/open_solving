@@ -1,0 +1,116 @@
+{
+  "track": "T09",
+  "wave": 83,
+  "status": "FAIL",
+  "errors": [
+    "git_head_mismatch:got=366e539b86d83561a62ef86555ddc678398558d2"
+  ],
+  "runtime_ms": 981,
+  "repo_head": "366e539b86d83561a62ef86555ddc678398558d2",
+  "repo_head_short": "035e23d",
+  "base_lineage": "914d2112fdab9a8c60398037a4931aeabf639b46",
+  "base_lineage_short": "914d211",
+  "ast_counts": {
+    "floats": 0,
+    "asserts": 0,
+    "divs": 0
+  },
+  "self_eol": {
+    "crlf": 0,
+    "bare_cr": 0
+  },
+  "script_sha256": "1300a3b1dc762db35a1941b7a0f5c078ee4a4a1ed4fb070c6648c8409b74546a",
+  "cert_sha256": "2f12827c8fdefe9292fe04ee79ab35619e53df2a180ae7388f9b0a157dc40a96",
+  "cert_stats": {
+    "rows": 45,
+    "distinct_primes": 90,
+    "small_primes_mr64": 79,
+    "large_primes_pocklington": 11,
+    "pocklington_tree_nodes": 100,
+    "max_prime_bits": 166,
+    "max_row_bits": 371
+  },
+  "primes_certified": 90,
+  "pocklington_nodes": 100,
+  "negative_schema_tests_rejected": 24,
+  "negative_schema_tests": [
+    "top_extra_field",
+    "top_missing_field",
+    "row_extra_field",
+    "row_missing_field",
+    "shape_float_component",
+    "shape_bool_component",
+    "row_bool_square_mult",
+    "row_bool_residual_bits",
+    "row_extra_shape_len",
+    "node_extra_field_pocklington",
+    "node_extra_field_mr_leaf",
+    "node_bool_bits",
+    "node_bool_witness",
+    "node_bool_exponent",
+    "row_deletion",
+    "duplicate_row",
+    "factor_exponent_tamper",
+    "witness_tamper",
+    "child_n_mismatch",
+    "missing_sub_cert",
+    "alias_leading_zero_key",
+    "cert_root_drop",
+    "json_duplicate_key",
+    "json_nan_constant"
+  ],
+  "wave82_source_manifest": {
+    "payload_entries": 14,
+    "verified": 14,
+    "total_files_incl_manifest": 15,
+    "manifest_sha256": "a48a6d5e2cf766a7a8f39cf684f1f6606cdbf2b106fbf72c4a21ac22c5a5428b",
+    "missing": [],
+    "extra": [],
+    "mismatches": 0
+  },
+  "wave82_review_manifest": {
+    "payload_entries": 71,
+    "verified": 71,
+    "total_files_incl_manifest": 72,
+    "manifest_sha256": "a1d810da32986e0cc7d49264d346f8a0078cbcce565d190b2af18b50567933f0",
+    "missing": [],
+    "extra": [],
+    "mismatches": 0
+  },
+  "governance": {
+    "git_head": "366e539b86d83561a62ef86555ddc678398558d2",
+    "verdict_pinned_base": "914d2112fdab9a8c60398037a4931aeabf639b46",
+    "verdict_checks": {
+      "has_hold": true,
+      "has_pr2_hold": true,
+      "has_open": true,
+      "has_issues_open": true,
+      "has_erdos203_open": true,
+      "has_base_lineage_914d211": true,
+      "sha_matches_review_manifest": true
+    },
+    "integrity_checks": {
+      "has_scoped_pass_not_release": true,
+      "has_base_lineage_914d211": true,
+      "has_90_primes": true,
+      "has_100_nodes": true,
+      "has_24_fixtures": true,
+      "has_issues_not_closed": true,
+      "sha_matches_review_manifest": true
+    }
+  },
+  "hygiene": {
+    "w82_crlf": 0,
+    "w82_bare_cr": 0,
+    "w82_bytecode": 0,
+    "repo_pycache": 0
+  },
+  "checks": {
+    "ast_0_0_0": true,
+    "strict_cert_schema_verified": true,
+    "wave82_source_manifest_verified": true,
+    "wave82_review_manifest_verified": true,
+    "wave82_governance_verified": false,
+    "wave82_hygiene_verified": true
+  }
+}

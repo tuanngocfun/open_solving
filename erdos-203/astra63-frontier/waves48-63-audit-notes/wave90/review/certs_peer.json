@@ -1,0 +1,93 @@
+{
+  "observed_head": "366e539b86d83561a62ef86555ddc678398558d2",
+  "cert_sha256": "2f12827c8fdefe9292fe04ee79ab35619e53df2a180ae7388f9b0a157dc40a96",
+  "cert_rows": 45,
+  "distinct_primes": 90,
+  "mr64_count": 79,
+  "pocklington_roots": 11,
+  "nodes": 100,
+  "max_prime_bits": 166,
+  "max_row_bits": 371,
+  "manifests": [
+    {
+      "wave": 82,
+      "label": "source",
+      "entries": 14,
+      "matching": 14,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 82,
+      "label": "review",
+      "entries": 71,
+      "matching": 71,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 83,
+      "label": "source",
+      "entries": 14,
+      "matching": 14,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 83,
+      "label": "review",
+      "entries": 86,
+      "matching": 86,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 84,
+      "label": "source",
+      "entries": 14,
+      "matching": 14,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 84,
+      "label": "review",
+      "entries": 89,
+      "matching": 89,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 85,
+      "label": "source",
+      "entries": 15,
+      "matching": 15,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 85,
+      "label": "review",
+      "entries": 83,
+      "matching": 83,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 86,
+      "label": "source",
+      "entries": 15,
+      "matching": 15,
+      "missing": [],
+      "wrong": []
+    },
+    {
+      "wave": 86,
+      "label": "review",
+      "entries": 48,
+      "matching": 48,
+      "missing": [],
+      "wrong": []
+    }
+  ]
+}
