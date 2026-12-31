@@ -1,0 +1,92 @@
+{
+  "actual": {
+    "BATCH_1B_12": [
+      12,
+      "13b44ec754882cb90dd83b89c47015785948b7f6598a129003b48399603ff66a",
+      "ID_LIST_SORTED_LF"
+    ],
+    "BATCH_1C_4": [
+      4,
+      "eb3b437ab153e45ce30d2ce293c13d1db6d23003b188a8b27561bd2bc6e710de",
+      "ID_LIST_SORTED_LF"
+    ],
+    "CANONICAL_GE100_557": [
+      557,
+      "ab5efe07de0c5c94faf83109d2998ba7d6e56977902cc40cf1f4d8c833043596",
+      "ID_LIST_SORTED_LF"
+    ],
+    "CERTIFIED_160": [
+      160,
+      "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97",
+      "ID_LIST_SORTED_LF"
+    ],
+    "INHERITED_152": [
+      152,
+      "2b70887c21f9209b5a82e5c21c67f90da2591a29f300cc417ab4d6030f4a6c9b",
+      "ID_LIST_SORTED_LF"
+    ],
+    "MODERN_CENSUS_GE100_22M": [
+      49240,
+      "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+      "TSV_L_P_E"
+    ],
+    "OPEN_397": [
+      397,
+      "550f50e5c5870e7016868b06d9e3410a96814288edd293dbe6cf6efae07d56d1",
+      "ID_LIST_SORTED_LF"
+    ],
+    "OTHER_OPEN_344": [
+      344,
+      "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b",
+      "ID_LIST_SORTED_LF"
+    ],
+    "TAIL_37": [
+      37,
+      "dbd9aa4ba40965f87d894165922d7da63216edc2326f0ae1c5ca927532ecd090",
+      "ID_LIST_SORTED_LF"
+    ],
+    "W89_CERTIFIED_85": [
+      85,
+      "f11f0238f3037dbd4c2db26c80f1d5064852ad692b2f7e05553813f4930aa192",
+      "ID_LIST_SORTED_LF"
+    ],
+    "W89_UNVERIFIED_53": [
+      53,
+      "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e",
+      "ID_LIST_SORTED_LF"
+    ],
+    "W90_CERTIFIED_45": [
+      45,
+      "d82d4a02d4eb962a5dd76f766542d5ef021761a5aee468b42babc0a9f26be928",
+      "ID_LIST_SORTED_LF"
+    ],
+    "W91_CERTIFIED_22": [
+      22,
+      "12fd7e00de6c6c0f99d1f03174cd127ce2242f66ddcb4f135f30008761a6d58a",
+      "ID_LIST_SORTED_LF"
+    ],
+    "W92_BATCH1A_GCD_8": [
+      8,
+      "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "TSV_L_HEX_GCD"
+    ],
+    "W92_BATCH1A_IDS_8": [
+      8,
+      "5c82c503caf1401918d64d9d7f17dfb43871be85dd209f7bf370abee8ffdd518",
+      "ID_LIST_SORTED_LF"
+    ]
+  },
+  "canonical_join": "PASS",
+  "census_rows": 49240,
+  "counts": {
+    "canary": 8,
+    "canonical": 557,
+    "finite_union": 160,
+    "inherited": 152,
+    "outside_claims": 344,
+    "remaining": 397,
+    "unverified_claims": 53
+  },
+  "historical_status": "unavailable, not subtracted",
+  "largest_prime_order": "independently matched"
+}
