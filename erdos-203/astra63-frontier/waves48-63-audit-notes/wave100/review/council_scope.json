@@ -1,0 +1,25 @@
+{
+  "distinct_divisor_counts": [
+    120,
+    120,
+    60,
+    180
+  ],
+  "exact_coverage_bound": "69743/70720",
+  "frontier": 160,
+  "full_gcd_bit_length": 2432,
+  "ge100_intersection": 0,
+  "ge100_range": [
+    10002960,
+    10999800
+  ],
+  "ge100_size": 557,
+  "previous_period": 12252240,
+  "prior_strict": true,
+  "ratios": [
+    221,
+    187
+  ],
+  "remaining": 397,
+  "verified_prime_rows": 192
+}
