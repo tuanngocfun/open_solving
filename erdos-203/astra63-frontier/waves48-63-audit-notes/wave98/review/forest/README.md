@@ -1,0 +1,13 @@
+# Independent Wave 98 forest overlap review
+
+For each point x, let k_x count chosen prime bins covering it. Its contribution to redundancy R = sum_p |B_p| - |union_p B_p| is max(k_x-1,0). The forest induced by the covering vertices has at most max(k_x-1,0) edges. Hence the sum C_F of overlaps on forest edges is at most R. With H=sum_p max_r |B_{p,r}| and D=H-sum_p|B_p|, union size is H-D-R <= H-(D+C_F). Minimizing the latter penalty over assignments gives a sound upper bound H-min(D+C_F). Reject only when this is strictly less than |S|. Child subtrees are independent conditioned on the parent's selected bin, giving the exact tree recurrence: for each parent choice, unary deficit plus the sum over each child of its minimum subtree cost plus pair overlap. Including an empty choice is valid (zero multiplier residue covers no point). Disconnected components sum minima.
+
+Run `PYTHONPATH=<W98 source> python3 -B independent_forest.py` and similarly graph_peer.py. The independent brute oracle compared 250 random finite partition-bin forest instances (72,527 assignments) to the supplied DP; zero disagreements. Direct trial factorization of gcd(2^36-1,3^36-1)=23,350,145 yields six primes. Direct residue enumeration gives capacities 3,2,1,1,1,1. Cartesian enumeration of 350,000 bin choices gives min penalty=1 and actual max union=8 < 9, consistent with supplied certificate.
+
+The graph peer also independently classified 1,099 graphs by the universal induced-edge inequality over 33,866 masks, agreeing with the supplied forest validator (339 forests, 760 cyclic).
+
+**Scope limitation:** verifier regenerates arithmetic, DP and cost/budget, but does not compare all returned summary fields. Self-consistent serialized records with changed n, H, upper bound, witness, status or a downgraded strict_unsat flag can still return true. This is a semantic report-integrity gap rather than an invalid regenerated mathematical exclusion: the actual strict claim still depends on the genuine recomputed min_cost > budget. Compare entire canonical regenerated certificate (including every digest and status) or return only regenerated result; never allow caller summary fields to stand in for computed facts.
+
+**Large periods:** stock explorer at n=400 returned penalty 62 vs budget 138 for L=55440 and 54 vs 119 for L=65520. The reported L55440 value 67 is not reproduced by this packaged function (possibly from external experiment); gaps 76 and 65. Both are inconclusive, not exclusions. The available explorer uses its six deterministic iterations; this says nothing about other subsets or optimal forests.
+
+No source changes; no new finite-period exclusion or historical cohort increment. Erdős #203 remains open.

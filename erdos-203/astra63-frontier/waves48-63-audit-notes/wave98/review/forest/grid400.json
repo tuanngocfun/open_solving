@@ -1,0 +1,20 @@
+[
+  {
+    "period": 55440,
+    "n": 400,
+    "H": 538,
+    "H_minus_n": 138,
+    "best_min_D_plus_CF": 62,
+    "remaining_gap": 76,
+    "strict_excluded": false
+  },
+  {
+    "period": 65520,
+    "n": 400,
+    "H": 519,
+    "H_minus_n": 119,
+    "best_min_D_plus_CF": 54,
+    "remaining_gap": 65,
+    "strict_excluded": false
+  }
+]

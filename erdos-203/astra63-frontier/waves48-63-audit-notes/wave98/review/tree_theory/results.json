@@ -1,0 +1,414 @@
+[
+  {
+    "L": 36,
+    "n": 9,
+    "prime_count": 6,
+    "H": 9,
+    "budget": 0,
+    "selected": [
+      5,
+      7,
+      13,
+      19,
+      37,
+      73
+    ],
+    "assignments": 13767,
+    "pair_saving": 1,
+    "pair_blocks": [
+      [
+        5,
+        7
+      ],
+      [
+        13,
+        73
+      ],
+      [
+        19,
+        37
+      ]
+    ],
+    "triple_saving": 1,
+    "triple_blocks": [
+      [
+        5,
+        7,
+        73
+      ],
+      [
+        13,
+        37
+      ],
+      [
+        19
+      ]
+    ],
+    "strict_improvements_vs_best_tree_in_triple": [],
+    "union_ub": 8,
+    "strict": true
+  },
+  {
+    "L": 55440,
+    "n": 100,
+    "prime_count": 55,
+    "H": 171,
+    "budget": 71,
+    "selected": [
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43
+    ],
+    "assignments": 2181987,
+    "pair_saving": 6,
+    "pair_blocks": [
+      [
+        5,
+        7
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        17,
+        43
+      ],
+      [
+        19,
+        23
+      ],
+      [
+        29,
+        41
+      ],
+      [
+        31,
+        37
+      ]
+    ],
+    "triple_saving": 10,
+    "triple_blocks": [
+      [
+        5,
+        7,
+        13
+      ],
+      [
+        11,
+        43
+      ],
+      [
+        17,
+        41
+      ],
+      [
+        19,
+        23,
+        37
+      ],
+      [
+        29,
+        31
+      ]
+    ],
+    "strict_improvements_vs_best_tree_in_triple": [
+      {
+        "group": [
+          5,
+          7,
+          11
+        ],
+        "exact": 6,
+        "best_tree": 5
+      },
+      {
+        "group": [
+          5,
+          7,
+          13
+        ],
+        "exact": 9,
+        "best_tree": 7
+      },
+      {
+        "group": [
+          5,
+          7,
+          17
+        ],
+        "exact": 6,
+        "best_tree": 5
+      },
+      {
+        "group": [
+          5,
+          7,
+          23
+        ],
+        "exact": 6,
+        "best_tree": 5
+      },
+      {
+        "group": [
+          5,
+          11,
+          13
+        ],
+        "exact": 5,
+        "best_tree": 4
+      },
+      {
+        "group": [
+          5,
+          11,
+          23
+        ],
+        "exact": 3,
+        "best_tree": 2
+      },
+      {
+        "group": [
+          5,
+          19,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      },
+      {
+        "group": [
+          7,
+          11,
+          13
+        ],
+        "exact": 4,
+        "best_tree": 3
+      },
+      {
+        "group": [
+          7,
+          19,
+          41
+        ],
+        "exact": 2,
+        "best_tree": 1
+      },
+      {
+        "group": [
+          11,
+          13,
+          23
+        ],
+        "exact": 2,
+        "best_tree": 1
+      },
+      {
+        "group": [
+          11,
+          19,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      },
+      {
+        "group": [
+          11,
+          23,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      },
+      {
+        "group": [
+          13,
+          19,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      },
+      {
+        "group": [
+          13,
+          23,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      }
+    ],
+    "union_ub": 161,
+    "strict": false
+  },
+  {
+    "L": 65520,
+    "n": 100,
+    "prime_count": 56,
+    "H": 169,
+    "budget": 69,
+    "selected": [
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      29,
+      31,
+      37,
+      41,
+      43,
+      53
+    ],
+    "assignments": 2892012,
+    "pair_saving": 5,
+    "pair_blocks": [
+      [
+        5,
+        7
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        17,
+        53
+      ],
+      [
+        19,
+        43
+      ],
+      [
+        29,
+        41
+      ],
+      [
+        31,
+        37
+      ]
+    ],
+    "triple_saving": 10,
+    "triple_blocks": [
+      [
+        5,
+        7,
+        13
+      ],
+      [
+        11,
+        19,
+        37
+      ],
+      [
+        17,
+        53
+      ],
+      [
+        29,
+        43
+      ],
+      [
+        31,
+        41
+      ]
+    ],
+    "strict_improvements_vs_best_tree_in_triple": [
+      {
+        "group": [
+          5,
+          7,
+          11
+        ],
+        "exact": 6,
+        "best_tree": 5
+      },
+      {
+        "group": [
+          5,
+          7,
+          13
+        ],
+        "exact": 9,
+        "best_tree": 7
+      },
+      {
+        "group": [
+          5,
+          7,
+          17
+        ],
+        "exact": 6,
+        "best_tree": 5
+      },
+      {
+        "group": [
+          5,
+          11,
+          13
+        ],
+        "exact": 5,
+        "best_tree": 4
+      },
+      {
+        "group": [
+          5,
+          19,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      },
+      {
+        "group": [
+          7,
+          11,
+          13
+        ],
+        "exact": 4,
+        "best_tree": 3
+      },
+      {
+        "group": [
+          7,
+          19,
+          41
+        ],
+        "exact": 2,
+        "best_tree": 1
+      },
+      {
+        "group": [
+          11,
+          19,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      },
+      {
+        "group": [
+          13,
+          19,
+          37
+        ],
+        "exact": 1,
+        "best_tree": 0
+      }
+    ],
+    "union_ub": 159,
+    "strict": false
+  }
+]
