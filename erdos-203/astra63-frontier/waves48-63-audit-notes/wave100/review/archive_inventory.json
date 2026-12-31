@@ -1,0 +1,25 @@
+{
+  "batch_1b": "NOT_EXECUTED",
+  "canonical_max": 10999800,
+  "canonical_min": 10002960,
+  "counts": {
+    "canary": 8,
+    "canonical": 557,
+    "finite_union": 160,
+    "inherited": 152,
+    "outside_claims": 344,
+    "remaining": 397,
+    "unverified_claims": 53
+  },
+  "historical_748": "UNKNOWN_UNSUBTRACTED",
+  "new_GE100_exclusions": 0,
+  "parent": "98634971af2f17aea98ada06fa72a9f8959e0e5e",
+  "pins": {
+    "batch.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "direction.json": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+    "fold.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "join.json": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582"
+  },
+  "small_periods_in_canonical": false,
+  "status": "PASS"
+}
