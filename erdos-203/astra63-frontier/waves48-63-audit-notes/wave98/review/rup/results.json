@@ -1,0 +1,11 @@
+{
+  "metrics": {
+    "sat": 164,
+    "unsat": 548,
+    "resolution_steps": 1112,
+    "satisfiable_empty_hint_probes": 652,
+    "proofs_passed_both": 548,
+    "parity_mismatches": 0
+  },
+  "mismatches": []
+}
