@@ -1,0 +1,24 @@
+BOUNDED_ORACLE {"correct_ge_one_reject": 0, "duplicate_reject": 15, "factor_valuation_gt1": 1, "false_bound_reject": 32, "honest_split_bins": 15, "incomplete_reject": 15, "non_unit": 15, "order_mutation_reject": 15, "unit_g": 17, "valid_lt_one": 32}
+L12_TRUE {"bound": "1/2", "code": "OK", "known_mass": "1/2", "passed": true, "tail": "0"}
+FALSE_UNIT_L12 {"bound": "0", "code": "OK", "known_mass": "0", "passed": true, "tail": "0"}
+FALSE_UNIT_L55440 {"bound": "0", "code": "OK", "known_mass": "0", "passed": true, "tail": "0"}
+TRUNCATED_L12 {"bound": "1/4", "code": "OK", "known_mass": "1/4", "passed": true, "tail": "0"}
+FORGED_GCD_POWER_L12 {"bound": "1/4", "code": "OK", "known_mass": "1/4", "passed": true, "tail": "0"}
+FALSE_UNIT_IGNORES_PARAMS {"bound": "0", "code": "OK", "known_mass": "0", "passed": true, "tail": "0"}
+L12_MIXED_ORDER_REJECT {"code": "E_PEER:ERR_ORDER_NOT_MINIMAL", "passed": false}
+L12_MASS_REJECT {"code": "E_BOUND_MISMATCH", "passed": false}
+L12_CONDITIONAL_CLAIM {"bound": "1/2", "code": "OK", "known_mass": "1/2", "passed": true, "tail": "0"}
+L12 actual G 455
+L55440 actual G bits 489
+CONDITIONAL_SUPPORT 72 ['1/4', '1/3', '1/12'] sum 2/3
+CLI empty 0 PASS OK 0 True
+CLI comments_only 0 PASS OK 0 True
+CLI duplicate 0 PASS OK 2 True
+CLI fabricated_wrong_gcd 0 PASS OK 1 True
+CLI zero_period_gcd 0 PASS OK 1 True
+CLI extra_column 0 PASS OK 1 True
+CLI leading_zeros 0 PASS OK 1 True
+CLI unicode_int 0 PASS OK 1 True
+CLI out_of_order 0 PASS OK 2 True
+CLI negative 1 FAIL E_TSV_BAD_INT 0 True
+CLI huge 1 FAIL E_TSV_OVERSIZED_INT 0 True
