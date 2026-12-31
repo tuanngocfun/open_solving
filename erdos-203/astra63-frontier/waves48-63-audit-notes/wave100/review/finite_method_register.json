@@ -1,0 +1,89 @@
+{
+  "batch_1b": "NOT_EXECUTED",
+  "canonical_GE100": {
+    "candidate_membership": [],
+    "certified": 160,
+    "count": 557,
+    "unresolved": 397
+  },
+  "divisor_union": 180,
+  "historical_748": "UNKNOWN_UNSUBTRACTED",
+  "issues": {
+    "3": "OPEN",
+    "4": "OPEN"
+  },
+  "method_level_exclusions": [
+    {
+      "L": 55440,
+      "certificates": [
+        {
+          "H": 1961,
+          "LB": 381,
+          "n": 1600,
+          "upper": 1580,
+          "width": 2
+        },
+        {
+          "H": 1248,
+          "LB": 253,
+          "n": 1000,
+          "upper": 995,
+          "width": 3
+        },
+        {
+          "H": 1009,
+          "LB": 225,
+          "n": 800,
+          "upper": 784,
+          "width": 4
+        }
+      ],
+      "distinct_primes": 55,
+      "status": "INDEPENDENT_FAN_EXCLUDED_ALREADY_KNOWN"
+    },
+    {
+      "L": 65520,
+      "certificates": [
+        {
+          "H": 1425,
+          "LB": 252,
+          "n": 1200,
+          "upper": 1173,
+          "width": 2
+        },
+        {
+          "H": 974,
+          "LB": 184,
+          "n": 800,
+          "upper": 790,
+          "width": 3
+        },
+        {
+          "H": 736,
+          "LB": 145,
+          "n": 600,
+          "upper": 591,
+          "width": 4
+        }
+      ],
+      "distinct_primes": 56,
+      "status": "INDEPENDENT_FAN_EXCLUDED_ALREADY_KNOWN"
+    }
+  ],
+  "model": "pure finite prime covering with common period dividing L; complete G(L) pool",
+  "new_canonical_exclusions": 0,
+  "original_erdos_203": "OPEN",
+  "pr2": "DRAFT/HOLD",
+  "prior_proof": {
+    "division_quotients": {
+      "55440": 221,
+      "65520": 187
+    },
+    "independent_replay": "PASS",
+    "period": 12252240,
+    "prime_rows": 192,
+    "strict_bound": "69743/70720"
+  },
+  "schema": "erdos203.scoped_fan_audit.wave100.v1",
+  "status": "SCOPED_RELEASE"
+}
