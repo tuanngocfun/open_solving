@@ -1,0 +1,204 @@
+{
+  "census": {
+    "canary_known_incidences": 768,
+    "periods": 557,
+    "row_checks": "all 49240 distinct (L,p) rows satisfy prime/cutoff/joint minimal order and period divisibility; not completeness alone",
+    "rows": 49240,
+    "sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+    "unique_prime_order_pairs": 10157,
+    "unique_primes": 10157
+  },
+  "incoming_record_comparison": {
+    "LEGACY_PROXY_748_READONLY": {
+      "actual_typed_records_matching_digest": [
+        {
+          "count": 49240,
+          "role": "MODERN_CENSUS_GE100_22M"
+        }
+      ],
+      "claimed_count": 748,
+      "correct_digest": null,
+      "incoming_digest": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d"
+    },
+    "W89_UNVERIFIED_53": {
+      "actual_typed_records_matching_digest": [
+        {
+          "count": 53,
+          "role": "W89_UNVERIFIED_53"
+        }
+      ],
+      "claimed_count": 53,
+      "correct_digest": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e",
+      "incoming_digest": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e"
+    },
+    "W90_CERTIFIED_45": {
+      "actual_typed_records_matching_digest": [
+        {
+          "count": 160,
+          "role": "CERTIFIED_160"
+        }
+      ],
+      "claimed_count": 45,
+      "correct_digest": "d82d4a02d4eb962a5dd76f766542d5ef021761a5aee468b42babc0a9f26be928",
+      "incoming_digest": "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97"
+    },
+    "W91_CERTIFIED_22": {
+      "actual_typed_records_matching_digest": [
+        {
+          "count": 344,
+          "role": "OTHER_OPEN_344"
+        }
+      ],
+      "claimed_count": 22,
+      "correct_digest": "12fd7e00de6c6c0f99d1f03174cd127ce2242f66ddcb4f135f30008761a6d58a",
+      "incoming_digest": "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b"
+    },
+    "W92_BATCH1A_8": {
+      "actual_typed_records_matching_digest": [
+        {
+          "count": 8,
+          "role": "W92_BATCH1A_GCD_8"
+        }
+      ],
+      "claimed_count": 8,
+      "correct_digest": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "incoming_digest": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9"
+    }
+  },
+  "playbook_digest_matches": {
+    "Batch1B_12": {
+      "actual_rank_order": "45f07ff6b6b6c81b6716ac5c41a3f2ba825368e56cee5671deee67bbffd53a0d",
+      "actual_sorted_ids_or_raw": "13b44ec754882cb90dd83b89c47015785948b7f6598a129003b48399603ff66a",
+      "matches": true,
+      "matches_rank_order": false,
+      "pinned": "13b44ec754882cb90dd83b89c47015785948b7f6598a129003b48399603ff66a"
+    },
+    "Batch1C_4": {
+      "actual_rank_order": "516fa4cd0c4ec683b68906f46a5a70eaff0f6098085724005d65271801d5b944",
+      "actual_sorted_ids_or_raw": "eb3b437ab153e45ce30d2ce293c13d1db6d23003b188a8b27561bd2bc6e710de",
+      "matches": true,
+      "matches_rank_order": false,
+      "pinned": "eb3b437ab153e45ce30d2ce293c13d1db6d23003b188a8b27561bd2bc6e710de"
+    },
+    "Census TSV": {
+      "actual_sorted_ids_or_raw": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+      "matches": true,
+      "pinned": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d"
+    },
+    "Certified160": {
+      "actual_sorted_ids_or_raw": "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97",
+      "matches": true,
+      "pinned": "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97"
+    },
+    "Other344": {
+      "actual_sorted_ids_or_raw": "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b",
+      "matches": true,
+      "pinned": "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b"
+    },
+    "Pending53": {
+      "actual_sorted_ids_or_raw": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e",
+      "matches": true,
+      "pinned": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e"
+    },
+    "Tail_37": {
+      "actual_rank_order": "6708c17266349d18f23203ad8658564fc3ea12104fff25921ae4a23dd38f8908",
+      "actual_sorted_ids_or_raw": "dbd9aa4ba40965f87d894165922d7da63216edc2326f0ae1c5ca927532ecd090",
+      "matches": true,
+      "matches_rank_order": false,
+      "pinned": "dbd9aa4ba40965f87d894165922d7da63216edc2326f0ae1c5ca927532ecd090"
+    }
+  },
+  "raw_shards": {
+    "s17": {
+      "count": 183,
+      "sha256": "563981f151b39b70ef0484d30436ac6ff7d1cc083e6ba0a7b5829ec045b481d9"
+    },
+    "s18": {
+      "count": 182,
+      "sha256": "05d7ae8c06f9a3182de200fefe4ff7453d178b955580c5bff7e32e108f4d59eb"
+    },
+    "s19": {
+      "count": 192,
+      "sha256": "813b616714d23d41a3dd6e7c70009293c528183eef86df233dcde21a38cdccf4"
+    }
+  },
+  "registry": {
+    "BATCH_1B_12": {
+      "count": 12,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "13b44ec754882cb90dd83b89c47015785948b7f6598a129003b48399603ff66a"
+    },
+    "BATCH_1C_4": {
+      "count": 4,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "eb3b437ab153e45ce30d2ce293c13d1db6d23003b188a8b27561bd2bc6e710de"
+    },
+    "CANONICAL_GE100_557": {
+      "count": 557,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "ab5efe07de0c5c94faf83109d2998ba7d6e56977902cc40cf1f4d8c833043596"
+    },
+    "CERTIFIED_160": {
+      "count": 160,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97"
+    },
+    "LEGACY_PROXY_748_READONLY": {
+      "count_claimed": 748,
+      "schema": "unavailable original historical evidence",
+      "sha256": null,
+      "status": "UNSUBTRACTED; no inferred membership"
+    },
+    "MODERN_CENSUS_GE100_22M": {
+      "count": 49240,
+      "schema": "three TSV columns L,p,e; p-major generation",
+      "sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d"
+    },
+    "OPEN_397": {
+      "count": 397,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "550f50e5c5870e7016868b06d9e3410a96814288edd293dbe6cf6efae07d56d1"
+    },
+    "OTHER_OPEN_344": {
+      "count": 344,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b"
+    },
+    "TAIL_37": {
+      "count": 37,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "dbd9aa4ba40965f87d894165922d7da63216edc2326f0ae1c5ca927532ecd090"
+    },
+    "W89_CERTIFIED_85": {
+      "count": 85,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "f11f0238f3037dbd4c2db26c80f1d5064852ad692b2f7e05553813f4930aa192"
+    },
+    "W89_UNVERIFIED_53": {
+      "count": 53,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e"
+    },
+    "W90_CERTIFIED_45": {
+      "count": 45,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "d82d4a02d4eb962a5dd76f766542d5ef021761a5aee468b42babc0a9f26be928"
+    },
+    "W91_CERTIFIED_22": {
+      "count": 22,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "12fd7e00de6c6c0f99d1f03174cd127ce2242f66ddcb4f135f30008761a6d58a"
+    },
+    "W92_BATCH1A_GCD_8": {
+      "count": 8,
+      "schema": "two TSV columns L,hex(GCD)",
+      "sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9"
+    },
+    "W92_BATCH1A_IDS_8": {
+      "count": 8,
+      "schema": "sorted unique positive decimal IDs, LF final newline",
+      "sha256": "5c82c503caf1401918d64d9d7f17dfb43871be85dd209f7bf370abee8ffdd518"
+    }
+  },
+  "scope": "membership and exact validation of displayed rows, not proof of exclusions or historical provenance"
+}

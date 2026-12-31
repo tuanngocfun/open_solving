@@ -1,0 +1,39 @@
+{
+  "actual_w90_45": "d82d4a02d4eb962a5dd76f766542d5ef021761a5aee468b42babc0a9f26be928",
+  "actual_w91_22": "12fd7e00de6c6c0f99d1f03174cd127ce2242f66ddcb4f135f30008761a6d58a",
+  "mislabel_stock_registry": {
+    "rc": 0,
+    "result": {
+      "checks": {
+        "all_required_records_present": true,
+        "governance_invariants": true,
+        "no_inline_original_sets": true,
+        "verified_record_count": 5
+      },
+      "errors": [],
+      "schema_version": "w94.issue3.provenance.v1",
+      "status": "PASS",
+      "verification_mode": "LIVE_LEDGER_PINNED_CANONICAL"
+    }
+  },
+  "truthful_W90_W91_control": {
+    "rc": 1,
+    "result": {
+      "checks": {
+        "all_required_records_present": true,
+        "governance_invariants": true,
+        "no_inline_original_sets": true,
+        "verified_record_count": 5
+      },
+      "errors": [
+        "E_PINNED_SHA256_MISMATCH:W90_CERTIFIED_45",
+        "E_ONDISK_SHA256_MISMATCH:W90_CERTIFIED_45",
+        "E_PINNED_SHA256_MISMATCH:W91_CERTIFIED_22",
+        "E_ONDISK_SHA256_MISMATCH:W91_CERTIFIED_22"
+      ],
+      "schema_version": "w94.issue3.provenance.v1",
+      "status": "FAIL",
+      "verification_mode": "LIVE_LEDGER_PINNED_CANONICAL"
+    }
+  }
+}

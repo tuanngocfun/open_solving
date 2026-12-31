@@ -1,0 +1,99 @@
+{
+  "actual_w90_45_sha256": "d82d4a02d4eb962a5dd76f766542d5ef021761a5aee468b42babc0a9f26be928",
+  "actual_w91_22_sha256": "12fd7e00de6c6c0f99d1f03174cd127ce2242f66ddcb4f135f30008761a6d58a",
+  "certified": 160,
+  "cohort_counts": [
+    85,
+    45,
+    22,
+    8
+  ],
+  "genuine_mislabeled_pin_acceptance": {
+    "rc": 0,
+    "report": {
+      "checks": {
+        "all_required_records_present": true,
+        "governance_invariants": true,
+        "no_inline_original_sets": true,
+        "verified_record_count": 5
+      },
+      "errors": [],
+      "schema_version": "w94.issue3.provenance.v1",
+      "status": "PASS",
+      "verification_mode": "LIVE_LEDGER_PINNED_CANONICAL"
+    },
+    "stderr": ""
+  },
+  "ignored_metadata_acceptance": {
+    "rc": 0,
+    "report": {
+      "checks": {
+        "all_required_records_present": true,
+        "governance_invariants": true,
+        "no_inline_original_sets": true,
+        "verified_record_count": 5
+      },
+      "errors": [],
+      "schema_version": "w94.issue3.provenance.v1",
+      "status": "PASS",
+      "verification_mode": "LIVE_LEDGER_PINNED_CANONICAL"
+    },
+    "stderr": ""
+  },
+  "mixed_cli_rc": 2,
+  "outside": 344,
+  "parent_symlink_acceptance": {
+    "rc": 0,
+    "report": {
+      "checks": {
+        "all_required_records_present": true,
+        "governance_invariants": true,
+        "no_inline_original_sets": true,
+        "verified_record_count": 5
+      },
+      "errors": [],
+      "schema_version": "w94.issue3.provenance.v1",
+      "status": "PASS",
+      "verification_mode": "LIVE_LEDGER_PINNED_CANONICAL"
+    },
+    "stderr": ""
+  },
+  "pending": 53,
+  "registry_pins": [
+    {
+      "actual_count": 160,
+      "claimed_count": 45,
+      "meaning": "Certified160 sorted IDs",
+      "record_id": "W90_CERTIFIED_45",
+      "sha256": "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97"
+    },
+    {
+      "actual_count": 344,
+      "claimed_count": 22,
+      "meaning": "Other344 OPEN sorted IDs",
+      "record_id": "W91_CERTIFIED_22",
+      "sha256": "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b"
+    },
+    {
+      "actual_count": 8,
+      "claimed_count": 8,
+      "meaning": "W92 Batch1A real GCD table",
+      "record_id": "W92_BATCH1A_8",
+      "sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9"
+    },
+    {
+      "actual_count": 53,
+      "claimed_count": 53,
+      "meaning": "Pending53 sorted IDs",
+      "record_id": "W89_UNVERIFIED_53",
+      "sha256": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e"
+    },
+    {
+      "actual_count": 49240,
+      "claimed_count": 748,
+      "meaning": "modern 22M prime census",
+      "record_id": "LEGACY_PROXY_748_READONLY",
+      "sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d"
+    }
+  ]
+}
