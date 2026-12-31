@@ -1,0 +1,12 @@
+{
+  "schema_version": "PASS",
+  "primes": "PASS",
+  "gcd_bit_length": "PASS",
+  "g_sha256": "PASS",
+  "num_vars": "PASS",
+  "num_primary_vars": "PASS",
+  "num_aux_vars": "PASS",
+  "num_clauses": "PASS",
+  "aux_namespace": "PASS",
+  "period": "PASS"
+}
