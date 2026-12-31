@@ -1,0 +1,32 @@
+{
+  "missing_nested_id_lists": {
+    "fixture_directory_status": "FAIL",
+    "fixture_error": "E_CANONICAL_INPUT_SHA256_MISMATCH",
+    "object_err": "",
+    "object_helper_pass": true
+  },
+  "missing_nested_role_counts": {
+    "fixture_directory_status": "FAIL",
+    "fixture_error": "E_CANONICAL_INPUT_SHA256_MISMATCH",
+    "object_err": "",
+    "object_helper_pass": true
+  },
+  "original": {
+    "fixture_directory_status": "PASS",
+    "fixture_error": "",
+    "object_err": "",
+    "object_helper_pass": true
+  },
+  "wrong_bound": {
+    "fixture_directory_status": "FAIL",
+    "fixture_error": "E_CANONICAL_INPUT_SHA256_MISMATCH",
+    "object_err": "",
+    "object_helper_pass": true
+  },
+  "wrong_scope": {
+    "fixture_directory_status": "FAIL",
+    "fixture_error": "E_CANONICAL_INPUT_SHA256_MISMATCH",
+    "object_err": "",
+    "object_helper_pass": true
+  }
+}
