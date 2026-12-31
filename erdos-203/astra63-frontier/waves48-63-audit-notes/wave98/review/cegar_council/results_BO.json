@@ -1,0 +1,134 @@
+[
+  {
+    "coverage_checks": 11109,
+    "gcd_bits": 489,
+    "period": 55440,
+    "prime_count": 55,
+    "rounds": 138,
+    "sizes": {
+      "binary": {
+        "amo_clauses": 40325,
+        "aux_vars": 375,
+        "cumulative_clause_headroom": 159525,
+        "primary_vars": 5354,
+        "total_clauses": 40475,
+        "total_vars": 5729,
+        "variables_headroom": 14271
+      },
+      "block8": {
+        "amo_clauses": 25652,
+        "aux_vars": 1319,
+        "cumulative_clause_headroom": 174198,
+        "primary_vars": 5354,
+        "total_clauses": 25802,
+        "total_vars": 6673,
+        "variables_headroom": 13327
+      },
+      "commander4": {
+        "amo_clauses": 17455,
+        "aux_vars": 1766,
+        "cumulative_clause_headroom": 182395,
+        "primary_vars": 5354,
+        "total_clauses": 17605,
+        "total_vars": 7120,
+        "variables_headroom": 12880
+      },
+      "commander8": {
+        "amo_clauses": 26614,
+        "aux_vars": 781,
+        "cumulative_clause_headroom": 173236,
+        "primary_vars": 5354,
+        "total_clauses": 26764,
+        "total_vars": 6135,
+        "variables_headroom": 13865
+      },
+      "pairwise": {
+        "amo_clauses": 327442,
+        "aux_vars": 0,
+        "cumulative_clause_headroom": -127592,
+        "primary_vars": 5354,
+        "total_clauses": 327592,
+        "total_vars": 5354,
+        "variables_headroom": 14646
+      },
+      "sinz": {
+        "amo_clauses": 15842,
+        "aux_vars": 5299,
+        "cumulative_clause_headroom": 184008,
+        "primary_vars": 5354,
+        "total_clauses": 15992,
+        "total_vars": 10653,
+        "variables_headroom": 9347
+      }
+    },
+    "terminal_digest": "11368e5f96f201b1bd8edfd4eacc2f0a8908b12ee63685d69ed986d022da7d0b",
+    "terminal_points": 150,
+    "uncovered_checks": 138
+  },
+  {
+    "coverage_checks": 12337,
+    "gcd_bits": 506,
+    "period": 65520,
+    "prime_count": 56,
+    "rounds": 146,
+    "sizes": {
+      "binary": {
+        "amo_clauses": 42225,
+        "aux_vars": 384,
+        "cumulative_clause_headroom": 157617,
+        "primary_vars": 5622,
+        "total_clauses": 42383,
+        "total_vars": 6006,
+        "variables_headroom": 13994
+      },
+      "block8": {
+        "amo_clauses": 26933,
+        "aux_vars": 1388,
+        "cumulative_clause_headroom": 172909,
+        "primary_vars": 5622,
+        "total_clauses": 27091,
+        "total_vars": 7010,
+        "variables_headroom": 12990
+      },
+      "commander4": {
+        "amo_clauses": 18336,
+        "aux_vars": 1867,
+        "cumulative_clause_headroom": 181506,
+        "primary_vars": 5622,
+        "total_clauses": 18494,
+        "total_vars": 7489,
+        "variables_headroom": 12511
+      },
+      "commander8": {
+        "amo_clauses": 27921,
+        "aux_vars": 820,
+        "cumulative_clause_headroom": 171921,
+        "primary_vars": 5622,
+        "total_clauses": 28079,
+        "total_vars": 6442,
+        "variables_headroom": 13558
+      },
+      "pairwise": {
+        "amo_clauses": 350843,
+        "aux_vars": 0,
+        "cumulative_clause_headroom": -151001,
+        "primary_vars": 5622,
+        "total_clauses": 351001,
+        "total_vars": 5622,
+        "variables_headroom": 14378
+      },
+      "sinz": {
+        "amo_clauses": 16642,
+        "aux_vars": 5566,
+        "cumulative_clause_headroom": 183200,
+        "primary_vars": 5622,
+        "total_clauses": 16800,
+        "total_vars": 11188,
+        "variables_headroom": 8812
+      }
+    },
+    "terminal_digest": "a78455fde027f35d04593b2d5262ffcf21daf01454fb3693d6758826540adf55",
+    "terminal_points": 158,
+    "uncovered_checks": 146
+  }
+]
