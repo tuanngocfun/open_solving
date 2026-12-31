@@ -1,0 +1,4 @@
+q43 core (65, 0) {0: 0, 1: 1365, 2: 42, 3: 441, 23: 1}
+q43 extension (85, 0) {0: 0, 1: 745, 2: 641, 3: 261, 4: 200, 22: 1, 23: 1}
+q43 literal misses 231 [(2, 42), (5, 39), (7, 37), (12, 32), (18, 26), (22, 22), (26, 18), (32, 12), (37, 7), (39, 5), (42, 2)]
+PASS 25 odd primes through 101, four line families each; literal-miss formula and pencil bounds
