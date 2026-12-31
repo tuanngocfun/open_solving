@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "prime_count": 17,
+  "row_deletions": 499,
+  "rows": [
+    {
+      "q": 3,
+      "det": "1",
+      "det_mod_q": 1,
+      "rank_mod_q": 3,
+      "row_deletions": 3
+    },
+    {
+      "q": 5,
+      "det": "2",
+      "det_mod_q": 2,
+      "rank_mod_q": 5,
+      "row_deletions": 5
+    },
+    {
+      "q": 7,
+      "det": "24",
+      "det_mod_q": 3,
+      "rank_mod_q": 7,
+      "row_deletions": 7
+    },
+    {
+      "q": 11,
+      "det": "1215",
+      "det_mod_q": 5,
+      "rank_mod_q": 11,
+      "row_deletions": 11
+    },
+    {
+      "q": 13,
+      "det": "4374",
+      "det_mod_q": 6,
+      "rank_mod_q": 13,
+      "row_deletions": 13
+    },
+    {
+      "q": 17,
+      "det": "524288",
+      "det_mod_q": 8,
+      "rank_mod_q": 17,
+      "row_deletions": 17
+    },
+    {
+      "q": 19,
+      "det": "17578125",
+      "det_mod_q": 9,
+      "rank_mod_q": 19,
+      "row_deletions": 19
+    },
+    {
+      "q": 23,
+      "det": "3990767616",
+      "det_mod_q": 11,
+      "rank_mod_q": 23,
+      "row_deletions": 23
+    },
+    {
+      "q": 29,
+      "det": "9495123019886",
+      "det_mod_q": 14,
+      "rank_mod_q": 29,
+      "row_deletions": 29
+    },
+    {
+      "q": 31,
+      "det": "527765581332480",
+      "det_mod_q": 15,
+      "rank_mod_q": 31,
+      "row_deletions": 31
+    },
+    {
+      "q": 37,
+      "det": "2701703435345984178",
+      "det_mod_q": 18,
+      "rank_mod_q": 37,
+      "row_deletions": 37
+    },
+    {
+      "q": 41,
+      "det": "2000000000000000000000",
+      "det_mod_q": 20,
+      "rank_mod_q": 41,
+      "row_deletions": 41
+    },
+    {
+      "q": 43,
+      "det": "155405248829421362125431",
+      "det_mod_q": 21,
+      "rank_mod_q": 43,
+      "row_deletions": 43
+    },
+    {
+      "q": 47,
+      "det": "152368957139832451255762944",
+      "det_mod_q": 23,
+      "rank_mod_q": 47,
+      "row_deletions": 47
+    },
+    {
+      "q": 53,
+      "det": "2385066585024984033118390016234",
+      "det_mod_q": 26,
+      "rank_mod_q": 53,
+      "row_deletions": 53
+    },
+    {
+      "q": 59,
+      "det": "370718714516909234225749969482421875",
+      "det_mod_q": 29,
+      "rank_mod_q": 59,
+      "row_deletions": 59
+    },
+    {
+      "q": 61,
+      "det": "5752531776986522600054740905761718750",
+      "det_mod_q": 30,
+      "rank_mod_q": 61,
+      "row_deletions": 61
+    }
+  ]
+}
