@@ -1,0 +1,63 @@
+{
+  "all_w92_file_hashes_match": true,
+  "fixture_hashes": [
+    {
+      "actual": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+      "bytes": 28859,
+      "expected": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+      "match": true,
+      "name": "join.json"
+    },
+    {
+      "actual": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+      "bytes": 15984,
+      "expected": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+      "match": true,
+      "name": "direction.json"
+    },
+    {
+      "actual": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "bytes": 2459,
+      "expected": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "match": true,
+      "name": "fold.tsv"
+    },
+    {
+      "actual": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "bytes": 2459,
+      "expected": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "match": true,
+      "name": "batch.tsv"
+    }
+  ],
+  "gate_references_path_or_file_reader": false,
+  "gate_references_w92_pins": false,
+  "governance_locks_declared": {
+    "batch_1b_status": "NOT_EXECUTED",
+    "erdos_203_status": "OPEN",
+    "ge100_certified": 160,
+    "ge100_frontier_total": 557,
+    "ge100_open": 397,
+    "historical_hash_unknown": true,
+    "issue_3_status": "OPEN",
+    "issue_4_status": "OPEN",
+    "large_periods_excluded": false,
+    "legacy_proxy_748": "UNSUBTRACTED",
+    "original_w87_w88_artifact_present": false,
+    "pr_2_status": "DRAFT/HOLD"
+  },
+  "incoming_files": [
+    "WAVE98_EXECUTION_PLAYBOOK.md",
+    "test_w98_master_regression.py",
+    "w98_cdcl_rup_solver.py",
+    "w98_compact_amo_binder.py",
+    "w98_decoupled_cegar_harness.py",
+    "w98_forest_overlap_dp.py",
+    "w98_issue4_bareiss_q43_audit.py",
+    "w98_m1_arithmetic_freeze.py",
+    "w98_redteam_and_manifest.py",
+    "w98_rup_lrat_checker.cpp",
+    "w98_rup_lrat_checker.py"
+  ],
+  "scope": "archived byte pins and source contract only"
+}
