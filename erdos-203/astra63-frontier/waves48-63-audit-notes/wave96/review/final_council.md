@@ -22,3 +22,5 @@ This is a repair of proof infrastructure, not a new result count: eight already-
 4. **Original open obligations:** recover the historical evidence and pursue the original H3/all-k theorem/actual-prime transfer with explicit assumptions. These are separate from ordinary test completion.
 
 Publish scoped independent evidence and reproducible scripts on the review branch; preserve original issues and the default branch. No Git mutations or external submission performed by this council.
+
+**Terminal follow-up:** The full live master subsequently completed with exit 0, eleven checks true, native gmpy2, fourteen stock mathematical negative controls rejected, and no errors. See [live receipt](live_w96.json).

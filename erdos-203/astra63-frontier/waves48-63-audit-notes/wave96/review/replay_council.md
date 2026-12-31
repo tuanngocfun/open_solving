@@ -29,3 +29,5 @@ g++ -std=c++17 -O2 -Wall -Wextra "$V/native_fold_oracle.cpp" -lgmpxx -lgmp -o /t
 ```
 
 At the time of review, the two stock selftest receipts contained 14/14 PASS and exact optimization forwarding; independent native 8/8 logs are present for both C++ implementations. Provenance log explicitly distinguishes 14 raw public artifacts checked and one unavailable historical role. The full live-master output `live_w96.json` was still empty (running), so do not count the terminal result until its JSON and exit status are available; it has two separate 300 s child timeouts. The existing 8/8 arithmetic proof is already backed by independent native specialist tests, distinct from the full-package CLI run. No new Batch1B, historical 748 reconciliation, complete original H3 theorem or global solution was executed. Keep PR #2 HOLD and Issues #3/#4 OPEN irrespective of the scoped replay.
+
+**Terminal follow-up:** The full live master subsequently completed with exit 0, eleven checks true, native gmpy2, fourteen stock mathematical negative controls rejected, and no errors. See [live receipt](live_w96.json).
