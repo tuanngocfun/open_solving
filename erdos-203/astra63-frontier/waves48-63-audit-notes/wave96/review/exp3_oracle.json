@@ -1,0 +1,38 @@
+{
+  "diagonals_checked": 1227,
+  "diagonals_more_concentrated": 514,
+  "exact_full_grid_points": 464837,
+  "independent_orbit_pairs": 262031,
+  "invalid_controls": 16,
+  "non_full_subgroups": 348,
+  "order_checks": 2454,
+  "primes": 1227,
+  "q23": {
+    "domain_certified": false,
+    "errors": [],
+    "prime_count": 1,
+    "proof_certified": false,
+    "records": [
+      {
+        "exceeds_naive": true,
+        "joint_order": 11,
+        "naive_density": "1/22",
+        "ord2": 11,
+        "ord3": 11,
+        "p": 23,
+        "subgroup_density": "1/11"
+      }
+    ],
+    "status": "PASS",
+    "total_naive_density": "1/22",
+    "total_subgroup_density": "1/11"
+  },
+  "q5": {
+    "diagonal_density": "1/1",
+    "naive_density": "1/4",
+    "p": 5,
+    "period": 4,
+    "strictly_exceeds_naive": true
+  },
+  "status": "SCOPED_PASS"
+}
