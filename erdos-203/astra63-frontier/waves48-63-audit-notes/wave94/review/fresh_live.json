@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "live_batch1a_8_cert_replay": true,
+    "updated_hash_mutation_suite": true
+  },
+  "errors": [],
+  "live_replay_summary": {
+    "all_passed": true,
+    "direction_sha256": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+    "gcd_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "periods_verified": 8,
+    "pinned_commit_sha": "fe59da3d0836d8d05afc8f00c5b501afa9192b65",
+    "scope": "REPLAYED_REAL_BATCH1A_CERTIFICATES",
+    "status": "PASS",
+    "total_known_incidences": 768,
+    "total_residual_bins": 6,
+    "updated_hash_mutations_rejected": [
+      "residual",
+      "endpoint",
+      "IDs",
+      "status",
+      "normal",
+      "selected_primes",
+      "tail",
+      "known_empty"
+    ],
+    "worst_bound": "209171/234600",
+    "worst_margin": "25429/234600",
+    "worst_period_L": 10322400
+  },
+  "mode": "VERIFY_LIVE_BUNDLE",
+  "mutation_suite_summary": {
+    "all_passed": true,
+    "direction_sha256": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+    "gcd_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "periods_verified": 8,
+    "pinned_commit_sha": "fe59da3d0836d8d05afc8f00c5b501afa9192b65",
+    "scope": "REPLAYED_REAL_BATCH1A_CERTIFICATES",
+    "status": "PASS",
+    "total_known_incidences": 768,
+    "total_residual_bins": 6,
+    "updated_hash_mutations_rejected": [
+      "residual",
+      "endpoint",
+      "IDs",
+      "status",
+      "normal",
+      "selected_primes",
+      "tail",
+      "known_empty"
+    ],
+    "worst_bound": "209171/234600",
+    "worst_margin": "25429/234600",
+    "worst_period_L": 10322400
+  },
+  "schema_version": "w94.master.regression.v1",
+  "status": "PASS"
+}

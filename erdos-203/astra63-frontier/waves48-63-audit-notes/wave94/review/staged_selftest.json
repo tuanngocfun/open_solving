@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "child_selftests_10_of_10": true,
+    "debug_mode_active": true,
+    "inventory_14_and_ast_000": true,
+    "isolated_missing_gmpy2_fail_closed": true,
+    "m93_01_mixed_cli_exit_2": true,
+    "m93_02_strict_json": true,
+    "m93_03_symlink_rejected": true
+  },
+  "child_results": {
+    "test_w94_negative_controls.py": true,
+    "w94_exp1_bernstein_cyclotomic_gcd.py": true,
+    "w94_exp2_lp_farkas_dual_verifier.py": true,
+    "w94_exp3_bbmst_2d_prototype.py": true,
+    "w94_exp4_perfect_power_55440_65520.py": true,
+    "w94_fresh_verifier.py": true,
+    "w94_gate_peer_validator.py": true,
+    "w94_issue3_provenance_verifier.py": true,
+    "w94_issue4_falsification_suite.py": true,
+    "w94_real_cert_verifier.py": true
+  },
+  "errors": [],
+  "m93_01_results": {
+    "M93_01_exp1": true,
+    "M93_01_exp2": true,
+    "M93_01_fresh": true,
+    "M93_01_issue3": true,
+    "M93_01_issue4": true
+  },
+  "mode": "SELFTEST",
+  "schema_version": "w94.master.regression.v1",
+  "status": "PASS"
+}
