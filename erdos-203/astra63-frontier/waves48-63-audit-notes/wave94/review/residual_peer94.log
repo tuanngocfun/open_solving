@@ -1,0 +1,21 @@
+composite support PASS 532564273
+REJECT L12 mixed orders factor with smaller order
+REJECT forged real bin order factor with smaller order
+REJECT wrong support factor without order dividing d
+REJECT cutoff equality factor at/below cutoff
+real bin minimal order residue 2 258367200 258367200
+real bin minimal order residue 5 1 144727100
+real bin minimal order residue 7 109483493 66566910
+real bin minimal order residue 13 83882868 138381167
+p modulo forged d 1528801
+L12 5 4
+L12 7 6
+L12 13 12
+L12 exact mass 1/2 false reported mass 1/3
+order support PASS 10701600 258367201 254800 1
+order support PASS 10299960 62658091 95370 1
+order support PASS 10225800 192245041 340860 1
+order support PASS 10225800 47720401 3408600 1
+order support PASS 10867500 37384201 217350 1
+order support PASS 10909800 25456201 606100 1
+cutoff sieve passed, verified bins: 6

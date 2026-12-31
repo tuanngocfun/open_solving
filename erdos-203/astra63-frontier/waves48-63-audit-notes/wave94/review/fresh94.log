@@ -1,0 +1,197 @@
+{
+  "cli_probes": {
+    "blank_internal": {
+      "exit": 1,
+      "report": {
+        "all_passed": false,
+        "code": "E_TSV_INTERNAL_BLANK_ROW",
+        "detail": "Blank row at line 3",
+        "status": "FAIL"
+      }
+    },
+    "duplicate_period": {
+      "exit": 1,
+      "report": {
+        "all_passed": false,
+        "code": "E_TSV_PERIOD_NOT_ASCENDING",
+        "status": "FAIL"
+      }
+    },
+    "mixed_mode": {
+      "exit": 2
+    },
+    "noncanonical_int": {
+      "exit": 1,
+      "report": {
+        "all_passed": false,
+        "code": "E_TSV_NONCANONICAL_INT",
+        "detail": "Row 2 col modulus invalid '0455'",
+        "status": "FAIL"
+      }
+    },
+    "off_cohort_unit_GCD_L1": {
+      "exit": 0,
+      "report": {
+        "all_passed": true,
+        "pinned_commit_sha": "fe59da3d0836d8d05afc8f00c5b501afa9192b65",
+        "scope": "JOINT_GCD_REPLAY_ONLY_NOT_FULL_CERTIFICATION",
+        "status": "PASS",
+        "verified_periods": [
+          1
+        ]
+      }
+    },
+    "out_of_order_periods": {
+      "exit": 1,
+      "report": {
+        "all_passed": false,
+        "code": "E_TSV_PERIOD_NOT_ASCENDING",
+        "status": "FAIL"
+      }
+    },
+    "oversized_decimal": {
+      "exit": 1,
+      "report": {
+        "stderr_tail": [
+          "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 4500 digits; use sys.set_int_max_str_digits() to increase the limit"
+        ]
+      }
+    },
+    "reversed_bases": {
+      "exit": 1,
+      "report": {
+        "all_passed": false,
+        "code": "E_TSV_ORDER_OR_PAIR_ERROR",
+        "status": "FAIL"
+      }
+    },
+    "valid_L12_only": {
+      "exit": 0,
+      "report": {
+        "all_passed": true,
+        "pinned_commit_sha": "fe59da3d0836d8d05afc8f00c5b501afa9192b65",
+        "scope": "JOINT_GCD_REPLAY_ONLY_NOT_FULL_CERTIFICATION",
+        "status": "PASS",
+        "verified_periods": [
+          12
+        ]
+      }
+    },
+    "wrong_GCD": {
+      "exit": 1,
+      "report": {
+        "all_passed": false,
+        "code": "E_GCD_CLAIMED_MISMATCH",
+        "detail": "Claimed 5 != exact 455",
+        "status": "FAIL"
+      }
+    },
+    "wrong_modulus": {
+      "exit": 1,
+      "report": {
+        "all_passed": false,
+        "code": "E_TSV_MODULUS_OR_GCD_MISMATCH",
+        "status": "FAIL"
+      }
+    }
+  },
+  "dual_gcd": 128,
+  "native_GMP": true,
+  "repeated_prime_power_cases": 10,
+  "residual_probes": {
+    "accepted_wrong_total_despite_real_mass": {
+      "code": "OK",
+      "detail": "Residual cofactor and bound verified < 1",
+      "metrics": {
+        "margin": "3666659/3999996",
+        "period_L": 12,
+        "residual": "1/12",
+        "total_bound": "333337/3999996"
+      },
+      "ok": true
+    },
+    "arbitrary_residual": {
+      "code": "OK",
+      "detail": "Residual cofactor and bound verified < 1",
+      "metrics": {
+        "margin": "3666659/3999996",
+        "period_L": 12,
+        "residual": "1/12",
+        "total_bound": "333337/3999996"
+      },
+      "ok": true
+    },
+    "correct": {
+      "code": "OK",
+      "detail": "Residual cofactor and bound verified < 1",
+      "metrics": {
+        "margin": "1/2",
+        "period_L": 12,
+        "residual": "1/4",
+        "total_bound": "1/2"
+      },
+      "ok": true
+    },
+    "empty_bins_rejected": {
+      "code": "E_INVALID_FRACTION",
+      "detail": "Require strictly positive rationals",
+      "metrics": {},
+      "ok": false
+    },
+    "incomplete_bins_rejected": {
+      "code": "E_BIN_PRODUCT_NE_RESIDUAL",
+      "detail": "prod(h_d)=7 != R=91",
+      "metrics": {},
+      "ok": false
+    },
+    "known_mass_forged": {
+      "code": "OK",
+      "detail": "Residual cofactor and bound verified < 1",
+      "metrics": {
+        "margin": "2999993/3999996",
+        "period_L": 12,
+        "residual": "1/4",
+        "total_bound": "1000003/3999996"
+      },
+      "ok": true
+    },
+    "wrong_order_and_count": {
+      "code": "OK",
+      "detail": "Residual cofactor and bound verified < 1",
+      "metrics": {
+        "margin": "2/3",
+        "period_L": 12,
+        "residual": "1/12",
+        "total_bound": "1/3"
+      },
+      "ok": true
+    },
+    "wrong_order_only": {
+      "code": "OK",
+      "detail": "Residual cofactor and bound verified < 1",
+      "metrics": {
+        "margin": "5/12",
+        "period_L": 12,
+        "residual": "1/3",
+        "total_bound": "7/12"
+      },
+      "ok": true
+    },
+    "wrong_prime_count": {
+      "code": "OK",
+      "detail": "Residual cofactor and bound verified < 1",
+      "metrics": {
+        "margin": "3666659/3999996",
+        "period_L": 12,
+        "residual": "1/12",
+        "total_bound": "333337/3999996"
+      },
+      "ok": true
+    }
+  },
+  "zero_tail_complete": 70,
+  "zero_tail_duplicate_rejected": 70,
+  "zero_tail_empty_unit_rejected": 58,
+  "zero_tail_incomplete_rejected": 38,
+  "zero_tail_mass_mutation_rejected": 70
+}

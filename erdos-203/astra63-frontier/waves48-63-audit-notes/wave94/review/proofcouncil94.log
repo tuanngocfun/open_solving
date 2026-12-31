@@ -1,0 +1,8 @@
+small exact support oracle 76752 checks, 31 accepted, 14 composite/power positives
+real exact prime/order/cutoff/capacity 10701600 258367201 254800
+real exact prime/order/cutoff/capacity 10299960 62658091 95370
+real exact prime/order/cutoff/capacity 10225800 192245041 340860
+real exact prime/order/cutoff/capacity 10225800 47720401 3408600
+real exact prime/order/cutoff/capacity 10867500 37384201 217350
+real exact prime/order/cutoff/capacity 10909800 25456201 606100
+PASS six bins scope only
