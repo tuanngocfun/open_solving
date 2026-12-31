@@ -1,0 +1,74 @@
+{
+  "checks": {
+    "child_w99_cdcl_rup_solver.py": true,
+    "child_w99_compact_amo_binder.py": true,
+    "child_w99_decoupled_cegar_harness.py": false,
+    "child_w99_issue4_qr_circulant_theorem.py": true,
+    "child_w99_jtree_overlap_dp.py": true,
+    "child_w99_m1_arithmetic_freeze.py": true,
+    "child_w99_redteam_and_manifest.py": true,
+    "child_w99_rup_lrat_checker.py": true,
+    "cpp17_compile_zero_warnings": true,
+    "dual_checker_edge_parity": true,
+    "post_run_zero_pycache": true,
+    "static_hygiene_ast_0_0_0": true
+  },
+  "details": {
+    "dual_checker_edge_parity": "17/17",
+    "hygiene_errors": [],
+    "w99_cdcl_rup_solver.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w99_compact_amo_binder.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w99_decoupled_cegar_harness.py": {
+      "rc": 1,
+      "status": "ERROR",
+      "stderr": "Traceback (most recent call last):\n  File \"/tmp/w99/incoming/w99_decoupled_cegar_harness.py\", line 21, in <module>\n    from ortools.sat.python import cp_model\nModuleNotFoundError: No module named 'ort"
+    },
+    "w99_issue4_qr_circulant_theorem.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w99_jtree_overlap_dp.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w99_m1_arithmetic_freeze.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w99_redteam_and_manifest.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w99_rup_lrat_checker.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    }
+  },
+  "governance": {
+    "L55440_excluded": false,
+    "L65520_excluded": false,
+    "batch_1b": "NOT_EXECUTED",
+    "erdos_203_status": "OPEN",
+    "frontier": "160/557 (397 OPEN)",
+    "issues_3_4": "OPEN",
+    "pr_2": "DRAFT/HOLD"
+  },
+  "mode": "-BO",
+  "module": "test_w99_master_regression.py",
+  "passed_checks": 11,
+  "status": "FAIL",
+  "total_checks": 12
+}
