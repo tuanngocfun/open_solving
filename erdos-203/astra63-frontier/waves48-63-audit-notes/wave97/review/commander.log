@@ -1,0 +1,650 @@
+{
+  "count_recurrence_n0_512": 3078,
+  "projection": {
+    "2": {
+      "combined_assignments": 21847,
+      "primary_assignments": 511
+    },
+    "3": {
+      "combined_assignments": 2991,
+      "primary_assignments": 511
+    },
+    "4": {
+      "combined_assignments": 1887,
+      "primary_assignments": 511
+    },
+    "5": {
+      "combined_assignments": 1727,
+      "primary_assignments": 511
+    },
+    "6": {
+      "combined_assignments": 1407,
+      "primary_assignments": 511
+    },
+    "8": {
+      "combined_assignments": 511,
+      "primary_assignments": 511
+    },
+    "binary": {
+      "combined_assignments": 3947,
+      "primary_assignments": 511
+    }
+  },
+  "rows": {
+    "55440": {
+      "actual_trace_final": {
+        "n": 144,
+        "primary": 5189,
+        "schemes": {
+          "binary": {
+            "clauses": 39068,
+            "input_caps": true,
+            "remaining_clause_cap": 160932,
+            "vars": 5563
+          },
+          "commander2": {
+            "clauses": 15436,
+            "input_caps": true,
+            "remaining_clause_cap": 184564,
+            "vars": 10268
+          },
+          "commander3": {
+            "clauses": 15433,
+            "input_caps": true,
+            "remaining_clause_cap": 184567,
+            "vars": 7758
+          },
+          "commander4": {
+            "clauses": 17050,
+            "input_caps": true,
+            "remaining_clause_cap": 182950,
+            "vars": 6899
+          },
+          "commander5": {
+            "clauses": 19122,
+            "input_caps": true,
+            "remaining_clause_cap": 180878,
+            "vars": 6481
+          },
+          "commander6": {
+            "clauses": 21249,
+            "input_caps": true,
+            "remaining_clause_cap": 178751,
+            "vars": 6216
+          },
+          "commander8": {
+            "clauses": 25929,
+            "input_caps": true,
+            "remaining_clause_cap": 174071,
+            "vars": 5946
+          },
+          "pairwise": {
+            "clauses": 305791,
+            "input_caps": false,
+            "remaining_clause_cap": -105791,
+            "vars": 5189
+          },
+          "sequential": {
+            "clauses": 15491,
+            "input_caps": true,
+            "remaining_clause_cap": 184509,
+            "vars": 10323
+          }
+        }
+      },
+      "complete_pool_size": 55,
+      "deterministic_seeds": [
+        {
+          "n": 400,
+          "primary": 11165,
+          "schemes": {
+            "binary": {
+              "clauses": 96654,
+              "input_caps": true,
+              "remaining_clause_cap": 103346,
+              "vars": 11575
+            },
+            "commander2": {
+              "clauses": 33620,
+              "input_caps": false,
+              "remaining_clause_cap": 166380,
+              "vars": 22220
+            },
+            "commander3": {
+              "clauses": 33614,
+              "input_caps": true,
+              "remaining_clause_cap": 166386,
+              "vars": 16730
+            },
+            "commander4": {
+              "clauses": 37232,
+              "input_caps": true,
+              "remaining_clause_cap": 162768,
+              "vars": 14885
+            },
+            "commander5": {
+              "clauses": 41750,
+              "input_caps": true,
+              "remaining_clause_cap": 158250,
+              "vars": 13957
+            },
+            "commander6": {
+              "clauses": 46670,
+              "input_caps": true,
+              "remaining_clause_cap": 153330,
+              "vars": 13403
+            },
+            "commander8": {
+              "clauses": 56740,
+              "input_caps": true,
+              "remaining_clause_cap": 143260,
+              "vars": 12759
+            },
+            "pairwise": {
+              "clauses": 1667868,
+              "input_caps": false,
+              "remaining_clause_cap": -1467868,
+              "vars": 11165
+            },
+            "sequential": {
+              "clauses": 33675,
+              "input_caps": false,
+              "remaining_clause_cap": 166325,
+              "vars": 22275
+            }
+          }
+        },
+        {
+          "n": 500,
+          "primary": 13089,
+          "schemes": {
+            "binary": {
+              "clauses": 114713,
+              "input_caps": true,
+              "remaining_clause_cap": 85287,
+              "vars": 13502
+            },
+            "commander2": {
+              "clauses": 39492,
+              "input_caps": false,
+              "remaining_clause_cap": 160508,
+              "vars": 26068
+            },
+            "commander3": {
+              "clauses": 39484,
+              "input_caps": true,
+              "remaining_clause_cap": 160516,
+              "vars": 19606
+            },
+            "commander4": {
+              "clauses": 43751,
+              "input_caps": true,
+              "remaining_clause_cap": 156249,
+              "vars": 17449
+            },
+            "commander5": {
+              "clauses": 49050,
+              "input_caps": true,
+              "remaining_clause_cap": 150950,
+              "vars": 16355
+            },
+            "commander6": {
+              "clauses": 54833,
+              "input_caps": true,
+              "remaining_clause_cap": 145167,
+              "vars": 15715
+            },
+            "commander8": {
+              "clauses": 66776,
+              "input_caps": true,
+              "remaining_clause_cap": 133224,
+              "vars": 14954
+            },
+            "pairwise": {
+              "clauses": 2384843,
+              "input_caps": false,
+              "remaining_clause_cap": -2184843,
+              "vars": 13089
+            },
+            "sequential": {
+              "clauses": 39547,
+              "input_caps": false,
+              "remaining_clause_cap": 160453,
+              "vars": 26123
+            }
+          }
+        }
+      ],
+      "trace_plus_seeded_extension": [
+        {
+          "n": 400,
+          "primary": 11175,
+          "schemes": {
+            "binary": {
+              "clauses": 96748,
+              "input_caps": true,
+              "remaining_clause_cap": 103252,
+              "vars": 11585
+            },
+            "commander2": {
+              "clauses": 33650,
+              "input_caps": false,
+              "remaining_clause_cap": 166350,
+              "vars": 22240
+            },
+            "commander3": {
+              "clauses": 33642,
+              "input_caps": true,
+              "remaining_clause_cap": 166358,
+              "vars": 16742
+            },
+            "commander4": {
+              "clauses": 37266,
+              "input_caps": true,
+              "remaining_clause_cap": 162734,
+              "vars": 14897
+            },
+            "commander5": {
+              "clauses": 41784,
+              "input_caps": true,
+              "remaining_clause_cap": 158216,
+              "vars": 13971
+            },
+            "commander6": {
+              "clauses": 46702,
+              "input_caps": true,
+              "remaining_clause_cap": 153298,
+              "vars": 13418
+            },
+            "commander8": {
+              "clauses": 56800,
+              "input_caps": true,
+              "remaining_clause_cap": 143200,
+              "vars": 12775
+            },
+            "pairwise": {
+              "clauses": 1672426,
+              "input_caps": false,
+              "remaining_clause_cap": -1472426,
+              "vars": 11175
+            },
+            "sequential": {
+              "clauses": 33705,
+              "input_caps": false,
+              "remaining_clause_cap": 166295,
+              "vars": 22295
+            }
+          }
+        },
+        {
+          "n": 500,
+          "primary": 13088,
+          "schemes": {
+            "binary": {
+              "clauses": 114693,
+              "input_caps": true,
+              "remaining_clause_cap": 85307,
+              "vars": 13501
+            },
+            "commander2": {
+              "clauses": 39489,
+              "input_caps": false,
+              "remaining_clause_cap": 160511,
+              "vars": 26066
+            },
+            "commander3": {
+              "clauses": 39480,
+              "input_caps": true,
+              "remaining_clause_cap": 160520,
+              "vars": 19606
+            },
+            "commander4": {
+              "clauses": 43746,
+              "input_caps": true,
+              "remaining_clause_cap": 156254,
+              "vars": 17447
+            },
+            "commander5": {
+              "clauses": 49038,
+              "input_caps": true,
+              "remaining_clause_cap": 150962,
+              "vars": 16359
+            },
+            "commander6": {
+              "clauses": 54829,
+              "input_caps": true,
+              "remaining_clause_cap": 145171,
+              "vars": 15711
+            },
+            "commander8": {
+              "clauses": 66770,
+              "input_caps": true,
+              "remaining_clause_cap": 133230,
+              "vars": 14951
+            },
+            "pairwise": {
+              "clauses": 2386391,
+              "input_caps": false,
+              "remaining_clause_cap": -2186391,
+              "vars": 13088
+            },
+            "sequential": {
+              "clauses": 39544,
+              "input_caps": false,
+              "remaining_clause_cap": 160456,
+              "vars": 26121
+            }
+          }
+        }
+      ]
+    },
+    "65520": {
+      "actual_trace_final": {
+        "n": 145,
+        "primary": 5244,
+        "schemes": {
+          "binary": {
+            "clauses": 38982,
+            "input_caps": true,
+            "remaining_clause_cap": 161018,
+            "vars": 5624
+          },
+          "commander2": {
+            "clauses": 15597,
+            "input_caps": true,
+            "remaining_clause_cap": 184403,
+            "vars": 10376
+          },
+          "commander3": {
+            "clauses": 15594,
+            "input_caps": true,
+            "remaining_clause_cap": 184406,
+            "vars": 7839
+          },
+          "commander4": {
+            "clauses": 17233,
+            "input_caps": true,
+            "remaining_clause_cap": 182767,
+            "vars": 6977
+          },
+          "commander5": {
+            "clauses": 19309,
+            "input_caps": true,
+            "remaining_clause_cap": 180691,
+            "vars": 6549
+          },
+          "commander6": {
+            "clauses": 21483,
+            "input_caps": true,
+            "remaining_clause_cap": 178517,
+            "vars": 6282
+          },
+          "commander8": {
+            "clauses": 26188,
+            "input_caps": true,
+            "remaining_clause_cap": 173812,
+            "vars": 6010
+          },
+          "pairwise": {
+            "clauses": 302593,
+            "input_caps": false,
+            "remaining_clause_cap": -102593,
+            "vars": 5244
+          },
+          "sequential": {
+            "clauses": 15653,
+            "input_caps": true,
+            "remaining_clause_cap": 184347,
+            "vars": 10432
+          }
+        }
+      },
+      "complete_pool_size": 56,
+      "deterministic_seeds": [
+        {
+          "n": 400,
+          "primary": 11068,
+          "schemes": {
+            "binary": {
+              "clauses": 95308,
+              "input_caps": true,
+              "remaining_clause_cap": 104692,
+              "vars": 11486
+            },
+            "commander2": {
+              "clauses": 33324,
+              "input_caps": false,
+              "remaining_clause_cap": 166676,
+              "vars": 22024
+            },
+            "commander3": {
+              "clauses": 33317,
+              "input_caps": true,
+              "remaining_clause_cap": 166683,
+              "vars": 16583
+            },
+            "commander4": {
+              "clauses": 36900,
+              "input_caps": true,
+              "remaining_clause_cap": 163100,
+              "vars": 14754
+            },
+            "commander5": {
+              "clauses": 41372,
+              "input_caps": true,
+              "remaining_clause_cap": 158628,
+              "vars": 13835
+            },
+            "commander6": {
+              "clauses": 46247,
+              "input_caps": true,
+              "remaining_clause_cap": 153753,
+              "vars": 13284
+            },
+            "commander8": {
+              "clauses": 56212,
+              "input_caps": true,
+              "remaining_clause_cap": 143788,
+              "vars": 12653
+            },
+            "pairwise": {
+              "clauses": 1613737,
+              "input_caps": false,
+              "remaining_clause_cap": -1413737,
+              "vars": 11068
+            },
+            "sequential": {
+              "clauses": 33380,
+              "input_caps": false,
+              "remaining_clause_cap": 166620,
+              "vars": 22080
+            }
+          }
+        },
+        {
+          "n": 500,
+          "primary": 12850,
+          "schemes": {
+            "binary": {
+              "clauses": 111540,
+              "input_caps": true,
+              "remaining_clause_cap": 88460,
+              "vars": 13269
+            },
+            "commander2": {
+              "clauses": 38770,
+              "input_caps": false,
+              "remaining_clause_cap": 161230,
+              "vars": 25588
+            },
+            "commander3": {
+              "clauses": 38761,
+              "input_caps": true,
+              "remaining_clause_cap": 161239,
+              "vars": 19245
+            },
+            "commander4": {
+              "clauses": 42941,
+              "input_caps": true,
+              "remaining_clause_cap": 157059,
+              "vars": 17127
+            },
+            "commander5": {
+              "clauses": 48143,
+              "input_caps": true,
+              "remaining_clause_cap": 151857,
+              "vars": 16058
+            },
+            "commander6": {
+              "clauses": 53806,
+              "input_caps": true,
+              "remaining_clause_cap": 146194,
+              "vars": 15429
+            },
+            "commander8": {
+              "clauses": 65524,
+              "input_caps": true,
+              "remaining_clause_cap": 134476,
+              "vars": 14680
+            },
+            "pairwise": {
+              "clauses": 2277204,
+              "input_caps": false,
+              "remaining_clause_cap": -2077204,
+              "vars": 12850
+            },
+            "sequential": {
+              "clauses": 38826,
+              "input_caps": false,
+              "remaining_clause_cap": 161174,
+              "vars": 25644
+            }
+          }
+        }
+      ],
+      "trace_plus_seeded_extension": [
+        {
+          "n": 400,
+          "primary": 11057,
+          "schemes": {
+            "binary": {
+              "clauses": 94926,
+              "input_caps": true,
+              "remaining_clause_cap": 105074,
+              "vars": 11474
+            },
+            "commander2": {
+              "clauses": 33291,
+              "input_caps": false,
+              "remaining_clause_cap": 166709,
+              "vars": 22002
+            },
+            "commander3": {
+              "clauses": 33284,
+              "input_caps": true,
+              "remaining_clause_cap": 166716,
+              "vars": 16563
+            },
+            "commander4": {
+              "clauses": 36869,
+              "input_caps": true,
+              "remaining_clause_cap": 163131,
+              "vars": 14737
+            },
+            "commander5": {
+              "clauses": 41344,
+              "input_caps": true,
+              "remaining_clause_cap": 158656,
+              "vars": 13820
+            },
+            "commander6": {
+              "clauses": 46198,
+              "input_caps": true,
+              "remaining_clause_cap": 153802,
+              "vars": 13272
+            },
+            "commander8": {
+              "clauses": 56180,
+              "input_caps": true,
+              "remaining_clause_cap": 143820,
+              "vars": 12638
+            },
+            "pairwise": {
+              "clauses": 1608544,
+              "input_caps": false,
+              "remaining_clause_cap": -1408544,
+              "vars": 11057
+            },
+            "sequential": {
+              "clauses": 33347,
+              "input_caps": false,
+              "remaining_clause_cap": 166653,
+              "vars": 22058
+            }
+          }
+        },
+        {
+          "n": 500,
+          "primary": 12885,
+          "schemes": {
+            "binary": {
+              "clauses": 112126,
+              "input_caps": true,
+              "remaining_clause_cap": 87874,
+              "vars": 13305
+            },
+            "commander2": {
+              "clauses": 38875,
+              "input_caps": false,
+              "remaining_clause_cap": 161125,
+              "vars": 25658
+            },
+            "commander3": {
+              "clauses": 38865,
+              "input_caps": true,
+              "remaining_clause_cap": 161135,
+              "vars": 19299
+            },
+            "commander4": {
+              "clauses": 43062,
+              "input_caps": true,
+              "remaining_clause_cap": 156938,
+              "vars": 17174
+            },
+            "commander5": {
+              "clauses": 48283,
+              "input_caps": true,
+              "remaining_clause_cap": 151717,
+              "vars": 16097
+            },
+            "commander6": {
+              "clauses": 53963,
+              "input_caps": true,
+              "remaining_clause_cap": 146037,
+              "vars": 15465
+            },
+            "commander8": {
+              "clauses": 65707,
+              "input_caps": true,
+              "remaining_clause_cap": 134293,
+              "vars": 14723
+            },
+            "pairwise": {
+              "clauses": 2292607,
+              "input_caps": false,
+              "remaining_clause_cap": -2092607,
+              "vars": 12885
+            },
+            "sequential": {
+              "clauses": 38931,
+              "input_caps": false,
+              "remaining_clause_cap": 161069,
+              "vars": 25714
+            }
+          }
+        }
+      ]
+    }
+  },
+  "status": "SCOPED_PASS"
+}

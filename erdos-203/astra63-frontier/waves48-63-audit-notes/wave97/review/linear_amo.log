@@ -1,0 +1,605 @@
+{
+  "deterministic_seed_sizes": {
+    "55440": [
+      {
+        "encodings": {
+          "binary": {
+            "aux": 266,
+            "clauses": 6956,
+            "remaining_clause_budget": 193044,
+            "vars": 1665,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 335,
+            "clauses": 6334,
+            "remaining_clause_budget": 193666,
+            "vars": 1734,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 1341,
+            "clauses": 4005,
+            "remaining_clause_budget": 195995,
+            "vars": 2740,
+            "within_input_caps": true
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 18367,
+            "remaining_clause_budget": 181633,
+            "vars": 1399,
+            "within_input_caps": true
+          },
+          "sequential": {
+            "aux": 1344,
+            "clauses": 4007,
+            "remaining_clause_budget": 195993,
+            "vars": 2743,
+            "within_input_caps": true
+          }
+        },
+        "original_vars": 1399,
+        "point_count": 30
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 349,
+            "clauses": 30458,
+            "remaining_clause_budget": 169542,
+            "vars": 4788,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 1097,
+            "clauses": 21328,
+            "remaining_clause_budget": 178672,
+            "vars": 5536,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 4381,
+            "clauses": 13215,
+            "remaining_clause_budget": 186785,
+            "vars": 8820,
+            "within_input_caps": true
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 218354,
+            "remaining_clause_budget": -18354,
+            "vars": 4439,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 4384,
+            "clauses": 13217,
+            "remaining_clause_budget": 186783,
+            "vars": 8823,
+            "within_input_caps": true
+          }
+        },
+        "original_vars": 4439,
+        "point_count": 120
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 408,
+            "clauses": 88379,
+            "remaining_clause_budget": 111621,
+            "vars": 10703,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 2561,
+            "clauses": 50108,
+            "remaining_clause_budget": 149892,
+            "vars": 12856,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 10237,
+            "clauses": 31021,
+            "remaining_clause_budget": 168979,
+            "vars": 20532,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 1391082,
+            "remaining_clause_budget": -1191082,
+            "vars": 10295,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 10240,
+            "clauses": 31023,
+            "remaining_clause_budget": 168977,
+            "vars": 20535,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 10295,
+        "point_count": 358
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 410,
+            "clauses": 96654,
+            "remaining_clause_budget": 103346,
+            "vars": 11575,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 2777,
+            "clauses": 54368,
+            "remaining_clause_budget": 145632,
+            "vars": 13942,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 11107,
+            "clauses": 33673,
+            "remaining_clause_budget": 166327,
+            "vars": 22272,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 1667868,
+            "remaining_clause_budget": -1467868,
+            "vars": 11165,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 11110,
+            "clauses": 33675,
+            "remaining_clause_budget": 166325,
+            "vars": 22275,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 11165,
+        "point_count": 400
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 422,
+            "clauses": 135461,
+            "remaining_clause_budget": 64539,
+            "vars": 15254,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 3689,
+            "clauses": 72465,
+            "remaining_clause_budget": 127535,
+            "vars": 18521,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 14774,
+            "clauses": 44874,
+            "remaining_clause_budget": 155126,
+            "vars": 29606,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 3171130,
+            "remaining_clause_budget": -2971130,
+            "vars": 14832,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 14777,
+            "clauses": 44876,
+            "remaining_clause_budget": 155124,
+            "vars": 29609,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 14832,
+        "point_count": 600
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 432,
+            "clauses": 169858,
+            "remaining_clause_budget": 30142,
+            "vars": 18282,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 4447,
+            "clauses": 87395,
+            "remaining_clause_budget": 112605,
+            "vars": 22297,
+            "within_input_caps": false
+          },
+          "hybrid": {
+            "aux": 17792,
+            "clauses": 54128,
+            "remaining_clause_budget": 145872,
+            "vars": 35642,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 4878913,
+            "remaining_clause_budget": -4678913,
+            "vars": 17850,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 17795,
+            "clauses": 54130,
+            "remaining_clause_budget": 145870,
+            "vars": 35645,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 17850,
+        "point_count": 800
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 434,
+            "clauses": 196951,
+            "remaining_clause_budget": 3049,
+            "vars": 20903,
+            "within_input_caps": false
+          },
+          "block8": {
+            "aux": 5107,
+            "clauses": 100347,
+            "remaining_clause_budget": 99653,
+            "vars": 25576,
+            "within_input_caps": false
+          },
+          "hybrid": {
+            "aux": 20411,
+            "clauses": 62185,
+            "remaining_clause_budget": 137815,
+            "vars": 40880,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 6738288,
+            "remaining_clause_budget": -6538288,
+            "vars": 20469,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 20414,
+            "clauses": 62187,
+            "remaining_clause_budget": 137813,
+            "vars": 40883,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 20469,
+        "point_count": 1000
+      }
+    ],
+    "65520": [
+      {
+        "encodings": {
+          "binary": {
+            "aux": 271,
+            "clauses": 7087,
+            "remaining_clause_budget": 192913,
+            "vars": 1697,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 342,
+            "clauses": 6467,
+            "remaining_clause_budget": 193533,
+            "vars": 1768,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 1367,
+            "clauses": 4082,
+            "remaining_clause_budget": 195918,
+            "vars": 2793,
+            "within_input_caps": true
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 18657,
+            "remaining_clause_budget": 181343,
+            "vars": 1426,
+            "within_input_caps": true
+          },
+          "sequential": {
+            "aux": 1370,
+            "clauses": 4084,
+            "remaining_clause_budget": 195916,
+            "vars": 2796,
+            "within_input_caps": true
+          }
+        },
+        "original_vars": 1426,
+        "point_count": 30
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 359,
+            "clauses": 31227,
+            "remaining_clause_budget": 168773,
+            "vars": 4902,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 1122,
+            "clauses": 21804,
+            "remaining_clause_budget": 178196,
+            "vars": 5665,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 4484,
+            "clauses": 13523,
+            "remaining_clause_budget": 186477,
+            "vars": 9027,
+            "within_input_caps": true
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 220715,
+            "remaining_clause_budget": -20715,
+            "vars": 4543,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 4487,
+            "clauses": 13525,
+            "remaining_clause_budget": 186475,
+            "vars": 9030,
+            "within_input_caps": true
+          }
+        },
+        "original_vars": 4543,
+        "point_count": 120
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 416,
+            "clauses": 87357,
+            "remaining_clause_budget": 112643,
+            "vars": 10648,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 2550,
+            "clauses": 49786,
+            "remaining_clause_budget": 150214,
+            "vars": 12782,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 10173,
+            "clauses": 30828,
+            "remaining_clause_budget": 169172,
+            "vars": 20405,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 1349818,
+            "remaining_clause_budget": -1149818,
+            "vars": 10232,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 10176,
+            "clauses": 30830,
+            "remaining_clause_budget": 169170,
+            "vars": 20408,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 10232,
+        "point_count": 358
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 418,
+            "clauses": 95308,
+            "remaining_clause_budget": 104692,
+            "vars": 11486,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 2758,
+            "clauses": 53861,
+            "remaining_clause_budget": 146139,
+            "vars": 13826,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 11009,
+            "clauses": 33378,
+            "remaining_clause_budget": 166622,
+            "vars": 22077,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 1613737,
+            "remaining_clause_budget": -1413737,
+            "vars": 11068,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 11012,
+            "clauses": 33380,
+            "remaining_clause_budget": 166620,
+            "vars": 22080,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 11068,
+        "point_count": 400
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 429,
+            "clauses": 130934,
+            "remaining_clause_budget": 69066,
+            "vars": 14883,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 3604,
+            "clauses": 70616,
+            "remaining_clause_budget": 129384,
+            "vars": 18058,
+            "within_input_caps": true
+          },
+          "hybrid": {
+            "aux": 14395,
+            "clauses": 43736,
+            "remaining_clause_budget": 156264,
+            "vars": 28849,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 3002789,
+            "remaining_clause_budget": -2802789,
+            "vars": 14454,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 14398,
+            "clauses": 43738,
+            "remaining_clause_budget": 156262,
+            "vars": 28852,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 14454,
+        "point_count": 600
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 438,
+            "clauses": 163823,
+            "remaining_clause_budget": 36177,
+            "vars": 17814,
+            "within_input_caps": true
+          },
+          "block8": {
+            "aux": 4338,
+            "clauses": 85062,
+            "remaining_clause_budget": 114938,
+            "vars": 21714,
+            "within_input_caps": false
+          },
+          "hybrid": {
+            "aux": 17317,
+            "clauses": 52702,
+            "remaining_clause_budget": 147298,
+            "vars": 34693,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 4653844,
+            "remaining_clause_budget": -4453844,
+            "vars": 17376,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 17320,
+            "clauses": 52704,
+            "remaining_clause_budget": 147296,
+            "vars": 34696,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 17376,
+        "point_count": 800
+      },
+      {
+        "encodings": {
+          "binary": {
+            "aux": 439,
+            "clauses": 188958,
+            "remaining_clause_budget": 11042,
+            "vars": 20289,
+            "within_input_caps": false
+          },
+          "block8": {
+            "aux": 4950,
+            "clauses": 97306,
+            "remaining_clause_budget": 102694,
+            "vars": 24800,
+            "within_input_caps": false
+          },
+          "hybrid": {
+            "aux": 19791,
+            "clauses": 60324,
+            "remaining_clause_budget": 139676,
+            "vars": 39641,
+            "within_input_caps": false
+          },
+          "pairwise": {
+            "aux": 0,
+            "clauses": 6438432,
+            "remaining_clause_budget": -6238432,
+            "vars": 19850,
+            "within_input_caps": false
+          },
+          "sequential": {
+            "aux": 19794,
+            "clauses": 60326,
+            "remaining_clause_budget": 139674,
+            "vars": 39644,
+            "within_input_caps": false
+          }
+        },
+        "original_vars": 19850,
+        "point_count": 1000
+      }
+    ]
+  },
+  "exhaustive": {
+    "binary": {
+      "combined_assignments": 3947,
+      "inputs": 511
+    },
+    "block3": {
+      "combined_assignments": 13199,
+      "inputs": 511
+    },
+    "block8": {
+      "combined_assignments": 61951,
+      "inputs": 8191
+    },
+    "hybrid": {
+      "combined_assignments": 43071,
+      "inputs": 511
+    },
+    "sequential": {
+      "combined_assignments": 43691,
+      "inputs": 511
+    }
+  },
+  "status": "PASS"
+}
