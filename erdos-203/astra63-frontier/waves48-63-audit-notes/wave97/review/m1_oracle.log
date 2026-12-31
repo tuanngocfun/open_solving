@@ -1,0 +1,157 @@
+{
+  "12": {
+    "actual_equal_to_cpp_oracle": true,
+    "declared_metadata_consistency": {
+      "density_sum_status": {
+        "code": "",
+        "rejected": false
+      },
+      "dual_route_equal": {
+        "code": "",
+        "rejected": false
+      },
+      "g_sha256": {
+        "code": "",
+        "rejected": false
+      },
+      "gcd_bit_length": {
+        "code": "W97_ERR_EXP4_GCD_BITLEN_MISMATCH",
+        "rejected": true
+      },
+      "prime_count": {
+        "code": "",
+        "rejected": false
+      },
+      "primes": {
+        "code": "W97_ERR_EXP4_PRIMES_LIST_MISMATCH",
+        "rejected": true
+      },
+      "sum_inv_lcm": {
+        "code": "W97_ERR_EXP4_RATIONAL_SUM_MISMATCH",
+        "rejected": true
+      },
+      "table_sha256": {
+        "code": "W97_ERR_EXP4_TABLE_SHA256_MISMATCH",
+        "rejected": true
+      }
+    },
+    "density_sum_status": "receipt_only",
+    "dual_route_equal": true,
+    "g_digits": 3,
+    "g_sha256": "f626051bc94422f26f4b774a2bca105e122df36a2f32f51bd7ee470daa620b0b",
+    "gcd_bit_length": 9,
+    "max_prime": 13,
+    "max_valuation": 1,
+    "period": 12,
+    "prime_count": 3,
+    "sum_inv_lcm": "1/2",
+    "sum_inv_pm1": "1/2",
+    "table_sha256": "76212ea443c2a9cc3b49fa636eb6ef048cd0ec4846217248df393d6fcbd546b9",
+    "w96_digest_match": true
+  },
+  "55440": {
+    "actual_equal_to_cpp_oracle": true,
+    "declared_metadata_consistency": {
+      "density_sum_status": {
+        "code": "",
+        "rejected": false
+      },
+      "dual_route_equal": {
+        "code": "",
+        "rejected": false
+      },
+      "g_sha256": {
+        "code": "",
+        "rejected": false
+      },
+      "gcd_bit_length": {
+        "code": "W97_ERR_EXP4_GCD_BITLEN_MISMATCH",
+        "rejected": true
+      },
+      "prime_count": {
+        "code": "",
+        "rejected": false
+      },
+      "primes": {
+        "code": "W97_ERR_EXP4_PRIMES_LIST_MISMATCH",
+        "rejected": true
+      },
+      "sum_inv_lcm": {
+        "code": "W97_ERR_EXP4_RATIONAL_SUM_MISMATCH",
+        "rejected": true
+      },
+      "table_sha256": {
+        "code": "W97_ERR_EXP4_TABLE_SHA256_MISMATCH",
+        "rejected": true
+      }
+    },
+    "density_sum_status": "receipt_only",
+    "dual_route_equal": true,
+    "g_digits": 148,
+    "g_sha256": "e358033c71607b7419f6065c76befdd07de5cfc983081ed8db8a18a02b54e7ff",
+    "gcd_bit_length": 489,
+    "max_prime": 332641,
+    "max_valuation": 2,
+    "period": 55440,
+    "prime_count": 55,
+    "sum_inv_lcm": "21493/18480",
+    "sum_inv_pm1": "281857/266112",
+    "table_sha256": "609ed2b61fcc4a6298cc12381645b13a5c20861666e1960aa0bce2d9606ee1bb",
+    "w96_digest_match": true
+  },
+  "65520": {
+    "actual_equal_to_cpp_oracle": true,
+    "declared_metadata_consistency": {
+      "density_sum_status": {
+        "code": "",
+        "rejected": false
+      },
+      "dual_route_equal": {
+        "code": "",
+        "rejected": false
+      },
+      "g_sha256": {
+        "code": "",
+        "rejected": false
+      },
+      "gcd_bit_length": {
+        "code": "W97_ERR_EXP4_GCD_BITLEN_MISMATCH",
+        "rejected": true
+      },
+      "prime_count": {
+        "code": "",
+        "rejected": false
+      },
+      "primes": {
+        "code": "W97_ERR_EXP4_PRIMES_LIST_MISMATCH",
+        "rejected": true
+      },
+      "sum_inv_lcm": {
+        "code": "W97_ERR_EXP4_RATIONAL_SUM_MISMATCH",
+        "rejected": true
+      },
+      "table_sha256": {
+        "code": "W97_ERR_EXP4_TABLE_SHA256_MISMATCH",
+        "rejected": true
+      }
+    },
+    "density_sum_status": "receipt_only",
+    "dual_route_equal": true,
+    "g_digits": 153,
+    "g_sha256": "6ab68c5d2b7873a494a22911079e1cdc9250f072d5ce1036f876588cdf0ebff0",
+    "gcd_bit_length": 506,
+    "max_prime": 131041,
+    "max_valuation": 2,
+    "period": 65520,
+    "prime_count": 56,
+    "sum_inv_lcm": "4519/4095",
+    "sum_inv_pm1": "230569/224640",
+    "table_sha256": "09e4d23ec20a1724bfee7b98659b83fc062eda589ddde4d2a54664df9c27140e",
+    "w96_digest_match": true
+  },
+  "unpinned_period6": {
+    "gcd": 7,
+    "require_pinned_true_receipt_accepted": true,
+    "scope": "valid mathematical arithmetic, not pinned M1 universe"
+  }
+}

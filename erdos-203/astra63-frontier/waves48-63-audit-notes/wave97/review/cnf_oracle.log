@@ -1,0 +1,193 @@
+{
+  "canonical_differential_cases": 130,
+  "clauses_compared_each_builder": 5579,
+  "cores": {
+    "6": {
+      "G": 7,
+      "capacity_per_prime": [
+        1
+      ],
+      "deletion_witnesses": [
+        1,
+        2
+      ],
+      "max_covered": 1,
+      "primes": [
+        7
+      ],
+      "reachable_union_masks": 3,
+      "size": 2
+    },
+    "12": {
+      "G": 455,
+      "capacity_per_prime": [
+        1,
+        1,
+        1
+      ],
+      "deletion_witnesses": [
+        227,
+        262,
+        67,
+        158
+      ],
+      "max_covered": 3,
+      "primes": [
+        5,
+        7,
+        13
+      ],
+      "reachable_union_masks": 15,
+      "size": 4
+    },
+    "24": {
+      "G": 455,
+      "capacity_per_prime": [
+        1,
+        1,
+        1
+      ],
+      "deletion_witnesses": [
+        227,
+        262,
+        67,
+        158
+      ],
+      "max_covered": 3,
+      "primes": [
+        5,
+        7,
+        13
+      ],
+      "reachable_union_masks": 15,
+      "size": 4
+    },
+    "36": {
+      "G": 23350145,
+      "capacity_per_prime": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "capacity_sum": 9,
+      "deletion_witnesses": [
+        22005853,
+        12556868,
+        22050883,
+        20776898,
+        23285313,
+        21864587,
+        14304488,
+        5185912,
+        10788443
+      ],
+      "forced_overlap_primes": [
+        [
+          5,
+          7
+        ]
+      ],
+      "max_covered": 8,
+      "maximal_options": [
+        [
+          2
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          7,
+          11,
+          4,
+          3,
+          9,
+          12,
+          6,
+          10
+        ],
+        [
+          18,
+          13,
+          14,
+          15,
+          5,
+          4,
+          7,
+          6,
+          16
+        ],
+        [
+          10,
+          29,
+          20,
+          28,
+          30,
+          3,
+          1,
+          18,
+          16
+        ],
+        [
+          65,
+          54,
+          25,
+          8,
+          3,
+          61,
+          70,
+          4,
+          67
+        ]
+      ],
+      "primes": [
+        5,
+        7,
+        13,
+        19,
+        37,
+        73
+      ],
+      "reachable_union_masks": 511,
+      "size": 9
+    },
+    "48": {
+      "G": 750295,
+      "capacity_per_prime": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "deletion_witnesses": [
+        394437,
+        348448,
+        745663,
+        410328,
+        237183,
+        689732,
+        688627,
+        54867
+      ],
+      "max_covered": 7,
+      "primes": [
+        5,
+        7,
+        13,
+        17,
+        97
+      ],
+      "reachable_union_masks": 255,
+      "size": 8
+    }
+  },
+  "full_m_case_sets": 50,
+  "full_m_class_checks": 11550,
+  "status": "PASS"
+}
