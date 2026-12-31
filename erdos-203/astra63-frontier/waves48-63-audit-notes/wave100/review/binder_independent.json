@@ -1,0 +1,40 @@
+{
+  "finite_decisions": {
+    "SAT": 276,
+    "UNSAT": 582
+  },
+  "minimal_cases": [
+    {
+      "L": 6,
+      "deletions": 2,
+      "max_cover": 1,
+      "points": 2
+    },
+    {
+      "L": 12,
+      "deletions": 4,
+      "max_cover": 3,
+      "points": 4
+    },
+    {
+      "L": 24,
+      "deletions": 4,
+      "max_cover": 3,
+      "points": 4
+    },
+    {
+      "L": 36,
+      "deletions": 9,
+      "max_cover": 8,
+      "points": 9
+    },
+    {
+      "L": 48,
+      "deletions": 8,
+      "max_cover": 7,
+      "points": 8
+    }
+  ],
+  "minimality_receipts": 30,
+  "status": "PASS"
+}
