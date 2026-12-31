@@ -1,0 +1,48 @@
+{
+  "L36_forest_edge": {
+    "choices": 35,
+    "h5": 3,
+    "h7": 2,
+    "min_deficit_plus_overlap": 1,
+    "other_prime_capacity": 4,
+    "upper_bound_on_union": 8
+  },
+  "graph_oracle": {
+    "1": {
+      "cyclic_graphs_with_counterexample": 0,
+      "forest_violations": 0,
+      "forests": 1,
+      "graphs": 1,
+      "membership_checks": 2
+    },
+    "2": {
+      "cyclic_graphs_with_counterexample": 0,
+      "forest_violations": 0,
+      "forests": 2,
+      "graphs": 2,
+      "membership_checks": 8
+    },
+    "3": {
+      "cyclic_graphs_with_counterexample": 1,
+      "forest_violations": 0,
+      "forests": 7,
+      "graphs": 8,
+      "membership_checks": 64
+    },
+    "4": {
+      "cyclic_graphs_with_counterexample": 26,
+      "forest_violations": 0,
+      "forests": 38,
+      "graphs": 64,
+      "membership_checks": 1024
+    },
+    "5": {
+      "cyclic_graphs_with_counterexample": 733,
+      "forest_violations": 0,
+      "forests": 291,
+      "graphs": 1024,
+      "membership_checks": 32768
+    }
+  },
+  "status": "PASS"
+}
