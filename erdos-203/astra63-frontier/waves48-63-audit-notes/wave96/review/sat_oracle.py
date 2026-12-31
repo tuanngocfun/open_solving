@@ -9,7 +9,9 @@ def require(condition, label):
     if not condition:
         raise RuntimeError(label)
 
-sys.path.insert(0,sys.argv[1] if len(sys.argv)>1 else '/tmp/w96/incoming')
+if len(sys.argv) != 2:
+    raise SystemExit('usage: sat_oracle.py PATH_TO_W96_SOURCE_DIR')
+sys.path.insert(0,sys.argv[1])
 import w96_sat_rup_cert_verifier as subject
 inst,steps=subject.build_l12_restricted_point_instance_and_proof()
 ps=(5,7,13)

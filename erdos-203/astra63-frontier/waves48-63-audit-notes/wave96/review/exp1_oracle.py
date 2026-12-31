@@ -8,7 +8,9 @@ import subprocess
 import tempfile
 import sys
 
-SRC=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else '/tmp/w96/incoming/w96_exp1_bernstein_cyclotomic_gcd.py')
+if len(sys.argv) != 2:
+    raise SystemExit('usage: exp1_oracle.py PATH_TO_EXP1_SOURCE')
+SRC=pathlib.Path(sys.argv[1])
 spec=importlib.util.spec_from_file_location("candidate",SRC)
 m=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
