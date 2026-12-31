@@ -1,0 +1,17 @@
+one-variable exhaustive 5625 accepted 366
+two-variable rational tests 10300 accepted 309
+genuine {"code": "OK", "input_hash": "f35b4033f5ed9ced58bbdc323244e3ef86efb6d45d340fe9e0de421c1b264f3f", "model_equivalence_certified": false, "passed": true, "rhs_dot": "-1"}
+wrong expected period {"code": "E_PERIOD_INVALID_OR_MISMATCH", "model_equivalence_certified": false, "passed": false}
+wrong expected hash {"code": "E_INPUT_HASH_MISMATCH", "model_equivalence_certified": false, "passed": false}
+bool period {"code": "E_PERIOD_INVALID_OR_MISMATCH", "model_equivalence_certified": false, "passed": false}
+invalid sense {"code": "E_VIPR_SENSE_NOT_LE:1", "model_equivalence_certified": false, "passed": false}
+missing rhs {"code": "E_VIPR_MISSING_RHS:1", "model_equivalence_certified": false, "passed": false}
+leading-zero ID {"code": "E_INVALID_OR_DUP_ID:01", "model_equivalence_certified": false, "passed": false}
+newline ID accepted {"code": "OK", "input_hash": "61fa40834993ada68c5ce2d7b8ad2fb5f6bdbc5d9be1c327f022e8816e32e062", "model_equivalence_certified": false, "passed": true, "rhs_dot": "-1"}
+unicode superscript RHS {"exception": "ValueError", "message": "invalid literal for int() with base 10: '\u00b2'"}
+oversized coefficient {"exception": "ValueError", "message": "Exceeds the limit (4300 digits) for integer string conversion: value has 4500 digits; use sys.set_in"}
+duplicate term additive {"code": "OK", "input_hash": "aaf5bfbe3fd0799878df621ed58793c295e9215be12d67403158a3ae20f0793c", "model_equivalence_certified": false, "passed": true, "rhs_dot": "-1"}
+arbitrary period with matching supplied hash {"code": "OK", "input_hash": "0d70fef42dd0e844d5798c64e13d7e48603823849aa92116707d9a9fc11fda4e", "model_equivalence_certified": false, "passed": true, "rhs_dot": "-1"}
+CLI ['--selftest'] rc 0 stdout {   "actual_replay_run": true,   "all_passed": true,   "case_count": 6,   "checks": {     "bool_period_rejected": true,     "leading_zero_id_rejected": true,     "malformed_clauses_rejected_no_traceback": true,     "valid_farkas_passes_with_model_equiv_false": true,     "vipr_sense_and_rhs_enforced": true,     "wrong_expected_hash_rejected": true   },   "errors": [],   "mode": "SELFTEST",   "model_equivalence_certified": false,   "schema_version": "w95.exp2_lp_farkas_dual_verifier.v1",   "status": "PASS" } stderr
+CLI ['--verify', 'unused.json'] rc 2 stdout  stderr usage: w95_exp2_lp_farkas_dual_verifier.py [-h] --selftest w95_exp2_lp_farkas_dual_verifier.py: error: the following arguments are required: --selftest
+proof interfaces ['verify_farkas_certificate']
