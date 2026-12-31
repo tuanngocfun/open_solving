@@ -1,0 +1,7 @@
+# Independent six-encoding benchmark (W98)
+
+Run `python3 -B benchmark_peer.py /path/to/w98 > results.json`. Fresh C++17 compilation; mathematical oracle independent of CDCL/AMO/CRT: exact direct GCD, trial division, prime residue-bin masks and exhaustive set-union DP. Every SAT receipt additionally checked by direct modular evaluation of returned CRT integer. Every UNSAT receipt passes both Python and C++ strict RUP.
+
+The reported original 16-case benchmark is not supplied by ZIP, so this is an independently defined 16-case benchmark: all five named cores, their last-point deletions, first four deterministic supersets and two SAT controls. All 96 decisions agree. 42 UNSAT and 54 SAT, not a reproduction of the original claimed mix. **Two fixtures named VERIFIED_MINIMAL_UNSAT_CORES are SAT:** L24 four points and L48 eight points. Both independent oracle and all six encodings agree; the master's binder selftest only checks L12/L36. See witness.txt. Correct fixture names/points and require revalidation of all five claims; scope prior W97 actual independently verified cores separately.
+
+Timing is one wall-clock sample in a shared environment (construction includes solving, verification includes regenerated arithmetic/CNF and dual checker subprocess). Commander4 fastest aggregate UNSAT construct 1,249ms; Sinz fewest proof steps 703, commander4 827, binary 936. This distinct corpus does not reproduce original algorithm ranking or establish large-period performance. No large-period exclusion or frontier movement.
