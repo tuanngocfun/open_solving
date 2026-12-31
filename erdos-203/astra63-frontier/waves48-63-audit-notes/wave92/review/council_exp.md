@@ -1,0 +1,8 @@
+# W92 experiments: council disposition
+
+Accept bounded regression results only. These four experiments alone supply no exclusions or infinite-tail proof.
+
+1. **Exp4: numerical replay HOLD.** Lines 237–243 use only the first 19 primes ≥5, then switch to a literal prior baseline. Independent check: trial-divide 5…73 for primality, retain divisors of gcd(2^L−1,3^L−1), and search i=1…p−1 for the first common exponent by the same gcd test. In order (sum 1/(p−1), sum 1/i), L=55440 gives (53729/55440, 57811/55440); L=65520 gives (60787/65520, 62633/65520). Adding 79,97,113 to the latter gives (125789/131040, 65423/65520), both below one. 43871/43680 is correct conditional arithmetic using 21233/21840, not a replay or a disproof of the different W91 sample. Restore that sample, verify disjoint additions and assert exact rows and weights. Adding 127 separately gives joint sum 7327/7280; not the original fixture.
+2. **Exp3: proof gate HOLD.** Finite orbit checks stand. Line 182 treats the string "false" as certification. Reject non-booleans and require independent evidence for discounts; True alone cannot establish the premise.
+3. **Exp2: integration HOLD.** Use Ax ≥ b, x ≥ 0 consistently, bind rows to source bins, and do not credit scalar VIPR arithmetic as infeasibility. Validate trailing hints even after RUP conflict; malformed input acceptance does not establish false UNSAT.
+4. **Exp1: supplied-set filter only.** Require checked and complete_for_period both true. Unchecked empty omissions do not establish coverage (L=64, missing 17). Reject negative limits; disable argparse abbreviation if strict CLI spelling required.
