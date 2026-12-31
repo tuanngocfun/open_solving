@@ -1,0 +1,76 @@
+{
+  "forged_canonical_membership": {
+    "gate_peer": {
+      "exit_code": 0,
+      "result": {
+        "actual_replay_run": true,
+        "all_passed": true,
+        "case_count": 8,
+        "errors": [],
+        "mode": "REAL_DIR",
+        "peer_status": "PASS",
+        "rcv_status": "PASS",
+        "schema_version": "w95.gate_peer_validator.v1",
+        "status": "PASS",
+        "total_residual_bins": 6
+      },
+      "stderr": ""
+    },
+    "new": 999999999,
+    "old": 10022400,
+    "real_cert_verifier": {
+      "exit_code": 0,
+      "result": {
+        "actual_replay_run": true,
+        "all_passed": true,
+        "case_count": 8,
+        "cutoff_p": 22000000,
+        "errors": [],
+        "fold_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+        "mode": "VERIFY_DIR",
+        "schema_version": "w95.real_cert_verifier.v1",
+        "status": "PASS",
+        "total_residual_bins": 6
+      },
+      "stderr": ""
+    }
+  },
+  "forged_full_gcd": {
+    "L": 10701600,
+    "changed_gcd": 1,
+    "gate_peer": {
+      "exit_code": 0,
+      "result": {
+        "actual_replay_run": true,
+        "all_passed": true,
+        "case_count": 8,
+        "errors": [],
+        "mode": "REAL_DIR",
+        "peer_status": "PASS",
+        "rcv_status": "PASS",
+        "schema_version": "w95.gate_peer_validator.v1",
+        "status": "PASS",
+        "total_residual_bins": 5
+      },
+      "stderr": ""
+    },
+    "real_cert_verifier": {
+      "exit_code": 0,
+      "result": {
+        "actual_replay_run": true,
+        "all_passed": true,
+        "case_count": 8,
+        "cutoff_p": 22000000,
+        "errors": [],
+        "fold_sha256": "dfb816dc6634021b0d93b1aba1b6548b4acd393c44423c0bf7624929c07c4813",
+        "mode": "VERIFY_DIR",
+        "schema_version": "w95.real_cert_verifier.v1",
+        "status": "PASS",
+        "total_residual_bins": 5
+      },
+      "stderr": ""
+    },
+    "recomputed_fold_sha256": "dfb816dc6634021b0d93b1aba1b6548b4acd393c44423c0bf7624929c07c4813",
+    "true_claim_bitlength": 1193
+  }
+}

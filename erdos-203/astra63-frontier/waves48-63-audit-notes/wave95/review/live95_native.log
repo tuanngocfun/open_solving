@@ -1,0 +1,7 @@
+GMP 2.3.2 GMP 6.3.0
+Census SHA matched
+Fold/direct 8/8; 18 direct mutations rejected
+PASS 8 known 768 residual 6 bins 6 worst 209171/234600 10322400; 11 peer mutations rejected
+Join pinned; conditional cohort 160/557, remaining 397
+PASS FRESH_BOUNDED_W92_BATCH1A_ONLY
+NO_NEW_EXCLUSIONS; NO_BATCH1B_CLEARANCE; NO_HISTORICAL_PROVENANCE_OR_H3_CLOSURE
