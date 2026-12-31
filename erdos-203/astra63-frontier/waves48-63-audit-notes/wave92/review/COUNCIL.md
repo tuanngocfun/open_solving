@@ -1,0 +1,9 @@
+# Wave 92 council | Accept eight finite exclusions; hold PR #2
+
+**160/557 excluded, 397 open** in the fixed-period model with one translated kernel per distinct eligible prime. The eight Batch 1A IDs were outstanding claims, not new targets. They are disjoint from Wave 91’s 152. The [join](join.json) leaves 53 earlier claims and 344 other periods. Do not subtract these results from the historical 748.
+
+**Why accept the eight?** The [public replay](REPLAY.md) compares full-power and folded GCDs (both use GMP), regenerates the census, and checks orders, valuations, residual bins and stripe bounds. The [peer check](peer.md) verifies 768 known incidences, six residual primes and all eight strict bounds; it rejects eleven mutations. The largest bound is 209171/234600 at L = 10322400. The two computation routes provide evidence for the same eight IDs, not sixteen.
+
+**Why not merge?** The original toolkit passes its smoke tests, but its gate accepts negative period IDs, a relabeled revision, and a shared FAIL artifact when bindings are regenerated. Its GCD check cannot certify a residual or an endpoint. Independent finite checks do not repair the gate. Keep #3 open: the original 65,145 and 10,163 records remain unreconciled. Keep #4 open: [geometry and local witnesses](council_h3.md) do not establish the original all-k transfer or simultaneous assignment. Erdős #203 remains open.
+
+**Next experiment before expanding the batch:** replay these eight as a positive control under an independently pinned revision and exact ID registry. Then mutate one residual, one endpoint, the period set, and the shared evidence status in separate copies, regenerating producer hashes each time. Require all four to fail for the intended reason and the unchanged run to pass. This tests whether the gate verifies the mathematics rather than just file integrity. No credit for Batch 1B or later.
