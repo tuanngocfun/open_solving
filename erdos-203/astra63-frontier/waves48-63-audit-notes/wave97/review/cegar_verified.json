@@ -1,0 +1,34 @@
+[
+  {
+    "cnf_digests_recomputed": 3,
+    "factor_pool_complete": true,
+    "final_point_count": 144,
+    "last": {
+      "amo_clauses": 302286,
+      "elapsed_seconds": 118.4761,
+      "point_count": 143,
+      "vars": 5163
+    },
+    "max_amo": 302286,
+    "period": 55440,
+    "scope": "restricted SAT; no certified full-grid exclusion",
+    "terminal_receipt_present": true,
+    "validated_steps": 114
+  },
+  {
+    "cnf_digests_recomputed": 3,
+    "factor_pool_complete": true,
+    "final_point_count": 145,
+    "last": {
+      "amo_clauses": 299663,
+      "elapsed_seconds": 118.8325,
+      "point_count": 144,
+      "vars": 5223
+    },
+    "max_amo": 299663,
+    "period": 65520,
+    "scope": "restricted SAT; no certified full-grid exclusion",
+    "terminal_receipt_present": true,
+    "validated_steps": 115
+  }
+]
