@@ -1,0 +1,12 @@
+genuine_master rc 0 status PASS
+invalid_join_unmodified_master rc 0 status PASS
+missing_real_dir_peer_selftest rc 0 status PASS
+missing_batch_unmodified_direct rc 0 status PASS
+missing_batch_unmodified_master rc 1 status FAIL
+duplicate_gcd_row_rehashed_direct rc 0 status PASS
+duplicate_gcd_row_rehashed_master rc 1 status FAIL
+W93_genuine_bounded rc 0 status SCOPED PASS W92 eight-proof canary; fresh upstream REPLAY.md required, not attested here.
+W93_bad_join_outside_scope rc 0 status SCOPED PASS W92 eight-proof canary; fresh upstream REPLAY.md required, not attested here.
+W93_duplicate_rehashed_table rc 1 status FAIL: unexpected GCD table
+W93_wrong_census rc 1 status FAIL: unexpected regenerated census
+mock_child_no_arithmetic rc 0 status PASS

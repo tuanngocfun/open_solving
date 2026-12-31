@@ -1,0 +1,36 @@
+FAKE_TRACKS_NO_ARITHMETIC 0 {'status': 'PASS', 'all_passed': True, 'scope': 'REPLAYED_MATHEMATICAL_GATE', 'pinned_commit_sha': 'fe59da3d0836d8d05afc8f00c5b501afa9192b65', 'periods_replayed': 8, 'worst_bound': '209171/234600', 'cohort_certified': 160, 'cohort_total': 557}
+T08_NONCOHORT_AND_CROSS_ORIGIN_DUPLICATE 0 {'status': 'PASS', 'all_passed': True, 'scope': 'REPLAYED_MATHEMATICAL_GATE', 'pinned_commit_sha': 'fe59da3d0836d8d05afc8f00c5b501afa9192b65', 'periods_replayed': 8, 'worst_bound': '209171/234600', 'cohort_certified': 160, 'cohort_total': 557}
+FORGED_JOIN_COUNTS_AND_SETS 0 {'status': 'PASS', 'all_passed': True, 'scope': 'REPLAYED_MATHEMATICAL_GATE', 'pinned_commit_sha': 'fe59da3d0836d8d05afc8f00c5b501afa9192b65', 'periods_replayed': 8, 'worst_bound': '209171/234600', 'cohort_certified': 160, 'cohort_total': 557}
+BIN_RELABEL_ACCEPTED {'L': 10701600, 'prime': 258367201, 'old_order': 254800, 'forged_order': 10701600, 'congruence': 1528801, 'old_tail': '1/254800', 'forged_tail': '1/7134400', 'replay': 'PASS'}
+UNPINNED_CLI_ACCEPTS_FALSE_BIN 0 {
+  "all_passed": true,
+  "direction_sha256": "da89dba4c786c002881342722a425d3736f5bad910a89f4ad794c638ccb20d9a",
+  "gcd_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+  "periods_verified": 8,
+  "pinned_commit_sha": "fe59da3d0836d8d05afc8f00c5b501afa9192b65",
+  "scope": "REPLAYED_REAL_BATCH1A_CERTIFICATES",
+  "status": "PASS",
+  "total_known_incidences": 768,
+  "total_residual_bins": 6,
+  "updated_hash_mutations_rejected": [
+    "residual",
+    "endpoint",
+    "IDs",
+    "status",
+    "normal",
+    "selected_primes",
+    "tail",
+    "known_empty"
+  ],
+  "worst_bound": "209171/234600",
+  "worst_margin": "25429/234600",
+  "worst_period_L": 10322400
+}
+MISSING_REAL_DIR_SELFTEST 0 {
+  "all_passed": true,
+  "note": "Provide --real-dir with real Batch 1A certs for full replay selftest",
+  "scope": "SELFTEST_NO_REAL_DIR_NEGATIVE_ONLY",
+  "status": "PASS"
+}
+MASTER_LIVE_ACCEPTS_FALSE_JOIN 0 PASS
+UNPINNED_CLI_ACCEPTS_TRUNCATED_GCD 0 {'L': 10920000, 'false_gcd': 49, 'status': 'PASS', 'incidences': 670, 'mutations': ['residual', 'endpoint', 'IDs', 'status', 'normal', 'selected_primes', 'tail', 'known_empty']}

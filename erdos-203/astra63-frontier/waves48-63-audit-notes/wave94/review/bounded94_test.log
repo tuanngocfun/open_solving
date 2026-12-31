@@ -1,0 +1,6 @@
+PASS existing artifacts (not fresh)
+REJECT join.json
+REJECT fold.tsv
+REJECT batch.tsv
+REJECT census.tsv
+REJECT direction.json
