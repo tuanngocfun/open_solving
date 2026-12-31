@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "G1": 89,
+  "large_periods": 2,
+  "core_bin_product_direct": 5,
+  "deletion_witnesses": 27,
+  "qr_records": 34,
+  "archive_partition": [
+    160,
+    397
+  ],
+  "scope": "Consistency, complete core residue-bin product enumeration, finite fan witness checks; not independent fan optima or new archive proof."
+}
