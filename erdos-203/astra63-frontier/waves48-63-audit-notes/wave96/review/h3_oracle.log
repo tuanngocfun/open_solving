@@ -1,0 +1,76 @@
+{
+  "prime_count": 30,
+  "all_omitted_slope_cases": 844,
+  "point_incidence_histogram_entries_checked": 12969652,
+  "q43": {
+    "core_hist": {
+      "1": 1365,
+      "2": 42,
+      "3": 441,
+      "23": 1
+    },
+    "extension_hist": {
+      "1": 745,
+      "2": 641,
+      "3": 261,
+      "4": 200,
+      "22": 1,
+      "23": 1
+    },
+    "literal_core_misses": 231,
+    "literal_extension_misses": [
+      [
+        2,
+        42
+      ],
+      [
+        5,
+        39
+      ],
+      [
+        7,
+        37
+      ],
+      [
+        12,
+        32
+      ],
+      [
+        18,
+        26
+      ],
+      [
+        22,
+        22
+      ],
+      [
+        26,
+        18
+      ],
+      [
+        32,
+        12
+      ],
+      [
+        37,
+        7
+      ],
+      [
+        39,
+        5
+      ],
+      [
+        42,
+        2
+      ]
+    ]
+  },
+  "scalar_crt_no_solution": true,
+  "common_exponent_solutions_mod30_pair_grid": 15,
+  "p23_orders": [
+    11,
+    11
+  ],
+  "valuation_29": 2,
+  "status": "SCOPED_PASS"
+}
