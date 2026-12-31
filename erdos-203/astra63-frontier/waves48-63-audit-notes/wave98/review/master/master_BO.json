@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "child_w98_cdcl_rup_solver.py": true,
+    "child_w98_compact_amo_binder.py": true,
+    "child_w98_decoupled_cegar_harness.py": true,
+    "child_w98_forest_overlap_dp.py": true,
+    "child_w98_issue4_bareiss_q43_audit.py": true,
+    "child_w98_m1_arithmetic_freeze.py": true,
+    "child_w98_redteam_and_manifest.py": true,
+    "child_w98_rup_lrat_checker.py": true,
+    "cpp17_compile_zero_warnings": true,
+    "dual_checker_edge_parity": true,
+    "post_run_zero_pycache": true,
+    "static_hygiene_ast_0_0_0": true
+  },
+  "details": {
+    "dual_checker_edge_parity": "15/15",
+    "hygiene_errors": [],
+    "w98_cdcl_rup_solver.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w98_compact_amo_binder.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w98_decoupled_cegar_harness.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w98_forest_overlap_dp.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w98_issue4_bareiss_q43_audit.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w98_m1_arithmetic_freeze.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w98_redteam_and_manifest.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    },
+    "w98_rup_lrat_checker.py": {
+      "rc": 0,
+      "status": "PASS",
+      "stderr": ""
+    }
+  },
+  "governance": {
+    "batch_1b": "NOT_EXECUTED",
+    "erdos_203_status": "OPEN",
+    "frontier": "160/557 (397 OPEN)",
+    "issues_3_4": "OPEN",
+    "pr_2": "DRAFT/HOLD"
+  },
+  "mode": "-BO",
+  "module": "test_w98_master_regression.py",
+  "passed_checks": 12,
+  "status": "PASS",
+  "total_checks": 12
+}
