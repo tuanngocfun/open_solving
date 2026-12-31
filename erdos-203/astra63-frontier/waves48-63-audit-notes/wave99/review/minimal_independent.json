@@ -1,0 +1,581 @@
+{
+  "cases": [
+    {
+      "G": 7,
+      "L": 6,
+      "core": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "deletions": [
+        {
+          "crt_covered_count": 1,
+          "deleted": [
+            0,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 2
+        },
+        {
+          "crt_covered_count": 1,
+          "deleted": [
+            0,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 6
+        }
+      ],
+      "factorization": {
+        "7": 1
+      },
+      "full_dp_sat": false,
+      "maximum_union": 1,
+      "n": 2,
+      "states": [
+        {
+          "distinct_masks": 3,
+          "p": 7,
+          "states": 3
+        }
+      ]
+    },
+    {
+      "G": 455,
+      "L": 12,
+      "core": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "deletions": [
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            0,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 3
+        },
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            0,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 237
+        },
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            1,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 328
+        },
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            2,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 342
+        }
+      ],
+      "factorization": {
+        "5": 1,
+        "7": 1,
+        "13": 1
+      },
+      "full_dp_sat": false,
+      "maximum_union": 3,
+      "n": 4,
+      "states": [
+        {
+          "distinct_masks": 5,
+          "p": 5,
+          "states": 5
+        },
+        {
+          "distinct_masks": 5,
+          "p": 7,
+          "states": 11
+        },
+        {
+          "distinct_masks": 5,
+          "p": 13,
+          "states": 15
+        }
+      ]
+    },
+    {
+      "G": 455,
+      "L": 24,
+      "core": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "deletions": [
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            0,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 3
+        },
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            0,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 237
+        },
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            1,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 328
+        },
+        {
+          "crt_covered_count": 3,
+          "deleted": [
+            2,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 342
+        }
+      ],
+      "factorization": {
+        "5": 1,
+        "7": 1,
+        "13": 1
+      },
+      "full_dp_sat": false,
+      "maximum_union": 3,
+      "n": 4,
+      "states": [
+        {
+          "distinct_masks": 5,
+          "p": 5,
+          "states": 5
+        },
+        {
+          "distinct_masks": 5,
+          "p": 7,
+          "states": 11
+        },
+        {
+          "distinct_masks": 5,
+          "p": 13,
+          "states": 15
+        }
+      ]
+    },
+    {
+      "G": 23350145,
+      "L": 36,
+      "core": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "deletions": [
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            0,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 4708
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            0,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 7851381
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            1,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 12799308
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            1,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 20041423
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            1,
+            2
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 10005452
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            2,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 9171208
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            2,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 12277358
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            3,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 15305617
+        },
+        {
+          "crt_covered_count": 8,
+          "deleted": [
+            3,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 3016067
+        }
+      ],
+      "factorization": {
+        "5": 1,
+        "7": 1,
+        "13": 1,
+        "19": 1,
+        "37": 1,
+        "73": 1
+      },
+      "full_dp_sat": false,
+      "maximum_union": 8,
+      "n": 9,
+      "states": [
+        {
+          "distinct_masks": 5,
+          "p": 5,
+          "states": 5
+        },
+        {
+          "distinct_masks": 7,
+          "p": 7,
+          "states": 32
+        },
+        {
+          "distinct_masks": 10,
+          "p": 13,
+          "states": 172
+        },
+        {
+          "distinct_masks": 10,
+          "p": 19,
+          "states": 387
+        },
+        {
+          "distinct_masks": 10,
+          "p": 37,
+          "states": 498
+        },
+        {
+          "distinct_masks": 10,
+          "p": 73,
+          "states": 511
+        }
+      ]
+    },
+    {
+      "G": 750295,
+      "L": 48,
+      "core": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "deletions": [
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            0,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 554088
+        },
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            0,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 220912
+        },
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            0,
+            2
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 648962
+        },
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            1,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 649326
+        },
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            1,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 229113
+        },
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            2,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 302462
+        },
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            2,
+            1
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 517688
+        },
+        {
+          "crt_covered_count": 7,
+          "deleted": [
+            3,
+            0
+          ],
+          "dp_sat": true,
+          "in_range": true,
+          "m": 489009
+        }
+      ],
+      "factorization": {
+        "5": 1,
+        "7": 1,
+        "13": 1,
+        "17": 1,
+        "97": 1
+      },
+      "full_dp_sat": false,
+      "maximum_union": 7,
+      "n": 8,
+      "states": [
+        {
+          "distinct_masks": 5,
+          "p": 5,
+          "states": 5
+        },
+        {
+          "distinct_masks": 7,
+          "p": 7,
+          "states": 31
+        },
+        {
+          "distinct_masks": 9,
+          "p": 13,
+          "states": 135
+        },
+        {
+          "distinct_masks": 9,
+          "p": 17,
+          "states": 228
+        },
+        {
+          "distinct_masks": 9,
+          "p": 97,
+          "states": 255
+        }
+      ]
+    }
+  ],
+  "deletions": 27,
+  "old_SAT_regression": [
+    {
+      "L": 24,
+      "SAT": true,
+      "m": 51,
+      "points": 4
+    },
+    {
+      "L": 48,
+      "SAT": true,
+      "m": 329913,
+      "points": 8
+    }
+  ],
+  "status": "PASS"
+}

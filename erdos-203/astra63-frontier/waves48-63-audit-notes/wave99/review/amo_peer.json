@@ -1,0 +1,435 @@
+{
+  "projection": {
+    "binary": {
+      "large_k": {
+        "17": {
+          "all_zero": true,
+          "aux": 5,
+          "clauses": 85,
+          "pair": 136,
+          "single": 17
+        },
+        "33": {
+          "all_zero": true,
+          "aux": 6,
+          "clauses": 198,
+          "pair": 528,
+          "single": 33
+        },
+        "65": {
+          "all_zero": true,
+          "aux": 7,
+          "clauses": 455,
+          "pair": 2080,
+          "single": 65
+        }
+      },
+      "projection_checks": 8191,
+      "single_positive_up_checks": 78,
+      "two_positive_up_checks": 286
+    },
+    "block8": {
+      "large_k": {
+        "17": {
+          "all_zero": true,
+          "aux": 2,
+          "clauses": 75,
+          "pair": 136,
+          "single": 17
+        },
+        "33": {
+          "all_zero": true,
+          "aux": 4,
+          "clauses": 154,
+          "pair": 528,
+          "single": 33
+        },
+        "65": {
+          "all_zero": true,
+          "aux": 8,
+          "clauses": 324,
+          "pair": 2080,
+          "single": 65
+        }
+      },
+      "projection_checks": 8191,
+      "single_positive_up_checks": 78,
+      "two_positive_up_checks": 286
+    },
+    "commander4": {
+      "large_k": {
+        "17": {
+          "all_zero": true,
+          "aux": 5,
+          "clauses": 51,
+          "pair": 136,
+          "single": 17
+        },
+        "33": {
+          "all_zero": true,
+          "aux": 10,
+          "clauses": 103,
+          "pair": 528,
+          "single": 33
+        },
+        "65": {
+          "all_zero": true,
+          "aux": 21,
+          "clauses": 211,
+          "pair": 2080,
+          "single": 65
+        }
+      },
+      "projection_checks": 8191,
+      "single_positive_up_checks": 78,
+      "two_positive_up_checks": 286
+    },
+    "commander8": {
+      "large_k": {
+        "17": {
+          "all_zero": true,
+          "aux": 2,
+          "clauses": 75,
+          "pair": 136,
+          "single": 17
+        },
+        "33": {
+          "all_zero": true,
+          "aux": 5,
+          "clauses": 159,
+          "pair": 528,
+          "single": 33
+        },
+        "65": {
+          "all_zero": true,
+          "aux": 9,
+          "clauses": 325,
+          "pair": 2080,
+          "single": 65
+        }
+      },
+      "projection_checks": 8191,
+      "single_positive_up_checks": 78,
+      "two_positive_up_checks": 286
+    },
+    "pairwise": {
+      "large_k": {
+        "17": {
+          "all_zero": true,
+          "aux": 0,
+          "clauses": 136,
+          "pair": 136,
+          "single": 17
+        },
+        "33": {
+          "all_zero": true,
+          "aux": 0,
+          "clauses": 528,
+          "pair": 528,
+          "single": 33
+        },
+        "65": {
+          "all_zero": true,
+          "aux": 0,
+          "clauses": 2080,
+          "pair": 2080,
+          "single": 65
+        }
+      },
+      "projection_checks": 8191,
+      "single_positive_up_checks": 78,
+      "two_positive_up_checks": 286
+    },
+    "sinz": {
+      "large_k": {
+        "17": {
+          "all_zero": true,
+          "aux": 16,
+          "clauses": 47,
+          "pair": 136,
+          "single": 17
+        },
+        "33": {
+          "all_zero": true,
+          "aux": 32,
+          "clauses": 95,
+          "pair": 528,
+          "single": 33
+        },
+        "65": {
+          "all_zero": true,
+          "aux": 64,
+          "clauses": 191,
+          "pair": 2080,
+          "single": 65
+        }
+      },
+      "projection_checks": 8191,
+      "single_positive_up_checks": 78,
+      "two_positive_up_checks": 286
+    }
+  },
+  "sizing_width25": {
+    "55440": {
+      "400": {
+        "binary": {
+          "clauses": 107820,
+          "in_caps": true,
+          "variables": 12743
+        },
+        "block8": {
+          "clauses": 87387,
+          "in_caps": true,
+          "variables": 13882
+        },
+        "commander4": {
+          "clauses": 41132,
+          "in_caps": true,
+          "variables": 16425
+        },
+        "commander8": {
+          "clauses": 63068,
+          "in_caps": true,
+          "variables": 14123
+        },
+        "pairwise": {
+          "clauses": 2058412,
+          "in_caps": false,
+          "variables": 12330
+        },
+        "sinz": {
+          "clauses": 37170,
+          "in_caps": false,
+          "variables": 24605
+        }
+      },
+      "500": {
+        "binary": {
+          "clauses": 127239,
+          "in_caps": true,
+          "variables": 14900
+        },
+        "block8": {
+          "clauses": 111607,
+          "in_caps": true,
+          "variables": 16318
+        },
+        "commander4": {
+          "clauses": 48426,
+          "in_caps": true,
+          "variables": 19299
+        },
+        "commander8": {
+          "clauses": 74207,
+          "in_caps": true,
+          "variables": 16584
+        },
+        "pairwise": {
+          "clauses": 2960812,
+          "in_caps": false,
+          "variables": 14487
+        },
+        "sinz": {
+          "clauses": 43741,
+          "in_caps": false,
+          "variables": 28919
+        }
+      },
+      "600": {
+        "binary": {
+          "clauses": 155361,
+          "in_caps": true,
+          "variables": 16901
+        },
+        "block8": {
+          "clauses": 135988,
+          "in_caps": true,
+          "variables": 18541
+        },
+        "commander4": {
+          "clauses": 55105,
+          "in_caps": false,
+          "variables": 21963
+        },
+        "commander8": {
+          "clauses": 84499,
+          "in_caps": true,
+          "variables": 18858
+        },
+        "pairwise": {
+          "clauses": 3972420,
+          "in_caps": false,
+          "variables": 16470
+        },
+        "sinz": {
+          "clauses": 49790,
+          "in_caps": false,
+          "variables": 32885
+        }
+      },
+      "800": {
+        "binary": {
+          "clauses": 192254,
+          "in_caps": false,
+          "variables": 20406
+        },
+        "block8": {
+          "clauses": 186933,
+          "in_caps": false,
+          "variables": 22480
+        },
+        "commander4": {
+          "clauses": 66973,
+          "in_caps": false,
+          "variables": 26610
+        },
+        "commander8": {
+          "clauses": 102625,
+          "in_caps": false,
+          "variables": 22858
+        },
+        "pairwise": {
+          "clauses": 6220013,
+          "in_caps": false,
+          "variables": 19971
+        },
+        "sinz": {
+          "clauses": 60493,
+          "in_caps": false,
+          "variables": 39887
+        }
+      }
+    },
+    "65520": {
+      "400": {
+        "binary": {
+          "clauses": 104436,
+          "in_caps": true,
+          "variables": 12465
+        },
+        "block8": {
+          "clauses": 84681,
+          "in_caps": true,
+          "variables": 13563
+        },
+        "commander4": {
+          "clauses": 40176,
+          "in_caps": true,
+          "variables": 16044
+        },
+        "commander8": {
+          "clauses": 61567,
+          "in_caps": true,
+          "variables": 13798
+        },
+        "pairwise": {
+          "clauses": 1969242,
+          "in_caps": false,
+          "variables": 12046
+        },
+        "sinz": {
+          "clauses": 36314,
+          "in_caps": false,
+          "variables": 24036
+        }
+      },
+      "500": {
+        "binary": {
+          "clauses": 122061,
+          "in_caps": true,
+          "variables": 14390
+        },
+        "block8": {
+          "clauses": 106326,
+          "in_caps": true,
+          "variables": 15736
+        },
+        "commander4": {
+          "clauses": 46693,
+          "in_caps": true,
+          "variables": 18606
+        },
+        "commander8": {
+          "clauses": 71526,
+          "in_caps": true,
+          "variables": 15992
+        },
+        "pairwise": {
+          "clauses": 2768971,
+          "in_caps": false,
+          "variables": 13969
+        },
+        "sinz": {
+          "clauses": 42183,
+          "in_caps": false,
+          "variables": 27882
+        }
+      },
+      "600": {
+        "binary": {
+          "clauses": 144672,
+          "in_caps": true,
+          "variables": 15997
+        },
+        "block8": {
+          "clauses": 125787,
+          "in_caps": true,
+          "variables": 17519
+        },
+        "commander4": {
+          "clauses": 52072,
+          "in_caps": false,
+          "variables": 20751
+        },
+        "commander8": {
+          "clauses": 79795,
+          "in_caps": true,
+          "variables": 17818
+        },
+        "pairwise": {
+          "clauses": 3574323,
+          "in_caps": false,
+          "variables": 15562
+        },
+        "sinz": {
+          "clauses": 47062,
+          "in_caps": false,
+          "variables": 31068
+        }
+      },
+      "800": {
+        "binary": {
+          "clauses": 171406,
+          "in_caps": true,
+          "variables": 18595
+        },
+        "block8": {
+          "clauses": 162979,
+          "in_caps": false,
+          "variables": 20442
+        },
+        "commander4": {
+          "clauses": 60924,
+          "in_caps": false,
+          "variables": 24194
+        },
+        "commander8": {
+          "clauses": 93284,
+          "in_caps": false,
+          "variables": 20783
+        },
+        "pairwise": {
+          "clauses": 5197781,
+          "in_caps": false,
+          "variables": 18158
+        },
+        "sinz": {
+          "clauses": 55050,
+          "in_caps": false,
+          "variables": 36260
+        }
+      }
+    }
+  },
+  "status": "PASS"
+}

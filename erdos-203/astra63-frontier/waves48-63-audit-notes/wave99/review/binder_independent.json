@@ -1,0 +1,67 @@
+{
+  "finite_oracle": {
+    "checked": 858,
+    "outcomes": {
+      "SAT": 336,
+      "UNSAT": 522
+    }
+  },
+  "metadata_checks": {
+    "extra_point_coordinate": {
+      "canonical_receipt_sha256": "b453ba85d613887ed4199ca23ddc898ba71e772014726eba0fe2a8a69c9965b3",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    },
+    "fractional_point": {
+      "canonical_receipt_sha256": "f2bab6330fca7a55933d620f16bae3c9eb124a93cdaba315831a4260e3f89703",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    },
+    "gcd_bit_length": {
+      "canonical_receipt_sha256": "2729a33ddf5e6e551c642cfbacff0c3fd690ce21d7f5ab188ace62ad3b50daa7",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    },
+    "nonboolean_minimality": {
+      "canonical_receipt_sha256": "d085f189e1973fa036f89367377433ea6b9a8a831bcc1d3db208680869db586e",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    },
+    "noninteger_valuation": {
+      "canonical_receipt_sha256": "2729a33ddf5e6e551c642cfbacff0c3fd690ce21d7f5ab188ace62ad3b50daa7",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    },
+    "num_clauses": {
+      "canonical_receipt_sha256": "2729a33ddf5e6e551c642cfbacff0c3fd690ce21d7f5ab188ace62ad3b50daa7",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    },
+    "num_vars": {
+      "canonical_receipt_sha256": "2729a33ddf5e6e551c642cfbacff0c3fd690ce21d7f5ab188ace62ad3b50daa7",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    },
+    "unexpected_field": {
+      "canonical_receipt_sha256": "2729a33ddf5e6e551c642cfbacff0c3fd690ce21d7f5ab188ace62ad3b50daa7",
+      "encoding": "commander4",
+      "period": 12,
+      "result": "UNSAT",
+      "status": "PASS"
+    }
+  }
+}
