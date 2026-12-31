@@ -1,0 +1,3 @@
+L=55440, gcd bits=489, prime factors=55, sum 1/(p-1)=281857/266112, sum 1/joint=21493/18480, excess 1/joint-1=3013/18480; all exact PASS
+L=65520, gcd bits=506, prime factors=56, sum 1/(p-1)=230569/224640, sum 1/joint=4519/4095, excess 1/joint-1=424/4095; all exact PASS
+No exclusion; full sums are >=1; no actual-prime simultaneous coverage established.
