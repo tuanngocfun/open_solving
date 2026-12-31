@@ -1,0 +1,19 @@
+joint-order oracle 127936 positive 36
+canonical AP oracle 5768 positive 1346
+real bin 10701600 258367201 254800 1 {258367201: 1}
+real bin 10299960 62658091 95370 1 {62658091: 1}
+real bin 10225800 192245041 340860 1 {192245041: 1}
+real bin 10225800 47720401 3408600 1 {47720401: 1}
+real bin 10867500 37384201 217350 1 {37384201: 1}
+real bin 10909800 25456201 606100 1 {25456201: 1}
+verified actual bins by factorization 6
+bundle {'schema_version': 'w96.residual_order_peer.v1', 'mode': 'VERIFY_BUNDLE', 'status': 'PASS', 'all_passed': True, 'actual_replay_run': True, 'case_count': 8, 'total_residual_bins': 6, 'cutoff_sieve_P': 22000000, 'errors': []}
+fresh selftest {'schema_version': 'w96.fresh_verifier.v1', 'mode': 'SELFTEST', 'status': 'PASS', 'all_passed': True, 'actual_replay_run': True, 'case_count': 6, 'checks': {'authentic_l1_g1_passes': True, 'counterfeit_g1_g5_g25_l12_rejected': True, 'counterfeit_g1_l55440_rejected': True, 'l12_honest_passes': True, 'l12_fake_order_bin_rejected': True, 'strict_ascii_decimal_parser': True}, 'errors': []}
+fresh 1 {'passed': False, 'code': 'E_NATIVE_GCD_MISMATCH'}
+fresh 5 {'passed': False, 'code': 'E_NATIVE_GCD_MISMATCH'}
+fresh 455 {'passed': True, 'code': 'OK', 'known_mass': '1/2', 'tail': '0', 'bound': '1/2'}
+independent scoped residual/order results complete
+R1_wrong_tail 1 FAIL
+invalid_k 1 FAIL
+scope_no_tail 0 PASS
+scope_no_direction 0 PASS
