@@ -1,0 +1,6 @@
+PASS 8 known 768 residual 6 bins 6 worst 209171/234600 10322400
+REJECT updated-hash residual: peer arithmetic rejected direction: ValueError: (10701600,)
+REJECT updated-hash endpoint: peer arithmetic rejected direction: ValueError: (10701600, Fraction(18515849, 21403200))
+REJECT updated-hash IDs: peer arithmetic rejected direction: ValueError: ('IDs',)
+REJECT updated-hash status: peer arithmetic rejected direction: ValueError: (10701600, Fraction(18515849, 21403200))
+SCOPED PASS W92 eight-proof canary; fresh upstream REPLAY.md required, not attested here.
