@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "q": 3,
+      "det": 1,
+      "minor1_nonzero": 3,
+      "minor2_nonzero": 3,
+      "principal2_nonzero": 0,
+      "minor1_total": 9,
+      "minor2_total": 9,
+      "direct1": 9,
+      "direct2": 9
+    },
+    {
+      "q": 5,
+      "det": 2,
+      "minor1_nonzero": 25,
+      "minor2_nonzero": 50,
+      "principal2_nonzero": 0,
+      "minor1_total": 25,
+      "minor2_total": 100,
+      "direct1": 15,
+      "direct2": 100
+    },
+    {
+      "q": 7,
+      "det": 24,
+      "minor1_nonzero": 49,
+      "minor2_nonzero": 336,
+      "principal2_nonzero": 21,
+      "minor1_total": 49,
+      "minor2_total": 441,
+      "direct1": 21,
+      "direct2": 49
+    },
+    {
+      "q": 11,
+      "det": 1215,
+      "minor1_nonzero": 121,
+      "minor2_nonzero": 2145,
+      "principal2_nonzero": 55,
+      "minor1_total": 121,
+      "minor2_total": 3025,
+      "direct1": 33,
+      "direct2": 64
+    },
+    {
+      "q": 13,
+      "det": 4374,
+      "minor1_nonzero": 169,
+      "minor2_nonzero": 3198,
+      "principal2_nonzero": 0,
+      "minor1_total": 169,
+      "minor2_total": 6084,
+      "direct1": 39,
+      "direct2": 64
+    },
+    {
+      "q": 17,
+      "det": 524288,
+      "minor1_nonzero": 289,
+      "minor2_nonzero": 9656,
+      "principal2_nonzero": 0,
+      "minor1_total": 289,
+      "minor2_total": 18496,
+      "direct1": 51,
+      "direct2": 64
+    },
+    {
+      "q": 19,
+      "det": 17578125,
+      "minor1_nonzero": 361,
+      "minor2_nonzero": 19665,
+      "principal2_nonzero": 171,
+      "minor1_total": 361,
+      "minor2_total": 29241,
+      "direct1": 57,
+      "direct2": 64
+    },
+    {
+      "q": 23,
+      "det": 3990767616,
+      "minor1_nonzero": 529,
+      "minor2_nonzero": 42504,
+      "principal2_nonzero": 253,
+      "minor1_total": 529,
+      "minor2_total": 64009,
+      "direct1": 69,
+      "direct2": 64
+    },
+    {
+      "q": 29,
+      "det": 9495123019886,
+      "minor1_nonzero": 841,
+      "minor2_nonzero": 84854,
+      "principal2_nonzero": 0,
+      "minor1_total": 841,
+      "minor2_total": 164836,
+      "direct1": 87,
+      "direct2": 49
+    }
+  ],
+  "totals": {
+    "minor1_total": 2393,
+    "minor2_total": 286241,
+    "direct1": 381,
+    "direct2": 527
+  }
+}
