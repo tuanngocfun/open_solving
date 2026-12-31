@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "counts": {
+    "canonical": 557,
+    "inherited": 152,
+    "canary": 8,
+    "finite_union": 160,
+    "remaining": 397,
+    "unverified_claims": 53,
+    "outside_claims": 344
+  },
+  "gcd_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+  "public_log_sha256": "c3d892da80110de61752efed2192f357c09308db467c5ae84334097cb8f48a50",
+  "direction_sha256": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+  "join_sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+  "worst_bound": "209171/234600",
+  "worst_L": 10322400,
+  "shards": [
+    {
+      "shard": 0,
+      "ids": [
+        10225800,
+        10299960
+      ],
+      "tsv_sha256": "8effd82badb30ac264e3fc2e75c3ddfb9f4cf14c51ac22800e69b3d2c13b25e4",
+      "json_sha256": "378c0a01e6fa9251112e16e6c4bb84d1ba4f28690b3efe06fd4e72a5ea377b42"
+    },
+    {
+      "shard": 1,
+      "ids": [
+        10322400,
+        10474200
+      ],
+      "tsv_sha256": "fed18628239cfabf270de758727b0c3921871008eecb2b512c3e524761feaf3e",
+      "json_sha256": "6c68f50eeca4690972a289710e80f825fde15453e3144fe5b45045b705003167"
+    },
+    {
+      "shard": 2,
+      "ids": [
+        10701600,
+        10867500
+      ],
+      "tsv_sha256": "cb1b45be905a050aaa9d3cedcb417b57e3b4de9cccc3fd185fd0c8ee4c9587ee",
+      "json_sha256": "476a0388396e463ead7bb87999b5cbfe6c0e8fd13290eddcf6dd5ffc8054bfa3"
+    },
+    {
+      "shard": 3,
+      "ids": [
+        10909800,
+        10920000
+      ],
+      "tsv_sha256": "985d74657e753003b30c89c05dc8d98adb57c4c2fc021a3c41258e7ae770f55e",
+      "json_sha256": "863cba24e753556dcf278829355aa767b74a2d53f5a5f0c06f0469fb0285e941"
+    }
+  ]
+}
