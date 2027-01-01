@@ -1,0 +1,602 @@
+{
+  "status": "PASS",
+  "primes": 1227,
+  "family_pairs": 46626,
+  "slope_hits": 83,
+  "unique_slope_primes": 39,
+  "minor_consistent": 25,
+  "minor_inconsistent": 58,
+  "full_r1_survivors": 1,
+  "minor_allstep_survivors": 25,
+  "full_allstep_survivors": 1,
+  "comparisons": {
+    "minor_r2_splits": 173,
+    "consistent_rows": 25
+  },
+  "consistent_cases": [
+    {
+      "family": "odd_balanced",
+      "k": 2,
+      "p": 5,
+      "N": 10,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 2,
+      "minor_aggregate_history_counts": [
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 2,
+      "p": 11,
+      "N": 10,
+      "r1_minor": [
+        [
+          10,
+          0
+        ]
+      ],
+      "r1_full": [
+        [
+          10,
+          0
+        ]
+      ],
+      "r1_full_first_bad": null,
+      "r1_full_bad_count": 0,
+      "minor_aggregate_history_counts": [
+        1,
+        1
+      ],
+      "full_aggregate_histories": [
+        [
+          [
+            1,
+            10,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "family": "odd_balanced",
+      "k": 3,
+      "p": 5,
+      "N": 14,
+      "r1_minor": [
+        [
+          4,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 4,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "even_balanced",
+      "k": 4,
+      "p": 7,
+      "N": 16,
+      "r1_minor": [
+        [
+          0,
+          6
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 4,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 5,
+      "p": 5,
+      "N": 22,
+      "r1_minor": [
+        [
+          0,
+          4
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 8,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 5,
+      "p": 7,
+      "N": 22,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 6,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 6,
+      "p": 5,
+      "N": 26,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 23,
+      "r1_full_bad_count": 2,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "even_balanced",
+      "k": 7,
+      "p": 7,
+      "N": 28,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 4,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 7,
+      "p": 5,
+      "N": 30,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 3,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 8,
+      "p": 5,
+      "N": 34,
+      "r1_minor": [
+        [
+          4,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 8,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 8,
+      "p": 7,
+      "N": 34,
+      "r1_minor": [
+        [
+          6,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 8,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 10,
+      "p": 5,
+      "N": 42,
+      "r1_minor": [
+        [
+          0,
+          4
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 14,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 11,
+      "p": 5,
+      "N": 46,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 18,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 12,
+      "p": 5,
+      "N": 50,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 23,
+      "r1_full_bad_count": 2,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 13,
+      "p": 5,
+      "N": 54,
+      "r1_minor": [
+        [
+          4,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 8,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 14,
+      "p": 7,
+      "N": 58,
+      "r1_minor": [
+        [
+          0,
+          6
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 6,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 15,
+      "p": 5,
+      "N": 62,
+      "r1_minor": [
+        [
+          0,
+          4
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 16,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "even_balanced",
+      "k": 16,
+      "p": 7,
+      "N": 64,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 10,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "even_balanced",
+      "k": 16,
+      "p": 31,
+      "N": 64,
+      "r1_minor": [
+        [
+          0,
+          30
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 29,
+      "r1_full_bad_count": 4,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 16,
+      "p": 5,
+      "N": 66,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 22,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 17,
+      "p": 5,
+      "N": 70,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 14,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 17,
+      "p": 7,
+      "N": 70,
+      "r1_minor": [
+        [
+          0,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 7,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 18,
+      "p": 5,
+      "N": 74,
+      "r1_minor": [
+        [
+          4,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 23,
+      "r1_full_bad_count": 4,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "even_balanced",
+      "k": 19,
+      "p": 7,
+      "N": 76,
+      "r1_minor": [
+        [
+          6,
+          0
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 5,
+      "r1_full_bad_count": 16,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_aggregate_histories": []
+    },
+    {
+      "family": "odd_balanced",
+      "k": 20,
+      "p": 5,
+      "N": 82,
+      "r1_minor": [
+        [
+          0,
+          4
+        ]
+      ],
+      "r1_full": [],
+      "r1_full_first_bad": 3,
+      "r1_full_bad_count": 14,
+      "minor_aggregate_history_counts": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "full_aggregate_histories": []
+    }
+  ]
+}

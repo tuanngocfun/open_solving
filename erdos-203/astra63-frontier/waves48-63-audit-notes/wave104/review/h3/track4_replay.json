@@ -1,0 +1,5447 @@
+{
+  "track": "Wave 104 Track 4 - Issue #4 H3 Original Reciprocal A/B Model Audit",
+  "governance": {
+    "issue_4_status": "OPEN",
+    "local_fq_only": true,
+    "global_closure_claimed": false,
+    "note": "Finite-field rank drops, determinant zeros, and truncated-proxy inconsistencies are strictly local diagnostics. They do NOT close Issue #4 or eliminate actual prime local covers."
+  },
+  "parameters": {
+    "primes": [
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31
+    ],
+    "k_values": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "benchmark_tuples": [
+      [
+        4,
+        11,
+        7,
+        6
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        3,
+        5,
+        4,
+        4
+      ],
+      [
+        4,
+        6,
+        5,
+        5
+      ]
+    ]
+  },
+  "q13_m2_witness_audit": {
+    "q": 13,
+    "m": 2,
+    "tuple": [
+      4,
+      11,
+      7,
+      6
+    ],
+    "A_size": 4,
+    "B_size": 11,
+    "C_size": 7,
+    "D_size": 6,
+    "uncovered_count": 0,
+    "A_points": [
+      1,
+      2,
+      11,
+      12
+    ],
+    "B_size_verified": 11,
+    "C_points": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      11,
+      12
+    ],
+    "D_points": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "A6_actual": 7,
+    "A8_actual": 3,
+    "A12_actual": 1,
+    "B12_actual": 1,
+    "A14_actual": 5,
+    "B14_actual": 3,
+    "recurrence_a_all_zero": true,
+    "recurrence_b_all_zero": true,
+    "c_polynomial_tail_zero": true,
+    "d_polynomial_tail_zero": true,
+    "a_reciprocal_tail_nonzero": true,
+    "b_reciprocal_tail_nonzero": true,
+    "falsely_truncated_weights": [
+      {
+        "w": 6,
+        "vec": [
+          7,
+          0,
+          12,
+          4
+        ],
+        "falsely_inactive": [
+          "A"
+        ]
+      },
+      {
+        "w": 8,
+        "vec": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "falsely_inactive": [
+          "A"
+        ]
+      },
+      {
+        "w": 12,
+        "vec": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "falsely_inactive": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "w": 14,
+        "vec": [
+          5,
+          3,
+          0,
+          0
+        ],
+        "falsely_inactive": [
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "weight_rows": [
+      {
+        "w": 1,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 2,
+        "reciprocal_vec_ABCD": [
+          5,
+          3,
+          11,
+          1
+        ],
+        "proxy_active_mask": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 3,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 4,
+        "reciprocal_vec_ABCD": [
+          8,
+          0,
+          2,
+          4
+        ],
+        "proxy_active_mask": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 5,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 6,
+        "reciprocal_vec_ABCD": [
+          7,
+          0,
+          12,
+          4
+        ],
+        "proxy_active_mask": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "falsely_inactive_AB": [
+          "A"
+        ]
+      },
+      {
+        "w": 7,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 8,
+        "reciprocal_vec_ABCD": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": [
+          "A"
+        ]
+      },
+      {
+        "w": 9,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 10,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 11,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 12,
+        "reciprocal_vec_ABCD": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "w": 13,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": []
+      },
+      {
+        "w": 14,
+        "reciprocal_vec_ABCD": [
+          5,
+          3,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "w": 15,
+        "reciprocal_vec_ABCD": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "proxy_active_mask": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "falsely_inactive_AB": []
+      }
+    ]
+  },
+  "reciprocal_vs_truncated_space_comparison": {
+    "summary": {
+      "total_tuple_k_cases": 35,
+      "cases_with_missing_AB_at_k": 17,
+      "cases_with_cumulative_truncation": 17
+    },
+    "records": [
+      {
+        "tuple": [
+          4,
+          11,
+          7,
+          6
+        ],
+        "k": 2,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 8,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "13": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 8,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 12,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 14,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 18,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 24,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 26,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          11,
+          7,
+          6
+        ],
+        "k": 3,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 12,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          11,
+          7,
+          6
+        ],
+        "k": 4,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 16,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "13": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 4,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          11,
+          7,
+          6
+        ],
+        "k": 5,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [
+          "A"
+        ],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 3,
+        "cumulative_recip_moment_coords": 20,
+        "cumulative_proxy_moment_coords": 19,
+        "falsely_truncated_moment_coords": 1,
+        "prime_witnesses": {
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          11,
+          7,
+          6
+        ],
+        "k": 6,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [
+          "A"
+        ],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 3,
+        "cumulative_recip_moment_coords": 24,
+        "cumulative_proxy_moment_coords": 22,
+        "falsely_truncated_moment_coords": 2,
+        "prime_witnesses": {
+          "13": {
+            "h_k_A_test": 7,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 16,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 27,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 23,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "k": 2,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 8,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 6,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 10,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 12,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 16,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 18,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 22,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 28,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 30,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "k": 3,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 10,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 2,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "k": 4,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 12,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 4,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "11": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "19": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "k": 5,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 14,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 6,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "k": 6,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 16,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 8,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "11": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "19": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "k": 2,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 8,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 6,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 10,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 12,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 16,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 18,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 22,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 28,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 30,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "k": 3,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 12,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 3,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "k": 4,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 14,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 2,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "19": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "k": 5,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 16,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 4,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 3,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "19": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 19,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 13,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 11,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "k": 6,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 18,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 6,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "11": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 7,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 16,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 27,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 23,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "k": 2,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 8,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 6,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 8,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 12,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 14,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 18,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 24,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 26,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "k": 3,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 12,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "k": 4,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 16,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 4,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "k": 5,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 18,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 2,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "k": 6,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 20,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 4,
+        "prime_witnesses": {
+          "5": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "11": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 7,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 16,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 27,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 23,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "k": 2,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 8,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 3,
+            "proxy_e_k_A_test": 6,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 8,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 14,
+            "proxy_e_k_A_test": 12,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 14,
+            "proxy_e_k_A_test": 14,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 14,
+            "proxy_e_k_A_test": 18,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 14,
+            "proxy_e_k_A_test": 24,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 14,
+            "proxy_e_k_A_test": 26,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "k": 3,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 12,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 1,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 3,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 15,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 15,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 19,
+            "proxy_e_k_A_test": 15,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 13,
+            "proxy_e_k_A_test": 15,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 11,
+            "proxy_e_k_A_test": 15,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "k": 4,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 16,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 4,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 4,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 11,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 14,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 23,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "k": 5,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 20,
+        "cumulative_proxy_moment_coords": 20,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 10,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 12,
+            "proxy_e_k_A_test": 1,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 16,
+            "proxy_e_k_A_test": 5,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 7,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 11,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 6,
+            "proxy_e_k_A_test": 17,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 7,
+            "proxy_e_k_A_test": 19,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "k": 6,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 22,
+        "cumulative_proxy_moment_coords": 20,
+        "falsely_truncated_moment_coords": 2,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "11": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 14,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "19": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 16,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 13,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          5,
+          4,
+          4
+        ],
+        "k": 2,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 8,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 6,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 10,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 12,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 16,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 18,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 22,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 28,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 30,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          5,
+          4,
+          4
+        ],
+        "k": 3,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 12,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 3,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          5,
+          4,
+          4
+        ],
+        "k": 4,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [
+          "A"
+        ],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 3,
+        "cumulative_recip_moment_coords": 16,
+        "cumulative_proxy_moment_coords": 15,
+        "falsely_truncated_moment_coords": 1,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "19": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          5,
+          4,
+          4
+        ],
+        "k": 5,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 1,
+        "cumulative_recip_moment_coords": 18,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 2,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 3,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "19": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 19,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 13,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 11,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          3,
+          5,
+          4,
+          4
+        ],
+        "k": 6,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A",
+          "B"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 0,
+        "cumulative_recip_moment_coords": 20,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 4,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "11": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 7,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 16,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 27,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 23,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          6,
+          5,
+          5
+        ],
+        "k": 2,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 8,
+        "cumulative_proxy_moment_coords": 8,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 2,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 6,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 8,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 12,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 14,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 18,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 24,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 5,
+            "proxy_e_k_A_test": 26,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          6,
+          5,
+          5
+        ],
+        "k": 3,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 12,
+        "cumulative_proxy_moment_coords": 12,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          6,
+          5,
+          5
+        ],
+        "k": 4,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 4,
+        "cumulative_recip_moment_coords": 16,
+        "cumulative_proxy_moment_coords": 16,
+        "falsely_truncated_moment_coords": 0,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 10,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 4,
+            "proxy_e_k_A_test": 4,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 2,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 21,
+            "proxy_e_k_A_test": 4,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          6,
+          5,
+          5
+        ],
+        "k": 5,
+        "recip_active_at_k": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "proxy_active_at_k": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "missing_AB_slots_at_k": [
+          "A"
+        ],
+        "recip_active_count_at_k": 4,
+        "proxy_active_count_at_k": 3,
+        "cumulative_recip_moment_coords": 20,
+        "cumulative_proxy_moment_coords": 19,
+        "falsely_truncated_moment_coords": 1,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "11": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "13": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "23": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "29": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "31": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          }
+        }
+      },
+      {
+        "tuple": [
+          4,
+          6,
+          5,
+          5
+        ],
+        "k": 6,
+        "recip_active_at_k": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "proxy_active_at_k": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "missing_AB_slots_at_k": [
+          "A"
+        ],
+        "recip_active_count_at_k": 2,
+        "proxy_active_count_at_k": 1,
+        "cumulative_recip_moment_coords": 22,
+        "cumulative_proxy_moment_coords": 20,
+        "falsely_truncated_moment_coords": 2,
+        "prime_witnesses": {
+          "7": {
+            "h_k_A_test": 1,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "11": {
+            "h_k_A_test": 8,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "13": {
+            "h_k_A_test": 7,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "17": {
+            "h_k_A_test": 0,
+            "proxy_e_k_A_test": 0,
+            "differs": false,
+            "h_k_nonzero_when_proxy_zero": false
+          },
+          "19": {
+            "h_k_A_test": 9,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "23": {
+            "h_k_A_test": 16,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "29": {
+            "h_k_A_test": 27,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          },
+          "31": {
+            "h_k_A_test": 23,
+            "proxy_e_k_A_test": 0,
+            "differs": true,
+            "h_k_nonzero_when_proxy_zero": true
+          }
+        }
+      }
+    ]
+  },
+  "normalized_minor_and_singular_audit": {
+    "records": [
+      {
+        "k": 2,
+        "r": 1,
+        "w": 2,
+        "c": 3,
+        "d": 3,
+        "N_c_plus_d": 6,
+        "det_Q_eps2": "-12",
+        "det_Q_formula_matches": true,
+        "rank_Q_eps2": 3,
+        "rank_Q_eps1": 2,
+        "aug_det_6_binom_N1_4_Q": 210,
+        "by_prime": {
+          "5": {
+            "det_mod_p_eps2": 3,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "7": {
+            "det_mod_p_eps2": 2,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "11": {
+            "det_mod_p_eps2": 10,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 1,
+            "aug_det_zero_mod_p": false
+          },
+          "13": {
+            "det_mod_p_eps2": 1,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 2,
+            "aug_det_zero_mod_p": false
+          },
+          "17": {
+            "det_mod_p_eps2": 5,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 6,
+            "aug_det_zero_mod_p": false
+          },
+          "19": {
+            "det_mod_p_eps2": 7,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 1,
+            "aug_det_zero_mod_p": false
+          },
+          "23": {
+            "det_mod_p_eps2": 11,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 3,
+            "aug_det_zero_mod_p": false
+          },
+          "29": {
+            "det_mod_p_eps2": 17,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 7,
+            "aug_det_zero_mod_p": false
+          },
+          "31": {
+            "det_mod_p_eps2": 19,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 24,
+            "aug_det_zero_mod_p": false
+          }
+        }
+      },
+      {
+        "k": 3,
+        "r": 1,
+        "w": 2,
+        "c": 4,
+        "d": 4,
+        "N_c_plus_d": 8,
+        "det_Q_eps2": "-12",
+        "det_Q_formula_matches": true,
+        "rank_Q_eps2": 3,
+        "rank_Q_eps1": 2,
+        "aug_det_6_binom_N1_4_Q": 756,
+        "by_prime": {
+          "5": {
+            "det_mod_p_eps2": 3,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 1,
+            "aug_det_zero_mod_p": false
+          },
+          "7": {
+            "det_mod_p_eps2": 2,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "11": {
+            "det_mod_p_eps2": 10,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 8,
+            "aug_det_zero_mod_p": false
+          },
+          "13": {
+            "det_mod_p_eps2": 1,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 2,
+            "aug_det_zero_mod_p": false
+          },
+          "17": {
+            "det_mod_p_eps2": 5,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 8,
+            "aug_det_zero_mod_p": false
+          },
+          "19": {
+            "det_mod_p_eps2": 7,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 15,
+            "aug_det_zero_mod_p": false
+          },
+          "23": {
+            "det_mod_p_eps2": 11,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 20,
+            "aug_det_zero_mod_p": false
+          },
+          "29": {
+            "det_mod_p_eps2": 17,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 2,
+            "aug_det_zero_mod_p": false
+          },
+          "31": {
+            "det_mod_p_eps2": 19,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 12,
+            "aug_det_zero_mod_p": false
+          }
+        }
+      },
+      {
+        "k": 4,
+        "r": 2,
+        "w": 4,
+        "c": 5,
+        "d": 5,
+        "N_c_plus_d": 10,
+        "det_Q_eps2": "-80",
+        "det_Q_formula_matches": true,
+        "rank_Q_eps2": 3,
+        "rank_Q_eps1": 2,
+        "aug_det_6_binom_N1_4_Q": 1980,
+        "by_prime": {
+          "5": {
+            "det_mod_p_eps2": 0,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 2,
+            "rank_drop_mechanism": "p_divides_2r_plus_1_rank2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "7": {
+            "det_mod_p_eps2": 4,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 6,
+            "aug_det_zero_mod_p": false
+          },
+          "11": {
+            "det_mod_p_eps2": 8,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "13": {
+            "det_mod_p_eps2": 11,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 4,
+            "aug_det_zero_mod_p": false
+          },
+          "17": {
+            "det_mod_p_eps2": 5,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 8,
+            "aug_det_zero_mod_p": false
+          },
+          "19": {
+            "det_mod_p_eps2": 15,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 4,
+            "aug_det_zero_mod_p": false
+          },
+          "23": {
+            "det_mod_p_eps2": 12,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 2,
+            "aug_det_zero_mod_p": false
+          },
+          "29": {
+            "det_mod_p_eps2": 7,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 8,
+            "aug_det_zero_mod_p": false
+          },
+          "31": {
+            "det_mod_p_eps2": 13,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 27,
+            "aug_det_zero_mod_p": false
+          }
+        }
+      },
+      {
+        "k": 5,
+        "r": 2,
+        "w": 4,
+        "c": 6,
+        "d": 6,
+        "N_c_plus_d": 12,
+        "det_Q_eps2": "-80",
+        "det_Q_formula_matches": true,
+        "rank_Q_eps2": 3,
+        "rank_Q_eps1": 2,
+        "aug_det_6_binom_N1_4_Q": 4290,
+        "by_prime": {
+          "5": {
+            "det_mod_p_eps2": 0,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 2,
+            "rank_drop_mechanism": "p_divides_2r_plus_1_rank2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "7": {
+            "det_mod_p_eps2": 4,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 6,
+            "aug_det_zero_mod_p": false
+          },
+          "11": {
+            "det_mod_p_eps2": 8,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "13": {
+            "det_mod_p_eps2": 11,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "17": {
+            "det_mod_p_eps2": 5,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 6,
+            "aug_det_zero_mod_p": false
+          },
+          "19": {
+            "det_mod_p_eps2": 15,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 15,
+            "aug_det_zero_mod_p": false
+          },
+          "23": {
+            "det_mod_p_eps2": 12,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 12,
+            "aug_det_zero_mod_p": false
+          },
+          "29": {
+            "det_mod_p_eps2": 7,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 27,
+            "aug_det_zero_mod_p": false
+          },
+          "31": {
+            "det_mod_p_eps2": 13,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 12,
+            "aug_det_zero_mod_p": false
+          }
+        }
+      },
+      {
+        "k": 6,
+        "r": 3,
+        "w": 6,
+        "c": 7,
+        "d": 7,
+        "N_c_plus_d": 14,
+        "det_Q_eps2": "-252",
+        "det_Q_formula_matches": true,
+        "rank_Q_eps2": 3,
+        "rank_Q_eps1": 2,
+        "aug_det_6_binom_N1_4_Q": 8190,
+        "by_prime": {
+          "5": {
+            "det_mod_p_eps2": 3,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "7": {
+            "det_mod_p_eps2": 0,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 2,
+            "rank_drop_mechanism": "p_divides_2r_plus_1_rank2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "11": {
+            "det_mod_p_eps2": 1,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 6,
+            "aug_det_zero_mod_p": false
+          },
+          "13": {
+            "det_mod_p_eps2": 8,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 0,
+            "aug_det_zero_mod_p": true
+          },
+          "17": {
+            "det_mod_p_eps2": 3,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 13,
+            "aug_det_zero_mod_p": false
+          },
+          "19": {
+            "det_mod_p_eps2": 14,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 1,
+            "aug_det_zero_mod_p": false
+          },
+          "23": {
+            "det_mod_p_eps2": 1,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 2,
+            "aug_det_zero_mod_p": false
+          },
+          "29": {
+            "det_mod_p_eps2": 9,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 12,
+            "aug_det_zero_mod_p": false
+          },
+          "31": {
+            "det_mod_p_eps2": 27,
+            "det_formula_matches": true,
+            "rank_mod_p_eps2": 3,
+            "rank_drop_mechanism": "full_rank3_generic_eps2",
+            "rank_mod_p_eps1": 2,
+            "aug_det_6_binom_N1_4_mod_p": 6,
+            "aug_det_zero_mod_p": false
+          }
+        }
+      }
+    ]
+  },
+  "reciprocal_recurrence_violation_audit": {
+    "total_cases": 15,
+    "cases_where_proxy_contradicts_reciprocal_Q": 7,
+    "cases": [
+      {
+        "alpha": 2,
+        "k": 2,
+        "reciprocal_dof": 2,
+        "extra_false_zero_constraints_in_proxy": 0,
+        "h_values_Q": [
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 2,
+        "k": 3,
+        "reciprocal_dof": 2,
+        "extra_false_zero_constraints_in_proxy": 1,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 2,
+        "k": 4,
+        "reciprocal_dof": 2,
+        "extra_false_zero_constraints_in_proxy": 2,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [
+          4
+        ],
+        "proxy_inconsistent_with_true_reciprocal_Q": true,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          }
+        }
+      },
+      {
+        "alpha": 2,
+        "k": 5,
+        "reciprocal_dof": 2,
+        "extra_false_zero_constraints_in_proxy": 3,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "false_zero_violations_Q": [
+          4
+        ],
+        "proxy_inconsistent_with_true_reciprocal_Q": true,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          }
+        }
+      },
+      {
+        "alpha": 2,
+        "k": 6,
+        "reciprocal_dof": 2,
+        "extra_false_zero_constraints_in_proxy": 4,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [
+          4,
+          6
+        ],
+        "proxy_inconsistent_with_true_reciprocal_Q": true,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          }
+        }
+      },
+      {
+        "alpha": 3,
+        "k": 2,
+        "reciprocal_dof": 2,
+        "extra_false_zero_constraints_in_proxy": 0,
+        "h_values_Q": [
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 3,
+        "k": 3,
+        "reciprocal_dof": 3,
+        "extra_false_zero_constraints_in_proxy": 0,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 3,
+        "k": 4,
+        "reciprocal_dof": 3,
+        "extra_false_zero_constraints_in_proxy": 1,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [
+          4
+        ],
+        "proxy_inconsistent_with_true_reciprocal_Q": true,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          }
+        }
+      },
+      {
+        "alpha": 3,
+        "k": 5,
+        "reciprocal_dof": 3,
+        "extra_false_zero_constraints_in_proxy": 2,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "false_zero_violations_Q": [
+          4
+        ],
+        "proxy_inconsistent_with_true_reciprocal_Q": true,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [
+              4
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          }
+        }
+      },
+      {
+        "alpha": 3,
+        "k": 6,
+        "reciprocal_dof": 3,
+        "extra_false_zero_constraints_in_proxy": 3,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [
+          4,
+          6
+        ],
+        "proxy_inconsistent_with_true_reciprocal_Q": true,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              4,
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          }
+        }
+      },
+      {
+        "alpha": 4,
+        "k": 2,
+        "reciprocal_dof": 2,
+        "extra_false_zero_constraints_in_proxy": 0,
+        "h_values_Q": [
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 4,
+        "k": 3,
+        "reciprocal_dof": 3,
+        "extra_false_zero_constraints_in_proxy": 0,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 4,
+        "k": 4,
+        "reciprocal_dof": 4,
+        "extra_false_zero_constraints_in_proxy": 0,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 4,
+        "k": 5,
+        "reciprocal_dof": 4,
+        "extra_false_zero_constraints_in_proxy": 1,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "false_zero_violations_Q": [],
+        "proxy_inconsistent_with_true_reciprocal_Q": false,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "false_zero_violations": [],
+            "proxy_inconsistent_with_true_reciprocal": false
+          }
+        }
+      },
+      {
+        "alpha": 4,
+        "k": 6,
+        "reciprocal_dof": 4,
+        "extra_false_zero_constraints_in_proxy": 2,
+        "h_values_Q": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "false_zero_violations_Q": [
+          6
+        ],
+        "proxy_inconsistent_with_true_reciprocal_Q": true,
+        "by_prime": {
+          "5": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "7": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "11": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "13": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "17": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "19": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "23": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "29": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          },
+          "31": {
+            "h_values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "false_zero_violations": [
+              6
+            ],
+            "proxy_inconsistent_with_true_reciprocal": true
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+W104_H3_ERR_PINNED_SUPPORT_INVALID: W104_H3_ERR_PINNED_SUPPORT_INVALID: composite hint 143 in 'primes'
+{
+  "status": "FAIL_CLOSED",
+  "error_code": "W104_H3_ERR_PINNED_SUPPORT_INVALID",
+  "message": "W104_H3_ERR_PINNED_SUPPORT_INVALID: composite hint 143 in 'primes'",
+  "pinned_support_path": "pinned_composite_test.json"
+}
+exit=1
