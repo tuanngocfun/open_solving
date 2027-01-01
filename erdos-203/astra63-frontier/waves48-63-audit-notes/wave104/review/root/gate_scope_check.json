@@ -1,0 +1,124 @@
+{
+  "single_witness_not_upper_bound": {
+    "input": {
+      "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+      "grid_shape": [
+        2,
+        2
+      ],
+      "centers": [
+        5
+      ],
+      "base_primes": [],
+      "K": 0,
+      "witness_center_residues": [
+        0
+      ],
+      "alternative_Q": [],
+      "B_topK": 0,
+      "strict_ok": true
+    },
+    "returncode": 0,
+    "result": {
+      "status": "PASS",
+      "code": "OK",
+      "mode": "topk",
+      "rows_verified": 1,
+      "rows": [
+        {
+          "index": 0,
+          "mode": "witness_check",
+          "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+          "n": 4,
+          "K": 0,
+          "U_size": 0,
+          "outside_size": 4,
+          "prefix_residual_sum": null,
+          "alternative_residual_sum": 0,
+          "alternative_beats_prefix": null,
+          "verified": true
+        }
+      ]
+    }
+  },
+  "unbound_empty_pool": {
+    "input": {
+      "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+      "grid_shape": [
+        2,
+        2
+      ],
+      "centers": [],
+      "base_primes": [],
+      "candidate_pool": [],
+      "K": 0,
+      "B_topK": 0,
+      "strict_ok": true,
+      "L": 12
+    },
+    "returncode": 0,
+    "result": {
+      "status": "PASS",
+      "code": "OK",
+      "mode": "topk",
+      "rows_verified": 1,
+      "rows": [
+        {
+          "index": 0,
+          "mode": "full_exact",
+          "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+          "n": 4,
+          "K": 0,
+          "center_states": 1,
+          "B_topK": 0,
+          "B_universal": 0,
+          "B_prefix": 0,
+          "prefix_equals_universal": true,
+          "margin": 4,
+          "strict_ok": true,
+          "prefix_Q": []
+        }
+      ]
+    }
+  },
+  "witness_false_strict": {
+    "input": {
+      "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+      "grid_shape": [
+        1,
+        1
+      ],
+      "centers": [],
+      "base_primes": [],
+      "K": 1,
+      "witness_center_residues": [],
+      "alternative_Q": [
+        5
+      ],
+      "B_topK": 1,
+      "strict_ok": true
+    },
+    "returncode": 0,
+    "result": {
+      "status": "PASS",
+      "code": "OK",
+      "mode": "topk",
+      "rows_verified": 1,
+      "rows": [
+        {
+          "index": 0,
+          "mode": "witness_check",
+          "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+          "n": 1,
+          "K": 1,
+          "U_size": 0,
+          "outside_size": 1,
+          "prefix_residual_sum": null,
+          "alternative_residual_sum": 1,
+          "alternative_beats_prefix": null,
+          "verified": true
+        }
+      ]
+    }
+  }
+}

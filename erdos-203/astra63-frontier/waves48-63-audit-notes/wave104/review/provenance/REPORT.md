@@ -1,0 +1,12 @@
+# Track 9: independent provenance and governance audit
+
+**PASS exact pinned W104 artifact; HOLD as standalone release authentication. No new canonical exclusions.**
+
+- Independently decoded the supplied input ZIP: 178,025 bytes; SHA-256 ea99b90b162a345daf77afbced4d11d7b48cdc2876ada99d3f7de462e0477cc1; CRC clean, 30 unique portable members, manifest entries 29/29 matched, exact member bijection. W102 certificate JSON and W103 5M TSV match their earlier reviewed files byte-for-byte.
+- Checked all nine claimed lineage refs against actual Git objects and eight adjacent ancestry edges: 8/8 PASS, review head 9e7f61aebfb04cf51a8e518e4de1b9ccf01c3bf8. W103 diff W102→W103 has exactly 6 commits and 130 changed paths.
+- Canonical GE100 W101 register: 160 inherited ∪ 397 independently ratified = 557 unique; disjoint sets, canonical join equality, all 397 certificate IDs match. W92 join SHA 4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582 matches W101 package pin. W102 separate 32 IDs match certificate/register and are disjoint from canonical. All W104 Track1 period IDs are already canonical, so no new IDs.
+- Historical 748 UNKNOWN_UNSUBTRACTED; original Batch1B protocol NOT_EXECUTED. Keep PR #2 DRAFT/HOLD and Issues #3/#4 OPEN.
+- Stock v8 CLI -B/-BO returns identical JSON PASS, 29/29 hashes. It validates self-consistency against the supplied index rather than checking an independently pinned expected manifest or complete release member list. It does not actually inspect Git objects or prior registers; lineage/governance assembled from constants, and the exact-dict helper only checks required keys rather than a closed schema. A temporary copy missing a single file fails, while a self-consistent revised index (28 entries) and standalone one-file metadata fixture both receive PASS, including the 9-checkpoint/governance flags. This is an evidence-binding/scope distinction, not a contradiction of checks on the genuine externally pinned ZIP.
+- Recommended: use known external digest plus exact expected member set, actual Git ancestry receipts/ledger ID sets, and historical proof presence checks; distinguish metadata consistency from evidence completeness. Preserve mathematical release checks separately.
+
+Reproduce archive+ledger audit: `python3 -BO replay.py <review-repository> <wave104-input.zip>` (independent.json). Stock CLI outputs stock_B.json/stock_BO.json and metadata scope results scope.json. No changes to original input or published repository.

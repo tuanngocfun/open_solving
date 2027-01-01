@@ -1,0 +1,99 @@
+{
+  "W102_certificate_bytes_match_prior": true,
+  "W103_changed_paths": 130,
+  "W103_commit_count": "6",
+  "W103_dense_bytes_match_prior": true,
+  "W104_topk_ids": [
+    10004400,
+    10208880,
+    10462320
+  ],
+  "ancestry": [
+    {
+      "a": "BASE",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W96",
+      "b_type": "commit"
+    },
+    {
+      "a": "W96",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W97",
+      "b_type": "commit"
+    },
+    {
+      "a": "W97",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W98",
+      "b_type": "commit"
+    },
+    {
+      "a": "W98",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W99",
+      "b_type": "commit"
+    },
+    {
+      "a": "W99",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W100",
+      "b_type": "commit"
+    },
+    {
+      "a": "W100",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W101",
+      "b_type": "commit"
+    },
+    {
+      "a": "W101",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W102",
+      "b_type": "commit"
+    },
+    {
+      "a": "W102",
+      "a_type": "commit",
+      "ancestor": true,
+      "b": "W103",
+      "b_type": "commit"
+    }
+  ],
+  "registers": {
+    "batch_1B_protocol": "NOT_EXECUTED",
+    "beyond": 32,
+    "canonical": 557,
+    "historical_748": "UNKNOWN_UNSUBTRACTED",
+    "join_canonical_matches": true,
+    "join_pin_matches": true,
+    "join_remaining_matches": true,
+    "join_sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+    "new": 397,
+    "outside_canonical_disjoint": true,
+    "prior": 160,
+    "prior_new_disjoint": true,
+    "union_equals_canonical": true,
+    "w101_candidate_matches": true,
+    "w102_candidate_matches": true,
+    "w104_topk_ids_in_canonical": true
+  },
+  "review_head": "9e7f61aebfb04cf51a8e518e4de1b9ccf01c3bf8",
+  "zip": {
+    "bytes": 178025,
+    "crc_first_bad": null,
+    "entries": 30,
+    "exact_member_bijection": true,
+    "manifest_entries": 29,
+    "manifest_matches": 29,
+    "portable_paths": true,
+    "sha256": "ea99b90b162a345daf77afbced4d11d7b48cdc2876ada99d3f7de462e0477cc1",
+    "unique_entries": 30
+  }
+}

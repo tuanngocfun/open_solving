@@ -1,0 +1,47 @@
+[
+  {
+    "label": "stock Lean full source static check",
+    "validator_result": "ACCEPT",
+    "output": null
+  },
+  {
+    "label": "master stock Lean full source static check",
+    "validator_result": "ACCEPT",
+    "output": {
+      "ok": true,
+      "line_count": 902,
+      "forbidden_hits": [],
+      "missing_required": []
+    }
+  },
+  {
+    "label": "summary zero rows",
+    "validator_result": "ACCEPT",
+    "output": null
+  },
+  {
+    "label": "summary negative unfactored",
+    "validator_result": "ACCEPT",
+    "output": null
+  },
+  {
+    "label": "another cofactor arithmetic only",
+    "validator_result": "ACCEPT",
+    "output": null
+  },
+  {
+    "label": "global exclusion boolean without numerical bound",
+    "validator_result": "ACCEPT",
+    "output": null
+  },
+  {
+    "label": "lineage short prefix only",
+    "validator_result": "ACCEPT",
+    "output": null
+  },
+  {
+    "label": "topK explicit provided empty list",
+    "validator_result": "ACCEPT",
+    "output": null
+  }
+]

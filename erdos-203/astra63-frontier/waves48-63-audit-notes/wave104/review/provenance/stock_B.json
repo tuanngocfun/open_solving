@@ -1,0 +1,12 @@
+{
+  "authenticated_match_count": 29,
+  "disk_file_count_excluding_manifest": 29,
+  "error_count": 0,
+  "errors": [],
+  "governance_state_verified": true,
+  "lineage_checkpoint_count": 9,
+  "manifest_entry_count": 29,
+  "portable_paths_only": true,
+  "symlinks_found_count": 0,
+  "valid": true
+}

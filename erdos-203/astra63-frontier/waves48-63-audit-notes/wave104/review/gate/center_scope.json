@@ -1,0 +1,32 @@
+{
+  "grid_shape": [
+    1,
+    1
+  ],
+  "centers": [
+    5
+  ],
+  "base_primes": [
+    5,
+    7,
+    11
+  ],
+  "candidate_pool": [
+    13,
+    17,
+    19
+  ],
+  "K": 0,
+  "all_residue_max": [
+    2,
+    [
+      4
+    ]
+  ],
+  "nonempty_max": [
+    1,
+    [
+      1
+    ]
+  ]
+}

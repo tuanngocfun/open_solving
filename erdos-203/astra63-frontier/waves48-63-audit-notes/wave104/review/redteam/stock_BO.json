@@ -1,0 +1,113 @@
+{
+  "all_pass": true,
+  "baseline_passed": true,
+  "child_flag_probe": {
+    "child_flags": [
+      "-BO"
+    ],
+    "child_info": {
+      "debug": false,
+      "dont_write_bytecode": 1,
+      "optimize": 1
+    },
+    "exact_match": true,
+    "parent_mode": "-BO",
+    "parent_optimize": 1
+  },
+  "child_flags_propagated": [
+    "-BO"
+  ],
+  "gate_version": "v4",
+  "killed": 10,
+  "python_mode": "-BO",
+  "results": [
+    {
+      "actual_code": "W104_ERR_RANKED_PREFIX_MISLABELED_UNIVERSAL",
+      "detail": "50-prime counterexample gives B>=2003 (residual 281) exceeding prefix B=1995 (residual 273); cannot claim scope_label='UNIVERSAL_KMAX', universal=True",
+      "expected_code": "W104_ERR_RANKED_PREFIX_MISLABELED_UNIVERSAL",
+      "killed": true,
+      "mutation_id": "MUT-67"
+    },
+    {
+      "actual_code": "W104_ERR_POOL_CUTOFF_CONFLATION",
+      "detail": "cutoff=5000000: claimed B=3963, singleton=1124 vs true B=4731, singleton=1888",
+      "expected_code": "W104_ERR_POOL_CUTOFF_CONFLATION",
+      "killed": true,
+      "mutation_id": "MUT-68"
+    },
+    {
+      "actual_code": "W104_ERR_H3_SILENT_EXIT_UNFACTORED",
+      "detail": "silent exit 0 with unfactored=1, rows_exact_matched=47/48, status='INCOMPLETE'",
+      "expected_code": "W104_ERR_H3_SILENT_EXIT_UNFACTORED",
+      "killed": true,
+      "mutation_id": "MUT-69"
+    },
+    {
+      "actual_code": "W104_ERR_H3_PINNED_SUPPORT_FORGERY",
+      "detail": "composite factor detected in pinned support: 15",
+      "expected_code": "W104_ERR_H3_PINNED_SUPPORT_FORGERY",
+      "killed": true,
+      "mutation_id": "MUT-70"
+    },
+    {
+      "actual_code": "W104_ERR_H3_SLOPE_SINGULAR_OVERCLAIM",
+      "detail": "hits=83, consistent=0, inconsistent=83, claimed_all_inconsistent=True, witness_aug_det_mod_p=0",
+      "expected_code": "W104_ERR_H3_SLOPE_SINGULAR_OVERCLAIM",
+      "killed": true,
+      "mutation_id": "MUT-71"
+    },
+    {
+      "actual_code": "W104_ERR_H3_LOCAL_EXCLUSION_INFLATION",
+      "detail": "w8_scope='GLOBAL_GEOMETRY_EXCLUSION', closes_ab=True, closes_issue_4=True, geom_elim=True, issue_4_status='CLOSED'",
+      "expected_code": "W104_ERR_H3_LOCAL_EXCLUSION_INFLATION",
+      "killed": true,
+      "mutation_id": "MUT-72"
+    },
+    {
+      "actual_code": "W104_ERR_PER_CENTER_TOPK_UNDERESTIMATE",
+      "detail": "claimed top-3 residual sum=18 (bound=1740) != true top-3 residual sum=24 (bound=1746)",
+      "expected_code": "W104_ERR_PER_CENTER_TOPK_UNDERESTIMATE",
+      "killed": true,
+      "mutation_id": "MUT-73"
+    },
+    {
+      "actual_code": "W104_ERR_LEAN_PATCH_REGRESSION",
+      "detail": "missing required `set_option maxRecDepth 10000` from W103FanBoundConcrete.patch",
+      "expected_code": "W104_ERR_LEAN_PATCH_REGRESSION",
+      "killed": true,
+      "mutation_id": "MUT-74"
+    },
+    {
+      "actual_code": "W104_ERR_UNBOUNDED_K_EXTRAPOLATION",
+      "detail": "unbounded_k_claimed=True without verified independent K bound (present=False, value=None)",
+      "expected_code": "W104_ERR_UNBOUNDED_K_EXTRAPOLATION",
+      "killed": true,
+      "mutation_id": "MUT-75"
+    },
+    {
+      "actual_code": "W104_ERR_GOVERNANCE_LINEAGE_TAMPER",
+      "detail": "erdos_203='SOLVED', pr_2='MERGED', ge100=557, beyond_ge100=32, merged=False, issue_3='OPEN', issue_4='OPEN', anchors=['b4437020f3761252f5f7538008176fa3496f2009']",
+      "expected_code": "W104_ERR_GOVERNANCE_LINEAGE_TAMPER",
+      "killed": true,
+      "mutation_id": "MUT-76"
+    }
+  ],
+  "script_sha256": "8a3e40f7a0a227b10e08c2ee0d47a23760b7fc4689452f183431592390734c4e",
+  "self_ast": {
+    "asserts": 0,
+    "bare_excepts": 0,
+    "clean": true,
+    "hardcoded_path_literals": 0,
+    "syntax_warnings": 0,
+    "tuple": [
+      0,
+      0,
+      0
+    ]
+  },
+  "sys_flags_optimize": 1,
+  "total_mutations": 10,
+  "track": 10,
+  "unique_codes": 10,
+  "wave": 104
+}
