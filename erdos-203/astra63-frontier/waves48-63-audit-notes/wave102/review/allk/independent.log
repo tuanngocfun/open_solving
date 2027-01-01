@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "original 3x3 binomial matrix identity and conditional char-0 generic even-coefficient recurrence; no finite-field cover exclusion",
+  "full_determinant_general_w": "-e*w**2*(e - 1)*(w + 1)/2",
+  "full_determinant_w2r": "-2*e*r**2*(e - 1)*(2*r + 1)",
+  "Cramer_d_r1_eps0": "c*(c - 2)*(c - 1)*(c + 1)/4",
+  "Cramer_d_r1_eps1": "(c + d)*(c + d - 2)*(c + d - 1)*(c + d + 1)/4",
+  "integer_column_determinant_checks": 2100,
+  "modular_specialization_checks": 3552,
+  "singular_checks": 477,
+  "singular_due_slope_only": 197,
+  "singular_due_characteristic_only": 237,
+  "recurrence_checks": 598,
+  "terminal_checks": 46
+}
