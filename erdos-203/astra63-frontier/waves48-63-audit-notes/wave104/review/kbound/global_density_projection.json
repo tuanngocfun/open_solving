@@ -1,0 +1,16 @@
+{
+  "M": 60,
+  "centers": [
+    5,
+    7,
+    11,
+    13
+  ],
+  "population": 2190,
+  "groups": 308,
+  "center_states": 5005,
+  "bound": "3761064367820154163/3337904208038400000",
+  "bound_float": 1.1267742072294022,
+  "worst_U_size": 1700,
+  "strict_excluded": false
+}

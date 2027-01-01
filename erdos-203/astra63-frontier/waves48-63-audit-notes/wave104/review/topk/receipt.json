@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "method": "independent std::bitset residual fibre maxima, full sieve to 200000; direct GMP powers and GCD; exact trial division",
+  "pools": [
+    {
+      "L": 10004400,
+      "prime_count": 76,
+      "bitlength": 916,
+      "factor_residual": 1,
+      "deterministic_trial_division": true
+    },
+    {
+      "L": 10208880,
+      "prime_count": 41,
+      "bitlength": 429,
+      "factor_residual": 1,
+      "deterministic_trial_division": true
+    },
+    {
+      "L": 10462320,
+      "prime_count": 40,
+      "bitlength": 424,
+      "factor_residual": 1,
+      "deterministic_trial_division": true
+    }
+  ],
+  "rows": [
+    {
+      "L": 10004400,
+      "q_min": 1000,
+      "heavy_cand_count_full": 1686,
+      "fixed_list_trunc_B": 1949,
+      "fixed_list_full_B": 1962,
+      "universal_K_max_trunc": 49,
+      "universal_B_at_K_max_trunc": 1998,
+      "universal_B_at_K_max_plus1_trunc": 2003,
+      "universal_K_max_full_w101": 46,
+      "universal_B_at_K_max_full_w101": 1996,
+      "universal_B_at_K_max_plus1_full_w101": 2001,
+      "centers": 2880
+    },
+    {
+      "L": 10208880,
+      "q_min": 1000,
+      "heavy_cand_count_full": 1697,
+      "fixed_list_trunc_B": 1938,
+      "fixed_list_full_B": 1943,
+      "universal_K_max_trunc": 76,
+      "universal_B_at_K_max_trunc": 1999,
+      "universal_B_at_K_max_plus1_trunc": 2003,
+      "universal_K_max_full_w101": 74,
+      "universal_B_at_K_max_full_w101": 1996,
+      "universal_B_at_K_max_plus1_full_w101": 2000,
+      "centers": 2880
+    },
+    {
+      "L": 10462320,
+      "q_min": 500,
+      "heavy_cand_count_full": 1767,
+      "fixed_list_trunc_B": 1918,
+      "fixed_list_full_B": 1924,
+      "universal_K_max_trunc": 63,
+      "universal_B_at_K_max_trunc": 1997,
+      "universal_B_at_K_max_plus1_trunc": 2002,
+      "universal_K_max_full_w101": 62,
+      "universal_B_at_K_max_full_w101": 1998,
+      "universal_B_at_K_max_plus1_full_w101": 2003,
+      "centers": 2880
+    },
+    {
+      "L": 10462320,
+      "q_min": 1000,
+      "heavy_cand_count_full": 1698,
+      "fixed_list_trunc_B": 1938,
+      "fixed_list_full_B": 1944,
+      "universal_K_max_trunc": 77,
+      "universal_B_at_K_max_trunc": 1999,
+      "universal_B_at_K_max_plus1_trunc": 2003,
+      "universal_K_max_full_w101": 75,
+      "universal_B_at_K_max_full_w101": 1997,
+      "universal_B_at_K_max_plus1_full_w101": 2001,
+      "centers": 2880
+    }
+  ],
+  "scope": "finite 40x50; all K-subsets of primes (q_min,200000] outside verified full P_L; conditional K; no global covering claim"
+}
