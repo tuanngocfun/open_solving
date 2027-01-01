@@ -1,0 +1,17 @@
+{
+  "certs": 2844,
+  "factorizations": 1837,
+  "square": {
+    "points": 961,
+    "classes": 1860,
+    "heavy": 1996,
+    "tail_excess_gt1m": 827
+  },
+  "prefix": {
+    "points": 900,
+    "classes": 1769,
+    "heavy": 1884,
+    "tail_excess_gt1m": 766
+  },
+  "log_floor_checks": 5511
+}

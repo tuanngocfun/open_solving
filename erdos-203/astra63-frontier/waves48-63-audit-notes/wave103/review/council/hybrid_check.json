@@ -1,0 +1,34 @@
+{
+  "alternate": {
+    "U": 944,
+    "base_residual_sum": 778,
+    "ext_residual_sum": 281,
+    "bound_lower": 2003
+  },
+  "correction": [
+    {
+      "L": 10004400,
+      "q_min": 1000,
+      "omitted": 13,
+      "corrected_upper": 1962
+    },
+    {
+      "L": 10208880,
+      "q_min": 1000,
+      "omitted": 5,
+      "corrected_upper": 1943
+    },
+    {
+      "L": 10462320,
+      "q_min": 500,
+      "omitted": 6,
+      "corrected_upper": 1924
+    },
+    {
+      "L": 10462320,
+      "q_min": 1000,
+      "omitted": 6,
+      "corrected_upper": 1944
+    }
+  ]
+}

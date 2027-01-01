@@ -1,0 +1,12 @@
+input/W103FanBoundConcrete.lean:388:70: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+input/W103FanBoundConcrete.lean:389:70: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+input/W103FanBoundConcrete.lean:393:73: error: unsolved goals
+⊢ 4 + (3 + (2 + 0)) = 9
+input/W103FanBoundConcrete.lean:398:74: error: unsolved goals
+⊢ 4 + (3 + (2 + (2 + (1 + (1 + (1 + 0)))))) = 14
+input/W103FanBoundConcrete.lean:405:86: error: unsolved goals
+⊢ 4 + (3 + (2 + (2 + (1 + (1 + 0))))) = 13

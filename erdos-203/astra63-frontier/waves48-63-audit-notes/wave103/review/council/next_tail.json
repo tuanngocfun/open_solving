@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "uniform_exact_finite_topK_checks": 1260,
+  "nonempty_grids": 63,
+  "scope": "tiny explicit eligible prime lists; not a new Erd\u0151s exclusion"
+}
