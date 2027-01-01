@@ -1,0 +1,10 @@
+{
+  "pinned_artifacts": 4,
+  "distinct_candidate_primes": 170,
+  "incidences": 523,
+  "mr64_primes": 152,
+  "pocklington_primes": 17,
+  "pocklington_nodes": 97,
+  "ecpp_primes": 1,
+  "status": "PASS"
+}

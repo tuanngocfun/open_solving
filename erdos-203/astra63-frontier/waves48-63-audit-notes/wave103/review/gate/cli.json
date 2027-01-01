@@ -1,0 +1,164 @@
+[
+  {
+    "mode": "python",
+    "name": "valid",
+    "accepted": true,
+    "code": "OK"
+  },
+  {
+    "mode": "python",
+    "name": "margin",
+    "accepted": false,
+    "code": "W103_GATE_ERR_FAN_MARGIN_MISMATCH"
+  },
+  {
+    "mode": "python",
+    "name": "H",
+    "accepted": false,
+    "code": "W103_GATE_ERR_FAN_H_MISMATCH"
+  },
+  {
+    "mode": "python",
+    "name": "center duplicate",
+    "accepted": false,
+    "code": "W103_GATE_ERR_INVALID_CENTERS"
+  },
+  {
+    "mode": "python",
+    "name": "width",
+    "accepted": false,
+    "code": "W103_GATE_ERR_WIDTH_MISMATCH"
+  },
+  {
+    "mode": "python",
+    "name": "factor mismatch",
+    "accepted": false,
+    "code": "W103_GATE_ERR_GCD_EXTRA_FACTOR"
+  },
+  {
+    "mode": "python",
+    "name": "wrong fan bound",
+    "accepted": false,
+    "code": "W103_GATE_ERR_FAN_B_DIRECT_MISMATCH"
+  },
+  {
+    "mode": "python",
+    "name": "point-one",
+    "accepted": false,
+    "code": "W103_GATE_ERR_FAN_H_MISMATCH"
+  },
+  {
+    "mode": "python",
+    "name": "empty shortcut ignored",
+    "accepted": true,
+    "code": "OK"
+  },
+  {
+    "mode": "cpp",
+    "name": "valid",
+    "accepted": true,
+    "code": "OK"
+  },
+  {
+    "mode": "cpp",
+    "name": "margin",
+    "accepted": false,
+    "code": "W103_FAN_ERR_MARGIN_MISMATCH"
+  },
+  {
+    "mode": "cpp",
+    "name": "H",
+    "accepted": false,
+    "code": "W103_FAN_ERR_H_MISMATCH"
+  },
+  {
+    "mode": "cpp",
+    "name": "center duplicate",
+    "accepted": false,
+    "code": "W103_GATE_ERR_INVALID_CENTERS"
+  },
+  {
+    "mode": "cpp",
+    "name": "width",
+    "accepted": false,
+    "code": "W103_GATE_ERR_WIDTH_MISMATCH"
+  },
+  {
+    "mode": "cpp",
+    "name": "factor mismatch",
+    "accepted": false,
+    "code": "W103_GATE_ERR_GCD_EXTRA_FACTOR"
+  },
+  {
+    "mode": "cpp",
+    "name": "wrong fan bound",
+    "accepted": false,
+    "code": "W103_FAN_ERR_B_DIRECT_MISMATCH"
+  },
+  {
+    "mode": "cpp",
+    "name": "point-one",
+    "accepted": false,
+    "code": "W103_FAN_ERR_H_MISMATCH"
+  },
+  {
+    "mode": "cpp",
+    "name": "empty shortcut ignored",
+    "accepted": true,
+    "code": "OK"
+  },
+  {
+    "mode": "dual",
+    "name": "valid",
+    "accepted": true,
+    "code": "OK"
+  },
+  {
+    "mode": "dual",
+    "name": "margin",
+    "accepted": false,
+    "code": "W103_FAN_ERR_MARGIN_MISMATCH"
+  },
+  {
+    "mode": "dual",
+    "name": "H",
+    "accepted": false,
+    "code": "W103_FAN_ERR_H_MISMATCH"
+  },
+  {
+    "mode": "dual",
+    "name": "center duplicate",
+    "accepted": false,
+    "code": "W103_GATE_ERR_INVALID_CENTERS"
+  },
+  {
+    "mode": "dual",
+    "name": "width",
+    "accepted": false,
+    "code": "W103_GATE_ERR_WIDTH_MISMATCH"
+  },
+  {
+    "mode": "dual",
+    "name": "factor mismatch",
+    "accepted": false,
+    "code": "W103_GATE_ERR_GCD_EXTRA_FACTOR"
+  },
+  {
+    "mode": "dual",
+    "name": "wrong fan bound",
+    "accepted": false,
+    "code": "W103_FAN_ERR_B_DIRECT_MISMATCH"
+  },
+  {
+    "mode": "dual",
+    "name": "point-one",
+    "accepted": false,
+    "code": "W103_FAN_ERR_H_MISMATCH"
+  },
+  {
+    "mode": "dual",
+    "name": "empty shortcut ignored",
+    "accepted": true,
+    "code": "OK"
+  }
+]

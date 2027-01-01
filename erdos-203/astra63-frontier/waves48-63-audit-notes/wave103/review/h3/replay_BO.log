@@ -1,0 +1,64 @@
+   1. (4, 11, 10, 3)   deg= 4 nc4=3 W5=0,W6=0 | R4=  26d cof4=  1d g_u= 0d | bad_p= 8 | unfac=0 tested= 8 live=3 | SURVIVING_BRANCH_OPEN
+   2. (4, 11, 9, 4)    deg= 6 nc4=4 W5=1,W6=1 | R4=  74d cof4= 23d g_u= 1d | bad_p= 9 | unfac=0 tested=12 live=2 | SURVIVING_BRANCH_OPEN
+   3. (4, 11, 8, 5)    deg= 6 nc4=4 W5=1,W6=1 | R4= 119d cof4= 32d g_u= 1d | bad_p=10 | unfac=0 tested= 9 live=2 | SURVIVING_BRANCH_OPEN
+   4. (4, 11, 7, 6)    deg= 6 nc4=4 W5=1,W6=1 | R4= 141d cof4= 35d g_u= 1d | bad_p= 9 | unfac=0 tested= 7 live=3 | SURVIVING_BRANCH_OPEN
+   5. (5, 11, 11, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  47d cof4=  1d g_u= 0d | bad_p= 8 | unfac=0 tested= 5 live=3 | SURVIVING_BRANCH_OPEN
+   6. (5, 11, 10, 4)   deg= 8 nc4=4 W5=1,W6=1 | R4= 101d cof4= 41d g_u= 1d | bad_p=10 | unfac=0 tested= 8 live=3 | SURVIVING_BRANCH_OPEN
+   7. (5, 11, 9, 5)    deg=10 nc4=4 W5=1,W6=1 | R4= 162d cof4= 63d g_u= 1d | bad_p=11 | unfac=0 tested=11 live=3 | SURVIVING_BRANCH_OPEN
+   8. (5, 11, 8, 6)    deg=10 nc4=4 W5=1,W6=1 | R4= 246d cof4= 83d g_u= 1d | bad_p=11 | unfac=0 tested=17 live=2 | SURVIVING_BRANCH_OPEN
+   9. (5, 11, 7, 7)    deg=10 nc4=4 W5=1,W6=1 | R4= 274d cof4= 47d g_u= 1d | bad_p=11 | unfac=0 tested=14 live=2 | SURVIVING_BRANCH_OPEN
+  10. (6, 11, 12, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  43d cof4=  1d g_u= 0d | bad_p= 7 | unfac=0 tested= 5 live=2 | SURVIVING_BRANCH_OPEN
+  11. (6, 11, 11, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 170d cof4= 94d g_u= 1d | bad_p=10 | unfac=0 tested=11 live=4 | SURVIVING_BRANCH_OPEN
+  12. (6, 11, 10, 5)   deg=12 nc4=4 W5=1,W6=1 | R4= 217d cof4=110d g_u= 1d | bad_p= 9 | unfac=0 tested= 9 live=3 | SURVIVING_BRANCH_OPEN
+  13. (6, 11, 9, 6)    deg=14 nc4=4 W5=1,W6=1 | R4= 328d cof4=135d g_u= 1d | bad_p=10 | unfac=0 tested= 9 live=4 | SURVIVING_BRANCH_OPEN
+  14. (6, 11, 8, 7)    deg=14 nc4=4 W5=1,W6=1 | R4= 386d cof4=141d g_u= 1d | bad_p= 9 | unfac=0 tested=10 live=2 | SURVIVING_BRANCH_OPEN
+  15. (7, 11, 13, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  45d cof4=  1d g_u= 0d | bad_p=10 | unfac=0 tested= 5 live=4 | SURVIVING_BRANCH_OPEN
+  16. (7, 11, 12, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 217d cof4=104d g_u= 1d | bad_p=12 | unfac=0 tested=13 live=5 | SURVIVING_BRANCH_OPEN
+  17. (7, 11, 11, 5)   deg=14 nc4=4 W5=1,W6=1 | R4= 315d cof4=163d g_u= 1d | bad_p=11 | unfac=0 tested=11 live=4 | SURVIVING_BRANCH_OPEN
+  18. (7, 11, 10, 6)   deg=16 nc4=4 W5=1,W6=1 | R4= 373d cof4=183d g_u= 1d | bad_p=11 | unfac=0 tested=12 live=7 | SURVIVING_BRANCH_OPEN
+  19. (7, 11, 9, 7)    deg=18 nc4=4 W5=1,W6=1 | R4= 494d cof4=203d g_u= 1d | bad_p= 9 | unfac=0 tested= 5 live=4 | SURVIVING_BRANCH_OPEN
+  20. (7, 11, 8, 8)    deg=18 nc4=4 W5=1,W6=1 | R4= 486d cof4=201d g_u= 1d | bad_p= 8 | unfac=0 tested= 6 live=2 | SURVIVING_BRANCH_OPEN
+  21. (8, 11, 14, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  69d cof4=  1d g_u= 0d | bad_p= 8 | unfac=0 tested=11 live=5 | SURVIVING_BRANCH_OPEN
+  22. (8, 11, 13, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 221d cof4=111d g_u= 1d | bad_p= 9 | unfac=0 tested= 9 live=4 | SURVIVING_BRANCH_OPEN
+  23. (8, 11, 12, 5)   deg=14 nc4=4 W5=0,W6=0 | R4= 323d cof4=  1d g_u= 0d | bad_p=11 | unfac=0 tested=13 live=6 | SURVIVING_BRANCH_OPEN
+  24. (8, 11, 11, 6)   deg=18 nc4=4 W5=1,W6=1 | R4= 467d cof4=212d g_u= 1d | bad_p=11 | unfac=0 tested=10 live=4 | SURVIVING_BRANCH_OPEN
+  25. (8, 11, 10, 7)   deg=20 nc4=4 W5=1,W6=1 | R4= 550d cof4=227d g_u= 1d | bad_p=12 | unfac=0 tested=11 live=7 | SURVIVING_BRANCH_OPEN
+  26. (8, 11, 9, 8)    deg=22 nc4=4 W5=1,W6=1 | R4= 654d cof4=264d g_u= 1d | bad_p=10 | unfac=0 tested= 8 live=4 | SURVIVING_BRANCH_OPEN
+  27. (9, 11, 15, 3)   deg= 6 nc4=3 W5=0,W6=0 | R4=  67d cof4=  1d g_u= 0d | bad_p=10 | unfac=0 tested= 5 live=3 | SURVIVING_BRANCH_OPEN
+  28. (9, 11, 14, 4)   deg=10 nc4=4 W5=1,W6=1 | R4= 259d cof4=122d g_u= 1d | bad_p=10 | unfac=0 tested=10 live=5 | SURVIVING_BRANCH_OPEN
+  29. (9, 11, 13, 5)   deg=14 nc4=4 W5=1,W6=1 | R4= 350d cof4=173d g_u= 1d | bad_p=14 | unfac=0 tested=18 live=8 | SURVIVING_BRANCH_OPEN
+  30. (9, 11, 12, 6)   deg=18 nc4=4 W5=1,W6=1 | R4= 492d cof4=218d g_u= 1d | bad_p=13 | unfac=0 tested=21 live=6 | SURVIVING_BRANCH_OPEN
+  31. (9, 11, 11, 7)   deg=22 nc4=4 W5=1,W6=1 | R4= 715d cof4=253d g_u= 1d | bad_p=17 | unfac=0 tested=22 live=9 | SURVIVING_BRANCH_OPEN
+  32. (9, 11, 10, 8)   deg=24 nc4=4 W5=1,W6=1 | R4= 751d cof4=294d g_u= 1d | bad_p=10 | unfac=1 tested= 7 live=5 | SURVIVING_BRANCH_OPEN
+  33. (9, 11, 9, 9)    deg=26 nc4=4 W5=1,W6=1 | R4= 713d cof4=242d g_u= 1d | bad_p=12 | unfac=0 tested=10 live=2 | SURVIVING_BRANCH_OPEN
+  34. (10, 11, 16, 3)  deg= 6 nc4=3 W5=0,W6=0 | R4=  65d cof4=  1d g_u= 0d | bad_p=12 | unfac=0 tested= 7 live=6 | SURVIVING_BRANCH_OPEN
+  35. (10, 11, 15, 4)  deg=10 nc4=4 W5=1,W6=1 | R4= 215d cof4=103d g_u= 1d | bad_p=11 | unfac=0 tested=10 live=6 | SURVIVING_BRANCH_OPEN
+  36. (10, 11, 14, 5)  deg=14 nc4=4 W5=1,W6=1 | R4= 374d cof4=184d g_u= 1d | bad_p=10 | unfac=0 tested= 3 live=3 | SURVIVING_BRANCH_OPEN
+  37. (10, 11, 13, 6)  deg=18 nc4=4 W5=1,W6=1 | R4= 511d cof4=241d g_u= 1d | bad_p=10 | unfac=0 tested=14 live=3 | SURVIVING_BRANCH_OPEN
+  38. (10, 11, 12, 7)  deg=22 nc4=4 W5=1,W6=1 | R4= 740d cof4=280d g_u= 1d | bad_p=13 | unfac=0 tested=10 live=5 | SURVIVING_BRANCH_OPEN
+  39. (10, 11, 11, 8)  deg=26 nc4=4 W5=1,W6=1 | R4= 897d cof4=311d g_u= 1d | bad_p=15 | unfac=0 tested=17 live=7 | SURVIVING_BRANCH_OPEN
+  40. (10, 11, 10, 9)  deg=26 nc4=4 W5=1,W6=1 | R4= 757d cof4=236d g_u= 1d | bad_p=12 | unfac=0 tested= 9 live=4 | SURVIVING_BRANCH_OPEN
+  41. (11, 11, 17, 3)  deg= 6 nc4=3 W5=0,W6=0 | R4=  60d cof4=  1d g_u= 0d | bad_p=10 | unfac=0 tested= 8 live=6 | SURVIVING_BRANCH_OPEN
+  42. (11, 11, 16, 4)  deg=10 nc4=4 W5=1,W6=1 | R4= 203d cof4= 74d g_u= 1d | bad_p=13 | unfac=0 tested= 8 live=6 | SURVIVING_BRANCH_OPEN
+  43. (11, 11, 15, 5)  deg=14 nc4=4 W5=1,W6=1 | R4= 343d cof4=145d g_u= 1d | bad_p=12 | unfac=0 tested= 8 live=4 | SURVIVING_BRANCH_OPEN
+  44. (11, 11, 14, 6)  deg=18 nc4=4 W5=1,W6=1 | R4= 546d cof4=256d g_u= 1d | bad_p=11 | unfac=0 tested=10 live=2 | SURVIVING_BRANCH_OPEN
+  45. (11, 11, 13, 7)  deg=22 nc4=4 W5=1,W6=1 | R4= 728d cof4=268d g_u= 1d | bad_p=10 | unfac=0 tested=14 live=6 | SURVIVING_BRANCH_OPEN
+  46. (11, 11, 12, 8)  deg=26 nc4=4 W5=1,W6=1 | R4= 960d cof4=337d g_u= 1d | bad_p=13 | unfac=0 tested=14 live=4 | SURVIVING_BRANCH_OPEN
+  47. (11, 11, 11, 9)  deg=28 nc4=4 W5=1,W6=1 | R4= 883d cof4=277d g_u= 1d | bad_p= 9 | unfac=0 tested=10 live=10 | SURVIVING_BRANCH_OPEN
+  48. (11, 11, 10, 10) deg=26 nc4=4 W5=1,W6=1 | R4= 727d cof4=152d g_u=54d | bad_p=20 | unfac=0 tested=24 live=12 | SURVIVING_BRANCH_OPEN
+WROTE JSON LEDGER: /tmp/w103audit/review/h3/replayed_BO.json
+{
+  "rows_evaluated": 48,
+  "closed_by_all_minors": 0,
+  "surviving_branch_open": 48,
+  "total_unfactored_cofactors": 1,
+  "total_roots_tested": 508,
+  "total_live_branches": 216,
+  "live_w6_surv_q_ge_11_count": 10,
+  "union_strictly_larger_than_gcd_rows": 1,
+  "p0_all_passed": true,
+  "ast_clean": true,
+  "optimize_flag": 1,
+  "dont_write_bytecode": true,
+  "warning_count": 0
+}
