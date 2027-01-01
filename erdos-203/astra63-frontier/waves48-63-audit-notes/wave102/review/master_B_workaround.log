@@ -1,0 +1,7 @@
+=== Wave 102 Master Regression Suite [-B (standard)] ===
+[PASS] AST hygiene (0 asserts, 0 bare excepts, 0 SyntaxWarnings, 0 forbidden tokens, LF-only, no BOM, no __pycache__)
+[PASS] Lean 4 blueprint structural check (0 sorry, 0 axiom, 0 Mathlib)
+[PASS] C++17+GMP zero-warning builds + Hardened Gate v2 positive + 4/4 Codex counterexample rejections (['W102_GATE_ERR_FAN_BOUND_MISMATCH', 'W102_GATE_ERR_GCD_OMITTED_PRIME', 'W102_GATE_ERR_SUMMARY_MISMATCH', 'W102_GATE_ERR_TYPE_BOOL_AS_INT'])
+[PASS] All 4 Python pillar self-tests passed under ['-B']
+[PASS] JSON registers & MANIFEST_SHA256.json (14 files verified)
+=== ALL WAVE 102 REGRESSION CHECKS PASSED [-B (standard)] ===

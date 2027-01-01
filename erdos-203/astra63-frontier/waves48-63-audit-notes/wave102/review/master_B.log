@@ -1,0 +1,14 @@
+[FAIL] Pillar script w102_h3_local_algebra_repaired.py failed (['-B']): 
+Traceback (most recent call last):
+  File "/tmp/w102audit/input/erdos203_wave102_hard_frontier_and_h3_gate_v2/w102_h3_local_algebra_repaired.py", line 674, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/tmp/w102audit/input/erdos203_wave102_hard_frontier_and_h3_gate_v2/w102_h3_local_algebra_repaired.py", line 654, in main
+    with open(report_path, "w", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/w102_subagent5/track5_h3_p0_report.json'
+
+=== Wave 102 Master Regression Suite [-B (standard)] ===
+[PASS] AST hygiene (0 asserts, 0 bare excepts, 0 SyntaxWarnings, 0 forbidden tokens, LF-only, no BOM, no __pycache__)
+[PASS] Lean 4 blueprint structural check (0 sorry, 0 axiom, 0 Mathlib)
+[PASS] C++17+GMP zero-warning builds + Hardened Gate v2 positive + 4/4 Codex counterexample rejections (['W102_GATE_ERR_FAN_BOUND_MISMATCH', 'W102_GATE_ERR_GCD_OMITTED_PRIME', 'W102_GATE_ERR_SUMMARY_MISMATCH', 'W102_GATE_ERR_TYPE_BOOL_AS_INT'])
