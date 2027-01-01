@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "certificate_nodes": 8429,
+  "witness_gcd_checks": 36306,
+  "registered_primes": 8426,
+  "exact_valuations": 34258,
+  "periods": 397,
+  "max_prime": 87433271521
+}

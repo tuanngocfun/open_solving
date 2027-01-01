@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "pinned_join_sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+  "canonical_count": 557,
+  "canonical_range": [
+    10002960,
+    10999800
+  ],
+  "prior_count": 160,
+  "new_count": 397,
+  "candidate_range": [
+    10002960,
+    10998000
+  ],
+  "overlap_count": 0,
+  "union_count": 557,
+  "prior_breakdown": {
+    "inherited": 152,
+    "canary": 8
+  },
+  "remaining_breakdown": {
+    "unverified_claims": 53,
+    "outside_claims": 344
+  },
+  "batch_1B_members": 12,
+  "scope": "set-membership reconciliation only; no implication of certificate validity or historical shard provenance"
+}

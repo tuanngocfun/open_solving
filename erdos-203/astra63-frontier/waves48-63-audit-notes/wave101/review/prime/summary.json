@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "input_sha256": "38ca8e5ded9719caa805e2497f951b0a8a513916cdd9fadff0a9a1d7079bc5f0",
+  "rows": 397,
+  "prime_count": 8426,
+  "valuation_incidences": 34258,
+  "largest_prime": 87433271521,
+  "certificate_nodes": 8429,
+  "largest_witness": 94,
+  "elapsed_s": 0.685
+}

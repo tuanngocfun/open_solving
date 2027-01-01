@@ -1,0 +1,43 @@
+{
+  "self_test_ok": true,
+  "results": [
+    {
+      "test": "carmichael_561_trial_division",
+      "passed": true,
+      "rejected_reason": "Trial division proved p=561 is NOT prime"
+    },
+    {
+      "test": "carmichael_561_pocklington_tamper",
+      "passed": true,
+      "rejected_reason": "Witness order check failed for p=561, q=2, a=2: gcd(a^((p-1)/q) - 1, p) = 561 != 1"
+    },
+    {
+      "test": "invalid_witness_a_equals_1",
+      "passed": true,
+      "rejected_reason": "Witness a=1 out of valid range [2, 1000000000038] for p=1000000000039"
+    },
+    {
+      "test": "invalid_witness_a_order_2",
+      "passed": true,
+      "rejected_reason": "Witness order check failed for p=101, q=2, a=100: gcd(a^((p-1)/q) - 1, p) = 101 != 1"
+    },
+    {
+      "test": "incomplete_F_le_sqrt_p",
+      "passed": true,
+      "rejected_reason": "Incomplete Pocklington bound for p=101: F=4 satisfies F^2 <= p (bit_length(F)=3, bit_length(p)=7)"
+    },
+    {
+      "test": "large_prime_missing_cert",
+      "passed": true,
+      "rejected_reason": "p=1000000000039 >= 1000000000000 requires a Pocklington-Lehmer/Pratt certificate"
+    },
+    {
+      "test": "valid_pocklington_101",
+      "passed": true
+    },
+    {
+      "test": "trial_division_near_limit_prime",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "join_json_sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+  "periods_verified": 397,
+  "distinct_primes_verified": 8426,
+  "max_prime_global": 87433271521,
+  "fan_bounds_recomputed_python": 397,
+  "elapsed_s": 234.597
+}
