@@ -1,0 +1,46 @@
+{
+  "file_count": 10,
+  "files": {
+    "WAVE101_EXECUTION_PLAYBOOK.md": {
+      "bytes": 3178,
+      "sha256": "b4a64e9229f73421395df3f3712e995ab72909b0fc787958e038abe03d72f382"
+    },
+    "ge100_join_reference.json": {
+      "bytes": 28859,
+      "sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582"
+    },
+    "test_w101_master_regression.py": {
+      "bytes": 7338,
+      "sha256": "fbb163feb0321e7067c5044a2444b3076d9d4da2decb4a72bb77de123a79ac41"
+    },
+    "w101_fast_fan_optimizer.cpp": {
+      "bytes": 29849,
+      "sha256": "bdc8d08b947026c746f2548c0c8bc332cfa6236dd5564a559e8e4c1870e98d48"
+    },
+    "w101_ge100_gcd_tool.cpp": {
+      "bytes": 11012,
+      "sha256": "c72a138421e6d9b6aebc9659ba7d85812f3f843d9d441aea56535014599c3f26"
+    },
+    "w101_ge100_open397_certificates.json": {
+      "bytes": 433291,
+      "sha256": "38ca8e5ded9719caa805e2497f951b0a8a513916cdd9fadff0a9a1d7079bc5f0"
+    },
+    "w101_ge100_verifier.py": {
+      "bytes": 8237,
+      "sha256": "84d6ef3b3dc4bc478bd164ed1385212bd5a1941ead9922881879df4ad2c60d3d"
+    },
+    "w101_primality_cert.py": {
+      "bytes": 14306,
+      "sha256": "a16ee6c959ec1207458d16866dcf283c54825ebfba8cdc3c5c0d9d24e4120b6e"
+    },
+    "w101_provenance_manifest_v5.py": {
+      "bytes": 22154,
+      "sha256": "dd70417a5e727b56b2dddc5fde95451e7d9fe0f44d4c7e471dfe56c956ac400a"
+    },
+    "w101_redteam_48_design.py": {
+      "bytes": 22468,
+      "sha256": "699623d9890e4e0d61c13e1ca09ba48dc9bc0d653bb5035b98c1494d2af080fe"
+    }
+  },
+  "package": "erdos203_wave101_ge100_open_frontier_jtree_swarm"
+}
