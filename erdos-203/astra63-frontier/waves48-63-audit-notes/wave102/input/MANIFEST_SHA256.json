@@ -1,0 +1,22 @@
+{
+  "package": "erdos203_wave102_hard_frontier_and_h3_gate_v2",
+  "governance_status": "CANDIDATE_WAVE102_PENDING_CODEX_AUDIT",
+  "parent_ratified_commit": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+  "file_count": 14,
+  "files": {
+    "W102FanBound.lean": "beffd21d57e04864693ba73a39afe6624671c61855baa7b9f93d1835e6cf3eda",
+    "WAVE102_EXECUTION_PLAYBOOK.md": "60e83eda68da287e60a7eeef223ecc2284dd1799a3cb08c6b084f469140d45ba",
+    "test_w102_master_regression.py": "c0e2c15c66b2e154ea70316c2a8bdbda22464efdf152a427dfbe3c594e06addd",
+    "w102_beyond_ge100_hard_certificates.json": "4f8dbf657b98bb40a7f39f444e224fc0f58fdc7fda0b9435b294c4b4bd326ea4",
+    "w102_exact_gcd_verifier.cpp": "a76d4e46d4d4eed591290be9180ee8070ede281cf999d00eb07e783f436357e2",
+    "w102_fast_fan_engine.cpp": "eb62e9e17720be49d10d781b73a86950fbdb9ee2414c69863f8ad452fb4cdf2b",
+    "w102_h3_allk_step2_derivation.py": "91e67897483e065449cb717402067669074b9783058aba6c35c7e57c17103c69",
+    "w102_h3_local_algebra_repaired.py": "524effc07396544ad622b44006282dbd0c698ecb0474b8d035fafa392419338c",
+    "w102_hardened_verifier_v2.py": "b293b6667dcfdc33540c880a6bf85fdcc939de1b66ea2e0a816b7911d6b12985",
+    "w102_hybrid_obstruction_summary.json": "477de8e3504cb15fee8b74f628a8034bf79fa49ce0d1f5c273957dd0d66afaf2",
+    "w102_n17_n19_factorization_register.json": "265ede1fed8c7aa05cbeb4ac67c30ef727b0dc770c607f8586cf139d15217f27",
+    "w102_provenance_manifest_v6.py": "16a689ff86b28a5e46e32eb6fc76868f9a6d43686ae3599b934c1710318ea734",
+    "w102_redteam_gate_v2.py": "cd6c9641251350da3fa9dbc886abed2fb7be1b01e0e2e4be1c8a16a80d1a6f17",
+    "w102_scaling_stress_summary.json": "ab396bd9bbfa5ac3e9050cce79549e8a35cd5e0118c4b356b125a4774dfad478"
+  }
+}
