@@ -1,0 +1,32 @@
+{
+  "receipt_kind": "WITNESS_OBSERVATION",
+  "grid_shape": [
+    2,
+    4
+  ],
+  "centers": [
+    5,
+    7
+  ],
+  "base_primes": [
+    5,
+    7,
+    11
+  ],
+  "candidate_pool": [
+    13,
+    17,
+    19,
+    23,
+    29
+  ],
+  "K": 1,
+  "center_residues": [
+    1,
+    2
+  ],
+  "selected_external_primes": [
+    17
+  ],
+  "certifies_upper_bound": true
+}

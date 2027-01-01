@@ -1,0 +1,1181 @@
+{
+  "track": "Wave 105 Track 7 \u2014 CRT-Primary & Exact Quotient-Grid Density Projection",
+  "elapsed_seconds": 94.031,
+  "held_out_complete_period_pools": {
+    "12": {
+      "L": 12,
+      "gcd_digits": 3,
+      "pool_size": 3,
+      "pool_primes": [
+        5,
+        7,
+        13
+      ],
+      "pool_orders": [
+        4,
+        6,
+        12
+      ],
+      "sum_inv_e": "1/2",
+      "sum_inv_e_float": 0.5,
+      "projections": [
+        {
+          "M": 12,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 3,
+          "groups": 0,
+          "center_states": 455,
+          "d_distribution_tail": {},
+          "bound": "31/72",
+          "bound_float": 0.4305555555555556,
+          "worst_U_size": 62,
+          "strict_excluded": true
+        }
+      ],
+      "exact_global_crosscheck": {
+        "total_cells": 144,
+        "total_residue_tuples": 288,
+        "orbit_reduced_tuples": 72,
+        "nodes_visited": 80,
+        "method": "exhaustive_orbit_reduced_branch_and_bound",
+        "exact_max_covered": 62,
+        "exact_max_density": "31/72",
+        "exact_max_density_float": 0.4305555555555556,
+        "exact_cover_exists": false
+      },
+      "crt_primary_peeling": {
+        "any_peelable": true,
+        "per_q": {
+          "2": {
+            "count_S_q": 3,
+            "peel_sum": "1",
+            "peel_sum_float": 1.0,
+            "peelable": false
+          },
+          "3": {
+            "count_S_q": 2,
+            "peel_sum": "2/3",
+            "peel_sum_float": 0.6666666666666666,
+            "peelable": true
+          }
+        }
+      },
+      "order_class_split": {
+        "total": {
+          "count": 3,
+          "sum_inv_e": "1/2",
+          "sum_inv_e_float": 0.5,
+          "strict_below_1": true
+        },
+        "crt_primary_prime_power_order": {
+          "count": 1,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "composite_order_omega_ge_2": {
+          "count": 2,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "small_order_le_100": {
+          "count": 3,
+          "sum_inv_e": "1/2",
+          "sum_inv_e_float": 0.5,
+          "strict_below_1": true
+        },
+        "high_order_gt_100": {
+          "count": 0,
+          "sum_inv_e": "0",
+          "sum_inv_e_float": 0.0,
+          "strict_below_1": true
+        }
+      }
+    },
+    "24": {
+      "L": 24,
+      "gcd_digits": 3,
+      "pool_size": 3,
+      "pool_primes": [
+        5,
+        7,
+        13
+      ],
+      "pool_orders": [
+        4,
+        6,
+        12
+      ],
+      "sum_inv_e": "1/2",
+      "sum_inv_e_float": 0.5,
+      "projections": [
+        {
+          "M": 12,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 3,
+          "groups": 0,
+          "center_states": 455,
+          "d_distribution_tail": {},
+          "bound": "31/72",
+          "bound_float": 0.4305555555555556,
+          "worst_U_size": 62,
+          "strict_excluded": true
+        },
+        {
+          "M": 24,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 3,
+          "groups": 0,
+          "center_states": 455,
+          "d_distribution_tail": {},
+          "bound": "31/72",
+          "bound_float": 0.4305555555555556,
+          "worst_U_size": 248,
+          "strict_excluded": true
+        }
+      ],
+      "exact_global_crosscheck": {
+        "total_cells": 576,
+        "total_residue_tuples": 288,
+        "orbit_reduced_tuples": 72,
+        "nodes_visited": 80,
+        "method": "exhaustive_orbit_reduced_branch_and_bound",
+        "exact_max_covered": 248,
+        "exact_max_density": "31/72",
+        "exact_max_density_float": 0.4305555555555556,
+        "exact_cover_exists": false
+      },
+      "crt_primary_peeling": {
+        "any_peelable": true,
+        "per_q": {
+          "2": {
+            "count_S_q": 3,
+            "peel_sum": "1",
+            "peel_sum_float": 1.0,
+            "peelable": false
+          },
+          "3": {
+            "count_S_q": 2,
+            "peel_sum": "2/3",
+            "peel_sum_float": 0.6666666666666666,
+            "peelable": true
+          }
+        }
+      },
+      "order_class_split": {
+        "total": {
+          "count": 3,
+          "sum_inv_e": "1/2",
+          "sum_inv_e_float": 0.5,
+          "strict_below_1": true
+        },
+        "crt_primary_prime_power_order": {
+          "count": 1,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "composite_order_omega_ge_2": {
+          "count": 2,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "small_order_le_100": {
+          "count": 3,
+          "sum_inv_e": "1/2",
+          "sum_inv_e_float": 0.5,
+          "strict_below_1": true
+        },
+        "high_order_gt_100": {
+          "count": 0,
+          "sum_inv_e": "0",
+          "sum_inv_e_float": 0.0,
+          "strict_below_1": true
+        }
+      }
+    },
+    "36": {
+      "L": 36,
+      "gcd_digits": 8,
+      "pool_size": 6,
+      "pool_primes": [
+        5,
+        7,
+        13,
+        19,
+        37,
+        73
+      ],
+      "pool_orders": [
+        4,
+        6,
+        12,
+        18,
+        36,
+        36
+      ],
+      "sum_inv_e": "11/18",
+      "sum_inv_e_float": 0.6111111111111112,
+      "projections": [
+        {
+          "M": 12,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 6,
+          "groups": 3,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "6": 1,
+            "12": 2
+          },
+          "bound": "223/432",
+          "bound_float": 0.5162037037037037,
+          "worst_U_size": 62,
+          "strict_excluded": true
+        },
+        {
+          "M": 36,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 6,
+          "groups": 3,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "18": 1,
+            "36": 2
+          },
+          "bound": "223/432",
+          "bound_float": 0.5162037037037037,
+          "worst_U_size": 558,
+          "strict_excluded": true
+        }
+      ],
+      "exact_global_crosscheck": {
+        "total_cells": 1296,
+        "total_residue_tuples": 6718464,
+        "orbit_reduced_tuples": 1679616,
+        "nodes_visited": 384020,
+        "method": "exhaustive_orbit_reduced_branch_and_bound",
+        "exact_max_covered": 665,
+        "exact_max_density": "665/1296",
+        "exact_max_density_float": 0.5131172839506173,
+        "exact_cover_exists": false
+      },
+      "crt_primary_peeling": {
+        "any_peelable": false,
+        "per_q": {
+          "2": {
+            "count_S_q": 6,
+            "peel_sum": "2",
+            "peel_sum_float": 2.0,
+            "peelable": false
+          },
+          "3": {
+            "count_S_q": 5,
+            "peel_sum": "1",
+            "peel_sum_float": 1.0,
+            "peelable": false
+          }
+        }
+      },
+      "order_class_split": {
+        "total": {
+          "count": 6,
+          "sum_inv_e": "11/18",
+          "sum_inv_e_float": 0.6111111111111112,
+          "strict_below_1": true
+        },
+        "crt_primary_prime_power_order": {
+          "count": 1,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "composite_order_omega_ge_2": {
+          "count": 5,
+          "sum_inv_e": "13/36",
+          "sum_inv_e_float": 0.3611111111111111,
+          "strict_below_1": true
+        },
+        "small_order_le_100": {
+          "count": 6,
+          "sum_inv_e": "11/18",
+          "sum_inv_e_float": 0.6111111111111112,
+          "strict_below_1": true
+        },
+        "high_order_gt_100": {
+          "count": 0,
+          "sum_inv_e": "0",
+          "sum_inv_e_float": 0.0,
+          "strict_below_1": true
+        }
+      }
+    },
+    "60": {
+      "L": 60,
+      "gcd_digits": 8,
+      "pool_size": 6,
+      "pool_primes": [
+        5,
+        7,
+        11,
+        13,
+        31,
+        61
+      ],
+      "pool_orders": [
+        4,
+        6,
+        10,
+        12,
+        30,
+        60
+      ],
+      "sum_inv_e": "13/20",
+      "sum_inv_e_float": 0.65,
+      "projections": [
+        {
+          "M": 12,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 6,
+          "groups": 3,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "2": 1,
+            "6": 1,
+            "12": 1
+          },
+          "bound": "21/40",
+          "bound_float": 0.525,
+          "worst_U_size": 61,
+          "strict_excluded": true
+        },
+        {
+          "M": 60,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "population": 6,
+          "groups": 2,
+          "center_states": 5005,
+          "d_distribution_tail": {
+            "30": 1,
+            "60": 1
+          },
+          "bound": "937/1800",
+          "bound_float": 0.5205555555555555,
+          "worst_U_size": 1760,
+          "strict_excluded": true
+        }
+      ],
+      "exact_global_crosscheck": {
+        "total_cells": 3600,
+        "total_residue_tuples": 5184000,
+        "orbit_reduced_tuples": 1296000,
+        "nodes_visited": 565208,
+        "method": "exhaustive_orbit_reduced_branch_and_bound",
+        "exact_max_covered": 1872,
+        "exact_max_density": "13/25",
+        "exact_max_density_float": 0.52,
+        "exact_cover_exists": false
+      },
+      "crt_primary_peeling": {
+        "any_peelable": true,
+        "per_q": {
+          "2": {
+            "count_S_q": 6,
+            "peel_sum": "9/4",
+            "peel_sum_float": 2.25,
+            "peelable": false
+          },
+          "3": {
+            "count_S_q": 4,
+            "peel_sum": "4/3",
+            "peel_sum_float": 1.3333333333333333,
+            "peelable": false
+          },
+          "5": {
+            "count_S_q": 3,
+            "peel_sum": "3/5",
+            "peel_sum_float": 0.6,
+            "peelable": true
+          }
+        }
+      },
+      "order_class_split": {
+        "total": {
+          "count": 6,
+          "sum_inv_e": "13/20",
+          "sum_inv_e_float": 0.65,
+          "strict_below_1": true
+        },
+        "crt_primary_prime_power_order": {
+          "count": 1,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "composite_order_omega_ge_2": {
+          "count": 5,
+          "sum_inv_e": "2/5",
+          "sum_inv_e_float": 0.4,
+          "strict_below_1": true
+        },
+        "small_order_le_100": {
+          "count": 6,
+          "sum_inv_e": "13/20",
+          "sum_inv_e_float": 0.65,
+          "strict_below_1": true
+        },
+        "high_order_gt_100": {
+          "count": 0,
+          "sum_inv_e": "0",
+          "sum_inv_e_float": 0.0,
+          "strict_below_1": true
+        }
+      }
+    },
+    "120": {
+      "L": 120,
+      "gcd_digits": 12,
+      "pool_size": 8,
+      "pool_primes": [
+        5,
+        7,
+        11,
+        13,
+        31,
+        41,
+        61,
+        241
+      ],
+      "pool_orders": [
+        4,
+        6,
+        10,
+        12,
+        30,
+        40,
+        60,
+        120
+      ],
+      "sum_inv_e": "41/60",
+      "sum_inv_e_float": 0.6833333333333333,
+      "projections": [
+        {
+          "M": 12,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 8,
+          "groups": 5,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "2": 1,
+            "4": 1,
+            "6": 1,
+            "12": 2
+          },
+          "bound": "397/720",
+          "bound_float": 0.5513888888888889,
+          "worst_U_size": 61,
+          "strict_excluded": true
+        },
+        {
+          "M": 24,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 8,
+          "groups": 5,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "2": 1,
+            "6": 1,
+            "8": 1,
+            "12": 1,
+            "24": 1
+          },
+          "bound": "397/720",
+          "bound_float": 0.5513888888888889,
+          "worst_U_size": 244,
+          "strict_excluded": true
+        },
+        {
+          "M": 60,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "population": 8,
+          "groups": 4,
+          "center_states": 5005,
+          "d_distribution_tail": {
+            "20": 1,
+            "30": 1,
+            "60": 2
+          },
+          "bound": "163/300",
+          "bound_float": 0.5433333333333333,
+          "worst_U_size": 1765,
+          "strict_excluded": true
+        },
+        {
+          "M": 120,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "population": 8,
+          "groups": 4,
+          "center_states": 5005,
+          "d_distribution_tail": {
+            "30": 1,
+            "40": 1,
+            "60": 1,
+            "120": 1
+          },
+          "bound": "163/300",
+          "bound_float": 0.5433333333333333,
+          "worst_U_size": 7060,
+          "strict_excluded": true
+        }
+      ],
+      "exact_global_crosscheck": {
+        "total_cells": 14400,
+        "total_residue_tuples": 24883200000,
+        "orbit_reduced_tuples": 6220800000,
+        "nodes_visited": 0,
+        "method": "upper_bound_only_exceeds_state_cap",
+        "exact_max_covered": null,
+        "exact_max_density": null,
+        "exact_max_density_float": null,
+        "exact_cover_exists": false
+      },
+      "crt_primary_peeling": {
+        "any_peelable": false,
+        "per_q": {
+          "2": {
+            "count_S_q": 8,
+            "peel_sum": "5/2",
+            "peel_sum_float": 2.5,
+            "peelable": false
+          },
+          "3": {
+            "count_S_q": 5,
+            "peel_sum": "5/3",
+            "peel_sum_float": 1.6666666666666667,
+            "peelable": false
+          },
+          "5": {
+            "count_S_q": 5,
+            "peel_sum": "1",
+            "peel_sum_float": 1.0,
+            "peelable": false
+          }
+        }
+      },
+      "order_class_split": {
+        "total": {
+          "count": 8,
+          "sum_inv_e": "41/60",
+          "sum_inv_e_float": 0.6833333333333333,
+          "strict_below_1": true
+        },
+        "crt_primary_prime_power_order": {
+          "count": 1,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "composite_order_omega_ge_2": {
+          "count": 7,
+          "sum_inv_e": "13/30",
+          "sum_inv_e_float": 0.43333333333333335,
+          "strict_below_1": true
+        },
+        "small_order_le_100": {
+          "count": 7,
+          "sum_inv_e": "27/40",
+          "sum_inv_e_float": 0.675,
+          "strict_below_1": true
+        },
+        "high_order_gt_100": {
+          "count": 1,
+          "sum_inv_e": "1/120",
+          "sum_inv_e_float": 0.008333333333333333,
+          "strict_below_1": true
+        }
+      }
+    },
+    "360": {
+      "L": 360,
+      "gcd_digits": 19,
+      "pool_size": 12,
+      "pool_primes": [
+        5,
+        7,
+        11,
+        13,
+        19,
+        31,
+        37,
+        41,
+        61,
+        73,
+        181,
+        241
+      ],
+      "pool_orders": [
+        4,
+        6,
+        10,
+        12,
+        18,
+        30,
+        36,
+        40,
+        60,
+        36,
+        180,
+        120
+      ],
+      "sum_inv_e": "4/5",
+      "sum_inv_e_float": 0.8,
+      "projections": [
+        {
+          "M": 12,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 12,
+          "groups": 9,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "2": 1,
+            "4": 1,
+            "6": 2,
+            "12": 5
+          },
+          "bound": "139/216",
+          "bound_float": 0.6435185185185185,
+          "worst_U_size": 61,
+          "strict_excluded": true
+        },
+        {
+          "M": 24,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 12,
+          "groups": 9,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "2": 1,
+            "6": 2,
+            "8": 1,
+            "12": 4,
+            "24": 1
+          },
+          "bound": "139/216",
+          "bound_float": 0.6435185185185185,
+          "worst_U_size": 244,
+          "strict_excluded": true
+        },
+        {
+          "M": 36,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 12,
+          "groups": 9,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "2": 1,
+            "4": 1,
+            "6": 1,
+            "12": 2,
+            "18": 1,
+            "36": 3
+          },
+          "bound": "139/216",
+          "bound_float": 0.6435185185185185,
+          "worst_U_size": 549,
+          "strict_excluded": true
+        },
+        {
+          "M": 60,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "population": 12,
+          "groups": 8,
+          "center_states": 5005,
+          "d_distribution_tail": {
+            "6": 1,
+            "12": 2,
+            "20": 1,
+            "30": 1,
+            "60": 3
+          },
+          "bound": "422/675",
+          "bound_float": 0.6251851851851852,
+          "worst_U_size": 1760,
+          "strict_excluded": true
+        },
+        {
+          "M": 72,
+          "centers": [
+            5,
+            7,
+            13
+          ],
+          "population": 12,
+          "groups": 9,
+          "center_states": 455,
+          "d_distribution_tail": {
+            "2": 1,
+            "6": 1,
+            "8": 1,
+            "12": 1,
+            "18": 1,
+            "24": 1,
+            "36": 3
+          },
+          "bound": "139/216",
+          "bound_float": 0.6435185185185185,
+          "worst_U_size": 2196,
+          "strict_excluded": true
+        },
+        {
+          "M": 120,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "population": 12,
+          "groups": 8,
+          "center_states": 5005,
+          "d_distribution_tail": {
+            "6": 1,
+            "12": 2,
+            "30": 1,
+            "40": 1,
+            "60": 2,
+            "120": 1
+          },
+          "bound": "422/675",
+          "bound_float": 0.6251851851851852,
+          "worst_U_size": 7040,
+          "strict_excluded": true
+        },
+        {
+          "M": 180,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "population": 12,
+          "groups": 8,
+          "center_states": 5005,
+          "d_distribution_tail": {
+            "18": 1,
+            "20": 1,
+            "30": 1,
+            "36": 2,
+            "60": 2,
+            "180": 1
+          },
+          "bound": "422/675",
+          "bound_float": 0.6251851851851852,
+          "worst_U_size": 15840,
+          "strict_excluded": true
+        },
+        {
+          "M": 360,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "population": 12,
+          "groups": 8,
+          "center_states": 5005,
+          "d_distribution_tail": {
+            "18": 1,
+            "30": 1,
+            "36": 2,
+            "40": 1,
+            "60": 1,
+            "120": 1,
+            "180": 1
+          },
+          "bound": "422/675",
+          "bound_float": 0.6251851851851852,
+          "worst_U_size": 63360,
+          "strict_excluded": true
+        }
+      ],
+      "exact_global_crosscheck": null,
+      "crt_primary_peeling": {
+        "any_peelable": false,
+        "per_q": {
+          "2": {
+            "count_S_q": 12,
+            "peel_sum": "15/4",
+            "peel_sum_float": 3.75,
+            "peelable": false
+          },
+          "3": {
+            "count_S_q": 9,
+            "peel_sum": "19/9",
+            "peel_sum_float": 2.111111111111111,
+            "peelable": false
+          },
+          "5": {
+            "count_S_q": 6,
+            "peel_sum": "6/5",
+            "peel_sum_float": 1.2,
+            "peelable": false
+          }
+        }
+      },
+      "order_class_split": {
+        "total": {
+          "count": 12,
+          "sum_inv_e": "4/5",
+          "sum_inv_e_float": 0.8,
+          "strict_below_1": true
+        },
+        "crt_primary_prime_power_order": {
+          "count": 1,
+          "sum_inv_e": "1/4",
+          "sum_inv_e_float": 0.25,
+          "strict_below_1": true
+        },
+        "composite_order_omega_ge_2": {
+          "count": 11,
+          "sum_inv_e": "11/20",
+          "sum_inv_e_float": 0.55,
+          "strict_below_1": true
+        },
+        "small_order_le_100": {
+          "count": 10,
+          "sum_inv_e": "283/360",
+          "sum_inv_e_float": 0.7861111111111111,
+          "strict_below_1": true
+        },
+        "high_order_gt_100": {
+          "count": 2,
+          "sum_inv_e": "1/72",
+          "sum_inv_e_float": 0.013888888888888888,
+          "strict_below_1": true
+        }
+      }
+    }
+  },
+  "ultra_hp19_5m_pool": {
+    "L": 1057002999212160000,
+    "source": "regenerated_exact_sieve_5M",
+    "M60_reproduction": {
+      "M": 60,
+      "centers": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "population": 2190,
+      "groups": 308,
+      "center_states": 5005,
+      "d_distribution_tail": {
+        "1": 14,
+        "2": 18,
+        "3": 7,
+        "4": 137,
+        "5": 32,
+        "6": 163,
+        "10": 40,
+        "12": 502,
+        "15": 8,
+        "20": 248,
+        "30": 307,
+        "60": 710
+      },
+      "bound": "3761064367820154163/3337904208038400000",
+      "bound_float": 1.1267742072294022,
+      "worst_U_size": 1700,
+      "strict_excluded": false
+    },
+    "expected_M60_bound": "3761064367820154163/3337904208038400000",
+    "reproduction_exact_match": true,
+    "interpretation_note": "The 5M pool projection bound 1.1267742 > 1 is neither a proof nor an actual cover; it only fails to exclude this finite pool using exact d_p/e_p quotient weights. No Mertens tail estimate is used.",
+    "additional_M_projections": [
+      {
+        "M": 12,
+        "centers": [
+          5,
+          7,
+          13
+        ],
+        "population": 2190,
+        "groups": 50,
+        "center_states": 455,
+        "d_distribution_tail": {
+          "1": 46,
+          "2": 59,
+          "3": 15,
+          "4": 385,
+          "6": 470,
+          "12": 1212
+        },
+        "bound": "5016265934796765179/4228011996848640000",
+        "bound_float": 1.186436069371528,
+        "worst_U_size": 61,
+        "strict_excluded": false
+      },
+      {
+        "M": 24,
+        "centers": [
+          5,
+          7,
+          13
+        ],
+        "population": 2190,
+        "groups": 109,
+        "center_states": 455,
+        "d_distribution_tail": {
+          "1": 46,
+          "2": 59,
+          "3": 15,
+          "4": 90,
+          "6": 470,
+          "8": 295,
+          "12": 539,
+          "24": 673
+        },
+        "bound": "5016265934796765179/4228011996848640000",
+        "bound_float": 1.186436069371528,
+        "worst_U_size": 244,
+        "strict_excluded": false
+      },
+      {
+        "M": 36,
+        "centers": [
+          5,
+          7,
+          13
+        ],
+        "population": 2190,
+        "groups": 162,
+        "center_states": 455,
+        "d_distribution_tail": {
+          "1": 46,
+          "2": 59,
+          "3": 5,
+          "4": 385,
+          "6": 156,
+          "9": 10,
+          "12": 423,
+          "18": 314,
+          "36": 789
+        },
+        "bound": "5016265934796765179/4228011996848640000",
+        "bound_float": 1.186436069371528,
+        "worst_U_size": 549,
+        "strict_excluded": false
+      },
+      {
+        "M": 48,
+        "centers": [
+          5,
+          7,
+          13
+        ],
+        "population": 2190,
+        "groups": 217,
+        "center_states": 455,
+        "d_distribution_tail": {
+          "1": 46,
+          "2": 59,
+          "3": 15,
+          "4": 90,
+          "6": 470,
+          "8": 68,
+          "12": 539,
+          "16": 227,
+          "24": 183,
+          "48": 490
+        },
+        "bound": "5016265934796765179/4228011996848640000",
+        "bound_float": 1.186436069371528,
+        "worst_U_size": 976,
+        "strict_excluded": false
+      },
+      {
+        "M": 72,
+        "centers": [
+          5,
+          7,
+          13
+        ],
+        "population": 2190,
+        "groups": 350,
+        "center_states": 455,
+        "d_distribution_tail": {
+          "1": 46,
+          "2": 59,
+          "3": 5,
+          "4": 90,
+          "6": 156,
+          "8": 295,
+          "9": 10,
+          "12": 173,
+          "18": 314,
+          "24": 250,
+          "36": 366,
+          "72": 423
+        },
+        "bound": "5016265934796765179/4228011996848640000",
+        "bound_float": 1.186436069371528,
+        "worst_U_size": 2196,
+        "strict_excluded": false
+      }
+    ],
+    "crt_primary_peeling": {
+      "any_peelable": false,
+      "per_q": {
+        "2": {
+          "count_S_q": 2129,
+          "peel_sum": "242761/512",
+          "peel_sum_float": 474.142578125,
+          "peelable": false
+        },
+        "3": {
+          "count_S_q": 1699,
+          "peel_sum": "187627/729",
+          "peel_sum_float": 257.3758573388203,
+          "peelable": false
+        },
+        "5": {
+          "count_S_q": 1346,
+          "peel_sum": "94658/625",
+          "peel_sum_float": 151.4528,
+          "peelable": false
+        },
+        "7": {
+          "count_S_q": 1137,
+          "peel_sum": "35121/343",
+          "peel_sum_float": 102.3935860058309,
+          "peelable": false
+        },
+        "11": {
+          "count_S_q": 906,
+          "peel_sum": "7386/121",
+          "peel_sum_float": 61.04132231404959,
+          "peelable": false
+        },
+        "13": {
+          "count_S_q": 845,
+          "peel_sum": "8477/169",
+          "peel_sum_float": 50.15976331360947,
+          "peelable": false
+        },
+        "17": {
+          "count_S_q": 639,
+          "peel_sum": "639/17",
+          "peel_sum_float": 37.588235294117645,
+          "peelable": false
+        },
+        "19": {
+          "count_S_q": 606,
+          "peel_sum": "606/19",
+          "peel_sum_float": 31.894736842105264,
+          "peelable": false
+        }
+      }
+    },
+    "order_class_split": {
+      "total": {
+        "count": 2190,
+        "sum_inv_e": "164469527436180007/105700299921216000",
+        "sum_inv_e_float": 1.555998682678931,
+        "strict_below_1": false
+      },
+      "crt_primary_prime_power_order": {
+        "count": 4,
+        "sum_inv_e": "1147/2816",
+        "sum_inv_e_float": 0.4073153409090909,
+        "strict_below_1": true
+      },
+      "composite_order_omega_ge_2": {
+        "count": 2186,
+        "sum_inv_e": "121416173739576757/105700299921216000",
+        "sum_inv_e_float": 1.14868334176984,
+        "strict_below_1": false
+      },
+      "small_order_le_100": {
+        "count": 24,
+        "sum_inv_e": "157654177/136936800",
+        "sum_inv_e_float": 1.1512915228046807,
+        "strict_below_1": false
+      },
+      "high_order_gt_100": {
+        "count": 2166,
+        "sum_inv_e": "42777668178971767/105700299921216000",
+        "sum_inv_e_float": 0.40470715987425027,
+        "strict_below_1": true
+      }
+    }
+  },
+  "global_conclusion": "All complete period pools P(L) for L in {12, 24, 36, 60, 120, 360} have sum(1/e_p) < 1 and are strictly excluded on (Z/LZ)^2 (zero global cover possible). On the 5M ultra_hp19 pool, M=60 gives 3761064367820154163/3337904208038400000 (~1.1267742 > 1, inconclusive), and none of the 8 CRT-primary peeling sums q^{-v_q(e_p)} falls below 1. No new global exclusion follows from this finite pool alone."
+}

@@ -1,0 +1,175 @@
+{
+  "file_count": 42,
+  "files": {
+    "W105ReceiptAndTopK.lean": {
+      "bytes": 42450,
+      "sha256": "36175d9af7fed8d2046181adbff91a57d1e80ca41179c62b843203cb1b1cc5cc"
+    },
+    "WAVE105_EXECUTION_PLAYBOOK.md": {
+      "bytes": 5561,
+      "sha256": "49f64b5bb4c7410753c9eab5b2006a0ce25677ce983900b78d6a078db36c89c6"
+    },
+    "fixtures_receipt/codex_b7_exhaustive_valid.json": {
+      "bytes": 541,
+      "sha256": "c36e5ff637d7a2ca6853b89571bc0989c55308ca8505cceb2869b8900285a97b"
+    },
+    "fixtures_receipt/codex_b7_witness_q17_valid.json": {
+      "bytes": 372,
+      "sha256": "47823444b09f103531ffe751853f280dd9d075da8d47aeab9b91a5628ac4a52e"
+    },
+    "fixtures_receipt/cs_1x1_all_valid.json": {
+      "bytes": 489,
+      "sha256": "e7ecffa16c79522a76d04e104b17f83a0043ea9bedf5d78c7bb16ad38bbc7e71"
+    },
+    "fixtures_receipt/cs_1x1_convention_mismatch.json": {
+      "bytes": 479,
+      "sha256": "6386922d8a65e3008d8a32d1ffbe7c59d00625f925eb770d9be789e8d82e4136"
+    },
+    "fixtures_receipt/cs_1x1_nonempty_valid.json": {
+      "bytes": 479,
+      "sha256": "e0472c1be124acc94bb550985146f4899b93b8e45255f92c823f41b329c7bfaa"
+    },
+    "fixtures_receipt/false_witness_cert.json": {
+      "bytes": 352,
+      "sha256": "ef34f621cb0f9c96a695fb22f3b872d2794d7ca758c1e60c81726a739770c3db"
+    },
+    "fixtures_receipt/invalid_k_premise.json": {
+      "bytes": 516,
+      "sha256": "785bce449d37448c42ec07068c7d261316272bc7deb7aceb06adf75940ee9f11"
+    },
+    "fixtures_receipt/missing_center_convention.json": {
+      "bytes": 457,
+      "sha256": "6d146b5f1c2ba75576e42a2a801f9df7419a70d17aee6819fe8c43992c27c0f3"
+    },
+    "fixtures_receipt/missing_manifest_sha256.json": {
+      "bytes": 423,
+      "sha256": "fd7f3a1cd174991c7f04fb476404e86994733cb3f7ca5a2d117e92eee714a370"
+    },
+    "fixtures_receipt/missing_support.json": {
+      "bytes": 513,
+      "sha256": "f72f0ce7fc20ebf8c55e8108a743b38d117641bf80715098d2eaf5d264c515bb"
+    },
+    "fixtures_receipt/refutation_not_strict.json": {
+      "bytes": 334,
+      "sha256": "64a90bcb8ce0ddb7d70f787451082103d14b06e78144c60320b2566f79d5e2d2"
+    },
+    "fixtures_receipt/refutation_strict_valid.json": {
+      "bytes": 360,
+      "sha256": "b18b60267d5e36b369fa02ce5f3c78db037121fe40a8406e994a160160220b4b"
+    },
+    "track10_redteam_v5_report.json": {
+      "bytes": 11412,
+      "sha256": "4a06d2b67261115fee091d87b906144ab3305ca3bed513df4a71baae2f8ab614"
+    },
+    "track1_receipt_gate_v4_report.json": {
+      "bytes": 6399,
+      "sha256": "8e1b6addc4ad23c0c5780b7917e5f242e53e77e28c7c67287af18a74cb4783d1"
+    },
+    "track3_h3_reciprocal_bridge_report.json": {
+      "bytes": 44821,
+      "sha256": "e8544fea06b445846e49619707b877b433c02f5331b061c0b1cd2bd45cef7c15"
+    },
+    "track4_h3_r1_survivor_report.json": {
+      "bytes": 18234,
+      "sha256": "ad96663d2d7beca556a51b4489175492edbddbffec42cfe159ac68861c2d81fa"
+    },
+    "track5_h3_failclosed_v3_report.json": {
+      "bytes": 9308,
+      "sha256": "adf5109ff4d6d82ac3edcc9e380ac3a1d7935cfae0a3a60a3466f1a1fc4bd985"
+    },
+    "track6_joint_order_report.json": {
+      "bytes": 23394,
+      "sha256": "1c5d01f242935d5c9af7ea887712ae4f93df5074cc25b1eede2c09e8ab06e3d7"
+    },
+    "track7_crt_density_report.json": {
+      "bytes": 28476,
+      "sha256": "657a9f298b16c30cebe564fc1b7f032e9695a90f3dd361815659cfdfc802b4f1"
+    },
+    "track8_lean4_w105_report.json": {
+      "bytes": 3045,
+      "sha256": "fc653e98065d7a85cce11a0c813307507ed16015bc91b9433382dd93eb25e6e9"
+    },
+    "track9_provenance_v9_report.json": {
+      "bytes": 7277,
+      "sha256": "89697cb535ea30ebd9eb1c6990c853f4bc76c33094b4b3698af146a262871501"
+    },
+    "w102_beyond_ge100_hard_certificates.json": {
+      "bytes": 308734,
+      "sha256": "4f8dbf657b98bb40a7f39f444e224fc0f58fdc7fda0b9435b294c4b4bd326ea4"
+    },
+    "w103_exact_gcd_verifier.cpp": {
+      "bytes": 9084,
+      "sha256": "65a0cd78e46450ec98af8ffcfd398ed53eaad5b55d0e126ad988c375db737b37"
+    },
+    "w103_fast_fan_engine.cpp": {
+      "bytes": 22564,
+      "sha256": "26cd66e0e2a89f0b3d02c65784bba59ed444fa2685b4b0a99a77e998b0fff805"
+    },
+    "w103_ultra_hp19_pool_5m.tsv": {
+      "bytes": 56082,
+      "sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e"
+    },
+    "w104_h3_pinned_support_48.json": {
+      "bytes": 19724,
+      "sha256": "bc97fe218d3ef41a6189c3d3937fae1e7f9e955cc1ce80fd7eb35ceac6d9842a"
+    },
+    "w105_crt_primary_density_audit.py": {
+      "bytes": 19655,
+      "sha256": "e8453ba515bb2fa5bb43d467d630a2ac7c8b1598ef7c0b777649257e52bffda2"
+    },
+    "w105_cutoff_free_receipt.json": {
+      "bytes": 15856,
+      "sha256": "590675f56da7b0c38dd428dc049142878c15f612350b7d35c38d851c9b6ccd99"
+    },
+    "w105_cutoff_free_receipt_verifier.py": {
+      "bytes": 20080,
+      "sha256": "ecdedeae8166c87d896196f80d583347828ce82a964894b021dba925f706c99b"
+    },
+    "w105_cutoff_free_witnesses.json": {
+      "bytes": 18009,
+      "sha256": "96e746f46d6783a5d999cd2ba129b7d7fb46af54c1c6d78a6a42717722259b81"
+    },
+    "w105_h3_all48_failclosed_v3.py": {
+      "bytes": 73312,
+      "sha256": "997cde227f13686d9dea465797e9b489062d95dd5b1439974af0e37c91360e86"
+    },
+    "w105_h3_r1_theorem_and_survivor.py": {
+      "bytes": 18598,
+      "sha256": "51d4144c94d6b128d879ad48e6d0fbfec6a96fa1b151b15681980303926a51b2"
+    },
+    "w105_h3_true_reciprocal_bridge.py": {
+      "bytes": 24935,
+      "sha256": "9ab318f47db7a4adee8441ad76ecf6fef3a32a4615d22ee9d7fe0d1a83b256e6"
+    },
+    "w105_heavy_weights.tsv": {
+      "bytes": 70752,
+      "sha256": "d7a5dcea56b24d9a24425dbabbaf33964e1897606e224671bd2f18df31cd214d"
+    },
+    "w105_joint_order_audit.py": {
+      "bytes": 8830,
+      "sha256": "40c182cae9c38b29bd1c3f1af8442964f05d48b8b0052419ef070724bf726055"
+    },
+    "w105_joint_order_engine.cpp": {
+      "bytes": 33649,
+      "sha256": "2460d9eb479d640d71ca1b38650df836835060f633e30cf269e0903831a32430"
+    },
+    "w105_master_regression.py": {
+      "bytes": 10339,
+      "sha256": "7ab21d4fe489511aa0bfabaa3ff4522380f3e33ed5d468450eccfa60a656392a"
+    },
+    "w105_proof_carrying_receipt_gate.py": {
+      "bytes": 27753,
+      "sha256": "edb9b9775a798c154e7376f4db08cc7692f856de062f2191cf7e6522532a2cee"
+    },
+    "w105_provenance_manifest_v9.py": {
+      "bytes": 19282,
+      "sha256": "9a22b703bac43e48db3b6be4e76562a2e3540125c7cad5115258bed58f243cde"
+    },
+    "w105_redteam_gate_v5.py": {
+      "bytes": 25686,
+      "sha256": "edcd57ccd5a03b53fa5bb7f9524b060638df649b59175fa5602f273a2c15f629"
+    }
+  },
+  "package_status": "CANDIDATE_WAVE105_PENDING_CODEX_AUDIT",
+  "schema_version": "w105_manifest_sha256_v1"
+}

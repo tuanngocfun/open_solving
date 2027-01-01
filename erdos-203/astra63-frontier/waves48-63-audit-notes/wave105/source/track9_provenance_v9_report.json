@@ -1,0 +1,259 @@
+{
+  "track": "Track 9 \u2014 Wave 105 Provenance Manifest v9",
+  "script": "w105_provenance_manifest_v9.py",
+  "script_sha256": "9a22b703bac43e48db3b6be4e76562a2e3540125c7cad5115258bed58f243cde",
+  "script_bytes": 19282,
+  "hygiene": {
+    "python_version": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+    "py_compile_W_error_SyntaxWarning_B": "PASS",
+    "py_compile_W_error_SyntaxWarning_BO": "PASS",
+    "assert_count": 0,
+    "bare_except_count": 0,
+    "hardcoded_tmp_literal": false,
+    "hardcoded_working_dir_literal": false,
+    "bom": false,
+    "crlf": false,
+    "clean": true
+  },
+  "w104_pkg_dir_present": false,
+  "w104_pkg_note": "Original W104 unpacked directory was not present on disk in this sandbox; Drive download could not write to out-of-space working_dir. Verified all 9 prior checkpoint SHAs directly from immutable GitHub commit 41bc2c7ea236f38e52e2500b0f0f88014c3edd4e (root/lineage.json, provenance/independent.json, council_provenance.json). Positive + 5 negative tampering tests (including SyntaxWarning / invalid docstring escape) were run on isolated synthetic package fixtures under both -B and -BO.",
+  "all_self_tests_passed": true,
+  "self_tests": [
+    {
+      "case": "positive_clean",
+      "expected_rc": 0,
+      "expected_valid": true,
+      "modes": {
+        "-B": {
+          "rc": 0,
+          "valid": true,
+          "error_count": 0,
+          "errors": [],
+          "pass": true
+        },
+        "-BO": {
+          "rc": 0,
+          "valid": true,
+          "error_count": 0,
+          "errors": [],
+          "pass": true
+        }
+      }
+    },
+    {
+      "case": "neg1_sha256_tamper",
+      "expected_rc": 1,
+      "expected_valid": false,
+      "modes": {
+        "-B": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "sha256_mismatch:notes.json"
+          ],
+          "pass": true
+        },
+        "-BO": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "sha256_mismatch:notes.json"
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "case": "neg2_missing_file",
+      "expected_rc": 1,
+      "expected_valid": false,
+      "modes": {
+        "-B": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "missing_file_on_disk:helper_clean.py"
+          ],
+          "pass": true
+        },
+        "-BO": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "missing_file_on_disk:helper_clean.py"
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "case": "neg3_extra_file",
+      "expected_rc": 1,
+      "expected_valid": false,
+      "modes": {
+        "-B": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "unmanifested_file_on_disk:injected.txt"
+          ],
+          "pass": true
+        },
+        "-BO": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "unmanifested_file_on_disk:injected.txt"
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "case": "neg4_symlink",
+      "expected_rc": 1,
+      "expected_valid": false,
+      "modes": {
+        "-B": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "symlink_file_found:link_notes.json"
+          ],
+          "pass": true
+        },
+        "-BO": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "symlink_file_found:link_notes.json"
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "case": "neg5_syntax_warning",
+      "expected_rc": 1,
+      "expected_valid": false,
+      "modes": {
+        "-B": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "syntax_warning:w104_bad_escape.py:line=1:invalid escape sequence '\\d'"
+          ],
+          "pass": true
+        },
+        "-BO": {
+          "rc": 1,
+          "valid": false,
+          "error_count": 1,
+          "errors": [
+            "syntax_warning:w104_bad_escape.py:line=1:invalid escape sequence '\\d'"
+          ],
+          "pass": true
+        }
+      }
+    }
+  ],
+  "positive_v9_output_sample": {
+    "schema": "w105_provenance_manifest_v9",
+    "valid": true,
+    "lineage_checkpoint_count": 10,
+    "lineage_verified": true,
+    "lineage_tail": {
+      "index": 10,
+      "id": "W104",
+      "label": "Wave 104 Codex Audit",
+      "commit": "41bc2c7ea236f38e52e2500b0f0f88014c3edd4e",
+      "subagents_total": 21,
+      "subagents_specialists": 10,
+      "subagents_council": 11,
+      "commits": 7,
+      "files": 169,
+      "codex_drive_zip_id": "1B-WI5-29_dCKNJv4bZDC3f5whXncldHq",
+      "gemini_input_zip_id": "17P3hrhXtybBDAkbN9JirdhEYacu7tGMt",
+      "gemini_input_zip_sha256": "ea99b90b162a345daf77afbced4d11d7b48cdc2876ada99d3f7de462e0477cc1",
+      "gemini_input_zip_bytes": 178025,
+      "cutoff_free_conditional_K_max": [
+        46,
+        74,
+        62,
+        74
+      ],
+      "cutoff_free_cases": [
+        {
+          "L": 10004400,
+          "q_min": 1000,
+          "K_max": 46,
+          "B_Kmax": 1996,
+          "B_Kmax_plus_1": 2001
+        },
+        {
+          "L": 10208880,
+          "q_min": 1000,
+          "K_max": 74,
+          "B_Kmax": 1999,
+          "B_Kmax_plus_1": 2003
+        },
+        {
+          "L": 10462320,
+          "q_min": 500,
+          "K_max": 62,
+          "B_Kmax": 1998,
+          "B_Kmax_plus_1": 2003
+        },
+        {
+          "L": 10462320,
+          "q_min": 1000,
+          "K_max": 74,
+          "B_Kmax": 1996,
+          "B_Kmax_plus_1": 2000
+        }
+      ],
+      "heavy_primes": 5170,
+      "primality_nodes": 5488,
+      "primality_nodes_mr64": 5235,
+      "primality_nodes_recursive_lucas": 253,
+      "w102_dual_pass": "32/32",
+      "h3_match": "48/48",
+      "lean_4_19_stock": "FAIL_8_DIAGNOSTICS",
+      "lean_4_19_repaired": "PASS_TWICE",
+      "lean_4_19_repaired_sha256": "ebec61f211c9860243c404dc3e248fd47a5656264525a34315fe31c04fd54280",
+      "PR_2": "DRAFT/HOLD"
+    },
+    "historical_scope_ledger": {
+      "S17": "UNKNOWN_UNSUBTRACTED",
+      "S18": "UNKNOWN_UNSUBTRACTED",
+      "S19": "UNKNOWN_UNSUBTRACTED",
+      "historical_748": "UNKNOWN_UNSUBTRACTED",
+      "Batch_1B": "NOT_EXECUTED",
+      "fabricated_recovery": false,
+      "status_note": "S17, S18, S19, and historical_748 remain UNKNOWN_UNSUBTRACTED and original Batch_1B protocol remains NOT_EXECUTED pending authenticated primary archive recovery."
+    },
+    "governance_invariants": {
+      "Erdos_203": "OPEN",
+      "PR_2": "DRAFT/HOLD",
+      "Issue_3": "OPEN",
+      "Issue_4": "OPEN",
+      "default_branch": "erdos-203-binomial-hybrids",
+      "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+      "ratified_ge100": 557,
+      "ratified_beyond_ge100_separate_register": 32,
+      "new_unconditional_period_ids": 0,
+      "wave105_status": "CANDIDATE_WAVE105_PENDING_CODEX_AUDIT"
+    },
+    "governance_state_verified": true,
+    "syntax_warning_clean": true
+  }
+}
