@@ -1,0 +1,8 @@
+L 12 sum 1/2 exact 62
+L 24 sum 1/2 exact 248
+L 36 sum 11/18 exact 665
+L 60 sum 13/20 exact 1872
+L 120 sum 41/60 exact None
+L 360 sum 4/5 exact None
+5M exact match True 2190
+{'bound': '3761064367820154163/3337904208038400000', 'groups': 308, 'center_states': 5005, 'worst_U_size': 1700}

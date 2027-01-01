@@ -1,0 +1,9 @@
+Source: tuanngocfun/open_solving commit 41bc2c7ea236f38e52e2500b0f0f88014c3edd4e
+Directory: erdos-203/astra63-frontier/waves48-63-audit-notes/wave104/review/heavy/
+190d8d1f03721a9ac25dc9eabfd480afd459e21a73de25eca88a0cc63d99f76d  factorization.json
+fa97b8ffed548bc582cf81ed1567e0050a03e29fd8587839a6b267975e7442eb  primality.json
+3dff3085f25547d0b39d5590572eab8287e8e164adb14bc755dee7d43e936e88  verify_pinned.py
+d7a5dcea56b24d9a24425dbabbaf33964e1897606e224671bd2f18df31cd214d  heavy_weights.tsv (copied from W105)
+Command: python3 -BO verify_pinned.py
+PASS: 3910 classes, 3887 unique normalized values including 1, 5170 heavy, 5488 primality certificate nodes
+Exit 0; wall 8.444s
