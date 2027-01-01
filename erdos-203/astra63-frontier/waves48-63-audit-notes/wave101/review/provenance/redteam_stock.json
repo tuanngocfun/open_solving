@@ -1,0 +1,136 @@
+{
+  "script": "/tmp/w101/input/w101_redteam_48_design.py",
+  "python_optimize_flag": 1,
+  "python_dont_write_bytecode": 1,
+  "cohort_source": "FALLBACK_MISSING_W101_JOIN",
+  "cohort_counts": {
+    "canonical": 557,
+    "finite_union": 160,
+    "remaining": 397
+  },
+  "valid_open_sample_L": 10002960,
+  "pocklington_demo_prime_bits": 67,
+  "new_mutations_killed": "6/6",
+  "new_codes_unique": "6/6",
+  "all_new_mutations_passed": true,
+  "w100_ref_path": "/tmp/wave100_pkg/w100_redteam_and_manifest.py",
+  "w100_ref_present": false,
+  "w100_codes_found": null,
+  "exact_collisions_with_w100": null,
+  "suffix_collisions_with_w100": null,
+  "total_unique_codes": 6,
+  "collision_check_status": "UNVERIFIED_W100_REF_ABSENT",
+  "results": [
+    {
+      "id": "MUT-43",
+      "expected_code": "W101_ERR_PERIOD_NOT_IN_OPEN_397",
+      "guard": "verify_candidate_new_ge100",
+      "passed": true,
+      "cases": [
+        {
+          "case": "small_closed_55440",
+          "killed": true,
+          "got_code": "W101_ERR_PERIOD_NOT_IN_OPEN_397",
+          "code_match": true,
+          "detail": "L=55440 divides already-excluded repository period 12252240"
+        },
+        {
+          "case": "finite_union_10022400",
+          "killed": true,
+          "got_code": "W101_ERR_PERIOD_NOT_IN_OPEN_397",
+          "code_match": true,
+          "detail": "L=10022400 is already in finite_union (closed)"
+        }
+      ]
+    },
+    {
+      "id": "MUT-44",
+      "expected_code": "W101_ERR_INCOMPLETE_GCD_FACTORIZATION",
+      "guard": "verify_gcd_factorization",
+      "passed": true,
+      "cases": [
+        {
+          "case": "missing_cofactor_13_on_G12",
+          "killed": true,
+          "got_code": "W101_ERR_INCOMPLETE_GCD_FACTORIZATION",
+          "code_match": true,
+          "detail": "prod(p^v)=35 != G(12)=455 (missing_cofactor=13)"
+        }
+      ]
+    },
+    {
+      "id": "MUT-45",
+      "expected_code": "W101_ERR_COMPOSITE_IN_PRIME_RECORDS",
+      "guard": "verify_prime_records",
+      "passed": true,
+      "cases": [
+        {
+          "case": "carmichael_561",
+          "killed": true,
+          "got_code": "W101_ERR_COMPOSITE_IN_PRIME_RECORDS",
+          "code_match": true,
+          "detail": "prime_records[4]=561 is composite or invalid"
+        }
+      ]
+    },
+    {
+      "id": "MUT-46",
+      "expected_code": "W101_ERR_INVALID_POCKLINGTON_WITNESS",
+      "guard": "verify_pocklington_witness",
+      "passed": true,
+      "cases": [
+        {
+          "case": "witness_a_equals_1",
+          "killed": true,
+          "got_code": "W101_ERR_INVALID_POCKLINGTON_WITNESS",
+          "code_match": true,
+          "detail": "witness a=1 out of range (1, 119903836479112085453)"
+        },
+        {
+          "case": "invalid_p_plus_2",
+          "killed": true,
+          "got_code": "W101_ERR_INVALID_POCKLINGTON_WITNESS",
+          "code_match": true,
+          "detail": "F=2305843009213693951 does not divide p-1=119903836479112085454"
+        }
+      ]
+    },
+    {
+      "id": "MUT-47",
+      "expected_code": "W101_ERR_FAN_BOUND_NOT_STRICT",
+      "guard": "verify_fan_bound_strict",
+      "passed": true,
+      "cases": [
+        {
+          "case": "boundary_tie_BC_eq_n",
+          "killed": true,
+          "got_code": "W101_ERR_FAN_BOUND_NOT_STRICT",
+          "code_match": true,
+          "detail": "false STRICT_UNSAT: B_C=1200 >= n=1200 (min_cost=225 <= H-n=225)"
+        },
+        {
+          "case": "strict_violation_BC_gt_n",
+          "killed": true,
+          "got_code": "W101_ERR_FAN_BOUND_NOT_STRICT",
+          "code_match": true,
+          "detail": "false STRICT_UNSAT: B_C=1205 >= n=1200 (min_cost=220 <= H-n=225)"
+        }
+      ]
+    },
+    {
+      "id": "MUT-48",
+      "expected_code": "W101_ERR_MANIFEST_W100_LINEAGE_TAMPER",
+      "guard": "verify_lineage_chain",
+      "passed": true,
+      "cases": [
+        {
+          "case": "flipped_last_hex_char_w100_sha",
+          "killed": true,
+          "got_code": "W101_ERR_MANIFEST_W100_LINEAGE_TAMPER",
+          "code_match": true,
+          "detail": "tampered W100 audit commit: got 4f705c30287525af7f9e0d200df6646a1fb057f0, expected 4f705c30287525af7f9e0d200df6646a1fb057f1"
+        }
+      ]
+    }
+  ]
+}
