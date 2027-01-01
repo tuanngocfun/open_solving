@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "mode": "dual",
+  "cert_sha256": "4f8dbf657b98bb40a7f39f444e224fc0f58fdc7fda0b9435b294c4b4bd326ea4",
+  "rows_verified": 32,
+  "total_primes": 4962,
+  "total_valuations": 5102,
+  "native_parity_checked": true,
+  "gcd_exit": 0,
+  "fan_exit": 0
+}
