@@ -1,0 +1,70 @@
+{
+  "schema": "w103_master_regression_v1",
+  "status": "PASS",
+  "optimize_flag": 0,
+  "child_python_flags": [
+    "-B"
+  ],
+  "total_elapsed_s": 81.653,
+  "steps": {
+    "static_hygiene": {
+      "ok": true,
+      "py_file_count": 9,
+      "assert_count": 0,
+      "bare_except_count": 0,
+      "hardcoded_path_hits": [],
+      "forbidden_primality_hits": [],
+      "pycache_dirs": []
+    },
+    "cpp_compile": {
+      "w103_exact_gcd_verifier": {
+        "rc": 0,
+        "elapsed_s": 3.91,
+        "stderr": ""
+      },
+      "w103_fast_fan_engine": {
+        "rc": 0,
+        "elapsed_s": 11.571,
+        "stderr": ""
+      },
+      "w103_ge1200_sieve_fan": {
+        "rc": 0,
+        "elapsed_s": 25.487,
+        "stderr": ""
+      },
+      "w103_hybrid_coupled_gmp": {
+        "rc": 0,
+        "elapsed_s": 2.133,
+        "stderr": ""
+      }
+    },
+    "gate_v3_dual_3rows": {
+      "rc": 0,
+      "elapsed_s": 16.418
+    },
+    "finite_diff_tail_bound": {
+      "rc": 0,
+      "elapsed_s": 0.655
+    },
+    "h3_allk_singular_closure": {
+      "rc": 0,
+      "elapsed_s": 2.451
+    },
+    "h3_all48_engine_smoke": {
+      "rc": 0,
+      "elapsed_s": 7.364
+    },
+    "h3_actual_prime_transfer": {
+      "rc": 0,
+      "elapsed_s": 1.951
+    },
+    "provenance_v7_full_inventory": {
+      "rc": 0,
+      "elapsed_s": 0.156
+    },
+    "redteam_gate_v3_10muts": {
+      "rc": 0,
+      "elapsed_s": 8.537
+    }
+  }
+}
