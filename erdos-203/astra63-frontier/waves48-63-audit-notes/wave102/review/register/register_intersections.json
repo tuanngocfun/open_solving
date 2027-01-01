@@ -1,0 +1,86 @@
+{
+  "k_labels": [
+    {
+      "L": 12252240,
+      "k": 1,
+      "valid": true
+    },
+    {
+      "L": 24504480,
+      "k": 2,
+      "valid": true
+    },
+    {
+      "L": 36756720,
+      "k": 3,
+      "valid": true
+    },
+    {
+      "L": 49008960,
+      "k": 4,
+      "valid": true
+    },
+    {
+      "L": 61261200,
+      "k": 5,
+      "valid": true
+    },
+    {
+      "L": 73513440,
+      "k": 6,
+      "valid": true
+    },
+    {
+      "L": 85765680,
+      "k": 7,
+      "valid": true
+    },
+    {
+      "L": 98017920,
+      "k": 8,
+      "valid": true
+    },
+    {
+      "L": 110270160,
+      "k": 9,
+      "valid": true
+    },
+    {
+      "L": 122522400,
+      "k": 10,
+      "valid": true
+    },
+    {
+      "L": 134774640,
+      "k": 11,
+      "valid": true
+    },
+    {
+      "L": 159279120,
+      "k": 13,
+      "valid": true
+    },
+    {
+      "L": 232792560,
+      "k": 19,
+      "valid": true
+    },
+    {
+      "L": 6846840,
+      "k": "19/34*N_17",
+      "valid": true
+    },
+    {
+      "L": 8288280,
+      "k": "23/34*N_17",
+      "valid": true
+    },
+    {
+      "L": 116396280,
+      "k": "19/2*N_17",
+      "valid": true
+    }
+  ],
+  "intersection_count": 81,
+  "inconsistent_intersections": []
+}

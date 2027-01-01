@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "sha256": "265ede1fed8c7aa05cbeb4ac67c30ef727b0dc770c607f8586cf139d15217f27",
+  "records": 16,
+  "primes": 918,
+  "incidences": 4064,
+  "max_prime": 5464032289,
+  "rows": [
+    {
+      "L": 12252240,
+      "label": "1*N_17",
+      "primes": 192,
+      "max_prime": 8168161,
+      "product_bits": 2432,
+      "modular_valuations": 192,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 24504480,
+      "label": "2*N_17",
+      "primes": 218,
+      "max_prime": 63011521,
+      "product_bits": 2861,
+      "modular_valuations": 218,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 36756720,
+      "label": "3*N_17",
+      "primes": 258,
+      "max_prime": 11027017,
+      "product_bits": 3501,
+      "modular_valuations": 258,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 49008960,
+      "label": "4*N_17",
+      "primes": 242,
+      "max_prime": 63011521,
+      "product_bits": 3266,
+      "modular_valuations": 242,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 61261200,
+      "label": "5*N_17",
+      "primes": 281,
+      "max_prime": 17503201,
+      "product_bits": 3872,
+      "modular_valuations": 281,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 73513440,
+      "label": "6*N_17",
+      "primes": 299,
+      "max_prime": 176432257,
+      "product_bits": 4223,
+      "modular_valuations": 299,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 85765680,
+      "label": "7*N_17",
+      "primes": 268,
+      "max_prime": 85765681,
+      "product_bits": 3747,
+      "modular_valuations": 268,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 98017920,
+      "label": "8*N_17",
+      "primes": 270,
+      "max_prime": 1069286401,
+      "product_bits": 3798,
+      "modular_valuations": 270,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 110270160,
+      "label": "9*N_17",
+      "primes": 312,
+      "max_prime": 154664641,
+      "product_bits": 4453,
+      "modular_valuations": 312,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 122522400,
+      "label": "10*N_17",
+      "primes": 322,
+      "max_prime": 63011521,
+      "product_bits": 4603,
+      "modular_valuations": 322,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 134774640,
+      "label": "11*N_17",
+      "primes": 268,
+      "max_prime": 89849761,
+      "product_bits": 3832,
+      "modular_valuations": 268,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 159279120,
+      "label": "13*N_17",
+      "primes": 256,
+      "max_prime": 5464032289,
+      "product_bits": 3661,
+      "modular_valuations": 256,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 232792560,
+      "label": "N_19=19*N_17",
+      "primes": 322,
+      "max_prime": 232792561,
+      "product_bits": 4697,
+      "modular_valuations": 322,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 6846840,
+      "label": "19*N_13",
+      "primes": 144,
+      "max_prime": 22822801,
+      "product_bits": 1794,
+      "modular_valuations": 144,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 8288280,
+      "label": "23*N_13",
+      "primes": 145,
+      "max_prime": 16576561,
+      "product_bits": 1762,
+      "modular_valuations": 145,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    },
+    {
+      "L": 116396280,
+      "label": "17*19*N_13",
+      "primes": 267,
+      "max_prime": 232792561,
+      "product_bits": 3792,
+      "modular_valuations": 267,
+      "ratio_pm1_verified": true,
+      "ratio_e_verified": true
+    }
+  ]
+}
