@@ -1,0 +1,290 @@
+-B 13 selector cases pass
+-BO 13 selector cases pass
+[
+  {
+    "flag": "-B",
+    "name": "empty",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+  },
+  {
+    "flag": "-B",
+    "name": "whitespace",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+  },
+  {
+    "flag": "-B",
+    "name": "zero",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: index 0 out of range [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: index 0 out of range [1, 48]"
+  },
+  {
+    "flag": "-B",
+    "name": "large",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: index 49 out of range [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: index 49 out of range [1, 48]"
+  },
+  {
+    "flag": "-B",
+    "name": "neg",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: index -1 out of range [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: index -1 out of range [1, 48]"
+  },
+  {
+    "flag": "-B",
+    "name": "duplicate",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: duplicate index 1 in --indices"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: duplicate index 1 in --indices"
+  },
+  {
+    "flag": "-B",
+    "name": "bad_token",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: non-integer token 'abc' in --indices"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: non-integer token 'abc' in --indices"
+  },
+  {
+    "flag": "-B",
+    "name": "empty_token",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: empty token in --indices '1,'"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: empty token in --indices '1,'"
+  },
+  {
+    "flag": "-B",
+    "name": "reversed",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: reversed range [8, 7]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: reversed range [8, 7]"
+  },
+  {
+    "flag": "-B",
+    "name": "zero_start",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: range [0, 48] out of bounds [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: range [0, 48] out of bounds [1, 48]"
+  },
+  {
+    "flag": "-B",
+    "name": "large_end",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: range [1, 49] out of bounds [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: range [1, 49] out of bounds [1, 48]"
+  },
+  {
+    "flag": "-B",
+    "name": "conflicting",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+  },
+  {
+    "flag": "-B",
+    "name": "conflicting_range",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+  },
+  {
+    "flag": "-BO",
+    "name": "empty",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+  },
+  {
+    "flag": "-BO",
+    "name": "whitespace",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)"
+  },
+  {
+    "flag": "-BO",
+    "name": "zero",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: index 0 out of range [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: index 0 out of range [1, 48]"
+  },
+  {
+    "flag": "-BO",
+    "name": "large",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: index 49 out of range [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: index 49 out of range [1, 48]"
+  },
+  {
+    "flag": "-BO",
+    "name": "neg",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: index -1 out of range [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: index -1 out of range [1, 48]"
+  },
+  {
+    "flag": "-BO",
+    "name": "duplicate",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: duplicate index 1 in --indices"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: duplicate index 1 in --indices"
+  },
+  {
+    "flag": "-BO",
+    "name": "bad_token",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: non-integer token 'abc' in --indices"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: non-integer token 'abc' in --indices"
+  },
+  {
+    "flag": "-BO",
+    "name": "empty_token",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: empty token in --indices '1,'"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: empty token in --indices '1,'"
+  },
+  {
+    "flag": "-BO",
+    "name": "reversed",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: reversed range [8, 7]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: reversed range [8, 7]"
+  },
+  {
+    "flag": "-BO",
+    "name": "zero_start",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: range [0, 48] out of bounds [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: range [0, 48] out of bounds [1, 48]"
+  },
+  {
+    "flag": "-BO",
+    "name": "large_end",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: range [1, 49] out of bounds [1, 48]"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: range [1, 49] out of bounds [1, 48]"
+  },
+  {
+    "flag": "-BO",
+    "name": "conflicting",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+  },
+  {
+    "flag": "-BO",
+    "name": "conflicting_range",
+    "exit": 1,
+    "payload": {
+      "status": "FAIL_CLOSED",
+      "error_code": "W105_H3_ERR_INVALID_SELECTION",
+      "message": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+    },
+    "stderr": "W105_H3_ERR_INVALID_SELECTION: multiple selection flags provided (--all, --indices, --range are mutually exclusive)"
+  }
+]

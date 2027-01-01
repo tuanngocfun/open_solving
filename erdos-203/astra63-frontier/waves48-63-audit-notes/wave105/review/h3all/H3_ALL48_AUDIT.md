@@ -1,0 +1,22 @@
+# Wave 105 — Track 5: Independent all-48 H3 review
+
+## Verdict
+**PASS for the exact 48-row replay and selector repair; Issue #4 stays OPEN.** This is a finite algebraic-candidate ledger, not a proof excluding true reciprocal covers or a proof of the general problem.
+
+### Source and reproducibility
+- W105 source SHA-256 `997cde227f13686d9dea465797e9b489062d95dd5b1439974af0e37c91360e86`.
+- Pinned support SHA-256 `bc97fe218d3ef41a6189c3d3937fae1e7f9e955cc1ce80fd7eb35ceac6d9842a`.
+- independently re-ran stock `python3 -BO w105_h3_all48_failclosed_v3.py --all --pinned-support w104_h3_pinned_support_48.json --no-external-factor --out all48.json`: exit 0, warnings 0, 48 rows; 511 roots, 218 live branches, 0 unfactored, 0 closed rows, 48 open, 10 W6-surviving q≥11 branches.
+- compared exact row objects, summary, W7–W8 and P0 regressions against W104 prior ledger SHA `eebc148b648fe89fc0392a0473aef2297c1032558e0addf33cd00a3545653e8e` at Git commit `41bc2c7ea236f38e52e2500b0f0f88014c3edd4e`: all equal. Each current row's prime support equals the earlier W103 ledger. 
+- 26 CLI negative cases (13 each with `-B` and `-BO`) covering blank, whitespace, zero, negative, too-large, duplicate, nonnumeric, empty token, reversed/out-of-range ranges, mutually conflicting flags. Every result exit 1, structured FAIL_CLOSED with `W105_H3_ERR_INVALID_SELECTION`, exactly one prefix in stderr.
+- independent pure-integer polynomial modular multiplication/division/GCD to count distinct roots of `gcd(f,X^q-X)`, excluding 0,1,−1; 523/523 prime-row incidences, 170 distinct primes, 511 totals, brute-force corroborated 400 small-q incidences, all 218 listed live residues actual roots. SymPy only parsed the integer coefficient polynomial.
+- prior deterministic certificates recovered from same pinned Git commit, stored under `prior/`; `python3 -BO prior/check_prior_primes.py prior prior` verified all four artifact hashes, 152 deterministic MR64 primes, 17 Pocklington primes (97 DAG nodes), one ECPP prime. Because exact current supports equal prior support, all 170 current candidate primes now have these independent deterministic proofs.
+
+## Remaining gaps / priority
+1. The stock loader calls `sympy.isprime`, which uses a probable-prime method for integers ≥2^64 (see bundled input metadata). Its docstring is misleading when calling that deterministic. This audit reuses and reruns the pinned historical certificates, not shipped in the W105 ZIP. Integrate actual certificate checker and authenticated proof bytes for standalone deterministic semantics.
+2. Optional support loader is a factoring *hint* parser, not a canonical authenticated receipt: it accepts an empty top-level list, out-of-range row 49, aliases `"1"` and `"01"` (latter overwrites the former), false schema/row count/hash metadata, and incomplete row-32 certificate objects. Composite 143, boolean, wrong supplied certificate product are rejected. These observations do not prove any false factorization: product reconstruction is enforced by the engine and this exact replay matches pinned prior evidence. Label parser as untrusted hints or strictly validate schema, range, canonical key identity, exact certificate completeness, and hash.
+3. `--max-factor-sec NaN` throws InvalidOperation; positive Infinity throws OverflowError rather than a standardized failure receipt. Both are rejected by exceptions, not accepted results. Use Decimal.is_finite and structured errors.
+4. The underlying W4–W8 engine still reasons using finite-degree proxy equations and does not by itself transfer to all actual reciprocal-series covers. W105 Track3/Track4 must be checked separately, especially A1=0 cases and prime-power survivors. All 48 rows remain open under this ledger; do not equate 511 tested or 218 live with true covers.
+
+## Independent nonoptimized arithmetic observer
+Re-ran the full source via `python3 -B replay_factor_B.py`, wrapping only factorization return values with an independent exact integer division loop; exit 0 and all four mathematical objects identical to the stock -BO ledger. 318 calls, 238 nontrivial inputs (up to 660 bits), 1,592 factor incidences across 130 primes, zero residuals >1 and zero n=0 wildcard inputs. This observes every call to the factoring helper; direct small-prime stripping in the R4 branch is separate. The complete candidate support still matched prior row incidence ledger and all 170 unique candidate primes have deterministic proofs. Evidence: `all48_B.json`, `all48_B.log`, `factor_observations.json`.
