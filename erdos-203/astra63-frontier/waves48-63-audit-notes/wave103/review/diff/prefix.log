@@ -1,0 +1,8 @@
+{'n': 36, 'side': 7, 'actual_classes': 65, 'heavy': 30, 'triple': 11, 'qmax': 971, 'tail_excess': {'50000': 0, '200000': 0, '1000000': 0}}
+{'n': 64, 'side': 9, 'actual_classes': 119, 'heavy': 63, 'triple': 19, 'qmax': 139967, 'tail_excess': {'50000': 1, '200000': 0, '1000000': 0}}
+{'n': 100, 'side': 11, 'actual_classes': 189, 'heavy': 114, 'triple': 28, 'qmax': 2519423, 'tail_excess': {'50000': 9, '200000': 4, '1000000': 2}}
+{'n': 144, 'side': 13, 'actual_classes': 275, 'heavy': 188, 'triple': 42, 'qmax': 30233087, 'tail_excess': {'50000': 23, '200000': 9, '1000000': 6}}
+{'n': 225, 'side': 16, 'actual_classes': 434, 'heavy': 329, 'triple': 64, 'qmax': 117546246143, 'tail_excess': {'50000': 86, '200000': 48, '1000000': 36}}
+{'n': 400, 'side': 21, 'actual_classes': 779, 'heavy': 678, 'triple': 139, 'qmax': 19042491875327, 'tail_excess': {'50000': 278, '200000': 186, '1000000': 135}}
+{'n': 625, 'side': 26, 'actual_classes': 1224, 'heavy': 1196, 'triple': 224, 'qmax': 4178466788643401, 'tail_excess': {'50000': 627, '200000': 468, '1000000': 380}}
+{'n': 900, 'side': 31, 'actual_classes': 1769, 'heavy': 1884, 'triple': 373, 'qmax': 2046980738154938499071, 'tail_excess': {'50000': 1168, '200000': 920, '1000000': 766}}
