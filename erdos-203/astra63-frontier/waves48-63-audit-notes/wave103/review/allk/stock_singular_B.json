@@ -1,0 +1,1384 @@
+{
+  "task": "Wave 103 Track 4: Issue #4 All-k Full Determinant (1-eps) & Singular Loci Closure",
+  "scope": "Exact original normalized 3x3 binomial columns, eps=1 boundary analysis, all singular primes p | 2*r*(2*r+1) for r=1..12 over F_p, and conditional char-0 recurrence verification. Not a finite-field covering exclusion.",
+  "python_version": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "sympy_version": "1.14.0",
+  "optimize_flag": 0,
+  "symbolic_and_integer_verification": {
+    "vectors": {
+      "U_s(c,d;eps)": "sum_{j=0}^s C(c, s-j) * C(d, j) * eps^j",
+      "F(c,d;eps)": "[1, c + d*eps, C(c,2) + c*d*eps + C(d,2)*eps^2]",
+      "B": "F(c, d; eps)",
+      "C": "F(c - w, d; eps)",
+      "D_hat": "F(c, d - w; eps)"
+    },
+    "determinants": {
+      "det_general_w": "-eps*w**2*(eps - 1)*(w + 1)/2",
+      "det_w_eq_2r": "-2*eps*r**2*(eps - 1)*(2*r + 1)",
+      "c_and_d_independent": true,
+      "column_relation_(D_hat-B)-eps*(C-B)": [
+        "0",
+        "0",
+        "eps*w*(eps - 1)*(w + 1)/2"
+      ],
+      "D_diff_leading_at_eps0_w2r": [
+        "0",
+        "-2*r",
+        "-2*c*r"
+      ],
+      "wave102_comparison": {
+        "det([V(c), V(c-2r), W(c)])": "-r*(2*r + 1)",
+        "det([V(c), V(c-2r), -2r*W(c)])": "2*r**2*(2*r + 1)",
+        "det([V(c), V(c-2r), V'(c)])": "-2*r**2",
+        "matches_eps1_coeff_of_full_det": true
+      }
+    },
+    "eps_eq_1_boundary": {
+      "slope_m": 1,
+      "geometric_meaning": "Degenerate slope collapse: (x+y)^c*(x+m*y)^d collapses to (x+y)^(c+d) by Vandermonde identity, making C = D_hat = V(c+d-w) identically.",
+      "B_at_eps1": [
+        "1",
+        "c + d",
+        "c**2/2 + c*d - c/2 + d**2/2 - d/2"
+      ],
+      "C_at_eps1": [
+        "1",
+        "c + d - w",
+        "c**2/2 + c*d - c*w - c/2 + d**2/2 - d*w - d/2 + w**2/2 + w/2"
+      ],
+      "D_hat_at_eps1": [
+        "1",
+        "c + d - w",
+        "c**2/2 + c*d - c*w - c/2 + d**2/2 - d*w - d/2 + w**2/2 + w/2"
+      ],
+      "det_at_eps1": "0",
+      "rank_over_Q": 2,
+      "kernel_dim_over_Q": 1,
+      "kernel_basis_over_Q": [
+        [
+          "0",
+          "-1",
+          "1"
+        ]
+      ],
+      "admissible_or_degenerate": "DEGENERATE",
+      "r1_inhomogeneous_consistency_over_Q": "INCONSISTENT for all c+d >= 3: det([B, C, -A])|_{eps=1} = 6*C(c+d+1, 4) != 0, so -A(1) lies outside span(V(c+d), V(c+d-2))."
+    },
+    "base_case_r1_inhomogeneous": {
+      "det_r1": "-6*eps*(eps - 1)",
+      "numer_b1_eps0": "-c*(c - 2)*(c - 1)*(c + 1)/4",
+      "numer_c1_eps0": "0",
+      "numer_d1_eps0": "c*(c - 2)*(c - 1)*(c + 1)/4",
+      "solution_leading_eps0": {
+        "b1(0)": "-C(c+1, 4)",
+        "c1(0)": "0",
+        "d1(0)": "C(c+1, 4)"
+      },
+      "numer_b1_eps1": "0",
+      "numer_c1_eps1": "-(c + d)*(c + d - 2)*(c + d - 1)*(c + d + 1)/4",
+      "numer_d1_eps1": "(c + d)*(c + d - 2)*(c + d - 1)*(c + d + 1)/4",
+      "pole_at_eps1": "Simple pole of residue proportional to 6*C(c+d+1, 4) for c+d >= 3."
+    },
+    "integer_column_determinant_checks": 1344
+  },
+  "singular_primes_r1_to_r12": {
+    "r_range": "1..12",
+    "total_mod_p_grid_checks": 1128,
+    "entries": [
+      {
+        "r": 1,
+        "w": 2,
+        "det_factor_int": 6,
+        "singular_primes_2r_2rp1": [
+          2,
+          3
+        ],
+        "recurrence_factorial_primes_div_r_fact": [],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_odd",
+            "divides_r": false,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps^2 + 1, eps^2, 1)} mod 2 (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1) for all eps in F_2; B, C, D_hat satisfy (D_hat-B) = eps^2*(C-B) mod 2.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              0,
+              1
+            ],
+            "r1_inhom_sample_c3_d3": [
+              {
+                "c": 3,
+                "d": 3,
+                "eps": 0,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "c": 3,
+                "d": 3,
+                "eps": 1,
+                "consistent": true,
+                "surviving_solution_count": 2
+              }
+            ],
+            "r1_balanced_families_k2_to_4": [
+              {
+                "k": 2,
+                "c": 4,
+                "d": 4,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 2,
+                "c": 4,
+                "d": 4,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 2,
+                "c": 5,
+                "d": 5,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 2,
+                "c": 5,
+                "d": 5,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 3,
+                "c": 6,
+                "d": 6,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 3,
+                "c": 6,
+                "d": 6,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 3,
+                "c": 7,
+                "d": 7,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 3,
+                "c": 7,
+                "d": 7,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 4,
+                "c": 8,
+                "d": 8,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 4,
+                "c": 8,
+                "d": 8,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 4,
+                "c": 9,
+                "d": 9,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              },
+              {
+                "k": 4,
+                "c": 9,
+                "d": 9,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 2
+              }
+            ]
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              1,
+              1
+            ],
+            "r1_inhom_sample_c3_d3": [
+              {
+                "c": 3,
+                "d": 3,
+                "eps": 0,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "c": 3,
+                "d": 3,
+                "eps": 1,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "c": 3,
+                "d": 3,
+                "eps": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              }
+            ],
+            "r1_balanced_families_k2_to_4": [
+              {
+                "k": 2,
+                "c": 4,
+                "d": 4,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 2,
+                "c": 4,
+                "d": 4,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 2,
+                "c": 4,
+                "d": 4,
+                "eps": 2,
+                "rank": 2,
+                "consistent": false,
+                "surviving_solution_count": 0
+              },
+              {
+                "k": 2,
+                "c": 5,
+                "d": 5,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 2,
+                "c": 5,
+                "d": 5,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 2,
+                "c": 5,
+                "d": 5,
+                "eps": 2,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 3,
+                "c": 6,
+                "d": 6,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 3,
+                "c": 6,
+                "d": 6,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 3,
+                "c": 6,
+                "d": 6,
+                "eps": 2,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 3,
+                "c": 7,
+                "d": 7,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 3,
+                "c": 7,
+                "d": 7,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 3,
+                "c": 7,
+                "d": 7,
+                "eps": 2,
+                "rank": 2,
+                "consistent": false,
+                "surviving_solution_count": 0
+              },
+              {
+                "k": 4,
+                "c": 8,
+                "d": 8,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 4,
+                "c": 8,
+                "d": 8,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 4,
+                "c": 8,
+                "d": 8,
+                "eps": 2,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 4,
+                "c": 9,
+                "d": 9,
+                "eps": 0,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 4,
+                "c": 9,
+                "d": 9,
+                "eps": 1,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              },
+              {
+                "k": 4,
+                "c": 9,
+                "d": 9,
+                "eps": 2,
+                "rank": 2,
+                "consistent": true,
+                "surviving_solution_count": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "r": 2,
+        "w": 4,
+        "det_factor_int": 40,
+        "singular_primes_2r_2rp1": [
+          2,
+          5
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          5
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_even",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod 2} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: B = C = D_hat mod 2 identically in (c, d, eps); dim(ker)=2; no higher-order eps term restores rank.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 5,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 30
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              3,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 3,
+        "w": 6,
+        "det_factor_int": 126,
+        "singular_primes_2r_2rp1": [
+          2,
+          3,
+          7
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          7
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_odd",
+            "divides_r": false,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps^2 + 1, eps^2, 1)} mod 2 (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1) for all eps in F_2; B, C, D_hat satisfy (D_hat-B) = eps^2*(C-B) mod 2.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 7,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 42
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              5,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 4,
+        "w": 8,
+        "det_factor_int": 288,
+        "singular_primes_2r_2rp1": [
+          2,
+          3
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_even",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod 2} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: B = C = D_hat mod 2 identically in (c, d, eps); dim(ker)=2; no higher-order eps term restores rank.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 5,
+        "w": 10,
+        "det_factor_int": 550,
+        "singular_primes_2r_2rp1": [
+          2,
+          5,
+          11
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          11
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_odd",
+            "divides_r": false,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps^2 + 1, eps^2, 1)} mod 2 (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1) for all eps in F_2; B, C, D_hat satisfy (D_hat-B) = eps^2*(C-B) mod 2.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "p": 5,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 30
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 11,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 66
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              9,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 6,
+        "w": 12,
+        "det_factor_int": 936,
+        "singular_primes_2r_2rp1": [
+          2,
+          3,
+          13
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          13
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_even",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod 2} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: B = C = D_hat mod 2 identically in (c, d, eps); dim(ker)=2; no higher-order eps term restores rank.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 13,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 78
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              11,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 7,
+        "w": 14,
+        "det_factor_int": 1470,
+        "singular_primes_2r_2rp1": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_odd",
+            "divides_r": false,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps^2 + 1, eps^2, 1)} mod 2 (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1) for all eps in F_2; B, C, D_hat satisfy (D_hat-B) = eps^2*(C-B) mod 2.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "p": 5,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 30
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              3,
+              1
+            ]
+          },
+          {
+            "p": 7,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 42
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3
+          }
+        ]
+      },
+      {
+        "r": 8,
+        "w": 16,
+        "det_factor_int": 2176,
+        "singular_primes_2r_2rp1": [
+          2,
+          17
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          7,
+          17
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_even",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod 2} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: B = C = D_hat mod 2 identically in (c, d, eps); dim(ker)=2; no higher-order eps term restores rank.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 17,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 102
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              15,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 9,
+        "w": 18,
+        "det_factor_int": 3078,
+        "singular_primes_2r_2rp1": [
+          2,
+          3,
+          19
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          7,
+          19
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_odd",
+            "divides_r": false,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps^2 + 1, eps^2, 1)} mod 2 (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1) for all eps in F_2; B, C, D_hat satisfy (D_hat-B) = eps^2*(C-B) mod 2.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 19,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 114
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 5,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              17,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 10,
+        "w": 20,
+        "det_factor_int": 4200,
+        "singular_primes_2r_2rp1": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_even",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod 2} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: B = C = D_hat mod 2 identically in (c, d, eps); dim(ker)=2; no higher-order eps term restores rank.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "p": 5,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 30
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 7,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 42
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 11,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              5,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 11,
+        "w": 22,
+        "det_factor_int": 5566,
+        "singular_primes_2r_2rp1": [
+          2,
+          11,
+          23
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          23
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_odd",
+            "divides_r": false,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps^2 + 1, eps^2, 1)} mod 2 (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1) for all eps in F_2; B, C, D_hat satisfy (D_hat-B) = eps^2*(C-B) mod 2.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "p": 11,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 66
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 23,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 138
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 3,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              21,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "r": 12,
+        "w": 24,
+        "det_factor_int": 7200,
+        "singular_primes_2r_2rp1": [
+          2,
+          3,
+          5
+        ],
+        "recurrence_factorial_primes_div_r_fact": [
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        "combined_excluded_primes_through_step_r": [
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        "prime_analyses": [
+          {
+            "p": 2,
+            "regime": "char_2_r_even",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod 2} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 12
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: B = C = D_hat mod 2 identically in (c, d, eps); dim(ker)=2; no higher-order eps term restores rank.",
+            "first_nonsingular_prime": 7,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 3,
+            "regime": "odd_p_divides_r",
+            "divides_r": true,
+            "divides_2r_plus_1": false,
+            "exact_rank_mod_p": 1,
+            "exact_rank_at_eps1_mod_p": 1,
+            "kernel_dim_mod_p": 2,
+            "kernel_description": "{(x, y, z) : x + y + z = 0 mod p} (dim 2)",
+            "ranks_seen_across_grid": {
+              "1": 18
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank-1 collapse: w = 2r = 0 mod p implies B = C = D_hat mod p identically in (c, d, eps). Homogeneous kernel has dim 2.",
+            "first_nonsingular_prime": 7,
+            "first_nonsingular_prime_rank": 3
+          },
+          {
+            "p": 5,
+            "regime": "odd_p_divides_2r_plus_1",
+            "divides_r": false,
+            "divides_2r_plus_1": true,
+            "exact_rank_mod_p": 2,
+            "exact_rank_at_eps1_mod_p": 2,
+            "kernel_dim_mod_p": 1,
+            "kernel_description": "span{(eps - 1, -eps, 1)} mod p (dim 1)",
+            "ranks_seen_across_grid": {
+              "2": 30
+            },
+            "higher_order_or_inhomogeneous_note": "Genuine rank drop (rank 2, dim(ker)=1): (D_hat - B) - eps*(C - B) = 0 mod p identically in (c, d, eps). Only 2 independent equations remain for 3 unknowns.",
+            "first_nonsingular_prime": 7,
+            "first_nonsingular_prime_rank": 3,
+            "sample_kernel_vector": [
+              1,
+              3,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "generic_recurrence_verification": {
+    "k_range": "2..12",
+    "recurrence_checks": 154,
+    "terminal_checks": 22,
+    "conditions_for_generic_char0_recurrence": [
+      "1. Field characteristic char(K) = 0, or char(K) = p > k and p not dividing 2*(2r+1) for all r = 1..k (so both r! and the 3x3 determinant factor 2*r^2*(2r+1) are invertible).",
+      "2. Formal parameter eps = m^{-1} is indeterminate (or finite slope satisfies m != 0 and m != 1, i.e., eps not in {0, 1}).",
+      "3. Base case r = 1 inhomogeneous gauge A_2 = 1 holds, giving d_1(0) = L = C(c+1, 4), b_1(0) = -L, c_1(0) = 0, with c = d >= 3 so L != 0.",
+      "4. Translation-normalized h_1 = 0, reciprocal A/B degree-3 model, and finite polynomial C/D model hold (as scoped in ALLK_REVIEW.md; finite-characteristic transfer remains separate).",
+      "5. At terminal weight r = k + 1, the obstruction coefficient is -2*L^{k+1}/k!, which is nonzero in char 0 for all k >= 2 (and mod p iff p does not divide 2*L, while remaining strictly invertible through step k)."
+    ],
+    "sample_balanced_families": [
+      {
+        "k": 2,
+        "c_eq_d_eq_n": 4,
+        "L_eq_C(n+1,4)": 5,
+        "d_seq_1_to_k": [
+          "5",
+          "25/2"
+        ],
+        "b_seq_1_to_k": [
+          "-5",
+          "25/2"
+        ],
+        "terminal_neg_T1_at_k_plus_1": "-125"
+      },
+      {
+        "k": 3,
+        "c_eq_d_eq_n": 6,
+        "L_eq_C(n+1,4)": 35,
+        "d_seq_1_to_k": [
+          "35",
+          "1225/2",
+          "42875/6"
+        ],
+        "b_seq_1_to_k": [
+          "-35",
+          "1225/2",
+          "-42875/6"
+        ],
+        "terminal_neg_T1_at_k_plus_1": "-1500625/3"
+      },
+      {
+        "k": 4,
+        "c_eq_d_eq_n": 8,
+        "L_eq_C(n+1,4)": 126,
+        "d_seq_1_to_k": [
+          "126",
+          "7938",
+          "333396",
+          "10501974"
+        ],
+        "b_seq_1_to_k": [
+          "-126",
+          "7938",
+          "-333396",
+          "10501974"
+        ],
+        "terminal_neg_T1_at_k_plus_1": "-2646497448"
+      }
+    ]
+  },
+  "failure_count": 0,
+  "failures": [],
+  "status": "PASS"
+}

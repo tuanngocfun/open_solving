@@ -1,0 +1,1418 @@
+{
+  "status": "PASS",
+  "optimization_flag_check": "optimized",
+  "scope": "Exact algebra-to-actual-prime transfer theorem for the normalized 3x3 H3 binomial matrix D(r, eps) = 2*r^2*(2*r+1)*eps*(1-eps) across all primes 5 <= p <= p_max under real multiplicative parameters eps == -2^a * 3^b (mod p). Does NOT close general Issue #4 or Erdos Problem #203.",
+  "exact_transfer_theorem": {
+    "unnormalized_identity": "det[B, C, D] = 2 * r^2 * (2*r + 1) * (m - 1) * m^(3*d - 2*r - 2)",
+    "normalized_identity": "D(r, eps) = 2 * r^2 * (2*r + 1) * eps * (1 - eps), eps = m^(-1)",
+    "integer_identity_checks": 576,
+    "bad_prime_set_fixed_r_and_fixed_ab": "S_bad(r, a, b) = {p : p | 2*r*(2*r+1)} U {p : p | (2^a * 3^b + 1)}",
+    "bad_prime_set_fixed_r_any_ab": "For p >= 5: eps == 0 (mod p) is NEVER realized. eps == 1 (mod p) is realizable in -<2,3> mod p iff -1 in <2,3> mod p iff (ord_p(2) is even OR ord_p(3) is even).",
+    "necessary_and_sufficient_rank_drop_mod_p": "For p >= 5 and m == -2^(-a)*3^(-b) (mod p): det[B, C, D] == 0 (mod p) <=> p | r*(2*r+1) OR p | (2^a * 3^b + 1)."
+  },
+  "multiplicative_group_analysis": {
+    "p_min": 5,
+    "p_max": 10000,
+    "total_primes_tested": 1227,
+    "eps_zero_realizable_count": 0,
+    "neg1_in_subgroup_2_3_count": 1072,
+    "neg1_not_in_subgroup_2_3_count": 155,
+    "parity_breakdown": {
+      "ord2_even_and_ord3_even": 627,
+      "ord2_even_and_ord3_odd": 250,
+      "ord2_odd_and_ord3_even": 195,
+      "ord2_odd_and_ord3_odd_unconditionally_safe": 155
+    },
+    "excluded_count_p_lt_1000": 23,
+    "excluded_count_p_le_10000": 155,
+    "first_30_unconditionally_safe_primes": [
+      {
+        "p": 23,
+        "ord2": 11,
+        "ord3": 11,
+        "subgroup_order": 11
+      },
+      {
+        "p": 47,
+        "ord2": 23,
+        "ord3": 23,
+        "subgroup_order": 23
+      },
+      {
+        "p": 71,
+        "ord2": 35,
+        "ord3": 35,
+        "subgroup_order": 35
+      },
+      {
+        "p": 167,
+        "ord2": 83,
+        "ord3": 83,
+        "subgroup_order": 83
+      },
+      {
+        "p": 191,
+        "ord2": 95,
+        "ord3": 95,
+        "subgroup_order": 95
+      },
+      {
+        "p": 239,
+        "ord2": 119,
+        "ord3": 119,
+        "subgroup_order": 119
+      },
+      {
+        "p": 263,
+        "ord2": 131,
+        "ord3": 131,
+        "subgroup_order": 131
+      },
+      {
+        "p": 311,
+        "ord2": 155,
+        "ord3": 155,
+        "subgroup_order": 155
+      },
+      {
+        "p": 359,
+        "ord2": 179,
+        "ord3": 179,
+        "subgroup_order": 179
+      },
+      {
+        "p": 383,
+        "ord2": 191,
+        "ord3": 191,
+        "subgroup_order": 191
+      },
+      {
+        "p": 431,
+        "ord2": 43,
+        "ord3": 43,
+        "subgroup_order": 43
+      },
+      {
+        "p": 479,
+        "ord2": 239,
+        "ord3": 239,
+        "subgroup_order": 239
+      },
+      {
+        "p": 503,
+        "ord2": 251,
+        "ord3": 251,
+        "subgroup_order": 251
+      },
+      {
+        "p": 599,
+        "ord2": 299,
+        "ord3": 299,
+        "subgroup_order": 299
+      },
+      {
+        "p": 601,
+        "ord2": 25,
+        "ord3": 75,
+        "subgroup_order": 75
+      },
+      {
+        "p": 647,
+        "ord2": 323,
+        "ord3": 323,
+        "subgroup_order": 323
+      },
+      {
+        "p": 719,
+        "ord2": 359,
+        "ord3": 359,
+        "subgroup_order": 359
+      },
+      {
+        "p": 743,
+        "ord2": 371,
+        "ord3": 371,
+        "subgroup_order": 371
+      },
+      {
+        "p": 839,
+        "ord2": 419,
+        "ord3": 419,
+        "subgroup_order": 419
+      },
+      {
+        "p": 863,
+        "ord2": 431,
+        "ord3": 431,
+        "subgroup_order": 431
+      },
+      {
+        "p": 887,
+        "ord2": 443,
+        "ord3": 443,
+        "subgroup_order": 443
+      },
+      {
+        "p": 911,
+        "ord2": 91,
+        "ord3": 455,
+        "subgroup_order": 455
+      },
+      {
+        "p": 983,
+        "ord2": 491,
+        "ord3": 491,
+        "subgroup_order": 491
+      },
+      {
+        "p": 1031,
+        "ord2": 515,
+        "ord3": 515,
+        "subgroup_order": 515
+      },
+      {
+        "p": 1103,
+        "ord2": 29,
+        "ord3": 551,
+        "subgroup_order": 551
+      },
+      {
+        "p": 1151,
+        "ord2": 575,
+        "ord3": 575,
+        "subgroup_order": 575
+      },
+      {
+        "p": 1223,
+        "ord2": 611,
+        "ord3": 47,
+        "subgroup_order": 611
+      },
+      {
+        "p": 1319,
+        "ord2": 659,
+        "ord3": 659,
+        "subgroup_order": 659
+      },
+      {
+        "p": 1367,
+        "ord2": 683,
+        "ord3": 683,
+        "subgroup_order": 683
+      },
+      {
+        "p": 1439,
+        "ord2": 719,
+        "ord3": 719,
+        "subgroup_order": 719
+      }
+    ],
+    "fixed_r_classification": {
+      "r=1": {
+        "w": 2,
+        "characteristic_bad_primes_ge5": [],
+        "characteristic_only_count": 0,
+        "slope_only_realizable_count": 1072,
+        "both_char_and_slope_count": 0,
+        "unconditionally_safe_all_ab_count": 155,
+        "total_primes": 1227
+      },
+      "r=2": {
+        "w": 4,
+        "characteristic_bad_primes_ge5": [
+          5
+        ],
+        "characteristic_only_count": 0,
+        "slope_only_realizable_count": 1071,
+        "both_char_and_slope_count": 1,
+        "unconditionally_safe_all_ab_count": 155,
+        "total_primes": 1227
+      },
+      "r=3": {
+        "w": 6,
+        "characteristic_bad_primes_ge5": [
+          7
+        ],
+        "characteristic_only_count": 0,
+        "slope_only_realizable_count": 1071,
+        "both_char_and_slope_count": 1,
+        "unconditionally_safe_all_ab_count": 155,
+        "total_primes": 1227
+      },
+      "r=4": {
+        "w": 8,
+        "characteristic_bad_primes_ge5": [],
+        "characteristic_only_count": 0,
+        "slope_only_realizable_count": 1072,
+        "both_char_and_slope_count": 0,
+        "unconditionally_safe_all_ab_count": 155,
+        "total_primes": 1227
+      },
+      "r=5": {
+        "w": 10,
+        "characteristic_bad_primes_ge5": [
+          5,
+          11
+        ],
+        "characteristic_only_count": 0,
+        "slope_only_realizable_count": 1070,
+        "both_char_and_slope_count": 2,
+        "unconditionally_safe_all_ab_count": 155,
+        "total_primes": 1227
+      }
+    }
+  },
+  "balanced_family_scan": {
+    "k_range": [
+      2,
+      20
+    ],
+    "num_family_instances": 38,
+    "total_family_prime_pairs": 46626,
+    "r1_direct_matrix_checks": 46626,
+    "r1_total_rank_drops": 83,
+    "r1_char_only_drops": 0,
+    "r1_slope_only_drops": 83,
+    "r1_both_drops": 0,
+    "r1_slope_hit_primes": [
+      5,
+      7,
+      11,
+      29,
+      31,
+      53,
+      59,
+      79,
+      83,
+      97,
+      101,
+      103,
+      107,
+      151,
+      197,
+      223,
+      227,
+      241,
+      269,
+      317,
+      409,
+      457,
+      467,
+      487,
+      577,
+      587,
+      631,
+      773,
+      1201,
+      1571,
+      1879,
+      2311,
+      2939,
+      3557,
+      3989,
+      4057,
+      4421,
+      6961,
+      7307
+    ],
+    "r1_slope_hit_count": 83,
+    "r1_slope_hits": [
+      {
+        "family": "odd_balanced",
+        "k": 2,
+        "a": 3,
+        "b": 9,
+        "c": 5,
+        "d": 5,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 2,
+        "a": 3,
+        "b": 9,
+        "c": 5,
+        "d": 5,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 2,
+        "a": 3,
+        "b": 9,
+        "c": 5,
+        "d": 5,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 2,
+        "a": 3,
+        "b": 9,
+        "c": 5,
+        "d": 5,
+        "p": 409,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 11,
+        "c": 6,
+        "d": 6,
+        "p": 103,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 13,
+        "c": 7,
+        "d": 7,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 13,
+        "c": 7,
+        "d": 7,
+        "p": 577,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 13,
+        "c": 7,
+        "d": 7,
+        "p": 4421,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 4,
+        "a": 3,
+        "b": 15,
+        "c": 8,
+        "d": 8,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 4,
+        "a": 3,
+        "b": 15,
+        "c": 8,
+        "d": 8,
+        "p": 151,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 4,
+        "a": 3,
+        "b": 15,
+        "c": 8,
+        "d": 8,
+        "p": 223,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 4,
+        "a": 3,
+        "b": 15,
+        "c": 8,
+        "d": 8,
+        "p": 487,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 4,
+        "a": 3,
+        "b": 17,
+        "c": 9,
+        "d": 9,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 19,
+        "c": 10,
+        "d": 10,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 19,
+        "c": 10,
+        "d": 10,
+        "p": 29,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 19,
+        "c": 10,
+        "d": 10,
+        "p": 3989,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 19,
+        "c": 10,
+        "d": 10,
+        "p": 7307,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 21,
+        "c": 11,
+        "d": 11,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 21,
+        "c": 11,
+        "d": 11,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 21,
+        "c": 11,
+        "d": 11,
+        "p": 631,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 6,
+        "a": 3,
+        "b": 25,
+        "c": 13,
+        "d": 13,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 27,
+        "c": 14,
+        "d": 14,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 27,
+        "c": 14,
+        "d": 14,
+        "p": 79,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 29,
+        "c": 15,
+        "d": 15,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 29,
+        "c": 15,
+        "d": 15,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 29,
+        "c": 15,
+        "d": 15,
+        "p": 83,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 31,
+        "c": 16,
+        "d": 16,
+        "p": 107,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 33,
+        "c": 17,
+        "d": 17,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 33,
+        "c": 17,
+        "d": 17,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 33,
+        "c": 17,
+        "d": 17,
+        "p": 31,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 33,
+        "c": 17,
+        "d": 17,
+        "p": 59,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 33,
+        "c": 17,
+        "d": 17,
+        "p": 1201,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 9,
+        "a": 3,
+        "b": 35,
+        "c": 18,
+        "d": 18,
+        "p": 53,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 9,
+        "a": 3,
+        "b": 37,
+        "c": 19,
+        "d": 19,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 10,
+        "a": 3,
+        "b": 39,
+        "c": 20,
+        "d": 20,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 10,
+        "a": 3,
+        "b": 39,
+        "c": 20,
+        "d": 20,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 10,
+        "a": 3,
+        "b": 39,
+        "c": 20,
+        "d": 20,
+        "p": 97,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 10,
+        "a": 3,
+        "b": 39,
+        "c": 20,
+        "d": 20,
+        "p": 6961,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 10,
+        "a": 3,
+        "b": 41,
+        "c": 21,
+        "d": 21,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 11,
+        "a": 3,
+        "b": 43,
+        "c": 22,
+        "d": 22,
+        "p": 269,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 11,
+        "a": 3,
+        "b": 43,
+        "c": 22,
+        "d": 22,
+        "p": 1571,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 11,
+        "a": 3,
+        "b": 43,
+        "c": 22,
+        "d": 22,
+        "p": 3557,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 11,
+        "a": 3,
+        "b": 45,
+        "c": 23,
+        "d": 23,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 11,
+        "a": 3,
+        "b": 45,
+        "c": 23,
+        "d": 23,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 11,
+        "a": 3,
+        "b": 45,
+        "c": 23,
+        "d": 23,
+        "p": 103,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 11,
+        "a": 3,
+        "b": 45,
+        "c": 23,
+        "d": 23,
+        "p": 241,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 12,
+        "a": 3,
+        "b": 47,
+        "c": 24,
+        "d": 24,
+        "p": 29,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 12,
+        "a": 3,
+        "b": 49,
+        "c": 25,
+        "d": 25,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 12,
+        "a": 3,
+        "b": 49,
+        "c": 25,
+        "d": 25,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 13,
+        "a": 3,
+        "b": 51,
+        "c": 26,
+        "d": 26,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 13,
+        "a": 3,
+        "b": 53,
+        "c": 27,
+        "d": 27,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 14,
+        "a": 3,
+        "b": 55,
+        "c": 28,
+        "d": 28,
+        "p": 773,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 14,
+        "a": 3,
+        "b": 57,
+        "c": 29,
+        "d": 29,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 14,
+        "a": 3,
+        "b": 57,
+        "c": 29,
+        "d": 29,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 14,
+        "a": 3,
+        "b": 57,
+        "c": 29,
+        "d": 29,
+        "p": 587,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 15,
+        "a": 3,
+        "b": 59,
+        "c": 30,
+        "d": 30,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 15,
+        "a": 3,
+        "b": 59,
+        "c": 30,
+        "d": 30,
+        "p": 197,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 15,
+        "a": 3,
+        "b": 59,
+        "c": 30,
+        "d": 30,
+        "p": 317,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 15,
+        "a": 3,
+        "b": 61,
+        "c": 31,
+        "d": 31,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 15,
+        "a": 3,
+        "b": 61,
+        "c": 31,
+        "d": 31,
+        "p": 577,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 16,
+        "a": 3,
+        "b": 63,
+        "c": 32,
+        "d": 32,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 16,
+        "a": 3,
+        "b": 63,
+        "c": 32,
+        "d": 32,
+        "p": 31,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 16,
+        "a": 3,
+        "b": 63,
+        "c": 32,
+        "d": 32,
+        "p": 101,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 16,
+        "a": 3,
+        "b": 63,
+        "c": 32,
+        "d": 32,
+        "p": 457,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 16,
+        "a": 3,
+        "b": 65,
+        "c": 33,
+        "d": 33,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 16,
+        "a": 3,
+        "b": 65,
+        "c": 33,
+        "d": 33,
+        "p": 151,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 17,
+        "a": 3,
+        "b": 67,
+        "c": 34,
+        "d": 34,
+        "p": 2939,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 17,
+        "a": 3,
+        "b": 69,
+        "c": 35,
+        "d": 35,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 17,
+        "a": 3,
+        "b": 69,
+        "c": 35,
+        "d": 35,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 17,
+        "a": 3,
+        "b": 69,
+        "c": 35,
+        "d": 35,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 17,
+        "a": 3,
+        "b": 69,
+        "c": 35,
+        "d": 35,
+        "p": 2311,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 18,
+        "a": 3,
+        "b": 73,
+        "c": 37,
+        "d": 37,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 18,
+        "a": 3,
+        "b": 73,
+        "c": 37,
+        "d": 37,
+        "p": 467,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 18,
+        "a": 3,
+        "b": 73,
+        "c": 37,
+        "d": 37,
+        "p": 1879,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 19,
+        "a": 3,
+        "b": 75,
+        "c": 38,
+        "d": 38,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 19,
+        "a": 3,
+        "b": 75,
+        "c": 38,
+        "d": 38,
+        "p": 29,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 19,
+        "a": 3,
+        "b": 75,
+        "c": 38,
+        "d": 38,
+        "p": 4057,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 19,
+        "a": 3,
+        "b": 77,
+        "c": 39,
+        "d": 39,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 20,
+        "a": 3,
+        "b": 79,
+        "c": 40,
+        "d": 40,
+        "p": 11,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "even_balanced",
+        "k": 20,
+        "a": 3,
+        "b": 79,
+        "c": 40,
+        "d": 40,
+        "p": 103,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 20,
+        "a": 3,
+        "b": 81,
+        "c": 41,
+        "d": 41,
+        "p": 5,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 20,
+        "a": 3,
+        "b": 81,
+        "c": 41,
+        "d": 41,
+        "p": 7,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      },
+      {
+        "family": "odd_balanced",
+        "k": 20,
+        "a": 3,
+        "b": 81,
+        "c": 41,
+        "d": 41,
+        "p": 227,
+        "m_mod_p": 1,
+        "eps_mod_p": 1
+      }
+    ],
+    "r1_cramer_numerator_zero_when_invertible_count": 73,
+    "r1_cramer_numerator_zero_samples": [
+      {
+        "family": "even_balanced",
+        "k": 2,
+        "a": 3,
+        "b": 7,
+        "p": 5,
+        "eps_mod_p": 4
+      },
+      {
+        "family": "even_balanced",
+        "k": 2,
+        "a": 3,
+        "b": 7,
+        "p": 659,
+        "eps_mod_p": 297
+      },
+      {
+        "family": "even_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 11,
+        "p": 59,
+        "eps_mod_p": 4
+      },
+      {
+        "family": "odd_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 13,
+        "p": 7,
+        "eps_mod_p": 4
+      },
+      {
+        "family": "odd_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 13,
+        "p": 13,
+        "eps_mod_p": 2
+      },
+      {
+        "family": "odd_balanced",
+        "k": 3,
+        "a": 3,
+        "b": 13,
+        "p": 349,
+        "eps_mod_p": 319
+      },
+      {
+        "family": "odd_balanced",
+        "k": 4,
+        "a": 3,
+        "b": 17,
+        "p": 191,
+        "eps_mod_p": 179
+      },
+      {
+        "family": "even_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 19,
+        "p": 5,
+        "eps_mod_p": 4
+      },
+      {
+        "family": "even_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 19,
+        "p": 1301,
+        "eps_mod_p": 445
+      },
+      {
+        "family": "odd_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 21,
+        "p": 11,
+        "eps_mod_p": 9
+      },
+      {
+        "family": "odd_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 21,
+        "p": 2281,
+        "eps_mod_p": 119
+      },
+      {
+        "family": "odd_balanced",
+        "k": 5,
+        "a": 3,
+        "b": 21,
+        "p": 8867,
+        "eps_mod_p": 1162
+      },
+      {
+        "family": "odd_balanced",
+        "k": 6,
+        "a": 3,
+        "b": 25,
+        "p": 13,
+        "eps_mod_p": 2
+      },
+      {
+        "family": "odd_balanced",
+        "k": 6,
+        "a": 3,
+        "b": 25,
+        "p": 6203,
+        "eps_mod_p": 2487
+      },
+      {
+        "family": "even_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 27,
+        "p": 5,
+        "eps_mod_p": 4
+      },
+      {
+        "family": "even_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 27,
+        "p": 197,
+        "eps_mod_p": 101
+      },
+      {
+        "family": "odd_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 29,
+        "p": 17,
+        "eps_mod_p": 6
+      },
+      {
+        "family": "odd_balanced",
+        "k": 7,
+        "a": 3,
+        "b": 29,
+        "p": 461,
+        "eps_mod_p": 457
+      },
+      {
+        "family": "even_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 31,
+        "p": 4987,
+        "eps_mod_p": 2222
+      },
+      {
+        "family": "odd_balanced",
+        "k": 8,
+        "a": 3,
+        "b": 33,
+        "p": 17,
+        "eps_mod_p": 10
+      }
+    ],
+    "all_r_1_to_k_total_triples": 512886,
+    "all_r_1_to_k_char_bad_triples": 496,
+    "all_r_1_to_k_slope_bad_triples": 913,
+    "all_r_1_to_k_any_rank_drop_triples": 1276
+  },
+  "proved_vs_open": {
+    "unconditionally_proved": [
+      "For any fixed r >= 1 and fixed (a, b), the rank-drop locus of the 3x3 binomial minor M(r, eps) is contained in the FINITE set S_bad(r, a, b) = {p | 2*r*(2*r+1)} U {p | 2^a*3^b + 1}.",
+      "For all primes p >= 5, eps = -2^a*3^b (mod p) is never 0 (mod p), eliminating the eps=0 pole unconditionally.",
+      "For all primes p >= 5 with BOTH ord_p(2) and ord_p(3) odd, -1 is NOT in <2,3> mod p, so eps == 1 (mod p) is unconditionally impossible for ALL integers (a, b) simultaneously.",
+      "For r = 1 specifically, 2*r*(2*r+1) = 6 has NO prime factors >= 5, so EVERY r = 1 rank drop at p >= 5 is strictly a slope-degeneracy hit p | (2^a*3^b + 1).",
+      "For any fixed row/minor system whose 48-row minor ideal has nonzero resultant R(m) in Z[m], only finitely many primes divide the leading coefficient or R(m_0) for fixed rational m_0."
+    ],
+    "remains_open_for_general_issue4": [
+      "Uniformity over unbounded r: the union over all r >= 1 of {p : p | 2*r*(2*r+1)} covers ALL primes.",
+      "Uniformity over unbounded (a, b): when eps == -2^a*3^b (mod p) varies with p, the set {p : p | 2^a*3^b + 1 for some (a,b)} includes every prime with even ord_p(2) or even ord_p(3).",
+      "Higher-order specialization primes dividing the full 48-row minor ideal resultant (beyond the single 3x3 leading determinant) and singular-branch elimination at m == 1 (mod p).",
+      "Cramer numerator zeros N_1(c, d, eps) == 0 (mod p) at invertible primes do not drop matrix rank but change the valuation of solved coordinates (b_r, c_r, d_r), affecting the all-k induction step.",
+      "Characteristic 2 requires separate treatment outside the half-polynomial binomial formula."
+    ]
+  }
+}

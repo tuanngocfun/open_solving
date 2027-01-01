@@ -1,0 +1,5 @@
+'W102FanBound.fan_upper_bound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_L12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_L60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_L60_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

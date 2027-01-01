@@ -1,0 +1,34 @@
+--- ../../input/W103FanBoundConcrete.lean	2027-01-01 00:00:00.000000000 +0700
++++ W103FanBoundConcrete_repaired.lean	2027-01-01 21:09:08.119530056 +0700
+@@ -290,6 +290,8 @@
+ 
+ namespace W103FanBoundConcrete
+ 
++set_option maxRecDepth 10000
++
+ open W102FanBound
+ 
+ /-! ### Empty-center (direct union-bound) bridge -/
+@@ -394,6 +396,7 @@
+   unfold B_direct P12
+   simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
+   rw [fanMax_grid4x4_5, fanMax_grid4x4_7, fanMax_grid4x4_13]
++  decide
+ 
+ theorem B_direct_L60_grid4x4 : B_direct erdos203Cover grid4x4 P60 = 14 := by
+   unfold B_direct P60
+@@ -401,12 +404,14 @@
+   rw [fanMax_grid4x4_5, fanMax_grid4x4_7, fanMax_grid4x4_11,
+       fanMax_grid4x4_13, fanMax_grid4x4_31, fanMax_grid4x4_41,
+       fanMax_grid4x4_61]
++  decide
+ 
+ theorem B_direct_L60_exact_grid4x4 : B_direct erdos203Cover grid4x4 P60_exact = 13 := by
+   unfold B_direct P60_exact
+   simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
+   rw [fanMax_grid4x4_5, fanMax_grid4x4_7, fanMax_grid4x4_11,
+       fanMax_grid4x4_13, fanMax_grid4x4_31, fanMax_grid4x4_61]
++  decide
+ 
+ /-! ### Concrete Erdős 203 no-covering theorems -/
+ 
