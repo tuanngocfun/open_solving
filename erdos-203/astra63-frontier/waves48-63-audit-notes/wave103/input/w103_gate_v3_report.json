@@ -1,0 +1,300 @@
+{
+  "track": "Track 7 \u2014 Wave 103 Hardened Verification Gate v3",
+  "artifacts": {
+    "fast_fan_engine_cpp": "w103_fast_fan_engine.cpp",
+    "exact_gcd_verifier_cpp": "w103_exact_gcd_verifier.cpp",
+    "hardened_verifier_v3_py": "w103_hardened_verifier_v3.py"
+  },
+  "compile_flags": "-O3 -std=c++17 -Wall -Wextra -Werror -lgmp",
+  "compile_warnings": 0,
+  "static_hygiene": {
+    "assert_count": 0,
+    "bare_except_count": 0,
+    "clean_under_B": true,
+    "clean_under_BO": true
+  },
+  "positive_tests": {
+    "first3_dual_B": {
+      "rc": 0,
+      "status": "PASS",
+      "dual_parity_ok": true,
+      "elapsed_s": 10.6238,
+      "rows": [
+        {
+          "n": 3000,
+          "width": 2,
+          "prime_count": 148,
+          "H": 3625,
+          "B_direct": 2937,
+          "min_cost_dp": 688,
+          "B_from_dp": 2937,
+          "parity_ok": true,
+          "certified": true,
+          "margin": 63,
+          "center_states": 35,
+          "maximizing_states": 2,
+          "L": 11060280
+        },
+        {
+          "n": 4000,
+          "width": 2,
+          "prime_count": 157,
+          "H": 4814,
+          "B_direct": 3911,
+          "min_cost_dp": 903,
+          "B_from_dp": 3911,
+          "parity_ok": true,
+          "certified": true,
+          "margin": 89,
+          "center_states": 35,
+          "maximizing_states": 1,
+          "L": 11302200
+        },
+        {
+          "n": 3000,
+          "width": 3,
+          "prime_count": 150,
+          "H": 3759,
+          "B_direct": 2992,
+          "min_cost_dp": 767,
+          "B_from_dp": 2992,
+          "parity_ok": true,
+          "certified": true,
+          "margin": 8,
+          "center_states": 385,
+          "maximizing_states": 2,
+          "L": 11466000
+        }
+      ]
+    },
+    "first3_dual_BO": {
+      "rc": 0,
+      "status": "PASS",
+      "dual_parity_ok": true,
+      "elapsed_s": 11.5384
+    },
+    "l12_n20_dual_B": {
+      "rc": 0,
+      "status": "PASS",
+      "dual_parity_ok": true,
+      "elapsed_s": 0.0385
+    }
+  },
+  "negative_tests": [
+    {
+      "case": "NEG-01_codex_1pt_fan_terms_empty",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_B_DIRECT_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_B_DIRECT_MISMATCH"
+    },
+    {
+      "case": "NEG-02_codex_1pt_center_assign_empty",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_B_DIRECT_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_B_DIRECT_MISMATCH"
+    },
+    {
+      "case": "NEG-03_w101_mut49_omitted_prime",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_GCD_OMITTED_PRIME",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_GCD_OMITTED_PRIME"
+    },
+    {
+      "case": "NEG-04_w101_mut50_forged_B_direct",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_B_DIRECT_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_B_DIRECT_MISMATCH"
+    },
+    {
+      "case": "NEG-05_w101_mut51_bool_as_int",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_TYPE_BOOL_AS_INT",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_TYPE_BOOL_AS_INT"
+    },
+    {
+      "case": "NEG-06_w101_mut52_summary_drift",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_SUMMARY_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_SUMMARY_MISMATCH"
+    },
+    {
+      "case": "NEG-07_meta_spoof_H",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_H_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_H_MISMATCH"
+    },
+    {
+      "case": "NEG-08_meta_spoof_min_cost_dp",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_MIN_COST_DP_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_MIN_COST_DP_MISMATCH"
+    },
+    {
+      "case": "NEG-09_meta_spoof_B_from_dp",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_B_FROM_DP_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_B_FROM_DP_MISMATCH"
+    },
+    {
+      "case": "NEG-10_meta_spoof_margin_123",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_MARGIN_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_MARGIN_MISMATCH"
+    },
+    {
+      "case": "NEG-11a_meta_spoof_centers_in_pool",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_FAN_ERR_B_DIRECT_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_B_DIRECT_MISMATCH"
+    },
+    {
+      "case": "NEG-11b_meta_spoof_centers_not_in_pool",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_INVALID_CENTERS",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_INVALID_CENTERS"
+    },
+    {
+      "case": "NEG-11c_meta_spoof_centers_duplicate",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_INVALID_CENTERS",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_INVALID_CENTERS"
+    },
+    {
+      "case": "NEG-12_meta_spoof_width",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_WIDTH_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_WIDTH_MISMATCH"
+    },
+    {
+      "case": "NEG-13_meta_spoof_prime_count",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_PRIME_COUNT_MISMATCH",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_PRIME_COUNT_MISMATCH"
+    },
+    {
+      "case": "NEG-14_meta_spoof_strict_ok_false",
+      "all_rejected": true,
+      "cpp_rc": 1,
+      "cpp_code": "W103_GATE_ERR_FAN_NOT_STRICT",
+      "python_rc": 1,
+      "python_code": "W103_GATE_ERR_FAN_NOT_STRICT"
+    }
+  ],
+  "negative_summary": {
+    "total": 16,
+    "all_rejected_both_modes": 16
+  },
+  "cpp_direct_all_tests": [
+    {
+      "case": "CPP_POS_L12_n20",
+      "expect_ok": true,
+      "rc": 0,
+      "code": "OK",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_H",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_H_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_min_cost_dp",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_MIN_COST_DP_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_B_from_dp",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_B_FROM_DP_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_margin",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_MARGIN_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_centers_in_pool",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_B_DIRECT_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_centers_missing",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_EVAL_FAILED",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_centers_dup",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_EVAL_FAILED",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_width",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_WIDTH_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_prime_count",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_PRIME_COUNT_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "CPP_SPOOF_B_direct_1pt",
+      "expect_ok": false,
+      "rc": 1,
+      "code": "W103_FAN_ERR_B_DIRECT_MISMATCH",
+      "passed": true
+    }
+  ],
+  "cpp_direct_summary": {
+    "total": 11,
+    "passed": 11
+  }
+}

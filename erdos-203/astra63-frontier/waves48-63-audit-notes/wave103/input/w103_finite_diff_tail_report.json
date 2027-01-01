@@ -1,0 +1,2396 @@
+{
+  "schema": "w103_track2_finite_diff_tail_v1",
+  "theorem_statement": {
+    "name": "Cutoff-Free Finite-Difference Heavy-Fibre Theorem",
+    "setup": "S = {(a, b) : 0 <= a < A, 0 <= b < B}, q prime with q nmid 6, w_q(S) = max_r |{(a,b) in S : 2^a 3^b == r (mod q)}|.",
+    "canonical_difference_count": "(2A - 1)(2B - 1)/2 - 1/2 = (A-1)+(B-1)+2(A-1)(B-1)",
+    "part_1_heavy_iff": "w_q(S) >= 2 iff q | D(da, db) for some canonical (da, db) in D(S), where D(da, db) = |2^da 3^db - 1| if da*db >= 0, |2^|da| - 3^|db|| if da*db < 0.",
+    "part_2_analytic_tail_bound": "For every Q > 1, H_2(S, Q) := #{q > Q prime, q nmid 6 : w_q(S) >= 2} <= sum_{d in D(S)} floor(log(D*(d)) / log(Q)) <= sum_{d in D(S)} floor(log(D(d)) / log(Q)).",
+    "part_3_triple_2diff_gcd_lemma": "Every prime q nmid 6 with w_q(S) >= 3 divides gcd(D(d1), D(d2)) for at least two DISTINCT canonical differences d1 != d2 in D(S).",
+    "part_4_global_additive_split": "For any finite external prime set Q disjoint from {2, 3} with min(Q) > Q0 and |Q| = K: sum_{q in Q} w_q(S) <= K + sum_{q > Q0, q in H(S)} (w_q(S) - 1), where the excess term is strictly finite and independent of max(Q)."
+  },
+  "verification": {
+    "python_optimizations_safe": true,
+    "assert_statements_count": 0,
+    "factorization_method": "GNU coreutils `factor` (with sympy.factorint fallback) + exact product & sympy.isprime verification",
+    "unique_D_star_factored": 1837,
+    "max_side": 31,
+    "timing_seconds": {
+      "factorization": 0.048,
+      "analysis": 0.363,
+      "total": 0.411
+    }
+  },
+  "wave102_diagnosis": {
+    "prime_counts": {
+      "pi_25000": 2762,
+      "pi_50000": 5133,
+      "pi_100000": 9592,
+      "pi_200000": 17984,
+      "pi_1000000": 78498,
+      "delta_50k_to_200k": 12851,
+      "ratio_200k_to_50k": 3.5036
+    },
+    "root_cause": "The Wave 102 additive bound B_rem(P u Q, S) <= B_rem(P, S) + sum_{q in Q} w_q(S) sums over ALL external primes q in Q, including singleton primes with w_q(S) = 1. Decomposing sum_{q in Q} w_q(S) = |Q| + sum_{q in Q} (w_q(S) - 1) shows that the first term |Q| ~ Q / log(Q) diverges as the upper cutoff Q -> infinity, even when every added prime has w_q(S) = 1.",
+    "wave102_observed_failures": [
+      {
+        "L": 10004400,
+        "q_lower": ">1000",
+        "reported_K": 40,
+        "actual_sum_le_200k": 278,
+        "strict_gap": 278
+      },
+      {
+        "L": 10208880,
+        "q_lower": ">1000",
+        "reported_K": 62,
+        "actual_sum_le_200k": 390,
+        "strict_gap": 390
+      },
+      {
+        "L": 10462320,
+        "q_lower": ">500",
+        "reported_K": 48,
+        "actual_sum_le_200k": 394,
+        "strict_gap": 394
+      },
+      {
+        "L": 10462320,
+        "q_lower": ">1000",
+        "reported_K": 63,
+        "actual_sum_le_200k": 395,
+        "strict_gap": 394
+      }
+    ],
+    "wave102_reconstructed_cutoffs": {
+      "25000": {
+        "K_matches": "20/21",
+        "weight_sum_matches": "17/21"
+      },
+      "50000": {
+        "K_matches": "21/21",
+        "weight_sum_matches": "21/21"
+      },
+      "100000": {
+        "K_matches": "21/21",
+        "weight_sum_matches": "17/21"
+      }
+    },
+    "global_cutoff_free_replacement": "For ANY finite subset Q of external primes > Q0 not dividing 6 with K = |Q|: sum_{q in Q} w_q(S) <= K + sum_{q > Q0, q nmid 6, q in H(S)} (w_q(S) - 1), where H(S) = {q > 3 prime : q | lcm D(da, db)} is finite. The heavy-fibre excess sum_{q > Q0} (w_q(S) - 1) is strictly finite and cutoff-free; once Q0 >= q_max(S), every external prime q > Q0 satisfies w_q(S) = 1 identically, so sum_{q in Q} w_q(S) = K exactly with zero upper cutoff."
+  },
+  "grids": [
+    {
+      "n": 36,
+      "side": 7,
+      "grid_points": 49,
+      "canonical_diff_classes": 84,
+      "max_D": "46655",
+      "max_D_bits": 16,
+      "max_D_log10": 4.6689,
+      "max_D_star": "46655",
+      "exact_total_heavy_primes": 39,
+      "exact_total_triple_primes": 14,
+      "exact_total_heavy_excess": 79,
+      "max_weight_overall": 13,
+      "q_max_heavy": 23327,
+      "q_max_triple": 107,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 241,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 311,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 431,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 647,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 727,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 863,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 971,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 2591,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 15551,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 23327,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 13,
+          "diff_class_hits": 21
+        },
+        {
+          "q": 7,
+          "w": 10,
+          "diff_class_hits": 15
+        },
+        {
+          "q": 11,
+          "w": 6,
+          "diff_class_hits": 8
+        },
+        {
+          "q": 13,
+          "w": 5,
+          "diff_class_hits": 6
+        },
+        {
+          "q": 23,
+          "w": 5,
+          "diff_class_hits": 7
+        },
+        {
+          "q": 17,
+          "w": 4,
+          "diff_class_hits": 5
+        },
+        {
+          "q": 31,
+          "w": 4,
+          "diff_class_hits": 4
+        },
+        {
+          "q": 19,
+          "w": 3,
+          "diff_class_hits": 4
+        },
+        {
+          "q": 29,
+          "w": 3,
+          "diff_class_hits": 3
+        },
+        {
+          "q": 43,
+          "w": 3,
+          "diff_class_hits": 2
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 0,
+          "analytic_H2_bound_log_D_star": 0,
+          "exact_H2_count_gt_Q": 0,
+          "exact_heavy_excess_gt_Q": 0,
+          "exact_max_weight_gt_Q": 1,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 0 primes satisfy w_q(S) >= 2 (analytic upper bound 0 via D*, 0 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 1, and sum_{q>50000} (w_q(S)-1) = 0."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 0,
+          "analytic_H2_bound_log_D_star": 0,
+          "exact_H2_count_gt_Q": 0,
+          "exact_heavy_excess_gt_Q": 0,
+          "exact_max_weight_gt_Q": 1,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 0 primes satisfy w_q(S) >= 2 (analytic upper bound 0 via D*, 0 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 1, and sum_{q>200000} (w_q(S)-1) = 0."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 0,
+          "analytic_H2_bound_log_D_star": 0,
+          "exact_H2_count_gt_Q": 0,
+          "exact_heavy_excess_gt_Q": 0,
+          "exact_max_weight_gt_Q": 1,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 0 primes satisfy w_q(S) >= 2 (analytic upper bound 0 via D*, 0 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 1, and sum_{q>1000000} (w_q(S)-1) = 0."
+        }
+      }
+    },
+    {
+      "n": 64,
+      "side": 9,
+      "grid_points": 81,
+      "canonical_diff_classes": 144,
+      "max_D": "1679615",
+      "max_D_bits": 21,
+      "max_D_log10": 6.2252,
+      "max_D_star": "1679615",
+      "exact_total_heavy_primes": 79,
+      "exact_total_triple_primes": 21,
+      "exact_total_heavy_excess": 157,
+      "max_weight_overall": 21,
+      "q_max_heavy": 139967,
+      "q_max_triple": 647,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 6553,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 6911,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 8747,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 13121,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 15551,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 23327,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 43067,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 55987,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 62207,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 139967,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 21,
+          "diff_class_hits": 36
+        },
+        {
+          "q": 7,
+          "w": 15,
+          "diff_class_hits": 25
+        },
+        {
+          "q": 11,
+          "w": 9,
+          "diff_class_hits": 15
+        },
+        {
+          "q": 13,
+          "w": 9,
+          "diff_class_hits": 14
+        },
+        {
+          "q": 23,
+          "w": 8,
+          "diff_class_hits": 12
+        },
+        {
+          "q": 17,
+          "w": 6,
+          "diff_class_hits": 9
+        },
+        {
+          "q": 19,
+          "w": 6,
+          "diff_class_hits": 8
+        },
+        {
+          "q": 47,
+          "w": 5,
+          "diff_class_hits": 6
+        },
+        {
+          "q": 29,
+          "w": 4,
+          "diff_class_hits": 5
+        },
+        {
+          "q": 31,
+          "w": 4,
+          "diff_class_hits": 4
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 13,
+          "analytic_H2_bound_log_D_star": 13,
+          "exact_H2_count_gt_Q": 3,
+          "exact_heavy_excess_gt_Q": 3,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 55987,
+              "w": 2
+            },
+            {
+              "q": 62207,
+              "w": 2
+            },
+            {
+              "q": 139967,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 3 primes satisfy w_q(S) >= 2 (analytic upper bound 13 via D*, 13 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>50000} (w_q(S)-1) = 3."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 6,
+          "analytic_H2_bound_log_D_star": 6,
+          "exact_H2_count_gt_Q": 0,
+          "exact_heavy_excess_gt_Q": 0,
+          "exact_max_weight_gt_Q": 1,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 0 primes satisfy w_q(S) >= 2 (analytic upper bound 6 via D*, 6 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 1, and sum_{q>200000} (w_q(S)-1) = 0."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 1,
+          "analytic_H2_bound_log_D_star": 1,
+          "exact_H2_count_gt_Q": 0,
+          "exact_heavy_excess_gt_Q": 0,
+          "exact_max_weight_gt_Q": 1,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 0 primes satisfy w_q(S) >= 2 (analytic upper bound 1 via D*, 1 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 1, and sum_{q>1000000} (w_q(S)-1) = 0."
+        }
+      }
+    },
+    {
+      "n": 100,
+      "side": 11,
+      "grid_points": 121,
+      "canonical_diff_classes": 220,
+      "max_D": "60466175",
+      "max_D_bits": 26,
+      "max_D_log10": 7.7815,
+      "max_D_star": "60466175",
+      "exact_total_heavy_primes": 136,
+      "exact_total_triple_primes": 34,
+      "exact_total_heavy_excess": 272,
+      "max_weight_overall": 31,
+      "q_max_heavy": 30233087,
+      "q_max_triple": 2591,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 58921,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 62207,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 71473,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 97369,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 139967,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 314927,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 472391,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1079753,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 2519423,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 30233087,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 31,
+          "diff_class_hits": 55
+        },
+        {
+          "q": 7,
+          "w": 22,
+          "diff_class_hits": 38
+        },
+        {
+          "q": 11,
+          "w": 14,
+          "diff_class_hits": 23
+        },
+        {
+          "q": 13,
+          "w": 11,
+          "diff_class_hits": 17
+        },
+        {
+          "q": 23,
+          "w": 11,
+          "diff_class_hits": 20
+        },
+        {
+          "q": 17,
+          "w": 9,
+          "diff_class_hits": 13
+        },
+        {
+          "q": 19,
+          "w": 7,
+          "diff_class_hits": 12
+        },
+        {
+          "q": 47,
+          "w": 6,
+          "diff_class_hits": 9
+        },
+        {
+          "q": 29,
+          "w": 5,
+          "diff_class_hits": 7
+        },
+        {
+          "q": 31,
+          "w": 5,
+          "diff_class_hits": 6
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 52,
+          "analytic_H2_bound_log_D_star": 51,
+          "exact_H2_count_gt_Q": 12,
+          "exact_heavy_excess_gt_Q": 12,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 58921,
+              "w": 2
+            },
+            {
+              "q": 62207,
+              "w": 2
+            },
+            {
+              "q": 71473,
+              "w": 2
+            },
+            {
+              "q": 97369,
+              "w": 2
+            },
+            {
+              "q": 139967,
+              "w": 2
+            },
+            {
+              "q": 314927,
+              "w": 2
+            },
+            {
+              "q": 472391,
+              "w": 2
+            },
+            {
+              "q": 1079753,
+              "w": 2
+            },
+            {
+              "q": 2519423,
+              "w": 2
+            },
+            {
+              "q": 30233087,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 12 primes satisfy w_q(S) >= 2 (analytic upper bound 51 via D*, 52 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>50000} (w_q(S)-1) = 12."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 29,
+          "analytic_H2_bound_log_D_star": 29,
+          "exact_H2_count_gt_Q": 5,
+          "exact_heavy_excess_gt_Q": 5,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 314927,
+              "w": 2
+            },
+            {
+              "q": 472391,
+              "w": 2
+            },
+            {
+              "q": 1079753,
+              "w": 2
+            },
+            {
+              "q": 2519423,
+              "w": 2
+            },
+            {
+              "q": 30233087,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 5 primes satisfy w_q(S) >= 2 (analytic upper bound 29 via D*, 29 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>200000} (w_q(S)-1) = 5."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 16,
+          "analytic_H2_bound_log_D_star": 16,
+          "exact_H2_count_gt_Q": 3,
+          "exact_heavy_excess_gt_Q": 3,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 1079753,
+              "w": 2
+            },
+            {
+              "q": 2519423,
+              "w": 2
+            },
+            {
+              "q": 30233087,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 3 primes satisfy w_q(S) >= 2 (analytic upper bound 16 via D*, 16 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>1000000} (w_q(S)-1) = 3."
+        }
+      }
+    },
+    {
+      "n": 144,
+      "side": 13,
+      "grid_points": 169,
+      "canonical_diff_classes": 312,
+      "max_D": "2176782335",
+      "max_D_bits": 32,
+      "max_D_log10": 9.3378,
+      "max_D_star": "2176782335",
+      "exact_total_heavy_primes": 211,
+      "exact_total_triple_primes": 47,
+      "exact_total_heavy_excess": 434,
+      "max_weight_overall": 43,
+      "q_max_heavy": 30233087,
+      "q_max_triple": 23327,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 995327,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1062881,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1079753,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1390027,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1810967,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 2194337,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 2519423,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 3154757,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 4534963,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 30233087,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 43,
+          "diff_class_hits": 78
+        },
+        {
+          "q": 7,
+          "w": 31,
+          "diff_class_hits": 54
+        },
+        {
+          "q": 11,
+          "w": 19,
+          "diff_class_hits": 32
+        },
+        {
+          "q": 13,
+          "w": 18,
+          "diff_class_hits": 29
+        },
+        {
+          "q": 23,
+          "w": 16,
+          "diff_class_hits": 28
+        },
+        {
+          "q": 17,
+          "w": 12,
+          "diff_class_hits": 20
+        },
+        {
+          "q": 19,
+          "w": 10,
+          "diff_class_hits": 17
+        },
+        {
+          "q": 31,
+          "w": 9,
+          "diff_class_hits": 12
+        },
+        {
+          "q": 47,
+          "w": 9,
+          "diff_class_hits": 13
+        },
+        {
+          "q": 29,
+          "w": 7,
+          "diff_class_hits": 11
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 120,
+          "analytic_H2_bound_log_D_star": 118,
+          "exact_H2_count_gt_Q": 31,
+          "exact_heavy_excess_gt_Q": 31,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 995327,
+              "w": 2
+            },
+            {
+              "q": 1062881,
+              "w": 2
+            },
+            {
+              "q": 1079753,
+              "w": 2
+            },
+            {
+              "q": 1390027,
+              "w": 2
+            },
+            {
+              "q": 1810967,
+              "w": 2
+            },
+            {
+              "q": 2194337,
+              "w": 2
+            },
+            {
+              "q": 2519423,
+              "w": 2
+            },
+            {
+              "q": 3154757,
+              "w": 2
+            },
+            {
+              "q": 4534963,
+              "w": 2
+            },
+            {
+              "q": 30233087,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 31 primes satisfy w_q(S) >= 2 (analytic upper bound 118 via D*, 120 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>50000} (w_q(S)-1) = 31."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 79,
+          "analytic_H2_bound_log_D_star": 78,
+          "exact_H2_count_gt_Q": 15,
+          "exact_heavy_excess_gt_Q": 15,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 995327,
+              "w": 2
+            },
+            {
+              "q": 1062881,
+              "w": 2
+            },
+            {
+              "q": 1079753,
+              "w": 2
+            },
+            {
+              "q": 1390027,
+              "w": 2
+            },
+            {
+              "q": 1810967,
+              "w": 2
+            },
+            {
+              "q": 2194337,
+              "w": 2
+            },
+            {
+              "q": 2519423,
+              "w": 2
+            },
+            {
+              "q": 3154757,
+              "w": 2
+            },
+            {
+              "q": 4534963,
+              "w": 2
+            },
+            {
+              "q": 30233087,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 15 primes satisfy w_q(S) >= 2 (analytic upper bound 78 via D*, 79 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>200000} (w_q(S)-1) = 15."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 48,
+          "analytic_H2_bound_log_D_star": 48,
+          "exact_H2_count_gt_Q": 9,
+          "exact_heavy_excess_gt_Q": 9,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 1062881,
+              "w": 2
+            },
+            {
+              "q": 1079753,
+              "w": 2
+            },
+            {
+              "q": 1390027,
+              "w": 2
+            },
+            {
+              "q": 1810967,
+              "w": 2
+            },
+            {
+              "q": 2194337,
+              "w": 2
+            },
+            {
+              "q": 2519423,
+              "w": 2
+            },
+            {
+              "q": 3154757,
+              "w": 2
+            },
+            {
+              "q": 4534963,
+              "w": 2
+            },
+            {
+              "q": 30233087,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 9 primes satisfy w_q(S) >= 2 (analytic upper bound 48 via D*, 48 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>1000000} (w_q(S)-1) = 9."
+        }
+      }
+    },
+    {
+      "n": 225,
+      "side": 16,
+      "grid_points": 256,
+      "canonical_diff_classes": 480,
+      "max_D": "470184984575",
+      "max_D_bits": 39,
+      "max_D_log10": 11.6723,
+      "max_D_star": "470184984575",
+      "exact_total_heavy_primes": 371,
+      "exact_total_triple_primes": 77,
+      "exact_total_heavy_excess": 724,
+      "max_weight_overall": 64,
+      "q_max_heavy": 117546246143,
+      "q_max_triple": 139967,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 171851237,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 204073343,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 214990847,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1160950579,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 3673320191,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 4353564671,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 5877312307,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 6530347007,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 39182082047,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 117546246143,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 64,
+          "diff_class_hits": 120
+        },
+        {
+          "q": 7,
+          "w": 43,
+          "diff_class_hits": 77
+        },
+        {
+          "q": 11,
+          "w": 26,
+          "diff_class_hits": 46
+        },
+        {
+          "q": 23,
+          "w": 24,
+          "diff_class_hits": 43
+        },
+        {
+          "q": 13,
+          "w": 22,
+          "diff_class_hits": 36
+        },
+        {
+          "q": 17,
+          "w": 16,
+          "diff_class_hits": 29
+        },
+        {
+          "q": 19,
+          "w": 15,
+          "diff_class_hits": 26
+        },
+        {
+          "q": 47,
+          "w": 12,
+          "diff_class_hits": 21
+        },
+        {
+          "q": 29,
+          "w": 10,
+          "diff_class_hits": 17
+        },
+        {
+          "q": 31,
+          "w": 10,
+          "diff_class_hits": 15
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 278,
+          "analytic_H2_bound_log_D_star": 276,
+          "exact_H2_count_gt_Q": 102,
+          "exact_heavy_excess_gt_Q": 104,
+          "exact_max_weight_gt_Q": 3,
+          "exact_H3_count_gt_Q": 2,
+          "exact_2diff_candidate_count_gt_Q": 2,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 171851237,
+              "w": 2
+            },
+            {
+              "q": 204073343,
+              "w": 2
+            },
+            {
+              "q": 214990847,
+              "w": 2
+            },
+            {
+              "q": 1160950579,
+              "w": 2
+            },
+            {
+              "q": 3673320191,
+              "w": 2
+            },
+            {
+              "q": 4353564671,
+              "w": 2
+            },
+            {
+              "q": 5877312307,
+              "w": 2
+            },
+            {
+              "q": 6530347007,
+              "w": 2
+            },
+            {
+              "q": 39182082047,
+              "w": 2
+            },
+            {
+              "q": 117546246143,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 55987,
+              "w": 3
+            },
+            {
+              "q": 139967,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 102 primes satisfy w_q(S) >= 2 (analytic upper bound 276 via D*, 278 via D), at most 2 satisfy w_q(S) >= 3, max w_q(S) = 3, and sum_{q>50000} (w_q(S)-1) = 104."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 213,
+          "analytic_H2_bound_log_D_star": 212,
+          "exact_H2_count_gt_Q": 61,
+          "exact_heavy_excess_gt_Q": 61,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 171851237,
+              "w": 2
+            },
+            {
+              "q": 204073343,
+              "w": 2
+            },
+            {
+              "q": 214990847,
+              "w": 2
+            },
+            {
+              "q": 1160950579,
+              "w": 2
+            },
+            {
+              "q": 3673320191,
+              "w": 2
+            },
+            {
+              "q": 4353564671,
+              "w": 2
+            },
+            {
+              "q": 5877312307,
+              "w": 2
+            },
+            {
+              "q": 6530347007,
+              "w": 2
+            },
+            {
+              "q": 39182082047,
+              "w": 2
+            },
+            {
+              "q": 117546246143,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 61 primes satisfy w_q(S) >= 2 (analytic upper bound 212 via D*, 213 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>200000} (w_q(S)-1) = 61."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 167,
+          "analytic_H2_bound_log_D_star": 165,
+          "exact_H2_count_gt_Q": 41,
+          "exact_heavy_excess_gt_Q": 41,
+          "exact_max_weight_gt_Q": 2,
+          "exact_H3_count_gt_Q": 0,
+          "exact_2diff_candidate_count_gt_Q": 0,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 171851237,
+              "w": 2
+            },
+            {
+              "q": 204073343,
+              "w": 2
+            },
+            {
+              "q": 214990847,
+              "w": 2
+            },
+            {
+              "q": 1160950579,
+              "w": 2
+            },
+            {
+              "q": 3673320191,
+              "w": 2
+            },
+            {
+              "q": 4353564671,
+              "w": 2
+            },
+            {
+              "q": 5877312307,
+              "w": 2
+            },
+            {
+              "q": 6530347007,
+              "w": 2
+            },
+            {
+              "q": 39182082047,
+              "w": 2
+            },
+            {
+              "q": 117546246143,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 41 primes satisfy w_q(S) >= 2 (analytic upper bound 165 via D*, 167 via D), at most 0 satisfy w_q(S) >= 3, max w_q(S) = 2, and sum_{q>1000000} (w_q(S)-1) = 41."
+        }
+      }
+    },
+    {
+      "n": 400,
+      "side": 21,
+      "grid_points": 441,
+      "canonical_diff_classes": 840,
+      "max_D": "3656158440062975",
+      "max_D_bits": 52,
+      "max_D_log10": 15.563,
+      "max_D_star": "3656158440062975",
+      "exact_total_heavy_primes": 740,
+      "exact_total_triple_primes": 150,
+      "exact_total_heavy_excess": 1473,
+      "max_weight_overall": 111,
+      "q_max_heavy": 19042491875327,
+      "q_max_triple": 30233087,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 413967214681,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 417942208511,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 420828549731,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 638073026189,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1504591950643,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1599369396353,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 4760622968831,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 5253101206987,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 5642219814911,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 19042491875327,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 111,
+          "diff_class_hits": 210
+        },
+        {
+          "q": 7,
+          "w": 77,
+          "diff_class_hits": 143
+        },
+        {
+          "q": 11,
+          "w": 47,
+          "diff_class_hits": 86
+        },
+        {
+          "q": 13,
+          "w": 42,
+          "diff_class_hits": 75
+        },
+        {
+          "q": 23,
+          "w": 41,
+          "diff_class_hits": 76
+        },
+        {
+          "q": 17,
+          "w": 30,
+          "diff_class_hits": 53
+        },
+        {
+          "q": 19,
+          "w": 25,
+          "diff_class_hits": 46
+        },
+        {
+          "q": 47,
+          "w": 20,
+          "diff_class_hits": 36
+        },
+        {
+          "q": 29,
+          "w": 17,
+          "diff_class_hits": 30
+        },
+        {
+          "q": 31,
+          "w": 17,
+          "diff_class_hits": 28
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 791,
+          "analytic_H2_bound_log_D_star": 786,
+          "exact_H2_count_gt_Q": 305,
+          "exact_heavy_excess_gt_Q": 317,
+          "exact_max_weight_gt_Q": 3,
+          "exact_H3_count_gt_Q": 12,
+          "exact_2diff_candidate_count_gt_Q": 12,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 413967214681,
+              "w": 2
+            },
+            {
+              "q": 417942208511,
+              "w": 2
+            },
+            {
+              "q": 420828549731,
+              "w": 2
+            },
+            {
+              "q": 638073026189,
+              "w": 2
+            },
+            {
+              "q": 1504591950643,
+              "w": 2
+            },
+            {
+              "q": 1599369396353,
+              "w": 2
+            },
+            {
+              "q": 4760622968831,
+              "w": 2
+            },
+            {
+              "q": 5253101206987,
+              "w": 2
+            },
+            {
+              "q": 5642219814911,
+              "w": 2
+            },
+            {
+              "q": 19042491875327,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 58921,
+              "w": 3
+            },
+            {
+              "q": 62207,
+              "w": 3
+            },
+            {
+              "q": 71473,
+              "w": 3
+            },
+            {
+              "q": 97369,
+              "w": 3
+            },
+            {
+              "q": 139967,
+              "w": 3
+            },
+            {
+              "q": 314927,
+              "w": 3
+            },
+            {
+              "q": 472391,
+              "w": 3
+            },
+            {
+              "q": 1079753,
+              "w": 3
+            },
+            {
+              "q": 2519423,
+              "w": 3
+            },
+            {
+              "q": 30233087,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 305 primes satisfy w_q(S) >= 2 (analytic upper bound 786 via D*, 791 via D), at most 12 satisfy w_q(S) >= 3, max w_q(S) = 3, and sum_{q>50000} (w_q(S)-1) = 317."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 638,
+          "analytic_H2_bound_log_D_star": 636,
+          "exact_H2_count_gt_Q": 214,
+          "exact_heavy_excess_gt_Q": 219,
+          "exact_max_weight_gt_Q": 3,
+          "exact_H3_count_gt_Q": 5,
+          "exact_2diff_candidate_count_gt_Q": 5,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 413967214681,
+              "w": 2
+            },
+            {
+              "q": 417942208511,
+              "w": 2
+            },
+            {
+              "q": 420828549731,
+              "w": 2
+            },
+            {
+              "q": 638073026189,
+              "w": 2
+            },
+            {
+              "q": 1504591950643,
+              "w": 2
+            },
+            {
+              "q": 1599369396353,
+              "w": 2
+            },
+            {
+              "q": 4760622968831,
+              "w": 2
+            },
+            {
+              "q": 5253101206987,
+              "w": 2
+            },
+            {
+              "q": 5642219814911,
+              "w": 2
+            },
+            {
+              "q": 19042491875327,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 314927,
+              "w": 3
+            },
+            {
+              "q": 472391,
+              "w": 3
+            },
+            {
+              "q": 1079753,
+              "w": 3
+            },
+            {
+              "q": 2519423,
+              "w": 3
+            },
+            {
+              "q": 30233087,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 214 primes satisfy w_q(S) >= 2 (analytic upper bound 636 via D*, 638 via D), at most 5 satisfy w_q(S) >= 3, max w_q(S) = 3, and sum_{q>200000} (w_q(S)-1) = 219."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 521,
+          "analytic_H2_bound_log_D_star": 517,
+          "exact_H2_count_gt_Q": 158,
+          "exact_heavy_excess_gt_Q": 161,
+          "exact_max_weight_gt_Q": 3,
+          "exact_H3_count_gt_Q": 3,
+          "exact_2diff_candidate_count_gt_Q": 3,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 413967214681,
+              "w": 2
+            },
+            {
+              "q": 417942208511,
+              "w": 2
+            },
+            {
+              "q": 420828549731,
+              "w": 2
+            },
+            {
+              "q": 638073026189,
+              "w": 2
+            },
+            {
+              "q": 1504591950643,
+              "w": 2
+            },
+            {
+              "q": 1599369396353,
+              "w": 2
+            },
+            {
+              "q": 4760622968831,
+              "w": 2
+            },
+            {
+              "q": 5253101206987,
+              "w": 2
+            },
+            {
+              "q": 5642219814911,
+              "w": 2
+            },
+            {
+              "q": 19042491875327,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 1079753,
+              "w": 3
+            },
+            {
+              "q": 2519423,
+              "w": 3
+            },
+            {
+              "q": 30233087,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 158 primes satisfy w_q(S) >= 2 (analytic upper bound 517 via D*, 521 via D), at most 3 satisfy w_q(S) >= 3, max w_q(S) = 3, and sum_{q>1000000} (w_q(S)-1) = 161."
+        }
+      }
+    },
+    {
+      "n": 625,
+      "side": 26,
+      "grid_points": 676,
+      "canonical_diff_classes": 1300,
+      "max_D": "28430288029929701375",
+      "max_D_bits": 65,
+      "max_D_log10": 19.4538,
+      "max_D_star": "28430288029929701375",
+      "exact_total_heavy_primes": 1292,
+      "exact_total_triple_primes": 232,
+      "exact_total_heavy_excess": 2496,
+      "max_weight_overall": 170,
+      "q_max_heavy": 14215144014964850687,
+      "q_max_triple": 30233087,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 578415690713087,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1169008553862241,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1576307830446313,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1609504530679897,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1735247072139263,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 1974325557634007,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 3470494144278527,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 4178466788643401,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 4399611270493609,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 14215144014964850687,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 170,
+          "diff_class_hits": 325
+        },
+        {
+          "q": 7,
+          "w": 113,
+          "diff_class_hits": 212
+        },
+        {
+          "q": 11,
+          "w": 68,
+          "diff_class_hits": 127
+        },
+        {
+          "q": 23,
+          "w": 62,
+          "diff_class_hits": 118
+        },
+        {
+          "q": 13,
+          "w": 61,
+          "diff_class_hits": 110
+        },
+        {
+          "q": 17,
+          "w": 43,
+          "diff_class_hits": 79
+        },
+        {
+          "q": 19,
+          "w": 38,
+          "diff_class_hits": 72
+        },
+        {
+          "q": 47,
+          "w": 30,
+          "diff_class_hits": 56
+        },
+        {
+          "q": 31,
+          "w": 26,
+          "diff_class_hits": 45
+        },
+        {
+          "q": 29,
+          "w": 25,
+          "diff_class_hits": 46
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 1695,
+          "analytic_H2_bound_log_D_star": 1690,
+          "exact_H2_count_gt_Q": 659,
+          "exact_heavy_excess_gt_Q": 693,
+          "exact_max_weight_gt_Q": 4,
+          "exact_H3_count_gt_Q": 31,
+          "exact_2diff_candidate_count_gt_Q": 31,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 578415690713087,
+              "w": 2
+            },
+            {
+              "q": 1169008553862241,
+              "w": 2
+            },
+            {
+              "q": 1576307830446313,
+              "w": 2
+            },
+            {
+              "q": 1609504530679897,
+              "w": 2
+            },
+            {
+              "q": 1735247072139263,
+              "w": 2
+            },
+            {
+              "q": 1974325557634007,
+              "w": 2
+            },
+            {
+              "q": 3470494144278527,
+              "w": 2
+            },
+            {
+              "q": 4178466788643401,
+              "w": 2
+            },
+            {
+              "q": 4399611270493609,
+              "w": 2
+            },
+            {
+              "q": 14215144014964850687,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 995327,
+              "w": 3
+            },
+            {
+              "q": 1062881,
+              "w": 3
+            },
+            {
+              "q": 1079753,
+              "w": 3
+            },
+            {
+              "q": 1390027,
+              "w": 3
+            },
+            {
+              "q": 1810967,
+              "w": 3
+            },
+            {
+              "q": 2194337,
+              "w": 3
+            },
+            {
+              "q": 2519423,
+              "w": 3
+            },
+            {
+              "q": 3154757,
+              "w": 3
+            },
+            {
+              "q": 4534963,
+              "w": 3
+            },
+            {
+              "q": 30233087,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 659 primes satisfy w_q(S) >= 2 (analytic upper bound 1690 via D*, 1695 via D), at most 31 satisfy w_q(S) >= 3, max w_q(S) = 4, and sum_{q>50000} (w_q(S)-1) = 693."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 1418,
+          "analytic_H2_bound_log_D_star": 1415,
+          "exact_H2_count_gt_Q": 510,
+          "exact_heavy_excess_gt_Q": 525,
+          "exact_max_weight_gt_Q": 3,
+          "exact_H3_count_gt_Q": 15,
+          "exact_2diff_candidate_count_gt_Q": 15,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 578415690713087,
+              "w": 2
+            },
+            {
+              "q": 1169008553862241,
+              "w": 2
+            },
+            {
+              "q": 1576307830446313,
+              "w": 2
+            },
+            {
+              "q": 1609504530679897,
+              "w": 2
+            },
+            {
+              "q": 1735247072139263,
+              "w": 2
+            },
+            {
+              "q": 1974325557634007,
+              "w": 2
+            },
+            {
+              "q": 3470494144278527,
+              "w": 2
+            },
+            {
+              "q": 4178466788643401,
+              "w": 2
+            },
+            {
+              "q": 4399611270493609,
+              "w": 2
+            },
+            {
+              "q": 14215144014964850687,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 995327,
+              "w": 3
+            },
+            {
+              "q": 1062881,
+              "w": 3
+            },
+            {
+              "q": 1079753,
+              "w": 3
+            },
+            {
+              "q": 1390027,
+              "w": 3
+            },
+            {
+              "q": 1810967,
+              "w": 3
+            },
+            {
+              "q": 2194337,
+              "w": 3
+            },
+            {
+              "q": 2519423,
+              "w": 3
+            },
+            {
+              "q": 3154757,
+              "w": 3
+            },
+            {
+              "q": 4534963,
+              "w": 3
+            },
+            {
+              "q": 30233087,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 510 primes satisfy w_q(S) >= 2 (analytic upper bound 1415 via D*, 1418 via D), at most 15 satisfy w_q(S) >= 3, max w_q(S) = 3, and sum_{q>200000} (w_q(S)-1) = 525."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 1151,
+          "analytic_H2_bound_log_D_star": 1147,
+          "exact_H2_count_gt_Q": 416,
+          "exact_heavy_excess_gt_Q": 425,
+          "exact_max_weight_gt_Q": 3,
+          "exact_H3_count_gt_Q": 9,
+          "exact_2diff_candidate_count_gt_Q": 9,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 578415690713087,
+              "w": 2
+            },
+            {
+              "q": 1169008553862241,
+              "w": 2
+            },
+            {
+              "q": 1576307830446313,
+              "w": 2
+            },
+            {
+              "q": 1609504530679897,
+              "w": 2
+            },
+            {
+              "q": 1735247072139263,
+              "w": 2
+            },
+            {
+              "q": 1974325557634007,
+              "w": 2
+            },
+            {
+              "q": 3470494144278527,
+              "w": 2
+            },
+            {
+              "q": 4178466788643401,
+              "w": 2
+            },
+            {
+              "q": 4399611270493609,
+              "w": 2
+            },
+            {
+              "q": 14215144014964850687,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 1062881,
+              "w": 3
+            },
+            {
+              "q": 1079753,
+              "w": 3
+            },
+            {
+              "q": 1390027,
+              "w": 3
+            },
+            {
+              "q": 1810967,
+              "w": 3
+            },
+            {
+              "q": 2194337,
+              "w": 3
+            },
+            {
+              "q": 2519423,
+              "w": 3
+            },
+            {
+              "q": 3154757,
+              "w": 3
+            },
+            {
+              "q": 4534963,
+              "w": 3
+            },
+            {
+              "q": 30233087,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 416 primes satisfy w_q(S) >= 2 (analytic upper bound 1147 via D*, 1151 via D), at most 9 satisfy w_q(S) >= 3, max w_q(S) = 3, and sum_{q>1000000} (w_q(S)-1) = 425."
+        }
+      }
+    },
+    {
+      "n": 900,
+      "side": 31,
+      "grid_points": 961,
+      "canonical_diff_classes": 1860,
+      "max_D": "221073919720733357899775",
+      "max_D_bits": 78,
+      "max_D_log10": 23.3445,
+      "max_D_star": "221073919720733357899775",
+      "exact_total_heavy_primes": 1996,
+      "exact_total_triple_primes": 405,
+      "exact_total_heavy_excess": 3933,
+      "max_weight_overall": 241,
+      "q_max_heavy": 7369130657357778596659,
+      "q_max_triple": 117546246143,
+      "top_10_largest_heavy_primes": [
+        {
+          "q": 14215144014964850687,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 16847578091810193407,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 24498439685364955441,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 31984074033670914047,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 90976921695775044403,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 113721152119718805503,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 128830955548212912529,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 341163456359156416511,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 2046980738154938499071,
+          "w": 2,
+          "diff_class_hits": 1
+        },
+        {
+          "q": 7369130657357778596659,
+          "w": 2,
+          "diff_class_hits": 1
+        }
+      ],
+      "top_10_heaviest_primes": [
+        {
+          "q": 5,
+          "w": 241,
+          "diff_class_hits": 465
+        },
+        {
+          "q": 7,
+          "w": 166,
+          "diff_class_hits": 315
+        },
+        {
+          "q": 11,
+          "w": 100,
+          "diff_class_hits": 189
+        },
+        {
+          "q": 23,
+          "w": 88,
+          "diff_class_hits": 168
+        },
+        {
+          "q": 13,
+          "w": 83,
+          "diff_class_hits": 152
+        },
+        {
+          "q": 17,
+          "w": 62,
+          "diff_class_hits": 118
+        },
+        {
+          "q": 19,
+          "w": 54,
+          "diff_class_hits": 103
+        },
+        {
+          "q": 47,
+          "w": 43,
+          "diff_class_hits": 81
+        },
+        {
+          "q": 31,
+          "w": 38,
+          "diff_class_hits": 67
+        },
+        {
+          "q": 29,
+          "w": 35,
+          "diff_class_hits": 66
+        }
+      ],
+      "cutoffs": {
+        "50000": {
+          "Q": 50000,
+          "analytic_H2_bound_log_D": 3025,
+          "analytic_H2_bound_log_D_star": 3019,
+          "exact_H2_count_gt_Q": 1140,
+          "exact_heavy_excess_gt_Q": 1256,
+          "exact_max_weight_gt_Q": 5,
+          "exact_H3_count_gt_Q": 102,
+          "exact_2diff_candidate_count_gt_Q": 102,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 14215144014964850687,
+              "w": 2
+            },
+            {
+              "q": 16847578091810193407,
+              "w": 2
+            },
+            {
+              "q": 24498439685364955441,
+              "w": 2
+            },
+            {
+              "q": 31984074033670914047,
+              "w": 2
+            },
+            {
+              "q": 90976921695775044403,
+              "w": 2
+            },
+            {
+              "q": 113721152119718805503,
+              "w": 2
+            },
+            {
+              "q": 128830955548212912529,
+              "w": 2
+            },
+            {
+              "q": 341163456359156416511,
+              "w": 2
+            },
+            {
+              "q": 2046980738154938499071,
+              "w": 2
+            },
+            {
+              "q": 7369130657357778596659,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 171851237,
+              "w": 3
+            },
+            {
+              "q": 204073343,
+              "w": 3
+            },
+            {
+              "q": 214990847,
+              "w": 3
+            },
+            {
+              "q": 1160950579,
+              "w": 3
+            },
+            {
+              "q": 3673320191,
+              "w": 3
+            },
+            {
+              "q": 4353564671,
+              "w": 3
+            },
+            {
+              "q": 5877312307,
+              "w": 3
+            },
+            {
+              "q": 6530347007,
+              "w": 3
+            },
+            {
+              "q": 39182082047,
+              "w": 3
+            },
+            {
+              "q": 117546246143,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 50000 not dividing 6, at most 1140 primes satisfy w_q(S) >= 2 (analytic upper bound 3019 via D*, 3025 via D), at most 102 satisfy w_q(S) >= 3, max w_q(S) = 5, and sum_{q>50000} (w_q(S)-1) = 1256."
+        },
+        "200000": {
+          "Q": 200000,
+          "analytic_H2_bound_log_D": 2584,
+          "analytic_H2_bound_log_D_star": 2581,
+          "exact_H2_count_gt_Q": 927,
+          "exact_heavy_excess_gt_Q": 993,
+          "exact_max_weight_gt_Q": 4,
+          "exact_H3_count_gt_Q": 61,
+          "exact_2diff_candidate_count_gt_Q": 61,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 14215144014964850687,
+              "w": 2
+            },
+            {
+              "q": 16847578091810193407,
+              "w": 2
+            },
+            {
+              "q": 24498439685364955441,
+              "w": 2
+            },
+            {
+              "q": 31984074033670914047,
+              "w": 2
+            },
+            {
+              "q": 90976921695775044403,
+              "w": 2
+            },
+            {
+              "q": 113721152119718805503,
+              "w": 2
+            },
+            {
+              "q": 128830955548212912529,
+              "w": 2
+            },
+            {
+              "q": 341163456359156416511,
+              "w": 2
+            },
+            {
+              "q": 2046980738154938499071,
+              "w": 2
+            },
+            {
+              "q": 7369130657357778596659,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 171851237,
+              "w": 3
+            },
+            {
+              "q": 204073343,
+              "w": 3
+            },
+            {
+              "q": 214990847,
+              "w": 3
+            },
+            {
+              "q": 1160950579,
+              "w": 3
+            },
+            {
+              "q": 3673320191,
+              "w": 3
+            },
+            {
+              "q": 4353564671,
+              "w": 3
+            },
+            {
+              "q": 5877312307,
+              "w": 3
+            },
+            {
+              "q": 6530347007,
+              "w": 3
+            },
+            {
+              "q": 39182082047,
+              "w": 3
+            },
+            {
+              "q": 117546246143,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 200000 not dividing 6, at most 927 primes satisfy w_q(S) >= 2 (analytic upper bound 2581 via D*, 2584 via D), at most 61 satisfy w_q(S) >= 3, max w_q(S) = 4, and sum_{q>200000} (w_q(S)-1) = 993."
+        },
+        "1000000": {
+          "Q": 1000000,
+          "analytic_H2_bound_log_D": 2208,
+          "analytic_H2_bound_log_D_star": 2203,
+          "exact_H2_count_gt_Q": 783,
+          "exact_heavy_excess_gt_Q": 827,
+          "exact_max_weight_gt_Q": 4,
+          "exact_H3_count_gt_Q": 41,
+          "exact_2diff_candidate_count_gt_Q": 41,
+          "largest_heavy_primes_gt_Q_sample": [
+            {
+              "q": 14215144014964850687,
+              "w": 2
+            },
+            {
+              "q": 16847578091810193407,
+              "w": 2
+            },
+            {
+              "q": 24498439685364955441,
+              "w": 2
+            },
+            {
+              "q": 31984074033670914047,
+              "w": 2
+            },
+            {
+              "q": 90976921695775044403,
+              "w": 2
+            },
+            {
+              "q": 113721152119718805503,
+              "w": 2
+            },
+            {
+              "q": 128830955548212912529,
+              "w": 2
+            },
+            {
+              "q": 341163456359156416511,
+              "w": 2
+            },
+            {
+              "q": 2046980738154938499071,
+              "w": 2
+            },
+            {
+              "q": 7369130657357778596659,
+              "w": 2
+            }
+          ],
+          "triple_primes_gt_Q_sample": [
+            {
+              "q": 171851237,
+              "w": 3
+            },
+            {
+              "q": 204073343,
+              "w": 3
+            },
+            {
+              "q": 214990847,
+              "w": 3
+            },
+            {
+              "q": 1160950579,
+              "w": 3
+            },
+            {
+              "q": 3673320191,
+              "w": 3
+            },
+            {
+              "q": 4353564671,
+              "w": 3
+            },
+            {
+              "q": 5877312307,
+              "w": 3
+            },
+            {
+              "q": 6530347007,
+              "w": 3
+            },
+            {
+              "q": 39182082047,
+              "w": 3
+            },
+            {
+              "q": 117546246143,
+              "w": 3
+            }
+          ],
+          "universal_cutoff_free_claim": "For ALL primes q > 1000000 not dividing 6, at most 783 primes satisfy w_q(S) >= 2 (analytic upper bound 2203 via D*, 2208 via D), at most 41 satisfy w_q(S) >= 3, max w_q(S) = 4, and sum_{q>1000000} (w_q(S)-1) = 827."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "track": "Wave 103 Track 8 \u2014 Lean 4.19.0 Concrete Verified Certificate Instantiation",
+  "lean_file": "W103FanBoundConcrete.lean",
+  "lean_file_sha256": "8b1fa4fe4b955c6c9ccecdd2fa0b5ba9706448f5b4c3faf96a3d3a19dd0b5975",
+  "lean_file_lines": 437,
+  "base_file": "refs/W102FanBound_repaired.lean",
+  "base_file_sha256": "43ba784de577db1ebdbe7e238f7f6ba9a39432b10d7ae46e4bee0cfa903f520d",
+  "base_prefix_byte_identical": true,
+  "toolchain_target": "leanprover/lean4:v4.19.0",
+  "local_lean_installed": false,
+  "local_lake_installed": false,
+  "compilation_status": "NOT_RUN_LOCAL_VM_MISSING_LEAN",
+  "required_verification_command": "lake env lean W103FanBoundConcrete.lean",
+  "static_checks": {
+    "comments_and_delimiters_balanced": true,
+    "forbidden_token_counts": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0,
+      "native_decide": 0,
+      "Mathlib": 0
+    },
+    "w102_patch_fix_1_filter_length_mono_preserved": true,
+    "w102_patch_fix_2_mem_filter_rw_preserved": true
+  },
+  "repaired_general_theorems_preserved": [
+    "W102FanBound.fan_upper_bound_sound",
+    "W102FanBound.fan_upper_bound_sound_pool",
+    "W102FanBound.erdos203_no_covering_m"
+  ],
+  "new_bridge_and_concrete_theorems": [
+    "W103FanBoundConcrete.filter_const_true",
+    "W103FanBoundConcrete.filter_const_false",
+    "W103FanBoundConcrete.centerCovered_nil",
+    "W103FanBoundConcrete.uncovered_nil",
+    "W103FanBoundConcrete.fanUpperBound_nil",
+    "W103FanBoundConcrete.erdos203_no_covering_direct",
+    "W103FanBoundConcrete.fanMax_grid4x4_5",
+    "W103FanBoundConcrete.fanMax_grid4x4_7",
+    "W103FanBoundConcrete.fanMax_grid4x4_11",
+    "W103FanBoundConcrete.fanMax_grid4x4_13",
+    "W103FanBoundConcrete.fanMax_grid4x4_31",
+    "W103FanBoundConcrete.fanMax_grid4x4_41",
+    "W103FanBoundConcrete.fanMax_grid4x4_61",
+    "W103FanBoundConcrete.B_direct_L12_grid4x4",
+    "W103FanBoundConcrete.B_direct_L60_grid4x4",
+    "W103FanBoundConcrete.B_direct_L60_exact_grid4x4",
+    "W103FanBoundConcrete.erdos203_no_covering_L12",
+    "W103FanBoundConcrete.erdos203_no_covering_L60",
+    "W103FanBoundConcrete.erdos203_no_covering_L60_exact"
+  ],
+  "per_prime_details_grid4x4": {
+    "5": {
+      "fanMax_grid4x4": 4,
+      "ord_p_2": 4,
+      "ord_p_3": 4,
+      "divides_12": true,
+      "divides_60": true,
+      "max_attained_at_rp_count": 4,
+      "max_attained_at_rp_sample": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "7": {
+      "fanMax_grid4x4": 3,
+      "ord_p_2": 3,
+      "ord_p_3": 6,
+      "divides_12": true,
+      "divides_60": true,
+      "max_attained_at_rp_count": 4,
+      "max_attained_at_rp_sample": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    "11": {
+      "fanMax_grid4x4": 2,
+      "ord_p_2": 10,
+      "ord_p_3": 5,
+      "divides_12": false,
+      "divides_60": true,
+      "max_attained_at_rp_count": 6,
+      "max_attained_at_rp_sample": [
+        3,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    "13": {
+      "fanMax_grid4x4": 2,
+      "ord_p_2": 12,
+      "ord_p_3": 3,
+      "divides_12": true,
+      "divides_60": true,
+      "max_attained_at_rp_count": 4,
+      "max_attained_at_rp_sample": [
+        3,
+        6,
+        8,
+        12
+      ]
+    },
+    "31": {
+      "fanMax_grid4x4": 1,
+      "ord_p_2": 5,
+      "ord_p_3": 30,
+      "divides_12": false,
+      "divides_60": true,
+      "max_attained_at_rp_count": 16,
+      "max_attained_at_rp_sample": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "41": {
+      "fanMax_grid4x4": 1,
+      "ord_p_2": 20,
+      "ord_p_3": 8,
+      "divides_12": false,
+      "divides_60": false,
+      "max_attained_at_rp_count": 16,
+      "max_attained_at_rp_sample": [
+        3,
+        5,
+        9,
+        10,
+        11
+      ]
+    },
+    "61": {
+      "fanMax_grid4x4": 1,
+      "ord_p_2": 60,
+      "ord_p_3": 10,
+      "divides_12": false,
+      "divides_60": true,
+      "max_attained_at_rp_count": 16,
+      "max_attained_at_rp_sample": [
+        5,
+        9,
+        10,
+        11,
+        15
+      ]
+    }
+  },
+  "concrete_instantiations": {
+    "erdos203_no_covering_L12": {
+      "L": 12,
+      "P": [
+        5,
+        7,
+        13
+      ],
+      "grid": "grid4x4 ([0,3]x[0,3])",
+      "n": 16,
+      "B_direct": 9,
+      "margin": 7,
+      "strict_inequality": true,
+      "empirical_m_range_checked": "[0, 10000)",
+      "covering_m_found": 0,
+      "all_orders_divide_L": true
+    },
+    "erdos203_no_covering_L60": {
+      "L": 60,
+      "P": [
+        5,
+        7,
+        11,
+        13,
+        31,
+        41,
+        61
+      ],
+      "grid": "grid4x4 ([0,3]x[0,3])",
+      "n": 16,
+      "B_direct": 14,
+      "margin": 2,
+      "strict_inequality": true,
+      "empirical_m_range_checked": "[0, 10000)",
+      "covering_m_found": 0,
+      "all_orders_divide_L": false
+    },
+    "erdos203_no_covering_L60_exact": {
+      "L": 60,
+      "P": [
+        5,
+        7,
+        11,
+        13,
+        31,
+        61
+      ],
+      "grid": "grid4x4 ([0,3]x[0,3])",
+      "n": 16,
+      "B_direct": 13,
+      "margin": 3,
+      "strict_inequality": true,
+      "empirical_m_range_checked": "[0, 10000)",
+      "covering_m_found": 0,
+      "all_orders_divide_L": true
+    }
+  },
+  "caveats": [
+    "lean/lake are not installed on this VM; final Lean 4.19.0 kernel elaboration and #print axioms check must be run externally via `lake env lean W103FanBoundConcrete.lean`.",
+    "For p = 41 in P60 = [5, 7, 11, 13, 31, 41, 61]: ord_41(2) = 20 divides 60, whereas ord_41(3) = 8 does NOT divide 60. The finite-modulus theorem erdos203_no_covering_L60 still holds unconditionally, and erdos203_no_covering_L60_exact is also provided for P60_exact = [5, 7, 11, 13, 31, 61] where every prime has ord_p(2) | 60 and ord_p(3) | 60."
+  ]
+}

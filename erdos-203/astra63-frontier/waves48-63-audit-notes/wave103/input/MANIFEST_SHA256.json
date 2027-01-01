@@ -1,0 +1,33 @@
+{
+  "file_count": 25,
+  "files": {
+    "W103FanBoundConcrete.lean": "8b1fa4fe4b955c6c9ccecdd2fa0b5ba9706448f5b4c3faf96a3d3a19dd0b5975",
+    "WAVE103_EXECUTION_PLAYBOOK.md": "ea5724cb5bcd8a86d9df00789f3472ec8aa1943ad9ee8d2672c953e546389c1c",
+    "w103_exact_gcd_verifier.cpp": "65a0cd78e46450ec98af8ffcfd398ed53eaad5b55d0e126ad988c375db737b37",
+    "w103_fast_fan_engine.cpp": "26cd66e0e2a89f0b3d02c65784bba59ed444fa2685b4b0a99a77e998b0fff805",
+    "w103_finite_diff_tail_bound.py": "858e003952170e46e36776c2f8e2afe71d3cb714b79354660c26d269ba0056cd",
+    "w103_finite_diff_tail_report.json": "be675fa0dde610075be5ad4d9bbd8e36a7796cf531fb70cc68384b455f782fe2",
+    "w103_gate_v3_positive_fixture.json": "cfd5ab469d36300bfee67e282a363a9c9f3375a23bcae63dbec9e5bace29a0e4",
+    "w103_gate_v3_report.json": "2aaf6fdc9cd2812e4549f0a168ac4a2a4876ce33f5c18b0824a3bf322c64edf7",
+    "w103_ge1200_pool_analysis.json": "b52a4bd207704b9500508a4dd0bd9196a8067dabfc82034561509600d990ef76",
+    "w103_ge1200_sieve_fan.cpp": "81d4bdbf68be089bf2e4368885329f085bd80bd2af51b7e8148cf54ec9c3d75d",
+    "w103_h3_actual_prime_transfer.py": "55de163c2d80d884f7c7b827bf0474656eea8c6a142a4856b1a8acde99a16899",
+    "w103_h3_actual_prime_transfer_report.json": "027d4f05894c93a5fd8a1932ed5353b21aa778a834c8b53ac14ee79644c52617",
+    "w103_h3_all48_ledger.json": "715ca453cb5cd25ffdd8112931835e285fe3918f470a078cf2ae5fd1bebcbcd6",
+    "w103_h3_all48_repaired_engine.py": "7281b961e9484f8cb659cce06a5818136e4e2375c764472d6580d30d18838512",
+    "w103_h3_allk_singular_closure.py": "b732364cb8799a980f5d9ec9565dac62c7585617de042f97aca4da074aba009c",
+    "w103_h3_allk_singular_report.json": "b6d7ef9c3d8fa4c2bfa613069bc68366a873bfe3376b66ace54771f07366845f",
+    "w103_hardened_verifier_v3.py": "9734a767e3d75f889f8d43cb3542a26469c9b856e3faa0e8fc632d6792fe681f",
+    "w103_hybrid_coupled_gmp.cpp": "9832b6470e29c2a52468c789fb9d144073c75d5ce5da3e9b7f31b44aba1da148",
+    "w103_hybrid_coupled_report.json": "9263a5a4f383aa1cf7b5842ef2c086baa97df2cb0cf8be8ed0c01979b04fa3fd",
+    "w103_hybrid_coupled_runner.py": "31b7ffa9f24c492b16824190aeb354631995975909b7418e30f215df7413c0a7",
+    "w103_lean4_concrete_report.json": "fb16a437dece20cc32881e3d30647d1efc97a535199a95d23cdd902916bab234",
+    "w103_master_regression.py": "59498f6213fa6c04c5d61849a8abefa64f4e3bf9000ba3cecc61ff7481460682",
+    "w103_provenance_manifest_v7.py": "36168c1de60e8cf4dca009b5946b8476c981606102f72711165e7740a4507d5b",
+    "w103_redteam_gate_v3.py": "225aa4d3c8b0b9b415d99c552b6f89ae5fe24bc455eeefb03b0f7ad1ce92cd71",
+    "w103_ultra_hp19_pool_5m.tsv": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e"
+  },
+  "schema": "w103_manifest_sha256_v1",
+  "status": "CANDIDATE_WAVE103_PENDING_CODEX_AUDIT",
+  "wave": "wave103"
+}
