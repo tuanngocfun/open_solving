@@ -1,0 +1,95 @@
+{
+  "zip": {
+    "crc": null,
+    "entries": 43,
+    "unique_names": 43,
+    "sha256": "3708627ce28918ff3172e39d58ed39ea4af30f0c2b42c90bbec06ecb1167ef07",
+    "bytes": 201161,
+    "manifest_sha256": "1966ab618c81107eb9d00b9531684bef2a789ce88affa77403f983f2fafbe8f7",
+    "entries_verified": 42,
+    "membership_match": true
+  },
+  "stock_replay": {
+    "-B": {
+      "rc": 0,
+      "valid": true,
+      "manifest_count": 42,
+      "warnings": 0,
+      "stderr": ""
+    },
+    "-BO": {
+      "rc": 0,
+      "valid": true,
+      "manifest_count": 42,
+      "warnings": 0,
+      "stderr": ""
+    }
+  },
+  "git_edges": [
+    {
+      "edge": "BASE->W96",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W96->W97",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W97->W98",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W98->W99",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W99->W100",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W100->W101",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W101->W102",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W102->W103",
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "edge": "W103->W104",
+      "status": 0,
+      "stderr": ""
+    }
+  ],
+  "local_contract_examples": {
+    "one_member_internally_consistent": {
+      "exit": 0,
+      "valid": true,
+      "members": 1,
+      "errors": []
+    },
+    "one_member_wrong_metadata": {
+      "exit": 0,
+      "valid": true,
+      "members": 1,
+      "errors": []
+    },
+    "empty_archive": {
+      "exit": 0,
+      "valid": true,
+      "members": 0,
+      "errors": []
+    }
+  }
+}

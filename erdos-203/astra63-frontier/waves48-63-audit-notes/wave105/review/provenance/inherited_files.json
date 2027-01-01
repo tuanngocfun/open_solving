@@ -1,0 +1,66 @@
+[
+  {
+    "current": "w102_beyond_ge100_hard_certificates.json",
+    "prior": "source/w102_beyond_ge100_hard_certificates.json",
+    "current_sha": "4f8dbf657b98bb40a7f39f444e224fc0f58fdc7fda0b9435b294c4b4bd326ea4",
+    "prior_sha": "4f8dbf657b98bb40a7f39f444e224fc0f58fdc7fda0b9435b294c4b4bd326ea4",
+    "exact": true,
+    "has_prior_prefix": true
+  },
+  {
+    "current": "w103_exact_gcd_verifier.cpp",
+    "prior": "source/w103_exact_gcd_verifier.cpp",
+    "current_sha": "65a0cd78e46450ec98af8ffcfd398ed53eaad5b55d0e126ad988c375db737b37",
+    "prior_sha": "65a0cd78e46450ec98af8ffcfd398ed53eaad5b55d0e126ad988c375db737b37",
+    "exact": true,
+    "has_prior_prefix": true
+  },
+  {
+    "current": "w103_fast_fan_engine.cpp",
+    "prior": "source/w103_fast_fan_engine.cpp",
+    "current_sha": "26cd66e0e2a89f0b3d02c65784bba59ed444fa2685b4b0a99a77e998b0fff805",
+    "prior_sha": "26cd66e0e2a89f0b3d02c65784bba59ed444fa2685b4b0a99a77e998b0fff805",
+    "exact": true,
+    "has_prior_prefix": true
+  },
+  {
+    "current": "w103_ultra_hp19_pool_5m.tsv",
+    "prior": "source/w103_ultra_hp19_pool_5m.tsv",
+    "current_sha": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+    "prior_sha": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+    "exact": true,
+    "has_prior_prefix": true
+  },
+  {
+    "current": "w104_h3_pinned_support_48.json",
+    "prior": "source/w104_h3_pinned_support_48.json",
+    "current_sha": "bc97fe218d3ef41a6189c3d3937fae1e7f9e955cc1ce80fd7eb35ceac6d9842a",
+    "prior_sha": "bc97fe218d3ef41a6189c3d3937fae1e7f9e955cc1ce80fd7eb35ceac6d9842a",
+    "exact": true,
+    "has_prior_prefix": true
+  },
+  {
+    "current": "w105_heavy_weights.tsv",
+    "prior": "review/heavy/heavy_weights.tsv",
+    "current_sha": "d7a5dcea56b24d9a24425dbabbaf33964e1897606e224671bd2f18df31cd214d",
+    "prior_sha": "d7a5dcea56b24d9a24425dbabbaf33964e1897606e224671bd2f18df31cd214d",
+    "exact": true,
+    "has_prior_prefix": true
+  },
+  {
+    "current": "w105_cutoff_free_witnesses.json",
+    "prior": "review/cutoff_free/witnesses.json",
+    "current_sha": "96e746f46d6783a5d999cd2ba129b7d7fb46af54c1c6d78a6a42717722259b81",
+    "prior_sha": "96e746f46d6783a5d999cd2ba129b7d7fb46af54c1c6d78a6a42717722259b81",
+    "exact": true,
+    "has_prior_prefix": true
+  },
+  {
+    "current": "W105ReceiptAndTopK.lean",
+    "prior": "review/lean/W104TopKResidual_repaired.lean",
+    "current_sha": "36175d9af7fed8d2046181adbff91a57d1e80ca41179c62b843203cb1b1cc5cc",
+    "prior_sha": "ebec61f211c9860243c404dc3e248fd47a5656264525a34315fe31c04fd54280",
+    "exact": false,
+    "has_prior_prefix": true
+  }
+]
