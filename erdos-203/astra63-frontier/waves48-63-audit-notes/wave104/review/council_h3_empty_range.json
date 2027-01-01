@@ -1,0 +1,139 @@
+{
+  "track": "Wave 104 Track 6 - Issue #4 H3 Fail-Closed All-48 Engine v2",
+  "guardrail": "Erdos Problem #203 remains OPEN. Local F_q^2 results do NOT solve global #203.",
+  "python_version": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "optimize_flag": 1,
+  "dont_write_bytecode": true,
+  "warning_count": 0,
+  "ast_audit": {
+    "float_nodes": 0,
+    "assert_nodes": 0,
+    "true_div_nodes": 0,
+    "bare_except_nodes": 0,
+    "hardcoded_tmp_occurrences": 0,
+    "hardcoded_working_dir_occurrences": 0,
+    "clean": true
+  },
+  "p0_regressions": {
+    "all_passed": true,
+    "p0_1_codex_toy": {
+      "cof4": 143,
+      "nonzero_constraint": [
+        11
+      ],
+      "zero_constraint": [
+        13
+      ],
+      "repaired_union_lcm": 143,
+      "buggy_intersection_gcd": 1,
+      "passed": true
+    },
+    "p0_2_codex_projective": {
+      "codex_q13_check": {
+        "q": 13,
+        "bq": 1,
+        "cq": 2,
+        "repaired_roots": [
+          [
+            1,
+            0
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "repaired_eval_mod_q": [
+          0,
+          0
+        ],
+        "buggy_finite_root": [
+          1,
+          11
+        ],
+        "buggy_eval_mod_q": 6,
+        "passed": true
+      },
+      "primes_scanned": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23
+      ],
+      "total_pairs": 1448,
+      "repaired_exact_matches": 1448,
+      "buggy_false_roots_detected": 1184,
+      "passed": true
+    },
+    "p0_3_codex_countermodel": {
+      "params": {
+        "a": 6,
+        "b": 11,
+        "c": 10,
+        "d": 5,
+        "m": 2,
+        "q": 101,
+        "v2": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "repaired_rhs5": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_4poly_oracle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "buggy_rhs5": [
+        96,
+        45,
+        55,
+        58,
+        95,
+        31
+      ],
+      "countermodel_passed": true,
+      "random_oracle_matches": 100,
+      "random_oracle_total": 100,
+      "rhs4_5_6_cross_check_passed": true,
+      "passed": true
+    }
+  },
+  "summary": {
+    "total_h3_outside_k0": 48,
+    "rows_evaluated": 0,
+    "closed_by_all_minors": 0,
+    "surviving_branch_open": 0,
+    "total_unfactored_cofactors": 0,
+    "total_roots_tested": 0,
+    "total_live_branches": 0,
+    "live_w6_surv_q_ge_11_count": 0,
+    "union_strictly_larger_than_gcd_rows": 0,
+    "status_hist": {}
+  },
+  "w7_w8_verifications": [],
+  "rows": [],
+  "status": "PASS",
+  "error_code": null
+}

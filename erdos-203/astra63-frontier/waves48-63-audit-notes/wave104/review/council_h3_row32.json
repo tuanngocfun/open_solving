@@ -1,0 +1,231 @@
+{
+  "track": "Wave 104 Track 6 - Issue #4 H3 Fail-Closed All-48 Engine v2",
+  "guardrail": "Erdos Problem #203 remains OPEN. Local F_q^2 results do NOT solve global #203.",
+  "python_version": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "optimize_flag": 1,
+  "dont_write_bytecode": true,
+  "warning_count": 0,
+  "ast_audit": {
+    "float_nodes": 0,
+    "assert_nodes": 0,
+    "true_div_nodes": 0,
+    "bare_except_nodes": 0,
+    "hardcoded_tmp_occurrences": 0,
+    "hardcoded_working_dir_occurrences": 0,
+    "clean": true
+  },
+  "p0_regressions": {
+    "all_passed": true,
+    "p0_1_codex_toy": {
+      "cof4": 143,
+      "nonzero_constraint": [
+        11
+      ],
+      "zero_constraint": [
+        13
+      ],
+      "repaired_union_lcm": 143,
+      "buggy_intersection_gcd": 1,
+      "passed": true
+    },
+    "p0_2_codex_projective": {
+      "codex_q13_check": {
+        "q": 13,
+        "bq": 1,
+        "cq": 2,
+        "repaired_roots": [
+          [
+            1,
+            0
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "repaired_eval_mod_q": [
+          0,
+          0
+        ],
+        "buggy_finite_root": [
+          1,
+          11
+        ],
+        "buggy_eval_mod_q": 6,
+        "passed": true
+      },
+      "primes_scanned": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23
+      ],
+      "total_pairs": 1448,
+      "repaired_exact_matches": 1448,
+      "buggy_false_roots_detected": 1184,
+      "passed": true
+    },
+    "p0_3_codex_countermodel": {
+      "params": {
+        "a": 6,
+        "b": 11,
+        "c": 10,
+        "d": 5,
+        "m": 2,
+        "q": 101,
+        "v2": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "repaired_rhs5": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "direct_4poly_oracle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "buggy_rhs5": [
+        96,
+        45,
+        55,
+        58,
+        95,
+        31
+      ],
+      "countermodel_passed": true,
+      "random_oracle_matches": 100,
+      "random_oracle_total": 100,
+      "rhs4_5_6_cross_check_passed": true,
+      "passed": true
+    }
+  },
+  "summary": {
+    "total_h3_outside_k0": 48,
+    "rows_evaluated": 1,
+    "closed_by_all_minors": 0,
+    "surviving_branch_open": 1,
+    "total_unfactored_cofactors": 1,
+    "total_roots_tested": 6,
+    "total_live_branches": 4,
+    "live_w6_surv_q_ge_11_count": 0,
+    "union_strictly_larger_than_gcd_rows": 0,
+    "status_hist": {
+      "LIVE_LOW_RK1": 2,
+      "LIVE_LOW_RK3": 1,
+      "LIVE_W6_SURV": 1,
+      "W4_ELIM": 2
+    }
+  },
+  "w7_w8_verifications": [],
+  "rows": [
+    {
+      "row_index": 32,
+      "tuple": [
+        9,
+        11,
+        10,
+        8
+      ],
+      "alpha": 9,
+      "beta": 11,
+      "c": 10,
+      "d": 8,
+      "fp_expr": "2772*m**24 + 101904*m**23 + 1777215*m**22 + 19005206*m**21 + 138740602*m**20 + 733264364*m**19 + 2907549400*m**18 + 8850204580*m**17 + 21002753780*m**16 + 39280995520*m**15 + 58329184482*m**14 + 69096083042*m**13 + 65465460970*m**12 + 49643882428*m**11 + 30097364976*m**10 + 14544770710*m**9 + 5575007218*m**8 + 1682692440*m**7 + 395905587*m**6 + 71601684*m**5 + 9765448*m**4 + 977592*m**3 + 68640*m**2 + 3058*m + 66",
+      "deg": 24,
+      "exp": 1,
+      "nc4": 4,
+      "used_w5": true,
+      "used_w6": true,
+      "r4_digits": 751,
+      "cof4_digits": 294,
+      "g_nz_digits": 1,
+      "g_z_digits": 1,
+      "g_union_digits": 1,
+      "g_gcd_buggy_digits": 1,
+      "union_strictly_larger_than_gcd": false,
+      "bad_prime_count": 9,
+      "max_bad_prime": 2141,
+      "bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        2141
+      ],
+      "unfactored_count": 1,
+      "unfactored": [
+        {
+          "label": "M1",
+          "digits": 53,
+          "cofactor": "18004975678083977621370238511084536953982834663435397"
+        }
+      ],
+      "roots_tested": 6,
+      "live_count": 4,
+      "live_w6_surv_q_ge_11": 0,
+      "status_hist": {
+        "LIVE_LOW_RK1": 2,
+        "LIVE_LOW_RK3": 1,
+        "LIVE_W6_SURV": 1,
+        "W4_ELIM": 2
+      },
+      "live_branches": [
+        {
+          "q": 5,
+          "m": 2,
+          "status": "LIVE_LOW_RK1",
+          "detail": "rk1=1"
+        },
+        {
+          "q": 7,
+          "m": 2,
+          "status": "LIVE_W6_SURV",
+          "detail": "rk=(2,3,3,4,4,4)"
+        },
+        {
+          "q": 19,
+          "m": 10,
+          "status": "LIVE_LOW_RK3",
+          "detail": "rk=(2,3,2,4,4,4)"
+        },
+        {
+          "q": 2141,
+          "m": 1603,
+          "status": "LIVE_LOW_RK1",
+          "detail": "rk1=1"
+        }
+      ],
+      "w7_w8_verifications": [],
+      "classification": "SURVIVING_BRANCH_OPEN",
+      "classification_reason": "4 surviving (q, m) branch(es) and 1 unfactored cofactor(s)"
+    }
+  ],
+  "status": "FAIL_CLOSED",
+  "error_code": "W104_H3_ERR_UNFACTORED_COFACTOR",
+  "nonprime_bad_primes": []
+}
