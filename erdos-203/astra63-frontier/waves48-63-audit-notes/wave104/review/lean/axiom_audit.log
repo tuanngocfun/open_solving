@@ -1,0 +1,18 @@
+'W104TopKResidual.sum_sublist_le_sumTopK' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sum_map_le_sumTopK_of_nodup_subset' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.topk_residual_bound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W104TopKResidual.erdos203_no_covering_topk_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W104TopKResidual.erdos203_no_covering_L12_plus_top2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_L60_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+W104TopKResidual.topk_residual_bound_sound (cover : Nat → Nat → Nat × Nat → Bool) (S : List (Nat × Nat))
+  (P C E : List Nat) (k : Nat)
+  (hBound :
+    ∀ (r : Nat → Nat),
+      W104TopKResidual.topKResidualBound cover S C (List.filter (fun p => !C.contains p) P) E k r < S.length)
+  (Q : List Nat) (hQnodup : Q.Nodup) (hQsub : ∀ (q : Nat), q ∈ Q → q ∈ E) (hQlen : Q.length ≤ k) (r : Nat → Nat)
+  (hr : ∀ (p : Nat), p ∈ P ++ Q → r p < p) : ∃ x, x ∈ S ∧ ∀ (p : Nat), p ∈ P ++ Q → cover p (r p) x = false
+W104TopKResidual.erdos203_no_covering_L12_plus_top2 (Q : List Nat) (hQnodup : Q.Nodup)
+  (hQsub : ∀ (q : Nat), q ∈ Q → q ∈ W104TopKResidual.E_small) (hQlen : Q.length ≤ 2) (m : Nat) :
+  ∃ x,
+    x ∈ W103FanBoundConcrete.grid4x4 ∧
+      ∀ (p : Nat), p ∈ W103FanBoundConcrete.P12 ++ Q → ¬p ∣ 2 ^ x.fst * 3 ^ x.snd * m + 1

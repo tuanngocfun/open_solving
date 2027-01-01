@@ -1,0 +1,76 @@
+--- W104TopKResidual.lean
++++ W104TopKResidual_repaired.lean
+@@ -509,7 +509,7 @@
+     | nil =>
+       if hyx : y ≤ x then
+         simp only [insertDesc, hyx, if_true, SortedDesc]
+-        exact ⟨hyx, trivial⟩
++        exact ⟨trivial, trivial⟩
+       else
+         simp only [insertDesc, hyx, if_false, SortedDesc]
+         exact ⟨by omega, trivial⟩
+@@ -518,13 +518,13 @@
+       have htail : SortedDesc (z :: zs) := h.2
+       if hyx : y ≤ x then
+         simp only [insertDesc, hyx, if_true, SortedDesc]
+-        exact ⟨hyx, h⟩
++        exact ⟨trivial, h⟩
+       else
+         have hins : SortedDesc (insertDesc x (z :: zs)) := ih htail
+         simp only [insertDesc, hyx, if_false]
+         if hzx : z ≤ x then
+           simp only [insertDesc, hzx, if_true, SortedDesc] at hins ⊢
+-          exact ⟨by omega, hzx, htail⟩
++          exact ⟨by omega, trivial, htail⟩
+         else
+           simp only [insertDesc, hzx, if_false, SortedDesc] at hins ⊢
+           exact ⟨hyz, hins⟩
+@@ -608,7 +608,7 @@
+     have h1 := ih k hlen
+     unfold sumTopK at h1
+     exact Nat.le_trans h1 (sum_take_le_sum_take_insertDesc x _ (sortedDesc_sortDesc _) k)
+-  | cons₂ x _ ih =>
++  | @cons₂ l₁ l₂ x _ ih =>
+     intro k hlen
+     cases k with
+     | zero =>
+@@ -619,7 +619,7 @@
+       unfold sumTopK sortDesc
+       have h1 := ih k' (by omega)
+       unfold sumTopK at h1
+-      have h2 := add_sum_take_le_sum_take_insertDesc x (sortDesc _) k'
++      have h2 := add_sum_take_le_sum_take_insertDesc x (sortDesc l₂) k'
+       omega
+ 
+ /-! ### Arbitrary-order distinct-subset top-K bound -/
+@@ -774,6 +774,13 @@
+     (fansBase.map (fanMax cover (uncovered cover S C r))).sum +
+     sumTopK k (E.map (fanMax cover (uncovered cover S C r)))
+ 
++theorem sum_append_nat (a b : List Nat) : (a ++ b).sum = a.sum + b.sum := by
++  induction a with
++  | nil => simp
++  | cons x xs ih =>
++    simp only [List.cons_append, List.sum_cons, ih]
++    omega
++
+ /-- For every external subset `Q` of at most `k` distinct primes from `E`, the fixed-list
+     `fanUpperBound` on `fansBase ++ Q` is bounded by `topKResidualBound`. -/
+ theorem fanUpperBound_le_topKResidualBound (cover : Nat → Nat → Nat × Nat → Bool)
+@@ -783,7 +790,7 @@
+     fanUpperBound cover S C (fansBase ++ Q) r ≤
+       topKResidualBound cover S C fansBase E k r := by
+   unfold fanUpperBound topKResidualBound
+-  rw [List.map_append, List.sum_append]
++  rw [List.map_append, sum_append_nat]
+   have hQle :
+       (Q.map (fanMax cover (uncovered cover S C r))).sum ≤
+         sumTopK k (E.map (fanMax cover (uncovered cover S C r))) :=
+@@ -879,7 +886,6 @@
+   change 0 + B_direct erdos203Cover grid4x4 P12 +
+     sumTopK 2 (E_small.map (fanMax erdos203Cover grid4x4)) = 12
+   rw [B_direct_L12_grid4x4, sumTopK_E_small_2]
+-  decide
+ 
+ /-- Concrete Wave 104 instantiation: on `grid4x4` (`n = 16`), with base pool `P12 = [5, 7, 13]`
+     (`B_direct = 9`) and external pool `E_small = [11, 31, 41, 61]`, `sumTopK 2 = 3`,
