@@ -1,0 +1,127 @@
+{
+  "2": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 0,
+    "min_total": 11,
+    "explicit": null
+  },
+  "3": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 0,
+    "min_total": 11,
+    "explicit": null
+  },
+  "4": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 0,
+    "min_total": 11,
+    "explicit": null
+  },
+  "5": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 0,
+    "min_total": 11,
+    "explicit": null
+  },
+  "6": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 0,
+    "min_total": 11,
+    "explicit": null
+  },
+  "7": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 33,
+    "min_total": 10,
+    "explicit": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        8
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    ]
+  },
+  "8": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 33,
+    "min_total": 10,
+    "explicit": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        5
+      ]
+    ]
+  },
+  "9": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 0,
+    "min_total": 11,
+    "explicit": null
+  },
+  "10": {
+    "normalized_A_B": 495,
+    "balanced": 0,
+    "sum_le10": 0,
+    "min_total": 11,
+    "explicit": null
+  }
+}
