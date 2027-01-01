@@ -1,0 +1,176 @@
+{
+  "track": "Track 8 - Wave 104 Gate v3.1 Hardening",
+  "verifier": "w104_hardened_verifier_v3_1.py",
+  "hygiene": {
+    "assert_count": 0,
+    "bare_except_count": 0,
+    "hardcoded_tmp_refs": 0,
+    "hardcoded_working_dir_refs": 0,
+    "clean_under_BO": true
+  },
+  "wave102_dual_mode_32_rows": {
+    "status": "PASS",
+    "code": "OK",
+    "mode": "dual",
+    "rows_verified": 32,
+    "unique_primes_verified": 1354,
+    "gcd_exact_verified": 32,
+    "fan_bounds_verified": 32,
+    "dual_parity_ok": true,
+    "summary_verified": {
+      "row_count": 32,
+      "unique_prime_count": 1354,
+      "total_valuation_count": 4962,
+      "min_prime": 5,
+      "max_prime": 594594001,
+      "width_2_count": 29,
+      "width_3_count": 3,
+      "min_margin": 1,
+      "max_margin": 162
+    }
+  },
+  "small_topk_fixture": {
+    "grid_shape": [
+      12,
+      14
+    ],
+    "n": 168,
+    "centers": [
+      5,
+      7
+    ],
+    "base_primes": [
+      11
+    ],
+    "candidate_pool_size": 20,
+    "K": 5,
+    "B_prefix": 121,
+    "B_universal": 122,
+    "prefix_gap": 1
+  },
+  "codex_50prime_witness": {
+    "L": 10004400,
+    "grid_shape": [
+      40,
+      50
+    ],
+    "n": 2000,
+    "K": 50,
+    "center_residues": [
+      2,
+      6,
+      8,
+      5
+    ],
+    "prefix_B": 1995,
+    "prefix_residual_sum": 273,
+    "alternative_residual_sum": 281,
+    "alternative_B_lower_bound": 2003
+  },
+  "topk_tests": {
+    "total": 11,
+    "passed": 11,
+    "all_ok": true,
+    "cases": [
+      {
+        "name": "pos_small_universal_exact",
+        "expected_rc": 0,
+        "actual_rc": 0,
+        "expected_code": "OK",
+        "actual_code": "OK",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "pos_small_ranked_prefix_exact",
+        "expected_rc": 0,
+        "actual_rc": 0,
+        "expected_code": "OK",
+        "actual_code": "OK",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "neg_missing_scope",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_TOPK_SCOPE_INVALID",
+        "actual_code": "W104_GATE_ERR_TOPK_SCOPE_INVALID",
+        "ok": true,
+        "message": "topk[0]: missing required explicit 'scope' field (must be one of ('UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL', 'RANKED_PREFIX_ONLY'))."
+      },
+      {
+        "name": "neg_invalid_scope",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_TOPK_SCOPE_INVALID",
+        "actual_code": "W104_GATE_ERR_TOPK_SCOPE_INVALID",
+        "ok": true,
+        "message": "topk[0]: invalid scope 'UNKNOWN_SCOPE' (must be one of ('UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL', 'RANKED_PREFIX_ONLY'))."
+      },
+      {
+        "name": "neg_prefix_claimed_universal_flag",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_PREFIX_SCOPE_INFLATION",
+        "actual_code": "W104_GATE_ERR_PREFIX_SCOPE_INFLATION",
+        "ok": true,
+        "message": "topk[0]: scope is RANKED_PREFIX_ONLY but claimed_is_universal is True."
+      },
+      {
+        "name": "neg_small_prefix_mislabeled_universal",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_PREFIX_SCOPE_INFLATION",
+        "actual_code": "W104_GATE_ERR_PREFIX_SCOPE_INFLATION",
+        "ok": true,
+        "message": "topk[0]: declared B_topK=121 equals RANKED_PREFIX bound 121, strictly below universal top-K bound 122."
+      },
+      {
+        "name": "neg_small_forged_B_topK",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_TOPK_MISMATCH",
+        "actual_code": "W104_GATE_ERR_TOPK_MISMATCH",
+        "ok": true,
+        "message": "topk[0]: declared B_topK=123 != recomputed universal B_topK=122."
+      },
+      {
+        "name": "neg_codex_50prime_universal_inflation",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_PREFIX_SCOPE_INFLATION",
+        "actual_code": "W104_GATE_ERR_PREFIX_SCOPE_INFLATION",
+        "ok": true,
+        "message": "topk[0]: alternative K-subset residual sum 281 > prefix residual sum 273; universal claim refuted."
+      },
+      {
+        "name": "pos_codex_50prime_honest_prefix_label",
+        "expected_rc": 0,
+        "actual_rc": 0,
+        "expected_code": "OK",
+        "actual_code": "OK",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "neg_codex_50prime_forged_alt_residual",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_TOPK_MISMATCH",
+        "actual_code": "W104_GATE_ERR_TOPK_MISMATCH",
+        "ok": true,
+        "message": "topk[0]: declared alternative_residual_sum=270 != recomputed 281."
+      },
+      {
+        "name": "neg_codex_50prime_short_alt_Q",
+        "expected_rc": 1,
+        "actual_rc": 1,
+        "expected_code": "W104_GATE_ERR_TOPK_INVALID_K",
+        "actual_code": "W104_GATE_ERR_TOPK_INVALID_K",
+        "ok": true,
+        "message": "topk[0]: alternative_Q length 49 != K=50."
+      }
+    ]
+  }
+}
