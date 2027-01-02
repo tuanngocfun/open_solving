@@ -1,0 +1,9 @@
+# Independent council: archive integrity, source completeness, provenance
+
+**Vote: RELEASE archive-integrity receipt only; HOLD production gate and broad merge.** Independent direct parsing of original ZIP, without importing the submitted gate, verified the three user-supplied pins, ZIP CRC, 47 unique UTF-8 members, exact JSON/TXT bijection to all 45 non-manifest members and their actual SHA-256 values. Zero duplicate JSON keys, traversal, symlinks, special member modes, executable mode bits, bytecode, BOM, CRLF, invalid UTF-8, or AST parse warnings. Python -B and -BO produce byte-identical independently generated receipts (council_manifest.py/json). 
+
+**Not ten physically present tracks:** the archive has nine track directories: 1 and 3–10, no track2. Track3's characteristic-zero recurrence builders explicitly raise NotImplementedError. Track7's cardinality verifier imports verify_mod36_cardinality1200 absent from ZIP and hardcodes /tmp/track7/tools and /tmp/track7/data. Optional track7 verify_residuals60k.cpp hardcodes the data path and calls mpz_probab_prime_p (not deterministic primality). These are real provenance/clean-room limitations, despite pin validity, and should be separately documented. 
+
+AST inventory shows 19 assert statements: track3_h3_char0.py (1), track4_census.py (6), verify_smooth_43_exclusion.py (12); zero bare except or immediately silent pass-only handlers. Assertions disappear under -O; successful -BO output does not establish enforcement. 
+
+Local shallow clone pinned at 86c9cfd00251509ea422f7da2655eb4b1c2336b9, author date 2027-01-02T16:18:00+07:00; branch review/waves48-63-audit-notes-20261227. Existing preflight report references base 8fe3586c3dde19ea56c2dbac2525bb12e5bdc358 and default b4437020f3761252f5f7538008176fa3496f2009. This read-only shallow checkout alone cannot establish live default or issue status; do not infer merge/closure. Keep previous accepted scopes separate from W107 candidate claims.

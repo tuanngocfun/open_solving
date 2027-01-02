@@ -1,0 +1,152 @@
+{
+  "original": {
+    "rc": 1,
+    "axiom_reports": 15,
+    "axioms": {
+      "W106Extensions.count_or_le": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W106Extensions.union_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W106Extensions.hitCount_lt_exists_miss": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W106Extensions.strict_sum_avoids": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W106Extensions.no_hit_of_any_false": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W106Extensions.primary_peel_step_on_unhit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W106Extensions.hitCount_le_scaled": [
+        "propext"
+      ],
+      "W106Extensions.sumHits_le_scaledSum": [
+        "propext"
+      ],
+      "W106Extensions.strict_density_avoids": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W107Extensions.iterated_peel_exists": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W107Extensions.unbalanced_u2_disc_identity": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W107Extensions.unbalanced_det_w1_identity": [
+        "propext",
+        "sorryAx"
+      ],
+      "W107Extensions.unbalanced_det_w1_at_one": [
+        "propext",
+        "sorryAx"
+      ],
+      "W107Extensions.det_nz_implies_zero_2x2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W107Extensions.hall_deg_ge_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "errors": [
+      "unsolved goals\nw e : Int\n\u22a2 w * w * (w + 1) * e - w * (w * (w + 1) * e) * e = w * w * (w + 1) * e - w * w * (w + 1) * e * e"
+    ]
+  },
+  "repaired": {
+    "rc": 0,
+    "axiom_reports": 15,
+    "axioms": {
+      "W106Extensions.count_or_le": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W106Extensions.union_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W106Extensions.hitCount_lt_exists_miss": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W106Extensions.strict_sum_avoids": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W106Extensions.no_hit_of_any_false": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W106Extensions.primary_peel_step_on_unhit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W106Extensions.hitCount_le_scaled": [
+        "propext"
+      ],
+      "W106Extensions.sumHits_le_scaledSum": [
+        "propext"
+      ],
+      "W106Extensions.strict_density_avoids": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W107Extensions.iterated_peel_exists": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "W107Extensions.unbalanced_u2_disc_identity": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W107Extensions.unbalanced_det_w1_identity": [
+        "propext"
+      ],
+      "W107Extensions.unbalanced_det_w1_at_one": [
+        "propext"
+      ],
+      "W107Extensions.det_nz_implies_zero_2x2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "W107Extensions.hall_deg_ge_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "errors": []
+  },
+  "unchanged_declarations": true,
+  "original_equals_prefix_plus_tail": true,
+  "sha256": {
+    "original": "f9e225e879e0396933d82b3d20e63d7346deba82bddd6c16ffb8ee24d2b93dcc",
+    "repaired": "878cbae7929ef152f9fe663c05c75d157f3bae83c2a991b1e30f3803bec7e028",
+    "prefix": "04040be87c3b1036766d033c63f8dff09fbfa0e7560458b5a7cfa9ae39d29b7d",
+    "tail": "e934ddbaf9d2e0ff104c23c5759d65a93af40f4c5b51d13d6fcfec77ddc0bf4c"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "detail": "uncovered extension '.log' for track6_mod36_cap60000/census.log (zero SKIPPED_* policy)",
+  "error_code": "uncovered_file_extension",
+  "exit_code": 14,
+  "schema": "w107_failclosed_gate_report_v2",
+  "status": "FAIL"
+}

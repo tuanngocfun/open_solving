@@ -1,0 +1,198 @@
+{
+  "clean_fixture": {
+    "pass": true,
+    "rc_B": 0,
+    "rc_BO": 0,
+    "gate_optimize_flag_B": 0,
+    "gate_optimize_flag_BO": 1,
+    "byte_identical_normalized": true,
+    "lean_status": "LEAN_TOOLCHAIN_ABSENT",
+    "manifest_entry_count": 5,
+    "zip_member_count": 7
+  },
+  "self_ast_hygiene_checked": 1,
+  "mutants_killed": 18,
+  "mutants_total": 18,
+  "mutants": [
+    {
+      "id": "M1",
+      "description": "Missing MANIFEST_SHA256.json",
+      "expected_rc": 11,
+      "actual_rc": 11,
+      "expected_error": "manifest_missing",
+      "actual_error": "manifest_missing",
+      "detail": "missing MANIFEST_SHA256.json",
+      "killed": true
+    },
+    {
+      "id": "M2",
+      "description": "Empty MANIFEST_SHA256.json ({}) with matching pin",
+      "expected_rc": 11,
+      "actual_rc": 11,
+      "expected_error": "manifest_empty",
+      "actual_error": "manifest_empty",
+      "detail": "MANIFEST_SHA256.json is empty object {}",
+      "killed": true
+    },
+    {
+      "id": "M3",
+      "description": "Duplicate JSON key in MANIFEST_SHA256.json",
+      "expected_rc": 12,
+      "actual_rc": 12,
+      "expected_error": "duplicate_json_key",
+      "actual_error": "duplicate_json_key",
+      "detail": "duplicate JSON key detected: 'README.md'",
+      "killed": true
+    },
+    {
+      "id": "M4",
+      "description": "Duplicate line in MANIFEST_SHA256.txt",
+      "expected_rc": 12,
+      "actual_rc": 12,
+      "expected_error": "duplicate_manifest_txt_entry",
+      "actual_error": "duplicate_manifest_txt_entry",
+      "detail": "duplicate entry 'README.md' at line 6 in MANIFEST_SHA256.txt",
+      "killed": true
+    },
+    {
+      "id": "M5",
+      "description": "Tampered file + recomputed manifest vs pinned SHA-256",
+      "expected_rc": 13,
+      "actual_rc": 13,
+      "expected_error": "external_pin_mismatch",
+      "actual_error": "external_pin_mismatch",
+      "detail": "MANIFEST_SHA256.json SHA-256 mismatch: actual=34211b95acb56839228d586a18153433f1534eb0733b789d5e1b9d3587e033ec pinned=28df89d46a47b51899bdcb76a955ed53777d1a663232f9e47ec3658dc0af5439",
+      "killed": true
+    },
+    {
+      "id": "M6",
+      "description": "Wrong file hash (manifest unchanged)",
+      "expected_rc": 14,
+      "actual_rc": 14,
+      "expected_error": "file_hash_mismatch",
+      "actual_error": "file_hash_mismatch",
+      "detail": "SHA-256 mismatch for README.md: actual=e07985e0587f3f25bb5975fe86bd9e79c1bc8fd2d9306629d999a7c3c0f2d581 expected=08369762944d54b01ae6f5fcf084eaf7f7fa17b3f2c4a92be2fa890fd175f0b2",
+      "killed": true
+    },
+    {
+      "id": "M7",
+      "description": "Unmanifested extra file on disk (zero SKIPPED_*)",
+      "expected_rc": 14,
+      "actual_rc": 14,
+      "expected_error": "unmanifested_file",
+      "actual_error": "unmanifested_file",
+      "detail": "unmanifested file(s) found on disk: ['extra_sneaky.py']",
+      "killed": true
+    },
+    {
+      "id": "M8",
+      "description": "Symlink inside --pkg-dir",
+      "expected_rc": 15,
+      "actual_rc": 15,
+      "expected_error": "symlink_detected",
+      "actual_error": "symlink_detected",
+      "detail": "symlink file detected: evil_link.py",
+      "killed": true
+    },
+    {
+      "id": "M9",
+      "description": "Duplicate ZIP member name",
+      "expected_rc": 16,
+      "actual_rc": 16,
+      "expected_error": "zip_duplicate_member",
+      "actual_error": "zip_duplicate_member",
+      "detail": "duplicate ZIP member: 'README.md'",
+      "killed": true
+    },
+    {
+      "id": "M10",
+      "description": "ZIP path traversal (../escape.txt)",
+      "expected_rc": 16,
+      "actual_rc": 16,
+      "expected_error": "zip_invalid_path",
+      "actual_error": "zip_invalid_path",
+      "detail": "invalid or traversal path component in '../escape.txt' (/tmp/w107_M10_37y2t4i9/traversal.zip)",
+      "killed": true
+    },
+    {
+      "id": "M11",
+      "description": "ZIP __pycache__/*.pyc + symlink member",
+      "expected_rc": 16,
+      "actual_rc": 16,
+      "expected_error": "zip_forbidden_member",
+      "actual_error": "zip_forbidden_member",
+      "detail": "forbidden path component in ZIP: '__pycache__/verify_sample.cpython-311.pyc'",
+      "killed": true
+    },
+    {
+      "id": "M12",
+      "description": "Python AST hygiene: forbidden assert statement",
+      "expected_rc": 17,
+      "actual_rc": 17,
+      "expected_error": "ast_assert_forbidden",
+      "actual_error": "ast_assert_forbidden",
+      "detail": "forbidden assert statement in helper_bad.py:line=2",
+      "killed": true
+    },
+    {
+      "id": "M13",
+      "description": "Strict JSON int violation: bool true as int",
+      "expected_rc": 18,
+      "actual_rc": 18,
+      "expected_error": "strict_int_type_violation",
+      "actual_error": "strict_int_type_violation",
+      "detail": "certificate cert_sample.json field 'witness_count' must be strict int (not bool): True",
+      "killed": true
+    },
+    {
+      "id": "M14",
+      "description": "Strict JSON int violation: float exponent 6e1 (council_gate.md)",
+      "expected_rc": 18,
+      "actual_rc": 18,
+      "expected_error": "strict_int_type_violation",
+      "actual_error": "strict_int_type_violation",
+      "detail": "certificate cert_sample.json field 'anchor_count' must be strict int (not float): 60.0",
+      "killed": true
+    },
+    {
+      "id": "M15",
+      "description": "C++ -O3 -std=c++17 -Wall -Wextra -Werror compile failure",
+      "expected_rc": 19,
+      "actual_rc": 19,
+      "expected_error": "cpp_compile_failed",
+      "actual_error": "cpp_compile_failed",
+      "detail": "subprocess cpp_compile:verify_native.cpp exited with code 1: /tmp/w107_M15_6wb43xne/pkg/verify_native.cpp: In function \u2018int main()\u2019: /tmp/w107_M15_6wb43xne/pkg/verify_native.cpp:6:9: error: unused variable \u2018unused_var\u2019 [-Werror=unused-variable]     6 |     int unused_var = 42;       |         ^~~~~~~~~~ cc1plus: all warnings being treated as errors",
+      "killed": true
+    },
+    {
+      "id": "M16",
+      "description": "Child subprocess timeout (--timeout 1)",
+      "expected_rc": 21,
+      "actual_rc": 21,
+      "expected_error": "child_timeout",
+      "actual_error": "child_timeout",
+      "detail": "subprocess py:verify_sample.py:-B timed out after 1s",
+      "killed": true
+    },
+    {
+      "id": "M17",
+      "description": "Forged child JSON {\"status\":\"PASS\"} missing witness fields",
+      "expected_rc": 23,
+      "actual_rc": 23,
+      "expected_error": "forged_child_json_missing_fields",
+      "actual_error": "forged_child_json_missing_fields",
+      "detail": "child verify_sample.py:-B JSON missing required semantic witness fields: ['schema', 'verifier_kind', 'optimize_flag', 'witness_count', 'exact_rational', 'computed_sha256', 'proof_scope', 'strict_types_verified']",
+      "killed": true
+    },
+    {
+      "id": "M18",
+      "description": "--require-lean graceful fail-closed when lean binary absent",
+      "expected_rc": 24,
+      "actual_rc": 24,
+      "expected_error": "lean_toolchain_absent",
+      "actual_error": "lean_toolchain_absent",
+      "detail": "--require-lean was specified, but local lean binary is not installed",
+      "killed": true
+    }
+  ]
+}

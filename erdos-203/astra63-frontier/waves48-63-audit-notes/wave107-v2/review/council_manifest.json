@@ -1,0 +1,58 @@
+{
+  "bytes": 493079,
+  "pins_ok": true,
+  "pins": {
+    "ZIP": "4df7631ca7aa0845f7337e7768ff70f4ad539d6b1c0ccc7d6f0cadf27e2f1d98",
+    "MANIFEST_SHA256.json": "1f36c5a8a1861cf5d2b8acb9b9cc1a0cd8232d7c08db0da057c2fb61622afc9c",
+    "MANIFEST_SHA256.txt": "dedd571ffb32299d5269520cb4d744311951e857b2936a12f4762745e59e16b4"
+  },
+  "members": 47,
+  "hashes": 45,
+  "tracks": [
+    "track10_gate_v2",
+    "track1_h3_all48",
+    "track3_h3_char0",
+    "track4_h3_unbalanced",
+    "track5_h3_hall_interior",
+    "track6_mod36_cap60000",
+    "track7_cardinality1506",
+    "track8_census_100k",
+    "track9_lean4"
+  ],
+  "bad_paths": [],
+  "symlinks": [],
+  "special_members": [],
+  "executable_bits": [],
+  "bytecode": [],
+  "json_duplicates": [],
+  "ast_results": {
+    "track10_gate_v2/run_w107_failclosed_gate.py": {},
+    "track10_gate_v2/test_w107_gate_mutants.py": {},
+    "track3_h3_char0/track3_h3_char0.py": {
+      "assert": 1
+    },
+    "track3_h3_char0/track3_h3_char0_prover_template.py": {},
+    "track4_h3_unbalanced/track4_census.py": {
+      "assert": 6
+    },
+    "track6_mod36_cap60000/optimize_fast.py": {},
+    "track6_mod36_cap60000/screen_smooth_47.py": {},
+    "track6_mod36_cap60000/screen_smooth_53.py": {},
+    "track6_mod36_cap60000/solve_lp_60k.py": {},
+    "track6_mod36_cap60000/verify_mod36_cap60000.py": {},
+    "track6_mod36_cap60000/verify_mod36_order35000.py": {},
+    "track6_mod36_cap60000/verify_mod36_smooth53.py": {},
+    "track6_mod36_cap60000/verify_smooth_43_exclusion.py": {
+      "assert": 12
+    },
+    "track7_cardinality1506/sweep_60k.py": {},
+    "track7_cardinality1506/verify_mod36_cardinality1506.py": {}
+  },
+  "ast_totals": {
+    "assert": 19
+  },
+  "warnings": [],
+  "bom": [],
+  "crlf": [],
+  "invalid_utf8": []
+}
