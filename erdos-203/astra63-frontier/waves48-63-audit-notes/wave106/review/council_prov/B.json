@@ -1,0 +1,1 @@
+{"actual_child_optimize": [0, 1, 2], "negative": {"bad_text": "MANIFEST_PIN", "empty_json": "MANIFEST_PIN", "extra": "FILE_HASH_OR_SET", "missing_json": "MANIFEST_MISSING", "missing_source": "FILE_HASH_OR_SET", "missing_txt": "MANIFEST_MISSING", "symlink": "SYMLINK", "tamper_claim": "FILE_HASH_OR_SET"}, "positive": 24}

@@ -1,0 +1,146 @@
+{
+  "candidate_head": "917b5fc3f89fa7e310a70389b9968a7c980f1ccf",
+  "manifest_bijection": true,
+  "manifest_count": 24,
+  "prior_manifest": {},
+  "python_actual_ast": {
+    "run_w106_cleanroom_check.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track1_mod36_pivot/w106_transverse_pivot_and_anchors.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track2_h3_balanced/w106_h3_balanced_resultant.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track4_h3_moments/h3_large_c.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track4_h3_moments/h3_mixed.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track4_h3_moments/h3_mixed_large.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track4_h3_moments/w106_h3_symbolic_det_check.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track5_h3_reciprocal_bridge/w106_h3_reciprocal_countermodel.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track6_multi_pivot/w106_multi_pivot_23_239.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track7_census35000/w106_census_density_audit.py": {
+      "assert": 0,
+      "bare_except": 0
+    },
+    "track9_redteam/w106_order_gate_int_guard_test.py": {
+      "assert": 0,
+      "bare_except": 0
+    }
+  },
+  "runner_omitted_programs": [
+    "track3_h3_singletons/h3_fast.cpp",
+    "track3_h3_singletons/h3_slope_probe.cpp",
+    "track3_h3_singletons/h3_verify_ext.cpp",
+    "track4_h3_moments/h3_large_c.py",
+    "track4_h3_moments/h3_mixed.py",
+    "track4_h3_moments/h3_mixed_large.py",
+    "track8_lean4/W106CRTAndH3Extensions.lean"
+  ],
+  "tests": {
+    "-B": {
+      "exit": 0,
+      "result": {
+        "manifest": {
+          "status": "SKIPPED_PRE_MANIFEST"
+        },
+        "python_files_audited": 8,
+        "results": {
+          "track1_mod36_pivot/w106_transverse_pivot_and_anchors.py": {
+            "child_opt": 0
+          },
+          "track2_h3_balanced/w106_h3_balanced_resultant.py": {
+            "child_opt": 0
+          },
+          "track4_h3_moments/w106_h3_symbolic_det_check.py": {
+            "child_opt": 0
+          },
+          "track5_h3_reciprocal_bridge/w106_h3_reciprocal_countermodel.py": {
+            "child_opt": 0
+          },
+          "track6_multi_pivot/w106_multi_pivot_23_239.py": {
+            "child_opt": 0
+          },
+          "track7_census35000/w106_census_density_audit.py": {
+            "child_opt": 0
+          },
+          "track9_redteam/w106_order_gate_int_guard_test.py": {
+            "child_opt": 0
+          }
+        },
+        "scripts_passed": 7,
+        "status": "ALL_PASS"
+      }
+    },
+    "-BO": {
+      "exit": 0,
+      "result": {
+        "manifest": {
+          "status": "SKIPPED_PRE_MANIFEST"
+        },
+        "python_files_audited": 8,
+        "results": {
+          "track1_mod36_pivot/w106_transverse_pivot_and_anchors.py": {
+            "child_opt": 0
+          },
+          "track2_h3_balanced/w106_h3_balanced_resultant.py": {
+            "child_opt": 0
+          },
+          "track4_h3_moments/w106_h3_symbolic_det_check.py": {
+            "child_opt": 0
+          },
+          "track5_h3_reciprocal_bridge/w106_h3_reciprocal_countermodel.py": {
+            "child_opt": 0
+          },
+          "track6_multi_pivot/w106_multi_pivot_23_239.py": {
+            "child_opt": 0
+          },
+          "track7_census35000/w106_census_density_audit.py": {
+            "child_opt": 0
+          },
+          "track9_redteam/w106_order_gate_int_guard_test.py": {
+            "child_opt": 0
+          }
+        },
+        "scripts_passed": 7,
+        "status": "ALL_PASS"
+      }
+    },
+    "empty_manifest": {
+      "status": "PASS",
+      "verified_files": 0
+    },
+    "missing_manifest": {
+      "status": "SKIPPED_PRE_MANIFEST"
+    },
+    "wrong_txt_ignored": {
+      "status": "PASS",
+      "verified_files": 0
+    }
+  },
+  "zip_distinct": 26,
+  "zip_hash": "8dc15c7f7ed26a5d503f50d940f99e2c65981f21c798e66b282a752dafdf2670",
+  "zip_member_byte_matches": true,
+  "zip_member_count": 26
+}

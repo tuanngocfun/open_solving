@@ -1,0 +1,221 @@
+{
+  "cli_cases": [
+    {
+      "code": null,
+      "exit": 0,
+      "field": null,
+      "module": "stock_order_gate.py",
+      "status": "PASS"
+    },
+    {
+      "code": null,
+      "exit": 0,
+      "field": null,
+      "module": "exact_order_gate.py",
+      "status": "PASS"
+    },
+    {
+      "code": null,
+      "exit": 0,
+      "field": "M",
+      "module": "stock_order_gate.py",
+      "status": "PASS"
+    },
+    {
+      "code": "ORDER_GATE_REPORT",
+      "exit": 1,
+      "field": "M",
+      "module": "exact_order_gate.py",
+      "status": "FAIL"
+    },
+    {
+      "code": null,
+      "exit": 0,
+      "field": "groups",
+      "module": "stock_order_gate.py",
+      "status": "PASS"
+    },
+    {
+      "code": "ORDER_GATE_REPORT",
+      "exit": 1,
+      "field": "groups",
+      "module": "exact_order_gate.py",
+      "status": "FAIL"
+    },
+    {
+      "code": null,
+      "exit": 0,
+      "field": "center_states",
+      "module": "stock_order_gate.py",
+      "status": "PASS"
+    },
+    {
+      "code": "ORDER_GATE_REPORT",
+      "exit": 1,
+      "field": "center_states",
+      "module": "exact_order_gate.py",
+      "status": "FAIL"
+    },
+    {
+      "code": null,
+      "exit": 0,
+      "field": "worst_U_size",
+      "module": "stock_order_gate.py",
+      "status": "PASS"
+    },
+    {
+      "code": "ORDER_GATE_REPORT",
+      "exit": 1,
+      "field": "worst_U_size",
+      "module": "exact_order_gate.py",
+      "status": "FAIL"
+    }
+  ],
+  "contract_cases": [
+    {
+      "field": "M",
+      "mutation": "float",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "PASS"
+    },
+    {
+      "field": "M",
+      "mutation": "string",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "M",
+      "mutation": "bool",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "M",
+      "mutation": "wrong",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "M",
+      "mutation": "null",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "M",
+      "mutation": "missing",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "groups",
+      "mutation": "float",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "PASS"
+    },
+    {
+      "field": "groups",
+      "mutation": "string",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "groups",
+      "mutation": "bool",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "groups",
+      "mutation": "wrong",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "groups",
+      "mutation": "null",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "groups",
+      "mutation": "missing",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "center_states",
+      "mutation": "float",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "PASS"
+    },
+    {
+      "field": "center_states",
+      "mutation": "string",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "center_states",
+      "mutation": "bool",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "center_states",
+      "mutation": "wrong",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "center_states",
+      "mutation": "null",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "center_states",
+      "mutation": "missing",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "worst_U_size",
+      "mutation": "float",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "PASS"
+    },
+    {
+      "field": "worst_U_size",
+      "mutation": "string",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "worst_U_size",
+      "mutation": "bool",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "worst_U_size",
+      "mutation": "wrong",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "worst_U_size",
+      "mutation": "null",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    },
+    {
+      "field": "worst_U_size",
+      "mutation": "missing",
+      "patched": "ORDER_GATE_REPORT",
+      "stock": "ORDER_GATE_REPORT"
+    }
+  ],
+  "status": "PASS"
+}

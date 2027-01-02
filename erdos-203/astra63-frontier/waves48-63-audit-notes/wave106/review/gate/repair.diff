@@ -1,0 +1,14 @@
+--- /tmp/w106/review/gate/stock_order_gate.py	2027-01-02 11:46:51.680370386 +0700
++++ /tmp/w106/review/gate/exact_order_gate.py	2027-01-02 11:46:51.778131835 +0700
+@@ -164,8 +164,9 @@
+             fail("REPORT","density reproduction mismatched")
+         if type(r.get("population")) is not int or r["population"]!=verified_count:
+             fail("REPORT","density population differs from independently verified reference")
+-        if (r.get("M")!=60 or r.get("groups")!=308 or r.get("center_states")!=5005 or
+-                r.get("worst_U_size")!=1700 or r.get("bound")!="3761064367820154163/3337904208038400000" or
++        if (any(type(r.get(k)) is not int or r[k] != v for k, v in
++                (("M", 60), ("groups", 308), ("center_states", 5005), ("worst_U_size", 1700))) or
++                r.get("bound")!="3761064367820154163/3337904208038400000" or
+                 r.get("strict_excluded") is not False):
+             fail("REPORT","density claimed reference fields mismatch W105")
+     else:
