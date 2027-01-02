@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/w107v2/input/track7_cardinality1506/verify_mod36_cardinality1506.py", line 14, in <module>
+    from verify_mod36_cardinality1200 import SCALE, ceil_weight, inflation_factors, pick, self_test, worst
+ModuleNotFoundError: No module named 'verify_mod36_cardinality1200'

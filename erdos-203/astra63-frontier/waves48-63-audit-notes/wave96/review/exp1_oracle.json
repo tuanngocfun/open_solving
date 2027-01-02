@@ -1,0 +1,119 @@
+{
+  "prime_membership_comparisons": 42496,
+  "prime_predicate_comparisons": 10000,
+  "exact_gcd_and_bit_lengths": 512,
+  "cli": {
+    "full_L12": {
+      "bases": [
+        2,
+        3
+      ],
+      "errors": [],
+      "full_gcd_checked": true,
+      "gcd_bit_length": 9,
+      "period": 12,
+      "status": "PASS",
+      "verified_prime_count": 3,
+      "verified_primes": [
+        5,
+        7,
+        13
+      ]
+    },
+    "partial_L12": {
+      "bases": [
+        2,
+        3
+      ],
+      "errors": [],
+      "full_gcd_checked": true,
+      "gcd_bit_length": 9,
+      "period": 12,
+      "status": "PASS",
+      "verified_prime_count": 1,
+      "verified_primes": [
+        5
+      ]
+    },
+    "empty_L12": {
+      "bases": [
+        2,
+        3
+      ],
+      "errors": [],
+      "full_gcd_checked": true,
+      "gcd_bit_length": 9,
+      "period": 12,
+      "status": "PASS",
+      "verified_prime_count": 0,
+      "verified_primes": []
+    },
+    "wrong_L12": {
+      "errors": [
+        "prime_does_not_divide_gcd:11"
+      ],
+      "status": "FAIL"
+    },
+    "composite_L12": {
+      "errors": [
+        "composite_modulus_rejected:455"
+      ],
+      "status": "FAIL"
+    },
+    "duplicate_L12": {
+      "errors": [
+        "duplicate_prime:5"
+      ],
+      "status": "FAIL"
+    },
+    "L2000": {
+      "bases": [
+        2,
+        3
+      ],
+      "errors": [],
+      "full_gcd_checked": true,
+      "gcd_bit_length": 46,
+      "period": 2000,
+      "status": "PASS",
+      "verified_prime_count": 1,
+      "verified_primes": [
+        5
+      ]
+    },
+    "L2001": {
+      "bases": [
+        2,
+        3
+      ],
+      "errors": [],
+      "full_gcd_checked": false,
+      "gcd_bit_length": null,
+      "period": 2001,
+      "status": "PASS",
+      "verified_prime_count": 0,
+      "verified_primes": []
+    },
+    "L100000": {
+      "bases": [
+        2,
+        3
+      ],
+      "errors": [],
+      "full_gcd_checked": false,
+      "gcd_bit_length": null,
+      "period": 100000,
+      "status": "PASS",
+      "verified_prime_count": 1,
+      "verified_primes": [
+        5
+      ]
+    },
+    "L100001": {
+      "errors": [
+        "invalid_period"
+      ],
+      "status": "FAIL"
+    }
+  }
+}

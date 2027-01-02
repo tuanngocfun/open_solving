@@ -1,0 +1,38 @@
+{
+  "mandatory_pairs": [
+    [
+      -4,
+      -3,
+      "D",
+      -1
+    ],
+    [
+      -4,
+      -2,
+      "C",
+      -6
+    ],
+    [
+      -3,
+      -3,
+      "C",
+      -6
+    ],
+    [
+      -3,
+      -2,
+      "D",
+      -1
+    ]
+  ],
+  "row_signs": [
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "all_coefficients_cancel": true,
+  "unit_rhs": -1,
+  "tested_prime_power_integer_covers": 60,
+  "scope": "fixed singleton projections, every q>=17, all r>=1"
+}

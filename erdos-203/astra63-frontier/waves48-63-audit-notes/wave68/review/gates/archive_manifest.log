@@ -1,0 +1,7 @@
+STATIC_ARCHIVE_INTEGRITY 22 unique exact checksums
+REJECT duplicate duplicate manifest path
+REJECT missing missing or symlinked manifest
+REJECT omission manifest count or membership mismatch
+REJECT extra_file manifest count or membership mismatch
+MUTATIONS 4/4 rejected
+NOT_A_MATHEMATICAL_RELEASE_GATE

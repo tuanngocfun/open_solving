@@ -1,0 +1,16 @@
+PARTIAL (55440, 19, 16, '53729/55440', '57811/55440')
+PARTIAL (65520, 19, 15, '60787/65520', '62633/65520')
+PARTIAL (65520, 22, 18, '125789/131040', '65423/65520')
+PARTIAL (65520, 23, 19, '126829/131040', '7327/7280')
+COMPLETE_GCD 55440 489 55 281857/266112 21493/18480 1.1630411255411255
+FACTORS {"5": 2, "7": 2, "11": 2, "13": 1, "17": 1, "19": 1, "23": 1, "29": 1, "31": 1, "37": 1, "41": 1, "43": 1, "61": 1, "67": 1, "71": 1, "73": 1, "89": 1, "97": 1, "113": 1, "127": 1, "181": 1, "199": 1, "211": 1, "241": 1, "281": 1, "331": 1, "337": 1, "397": 1, "421": 1, "463": 1, "577": 1, "617": 1, "631": 1, "661": 1, "673": 1, "881": 1, "991": 1, "1009": 1, "1321": 1, "2017": 1, "2311": 1, "2521": 1, "2971": 1, "3169": 1, "3361": 1, "3697": 1, "4621": 1, "5281": 1, "7393": 1, "9241": 1, "13441": 1, "18481": 1, "55441": 1, "110881": 1, "332641": 1}
+COMPLETE_GCD 65520 506 56 230569/224640 4519/4095 1.1035409035409036
+FACTORS {"5": 2, "7": 2, "11": 1, "13": 2, "17": 1, "19": 1, "29": 1, "31": 1, "37": 1, "41": 1, "43": 1, "53": 1, "61": 1, "71": 1, "73": 1, "79": 1, "97": 1, "113": 1, "127": 1, "131": 1, "157": 1, "181": 1, "211": 1, "241": 1, "281": 1, "313": 1, "337": 1, "421": 1, "521": 1, "547": 1, "577": 1, "631": 1, "673": 1, "911": 1, "937": 1, "1009": 1, "1093": 1, "1171": 1, "1249": 1, "1873": 1, "2017": 1, "2341": 1, "2521": 1, "2731": 1, "3121": 1, "3361": 1, "6553": 1, "8191": 1, "8737": 1, "13441": 1, "16381": 1, "21841": 1, "24571": 1, "26209": 1, "65521": 1, "131041": 1}
+CAPELLI_POLYNOMIAL_ORACLE 1001 PASS
+MUTATION odd negative branch source_killed False independent_detected True
+MUTATION Sophie Germain branch source_killed False independent_detected True
+MUTATION omitted contributing prime source_killed True independent_detected True
+MUTATION mislabel partial as closed source_killed False independent_detected True
+MUTATION conflate weights source_killed True independent_detected True
+CALLER_OMISSION_PARTIAL_ONLY PASS
+ORDER_HELPER_NONUNIT known limitation: returns positive order for nonunit instead of rejecting

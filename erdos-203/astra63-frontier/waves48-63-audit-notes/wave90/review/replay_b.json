@@ -1,0 +1,678 @@
+{
+  "status": "PASS",
+  "count": 15,
+  "local_laws": {
+    "hits": 3812,
+    "misses": 41,
+    "maxsize": null,
+    "currsize": 41
+  },
+  "rows": [
+    {
+      "L": 10319760,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "da64f8b8527aac081496a93991a1e8e0a6badc202fb2500c48ae7dc2539d9c84",
+      "known_count": 45,
+      "residual_factors": [],
+      "known_bound": "17071001/30959280",
+      "tail": "0",
+      "bound": "17071001/30959280",
+      "margin": "13888279/30959280",
+      "moduli": [
+        3,
+        4,
+        5
+      ],
+      "ks": [
+        2,
+        1,
+        4
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7,
+          37
+        ],
+        [
+          5
+        ],
+        [
+          11,
+          2971,
+          156361,
+          2814481
+        ]
+      ]
+    },
+    {
+      "L": 10335600,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "9969a4b0896c945f130e5eed33121462ff92bea812b51f57efcb3ed4aace124b",
+      "known_count": 127,
+      "residual_factors": [],
+      "known_bound": "130493137/186040800",
+      "tail": "0",
+      "bound": "130493137/186040800",
+      "margin": "55547663/186040800",
+      "moduli": [
+        3,
+        4,
+        5
+      ],
+      "ks": [
+        1,
+        1,
+        2
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          11,
+          271
+        ]
+      ]
+    },
+    {
+      "L": 10367280,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "988ed3c05d98e65c365d3fc4161f5bcbf7df1c1ff8877f7c2753f2651167f5a9",
+      "known_count": 152,
+      "residual_factors": [
+        [
+          48133801,
+          370260,
+          1
+        ],
+        [
+          38877301,
+          2591820,
+          1
+        ]
+      ],
+      "known_bound": "2985977/3659040",
+      "tail": "2/129591",
+      "bound": "4614779/5654880",
+      "margin": "1040101/5654880",
+      "moduli": [
+        3,
+        4,
+        5
+      ],
+      "ks": [
+        1,
+        1,
+        3
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          11,
+          211,
+          2971
+        ]
+      ]
+    },
+    {
+      "L": 10383120,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "3ab41d2c69fed5ee129d62ee7e98dc7df7c14118ece9b58ba54ac7b975a71268",
+      "known_count": 122,
+      "residual_factors": [],
+      "known_bound": "21858503/31149360",
+      "tail": "0",
+      "bound": "21858503/31149360",
+      "margin": "9290857/31149360",
+      "moduli": [
+        3,
+        4,
+        5
+      ],
+      "ks": [
+        1,
+        1,
+        3
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          11,
+          271,
+          2971
+        ]
+      ]
+    },
+    {
+      "L": 10398960,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "040c8843b493287db4a34d896043beecea2bc81239e2bd9a15a323856a21180e",
+      "known_count": 85,
+      "residual_factors": [],
+      "known_bound": "376775/567216",
+      "tail": "0",
+      "bound": "376775/567216",
+      "margin": "190441/567216",
+      "moduli": [
+        3,
+        4,
+        5
+      ],
+      "ks": [
+        1,
+        1,
+        4
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          11,
+          2971,
+          8581,
+          18181
+        ]
+      ]
+    },
+    {
+      "L": 10417680,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "10c3a6b7ba21ef37b8659a5af495daa8143f25673c5ea3d707c12e57b9033297",
+      "known_count": 119,
+      "residual_factors": [
+        [
+          36461881,
+          651105,
+          1
+        ]
+      ],
+      "known_bound": "45176471/62506080",
+      "tail": "1/86814",
+      "bound": "45177191/62506080",
+      "margin": "17328889/62506080",
+      "moduli": [
+        3,
+        4,
+        5
+      ],
+      "ks": [
+        1,
+        1,
+        4
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          11,
+          211,
+          271,
+          3181
+        ]
+      ]
+    },
+    {
+      "L": 10422720,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "69866b442a7d7acccac8c43b267a26d338c0d5b285d7dd0e93ed443a508c69bc",
+      "known_count": 130,
+      "residual_factors": [],
+      "known_bound": "54785893/62536320",
+      "tail": "0",
+      "bound": "54785893/62536320",
+      "margin": "7750427/62536320",
+      "moduli": [
+        3,
+        4
+      ],
+      "ks": [
+        1,
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10432800,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "662ba0dbeae28bef5d4332d3d5d90f4ef0f4346aba5eca40c65ea492bf344cf4",
+      "known_count": 145,
+      "residual_factors": [
+        [
+          37384201,
+          217350,
+          1
+        ],
+        [
+          62596801,
+          1738800,
+          1
+        ]
+      ],
+      "known_bound": "55244209/62596800",
+      "tail": "1/96600",
+      "bound": "55244857/62596800",
+      "margin": "7351943/62596800",
+      "moduli": [
+        3,
+        4
+      ],
+      "ks": [
+        1,
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10450440,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "c0cd012a971907b43d82c5165f41bfc1394cc73ce3efd61956adbd16d78972c7",
+      "known_count": 140,
+      "residual_factors": [],
+      "known_bound": "142924/145145",
+      "tail": "0",
+      "bound": "142924/145145",
+      "margin": "2221/145145",
+      "moduli": [
+        4
+      ],
+      "ks": [
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10478160,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "afcb40d5aee5ead91611f81ed9f60cec5656d42e8b989735f727cee9eed72cce",
+      "known_count": 151,
+      "residual_factors": [],
+      "known_bound": "57173591/62868960",
+      "tail": "0",
+      "bound": "57173591/62868960",
+      "margin": "5695369/62868960",
+      "moduli": [
+        3,
+        4
+      ],
+      "ks": [
+        1,
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10483200,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "272e1267af4a58175bc33851bc480d5da625b70429e13b72209155828c659dae",
+      "known_count": 136,
+      "residual_factors": [],
+      "known_bound": "1956427/1965600",
+      "tail": "0",
+      "bound": "1956427/1965600",
+      "margin": "9173/1965600",
+      "moduli": [
+        4
+      ],
+      "ks": [
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10501920,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "d6dacf8339e9dec3d14928056370d7edb767f5fcac00d0b966214998221ca940",
+      "known_count": 154,
+      "residual_factors": [
+        [
+          63011521,
+          3500640,
+          1
+        ]
+      ],
+      "known_bound": "31345529/31505760",
+      "tail": "1/2625480",
+      "bound": "31345541/31505760",
+      "margin": "160219/31505760",
+      "moduli": [
+        4
+      ],
+      "ks": [
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10548720,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "111b08456b1a1e0ba11561c492338840cf8e8e9e2af6faa634d9b654b143ce79",
+      "known_count": 138,
+      "residual_factors": [
+        [
+          28129921,
+          3516240,
+          1
+        ]
+      ],
+      "known_bound": "2062513/2344160",
+      "tail": "1/1758120",
+      "bound": "6187543/7032480",
+      "margin": "844937/7032480",
+      "moduli": [
+        3,
+        4
+      ],
+      "ks": [
+        1,
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10589040,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "83193650c4a95adb3703f18e1b13da437ab029a035db9c1427f6e7596592bee0",
+      "known_count": 83,
+      "residual_factors": [],
+      "known_bound": "15558149/15883560",
+      "tail": "0",
+      "bound": "15558149/15883560",
+      "margin": "325411/15883560",
+      "moduli": [
+        4
+      ],
+      "ks": [
+        1
+      ],
+      "dirs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "L": 10614240,
+      "status": "PASS",
+      "direct_modular": true,
+      "gcd_sha256": "cb4e3274e11c746b6989ffc9da7b57b508c89961620f3e4a9110655e15b58c66",
+      "known_count": 133,
+      "residual_factors": [
+        [
+          55194049,
+          707616,
+          1
+        ],
+        [
+          42456961,
+          10614240,
+          1
+        ]
+      ],
+      "known_bound": "47319361/63685440",
+      "tail": "1/265356",
+      "bound": "6759943/9097920",
+      "margin": "2337977/9097920",
+      "moduli": [
+        3,
+        4,
+        5
+      ],
+      "ks": [
+        1,
+        1,
+        4
+      ],
+      "dirs": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          11,
+          211,
+          271,
+          811
+        ]
+      ]
+    }
+  ]
+}

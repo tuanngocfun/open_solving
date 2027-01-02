@@ -1,0 +1,13 @@
+{
+  "cpp_rup_checked": true,
+  "cpp_rup_invalid": 0,
+  "invalid_models": 0,
+  "module": "w100_cdcl_rup_solver.py",
+  "oracle_sat": 629,
+  "oracle_unsat": 571,
+  "py_cpp_mismatches": 0,
+  "py_rup_invalid": 0,
+  "status": "PASS",
+  "total_formulas": 1200,
+  "wrong_classification": 0
+}

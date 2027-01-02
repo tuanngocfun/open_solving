@@ -1,0 +1,6 @@
+(13, 2, 4, 11, 7, 6): covers=6, orbits={6: 1}, dual=(13, 12, 6, 11, 9, 6), exact partner image=False
+(17, 9, 6, 11, 9, 6): covers=120, orbits={16: 5, 8: 5}, dual=(17, 9, 8, 11, 11, 6), exact partner image=True
+(17, 9, 8, 11, 11, 6): covers=120, orbits={8: 5, 16: 5}, dual=(17, 9, 6, 11, 9, 6), exact partner image=True
+(19, 10, 8, 11, 9, 8): covers=153, orbits={18: 6, 9: 5}, dual=(19, 10, 10, 11, 11, 8), exact partner image=True
+(19, 10, 10, 11, 11, 8): covers=153, orbits={18: 6, 9: 5}, dual=(19, 10, 8, 11, 9, 8), exact partner image=True
+DIRECT CHECK PASS: 552/552 covers; 49038 grid incidences; no v2=0; all four paired sets exactly equal

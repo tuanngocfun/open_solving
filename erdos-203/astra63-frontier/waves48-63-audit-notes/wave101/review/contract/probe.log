@@ -1,0 +1,12 @@
+picks 20
+omitted 10004400 [20008801, 1] claimed bits 916 892 recomputed 950 797 153
+false bound 10006920 {'H': 1447, 'B_direct': 1186, 'min_cost_dp': 261, 'n': 1200, 'margin': 14}
+{
+  "status": "PASS",
+  "join_json_sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+  "periods_verified": 397,
+  "distinct_primes_verified": 8425,
+  "max_prime_global": 87433271521,
+  "fan_bounds_recomputed_python": 20,
+  "elapsed_s": 62.839
+}

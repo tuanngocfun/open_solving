@@ -1,0 +1,85 @@
+{
+  "wave": 70,
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": {
+    "name": "erdos-203-binomial-hybrids",
+    "head": "b4437020f3761252f5f7538008176fa3496f2009",
+    "untouched": true
+  },
+  "pr2": {
+    "branch": "review/waves48-63-audit-notes-20261227",
+    "base_head": "f30978b1f9d38642500732a24e9c713772959b30",
+    "commits": 99
+  },
+  "pr2_verdict": "HOLD",
+  "issues_status": {
+    "issue_3": "OPEN",
+    "issue_4": "OPEN"
+  },
+  "erdos_203_status": "OPEN",
+  "no_private_queue_published": true,
+  "h3_511_covector_classes": 431,
+  "d1_exact_stripped_p_cutoff": 5000000,
+  "d1_worst_exact_1_over_ep_charge": "796123552721/1000000000000",
+  "s18_public_in95_completed": "187/187",
+  "s18_cumulative_verified": "197/875",
+  "s18_cumulative_breakdown": "187/187 public in95 + 10/688 delta; remaining: 0 public in95 + 678 private delta = 678",
+  "entries": [
+    {
+      "id": "W70-A1-A2",
+      "title": "Consolidated general-m Erdos #203 all-joint-order arithmetic census (p <= 5,000,000)",
+      "status": "VERIFIED_EXACT",
+      "evidence": "01_track_a_general_m_arithmetic_census/run_w70_general_m_census.log",
+      "summary": "Reuses pinned scan_all_joint_orders.cpp + verify_census_minima.py for general m*2^k*3^ell+1 (348,511 primes >3 incl. 45,095 odd-joint-order primes, 142 minimum-period witnesses, 4 odd-order counterexamples p=23,601,20231,16607; missing tilts below 5M: q=17 G1 b=13, q=19 G2 b=18). Explicitly framed as finite-cutoff <=5M diagnostic, not global impossibility."
+    },
+    {
+      "id": "W70-A1-SUPERSEDED",
+      "title": "Wave 69 auxiliary -1 coset prime scanner dropping 45,095 odd-joint-order primes",
+      "status": "REFUTED_OR_SUPERSEDED",
+      "evidence": "01_track_a_general_m_arithmetic_census/run_w70_general_m_census.log",
+      "summary": "Superseded by general-m all-joint-order census."
+    },
+    {
+      "id": "W70-A3-A4",
+      "title": "Consolidated strict W65/W67 primality (155/155) + 431 covector BFS + real primal/dual origin witnesses",
+      "status": "PROVED_COMPLETE",
+      "evidence": "02_track_a_consolidated_strict_primality_and_geometry/run_w70_strict_primality_and_geometry.log",
+      "summary": "Pins all 4 upstream files; directly reuses verify_ecpp_strict_w67.py (9/9 checks incl. mixed-CRT ec_add_strict((0,1),(0,6),1,35)) and verify_max_primes.py (17/17 Pocklington 97 nodes + duplicate [2,2,2] rejection); verifies 431 covector classes, 1,225 real primal + 1,225 real dual origin witnesses, 64-case mod-q^2 lift (26,756,368 pts), 155/155 PRIME, 254 count difference across 48 rows, and real non-tautological negative tests."
+    },
+    {
+      "id": "W70-A4-SUPERSEDED",
+      "title": "Wave 69 re-implemented ec_add (mixed-CRT bug) and Pocklington (duplicate factor bug)",
+      "status": "REFUTED_OR_SUPERSEDED",
+      "evidence": "02_track_a_consolidated_strict_primality_and_geometry/run_w70_strict_primality_and_geometry.log",
+      "summary": "Eliminated by directly importing upstream W65/W67 strict checkers."
+    },
+    {
+      "id": "W70-B1",
+      "title": "Consolidated strict D1 verifier: exact 1/e_p weighting + exact stripped-GCD + genuine decimal legacy schema",
+      "status": "VERIFIED_EXACT",
+      "evidence": "03_track_b_consolidated_d1_exact_order_and_stripped_gcd/test_replay_d1_strict_w70.log",
+      "summary": "Verifies 250/250 rows of d1_strict_corrected_w66_250.tsv under exact 1/e_p (worst charge 796123552721/10^12 < 1 at L=2433600, L=2430234 exact 5/2430234), 78 exact GMP stripped GCDs (64/64 FREE_GT_1), 250/250 archived decimal legacy 7-col rows, and 12/12 negative regressions (rejecting both W66 1/p misweighted table and forged G=1 at L=2430234)."
+    },
+    {
+      "id": "W70-B1-SUPERSEDED",
+      "title": "Wave 69 D1 1/p weighting regression & fabricated G_hex legacy schema",
+      "status": "REFUTED_OR_SUPERSEDED",
+      "evidence": "03_track_b_consolidated_d1_exact_order_and_stripped_gcd/test_replay_d1_strict_w70.log",
+      "summary": "Replaced by exact 1/e_p weighting and genuine archived decimal G_L_free legacy schema."
+    },
+    {
+      "id": "W70-B2",
+      "title": "Complete remaining 127 public S18 in95 rows [60,187) -> 187/187 (100% public in95) + independent libgmp Stage B",
+      "status": "VERIFIED_EXACT",
+      "evidence": "04_track_b_s18_complete_public_in95_and_gmp_stage_b/run_w70_s18_complete_in95_and_gmp_stage_b.log",
+      "summary": "Pins all 5 transitive B2 inputs; 590/590 C++ unit tests PASS; regenerates all 127 remaining public in95 rows [60,187) matching 1,143/1,143 non-timing fields (187/187 public in95 complete; cumulative 197/875 = 187 in95 + 10 delta; 678 private delta remaining); live independent ctypes/libgmp Stage B replay with real pmax=22M progression-product cap passes 8/8 S18 + 3/3 S17."
+    },
+    {
+      "id": "W70-OPEN-BLOCKERS",
+      "title": "Remaining project-level blockers keeping PR #2 HOLD, Issues #3/#4 OPEN, Erdos #203 OPEN",
+      "status": "OPEN_BLOCKER",
+      "evidence": "05_track_b_unified_all_track_gate_and_council/W70_SYNTHESIS_AND_AUDIT.md",
+      "summary": "678 private S18 delta rows remain un-regenerated (private 688 queue unapproved for publication); Issue #4 all-support candidate factorization & global geometry completeness remain open; Wave 70 consolidated verifiers await PR #2 commit review."
+    }
+  ]
+}

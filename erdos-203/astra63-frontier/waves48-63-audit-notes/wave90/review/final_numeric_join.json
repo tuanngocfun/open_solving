@@ -1,0 +1,766 @@
+{
+  "status": "PASS",
+  "scope": "finite-period exclusions only",
+  "fresh_dual_gcd_joined": 45,
+  "known_prime_incidences": 5019,
+  "residual_prime_incidences": 34,
+  "unique_residual_primes": 34,
+  "residual_bins": 33,
+  "local_torus_checks": 13467,
+  "local_torus_points": 219408,
+  "baseline_certified": 85,
+  "new_certified": 45,
+  "cumulative_certified": 130,
+  "remaining": 427,
+  "outside_new": 33,
+  "prior_new": 12,
+  "worst": {
+    "L": 10483200,
+    "status": "PASS",
+    "gcd_sha256": "272e1267af4a58175bc33851bc480d5da625b70429e13b72209155828c659dae",
+    "known_count": 136,
+    "residual_factors": [],
+    "known_bound": "1956427/1965600",
+    "tail": "0",
+    "bound": "1956427/1965600",
+    "margin": "9173/1965600",
+    "exact_residual_bound": "1956427/1965600"
+  },
+  "rows": [
+    {
+      "L": 10117800,
+      "status": "PASS",
+      "gcd_sha256": "243d123036be259b2aa38aac64478626ceefd7489e8b073cbd86eee157e1a5ca",
+      "known_count": 106,
+      "residual_factors": [
+        [
+          38368801,
+          21900,
+          1
+        ]
+      ],
+      "known_bound": "41215807/60706800",
+      "tail": "1/4380",
+      "bound": "41229667/60706800",
+      "margin": "19477133/60706800",
+      "exact_residual_bound": "8243993/12141360"
+    },
+    {
+      "L": 10133760,
+      "status": "PASS",
+      "gcd_sha256": "c6035d09e282ef1377af42ec2d5d792a7b187c07b33856ba88f52b2420fa2780",
+      "known_count": 96,
+      "residual_factors": [
+        [
+          23645441,
+          3377920,
+          1
+        ],
+        [
+          131738881,
+          2533440,
+          1
+        ]
+      ],
+      "known_bound": "3643877/6755840",
+      "tail": "1/337792",
+      "bound": "3643897/6755840",
+      "margin": "3111943/6755840",
+      "exact_residual_bound": "2186329/4053504"
+    },
+    {
+      "L": 10161360,
+      "status": "PASS",
+      "gcd_sha256": "b3fbbb73de17804dd026f550978435e11cd45a35124ad1ce063d89f77ef503c1",
+      "known_count": 40,
+      "residual_factors": [
+        [
+          317542501,
+          2540340,
+          1
+        ]
+      ],
+      "known_bound": "622723/1129040",
+      "tail": "1/254034",
+      "bound": "5604547/10161360",
+      "margin": "4556813/10161360",
+      "exact_residual_bound": "509501/923760"
+    },
+    {
+      "L": 10193040,
+      "status": "PASS",
+      "gcd_sha256": "2d44685d543a3800cac6f42535dd5e2ab29653744e997a58e9909102c6e73abf",
+      "known_count": 123,
+      "residual_factors": [],
+      "known_bound": "43763807/61158240",
+      "tail": "0",
+      "bound": "43763807/61158240",
+      "margin": "17394433/61158240",
+      "exact_residual_bound": "43763807/61158240"
+    },
+    {
+      "L": 10221120,
+      "status": "PASS",
+      "gcd_sha256": "eaac1a1ae56cfe6297de9148592b719949915d3b9f708f7af94042ef8f89eaef",
+      "known_count": 124,
+      "residual_factors": [
+        [
+          858574081,
+          10221120,
+          1
+        ]
+      ],
+      "known_bound": "44701639/61326720",
+      "tail": "1/1022112",
+      "bound": "6385957/8760960",
+      "margin": "2375003/8760960",
+      "exact_residual_bound": "44701669/61326720"
+    },
+    {
+      "L": 10224720,
+      "status": "PASS",
+      "gcd_sha256": "66b173e8e5e8f3f6391e14cae49565672290456839215865ec3d4fa92c3288f4",
+      "known_count": 43,
+      "residual_factors": [
+        [
+          35786521,
+          1278090,
+          1
+        ]
+      ],
+      "known_bound": "33840677/61348320",
+      "tail": "1/127809",
+      "bound": "33841157/61348320",
+      "margin": "27507163/61348320",
+      "exact_residual_bound": "1025477/1859040"
+    },
+    {
+      "L": 10239600,
+      "status": "PASS",
+      "gcd_sha256": "e2ea7489532d0b2273098bdcea4101f55f0435f2d412bebd12d452ea5b226bf1",
+      "known_count": 91,
+      "residual_factors": [],
+      "known_bound": "629149/1159200",
+      "tail": "0",
+      "bound": "629149/1159200",
+      "margin": "530051/1159200",
+      "exact_residual_bound": "629149/1159200"
+    },
+    {
+      "L": 10261680,
+      "status": "PASS",
+      "gcd_sha256": "fe8341f6012ef4201a49d8ee4cd4b26fd0513c45617ffc5bd121fc5e939420d1",
+      "known_count": 76,
+      "residual_factors": [],
+      "known_bound": "163327/296010",
+      "tail": "0",
+      "bound": "163327/296010",
+      "margin": "132683/296010",
+      "exact_residual_bound": "163327/296010"
+    },
+    {
+      "L": 10272240,
+      "status": "PASS",
+      "gcd_sha256": "0184d9b206ecc110f759239935f837c766ad309760fdd11bd92bf85ce96bf66d",
+      "known_count": 41,
+      "residual_factors": [
+        [
+          51361201,
+          5136120,
+          1
+        ],
+        [
+          80465881,
+          428010,
+          1
+        ]
+      ],
+      "known_bound": "16999981/30816720",
+      "tail": "13/513612",
+      "bound": "17000761/30816720",
+      "margin": "13815959/30816720",
+      "exact_residual_bound": "1133339/2054448"
+    },
+    {
+      "L": 10281600,
+      "status": "PASS",
+      "gcd_sha256": "d4deff81f1140fc386e8dc1728c6277996c06f07eaaddb1d1b8dbe974f24647f",
+      "known_count": 155,
+      "residual_factors": [],
+      "known_bound": "1737401/2284800",
+      "tail": "0",
+      "bound": "1737401/2284800",
+      "margin": "547399/2284800",
+      "exact_residual_bound": "1737401/2284800"
+    },
+    {
+      "L": 10293360,
+      "status": "PASS",
+      "gcd_sha256": "329672d093ed3004438e42332d853a178706a523f95023819700092fb7e443f1",
+      "known_count": 56,
+      "residual_factors": [
+        [
+          123520321,
+          1286670,
+          1
+        ]
+      ],
+      "known_bound": "756587/1403640",
+      "tail": "2/128667",
+      "bound": "8322697/15440040",
+      "margin": "7117343/15440040",
+      "exact_residual_bound": "1188931/2205720"
+    },
+    {
+      "L": 10296000,
+      "status": "PASS",
+      "gcd_sha256": "1f9c1919447d0d4901553836491b591e65cc9c5313c8349387694108162d583d",
+      "known_count": 126,
+      "residual_factors": [
+        [
+          51480001,
+          5148000,
+          1
+        ],
+        [
+          1276704001,
+          5148000,
+          1
+        ]
+      ],
+      "known_bound": "10573229/14256000",
+      "tail": "1/772200",
+      "bound": "137452217/185328000",
+      "margin": "47875783/185328000",
+      "exact_residual_bound": "10573241/14256000"
+    },
+    {
+      "L": 10303920,
+      "status": "PASS",
+      "gcd_sha256": "146609c808a1dca755aed75906d0ae39388be6d616e7caae1894a7518d3e613e",
+      "known_count": 37,
+      "residual_factors": [],
+      "known_bound": "8522119/15455880",
+      "tail": "0",
+      "bound": "8522119/15455880",
+      "margin": "6933761/15455880",
+      "exact_residual_bound": "8522119/15455880"
+    },
+    {
+      "L": 10311840,
+      "status": "PASS",
+      "gcd_sha256": "ac2814db91c7c5586668d67205edbf6af84d8a623b290156d81539f646e975e4",
+      "known_count": 147,
+      "residual_factors": [
+        [
+          51559201,
+          1031184,
+          1
+        ],
+        [
+          391849921,
+          10311840,
+          1
+        ]
+      ],
+      "known_bound": "3291437/4124736",
+      "tail": "1/343728",
+      "bound": "470207/589248",
+      "margin": "119041/589248",
+      "exact_residual_bound": "16457209/20623680"
+    },
+    {
+      "L": 10316880,
+      "status": "PASS",
+      "gcd_sha256": "a6e3b621f88c29bc8e0461fba4764c99f4518829fa6b8053c7a11fb48ec3dee6",
+      "known_count": 85,
+      "residual_factors": [],
+      "known_bound": "5909723/8843040",
+      "tail": "0",
+      "bound": "5909723/8843040",
+      "margin": "2933317/8843040",
+      "exact_residual_bound": "5909723/8843040"
+    },
+    {
+      "L": 10319760,
+      "status": "PASS",
+      "gcd_sha256": "da64f8b8527aac081496a93991a1e8e0a6badc202fb2500c48ae7dc2539d9c84",
+      "known_count": 45,
+      "residual_factors": [],
+      "known_bound": "17071001/30959280",
+      "tail": "0",
+      "bound": "17071001/30959280",
+      "margin": "13888279/30959280",
+      "exact_residual_bound": "17071001/30959280"
+    },
+    {
+      "L": 10335600,
+      "status": "PASS",
+      "gcd_sha256": "9969a4b0896c945f130e5eed33121462ff92bea812b51f57efcb3ed4aace124b",
+      "known_count": 127,
+      "residual_factors": [],
+      "known_bound": "130493137/186040800",
+      "tail": "0",
+      "bound": "130493137/186040800",
+      "margin": "55547663/186040800",
+      "exact_residual_bound": "130493137/186040800"
+    },
+    {
+      "L": 10367280,
+      "status": "PASS",
+      "gcd_sha256": "988ed3c05d98e65c365d3fc4161f5bcbf7df1c1ff8877f7c2753f2651167f5a9",
+      "known_count": 152,
+      "residual_factors": [
+        [
+          38877301,
+          2591820,
+          1
+        ],
+        [
+          48133801,
+          370260,
+          1
+        ]
+      ],
+      "known_bound": "2985977/3659040",
+      "tail": "2/129591",
+      "bound": "4614779/5654880",
+      "margin": "1040101/5654880",
+      "exact_residual_bound": "50761867/62203680"
+    },
+    {
+      "L": 10383120,
+      "status": "PASS",
+      "gcd_sha256": "3ab41d2c69fed5ee129d62ee7e98dc7df7c14118ece9b58ba54ac7b975a71268",
+      "known_count": 122,
+      "residual_factors": [],
+      "known_bound": "21858503/31149360",
+      "tail": "0",
+      "bound": "21858503/31149360",
+      "margin": "9290857/31149360",
+      "exact_residual_bound": "21858503/31149360"
+    },
+    {
+      "L": 10398960,
+      "status": "PASS",
+      "gcd_sha256": "040c8843b493287db4a34d896043beecea2bc81239e2bd9a15a323856a21180e",
+      "known_count": 85,
+      "residual_factors": [],
+      "known_bound": "376775/567216",
+      "tail": "0",
+      "bound": "376775/567216",
+      "margin": "190441/567216",
+      "exact_residual_bound": "376775/567216"
+    },
+    {
+      "L": 10417680,
+      "status": "PASS",
+      "gcd_sha256": "10c3a6b7ba21ef37b8659a5af495daa8143f25673c5ea3d707c12e57b9033297",
+      "known_count": 119,
+      "residual_factors": [
+        [
+          36461881,
+          651105,
+          1
+        ]
+      ],
+      "known_bound": "45176471/62506080",
+      "tail": "1/86814",
+      "bound": "45177191/62506080",
+      "margin": "17328889/62506080",
+      "exact_residual_bound": "45176951/62506080"
+    },
+    {
+      "L": 10422720,
+      "status": "PASS",
+      "gcd_sha256": "69866b442a7d7acccac8c43b267a26d338c0d5b285d7dd0e93ed443a508c69bc",
+      "known_count": 130,
+      "residual_factors": [],
+      "known_bound": "54785893/62536320",
+      "tail": "0",
+      "bound": "54785893/62536320",
+      "margin": "7750427/62536320",
+      "exact_residual_bound": "54785893/62536320"
+    },
+    {
+      "L": 10432800,
+      "status": "PASS",
+      "gcd_sha256": "662ba0dbeae28bef5d4332d3d5d90f4ef0f4346aba5eca40c65ea492bf344cf4",
+      "known_count": 145,
+      "residual_factors": [
+        [
+          37384201,
+          217350,
+          1
+        ],
+        [
+          62596801,
+          1738800,
+          1
+        ]
+      ],
+      "known_bound": "55244209/62596800",
+      "tail": "1/96600",
+      "bound": "55244857/62596800",
+      "margin": "7351943/62596800",
+      "exact_residual_bound": "55244641/62596800"
+    },
+    {
+      "L": 10450440,
+      "status": "PASS",
+      "gcd_sha256": "c0cd012a971907b43d82c5165f41bfc1394cc73ce3efd61956adbd16d78972c7",
+      "known_count": 140,
+      "residual_factors": [],
+      "known_bound": "142924/145145",
+      "tail": "0",
+      "bound": "142924/145145",
+      "margin": "2221/145145",
+      "exact_residual_bound": "142924/145145"
+    },
+    {
+      "L": 10478160,
+      "status": "PASS",
+      "gcd_sha256": "afcb40d5aee5ead91611f81ed9f60cec5656d42e8b989735f727cee9eed72cce",
+      "known_count": 151,
+      "residual_factors": [],
+      "known_bound": "57173591/62868960",
+      "tail": "0",
+      "bound": "57173591/62868960",
+      "margin": "5695369/62868960",
+      "exact_residual_bound": "57173591/62868960"
+    },
+    {
+      "L": 10483200,
+      "status": "PASS",
+      "gcd_sha256": "272e1267af4a58175bc33851bc480d5da625b70429e13b72209155828c659dae",
+      "known_count": 136,
+      "residual_factors": [],
+      "known_bound": "1956427/1965600",
+      "tail": "0",
+      "bound": "1956427/1965600",
+      "margin": "9173/1965600",
+      "exact_residual_bound": "1956427/1965600"
+    },
+    {
+      "L": 10501920,
+      "status": "PASS",
+      "gcd_sha256": "d6dacf8339e9dec3d14928056370d7edb767f5fcac00d0b966214998221ca940",
+      "known_count": 154,
+      "residual_factors": [
+        [
+          63011521,
+          3500640,
+          1
+        ]
+      ],
+      "known_bound": "31345529/31505760",
+      "tail": "1/2625480",
+      "bound": "31345541/31505760",
+      "margin": "160219/31505760",
+      "exact_residual_bound": "15672769/15752880"
+    },
+    {
+      "L": 10548720,
+      "status": "PASS",
+      "gcd_sha256": "111b08456b1a1e0ba11561c492338840cf8e8e9e2af6faa634d9b654b143ce79",
+      "known_count": 138,
+      "residual_factors": [
+        [
+          28129921,
+          3516240,
+          1
+        ]
+      ],
+      "known_bound": "2062513/2344160",
+      "tail": "1/1758120",
+      "bound": "6187543/7032480",
+      "margin": "844937/7032480",
+      "exact_residual_bound": "6187541/7032480"
+    },
+    {
+      "L": 10589040,
+      "status": "PASS",
+      "gcd_sha256": "83193650c4a95adb3703f18e1b13da437ab029a035db9c1427f6e7596592bee0",
+      "known_count": 83,
+      "residual_factors": [],
+      "known_bound": "15558149/15883560",
+      "tail": "0",
+      "bound": "15558149/15883560",
+      "margin": "325411/15883560",
+      "exact_residual_bound": "15558149/15883560"
+    },
+    {
+      "L": 10614240,
+      "status": "PASS",
+      "gcd_sha256": "cb4e3274e11c746b6989ffc9da7b57b508c89961620f3e4a9110655e15b58c66",
+      "known_count": 133,
+      "residual_factors": [
+        [
+          42456961,
+          10614240,
+          1
+        ],
+        [
+          55194049,
+          707616,
+          1
+        ]
+      ],
+      "known_bound": "47319361/63685440",
+      "tail": "1/265356",
+      "bound": "6759943/9097920",
+      "margin": "2337977/9097920",
+      "exact_residual_bound": "9463901/12737088"
+    },
+    {
+      "L": 10644480,
+      "status": "PASS",
+      "gcd_sha256": "4229043ba353bf9f643eb775fff00836638bbaf09f48a197c4757427f10d7e57",
+      "known_count": 122,
+      "residual_factors": [],
+      "known_bound": "5072479/6386688",
+      "tail": "0",
+      "bound": "5072479/6386688",
+      "margin": "1314209/6386688",
+      "exact_residual_bound": "5072479/6386688"
+    },
+    {
+      "L": 10699920,
+      "status": "PASS",
+      "gcd_sha256": "c63e14e4f5214f737e7e0b3c086b8afb2375b4ffb1bb7aad60d09befab8009c0",
+      "known_count": 91,
+      "residual_factors": [],
+      "known_bound": "214129/291816",
+      "tail": "0",
+      "bound": "214129/291816",
+      "margin": "77687/291816",
+      "exact_residual_bound": "214129/291816"
+    },
+    {
+      "L": 10710000,
+      "status": "PASS",
+      "gcd_sha256": "eb83493c07ae3fbb040d90b4d8fd4beee4c2205d7847275773dbfc74354fa163",
+      "known_count": 126,
+      "residual_factors": [
+        [
+          107100001,
+          3570000,
+          1
+        ]
+      ],
+      "known_bound": "2876971/4016250",
+      "tail": "1/714000",
+      "bound": "23015813/32130000",
+      "margin": "9114187/32130000",
+      "exact_residual_bound": "2707739/3780000"
+    },
+    {
+      "L": 10727640,
+      "status": "PASS",
+      "gcd_sha256": "707e03a21ebde19eb0d9a25a27198e722feccd1d6be891b24563112efdbc09c2",
+      "known_count": 123,
+      "residual_factors": [
+        [
+          110852281,
+          893970,
+          1
+        ]
+      ],
+      "known_bound": "416699/585144",
+      "tail": "1/178794",
+      "bound": "4583725/6436584",
+      "margin": "1852859/6436584",
+      "exact_residual_bound": "4583725/6436584"
+    },
+    {
+      "L": 10745280,
+      "status": "PASS",
+      "gcd_sha256": "47bb75020454d90add9a0c79a684faffd6b16250d310d132fb1ab6d27bfd16b8",
+      "known_count": 113,
+      "residual_factors": [],
+      "known_bound": "1534259/2149056",
+      "tail": "0",
+      "bound": "1534259/2149056",
+      "margin": "614797/2149056",
+      "exact_residual_bound": "1534259/2149056"
+    },
+    {
+      "L": 10755360,
+      "status": "PASS",
+      "gcd_sha256": "4675a608e1184d14b504102b63521cf9a861915d6d2657aac887911782477f7f",
+      "known_count": 107,
+      "residual_factors": [
+        [
+          32266081,
+          1344420,
+          1
+        ],
+        [
+          322660801,
+          10755360,
+          1
+        ]
+      ],
+      "known_bound": "9701311/12906432",
+      "tail": "1/119504",
+      "bound": "1385917/1843776",
+      "margin": "457859/1843776",
+      "exact_residual_bound": "9701327/12906432"
+    },
+    {
+      "L": 10780560,
+      "status": "PASS",
+      "gcd_sha256": "e93d0ec30d984fda73a9d82d452a154cbe583dafd278ec1dd1e1704513339e45",
+      "known_count": 123,
+      "residual_factors": [
+        [
+          51746689,
+          2156112,
+          1
+        ],
+        [
+          136553761,
+          3593520,
+          1
+        ]
+      ],
+      "known_bound": "22768561/32341680",
+      "tail": "1/269514",
+      "bound": "22768681/32341680",
+      "margin": "9572999/32341680",
+      "exact_residual_bound": "650531/924048"
+    },
+    {
+      "L": 10795680,
+      "status": "PASS",
+      "gcd_sha256": "89341e32e35c60ca79d507dabe9a4abed600c144b3e74e257677d4b3597ee820",
+      "known_count": 154,
+      "residual_factors": [
+        [
+          129548161,
+          1542240,
+          1
+        ]
+      ],
+      "known_bound": "199601/272160",
+      "tail": "1/308448",
+      "bound": "212077/289170",
+      "margin": "77093/289170",
+      "exact_residual_bound": "6786443/9253440"
+    },
+    {
+      "L": 10838520,
+      "status": "PASS",
+      "gcd_sha256": "9b26283c25935163557de534c8d6e7fc0540d5069a6ff342c0281a4513b93254",
+      "known_count": 145,
+      "residual_factors": [
+        [
+          46063711,
+          2709630,
+          1
+        ]
+      ],
+      "known_bound": "5358643/6967620",
+      "tail": "1/812889",
+      "bound": "3410051/4433940",
+      "margin": "1023889/4433940",
+      "exact_residual_bound": "37510519/48773340"
+    },
+    {
+      "L": 10866240,
+      "status": "PASS",
+      "gcd_sha256": "fcb00f3c0bdec259ff939e0152b022ed32a644e461b2ca51bec8c52a9864eef8",
+      "known_count": 124,
+      "residual_factors": [
+        [
+          108662401,
+          10866240,
+          1
+        ]
+      ],
+      "known_bound": "12493391/16299360",
+      "tail": "1/2173248",
+      "bound": "2271527/2963520",
+      "margin": "691993/2963520",
+      "exact_residual_bound": "6246697/8149680"
+    },
+    {
+      "L": 10876320,
+      "status": "PASS",
+      "gcd_sha256": "6eed29431891e0ee3ff29e8ef6cf2cb12be368f12110c18ff81e9ce530266593",
+      "known_count": 98,
+      "residual_factors": [],
+      "known_bound": "11650649/16314480",
+      "tail": "0",
+      "bound": "11650649/16314480",
+      "margin": "4663831/16314480",
+      "exact_residual_bound": "11650649/16314480"
+    },
+    {
+      "L": 10886400,
+      "status": "PASS",
+      "gcd_sha256": "9bae9b07218d606315f99580721e9e8bdd3fdd46788e9ce4aec88f4761989759",
+      "known_count": 132,
+      "residual_factors": [
+        [
+          55987201,
+          1555200,
+          1
+        ]
+      ],
+      "known_bound": "2345771/3265920",
+      "tail": "1/311040",
+      "bound": "4691563/6531840",
+      "margin": "1840277/6531840",
+      "exact_residual_bound": "1876621/2612736"
+    },
+    {
+      "L": 10921680,
+      "status": "PASS",
+      "gcd_sha256": "982ea868ac010334ac1ac8e1c3a031eb4588486f6e33cc997bca14f2500d3afb",
+      "known_count": 87,
+      "residual_factors": [
+        [
+          54608401,
+          5460840,
+          1
+        ]
+      ],
+      "known_bound": "7983127/10921680",
+      "tail": "1/546084",
+      "bound": "2661049/3640560",
+      "margin": "979511/3640560",
+      "exact_residual_bound": "23949421/32765040"
+    },
+    {
+      "L": 10929600,
+      "status": "PASS",
+      "gcd_sha256": "00723625310b72fe58875e6b35039db1e47cf95c6534266591d7937ffed07a3b",
+      "known_count": 129,
+      "residual_factors": [],
+      "known_bound": "251297/341550",
+      "tail": "0",
+      "bound": "251297/341550",
+      "margin": "90253/341550",
+      "exact_residual_bound": "251297/341550"
+    },
+    {
+      "L": 10977120,
+      "status": "PASS",
+      "gcd_sha256": "8a8d36f136cc4fd2c5d2b4fc86b7b097dfd5bff060c4f14124d1a5e786b29fdc",
+      "known_count": 139,
+      "residual_factors": [
+        [
+          329313601,
+          5488560,
+          1
+        ]
+      ],
+      "known_bound": "17849687/21954240",
+      "tail": "1/1097712",
+      "bound": "17849707/21954240",
+      "margin": "4104533/21954240",
+      "exact_residual_bound": "1983299/2439360"
+    }
+  ]
+}

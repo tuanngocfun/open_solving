@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+8b1fa4fe4b955c6c9ccecdd2fa0b5ba9706448f5b4c3faf96a3d3a19dd0b5975  ../../input/W103FanBoundConcrete.lean
+../../input/W103FanBoundConcrete.lean:388:70: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+../../input/W103FanBoundConcrete.lean:389:70: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+../../input/W103FanBoundConcrete.lean:393:73: error: unsolved goals
+⊢ 4 + (3 + (2 + 0)) = 9
+../../input/W103FanBoundConcrete.lean:398:74: error: unsolved goals
+⊢ 4 + (3 + (2 + (2 + (1 + (1 + (1 + 0)))))) = 14
+../../input/W103FanBoundConcrete.lean:405:86: error: unsolved goals
+⊢ 4 + (3 + (2 + (2 + (1 + (1 + 0))))) = 13
+lean_exit=1

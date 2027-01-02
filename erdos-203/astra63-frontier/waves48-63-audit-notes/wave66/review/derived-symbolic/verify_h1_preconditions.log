@@ -1,0 +1,3 @@
+p=1000000007, m=1234567: 1855/1855 M1(C,D) determinants nonzero; cardinalities a,b units
+p=1000000009, m=2345678: 1855/1855 M1(C,D) determinants nonzero; cardinalities a,b units
+PASS: Q(m) generic translation normalization preconditions, not all finite slopes.

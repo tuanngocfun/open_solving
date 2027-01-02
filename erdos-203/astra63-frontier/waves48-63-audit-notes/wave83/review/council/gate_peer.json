@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks_by_track": {
+    "T01": 12,
+    "T02": 18,
+    "T03": 12,
+    "T04": 15,
+    "T05": 15,
+    "T06": 13,
+    "T07": 21,
+    "T08": 9,
+    "T09": 6
+  },
+  "live_check_total": 121,
+  "pin_bytes_reconciled": 664,
+  "ge100_full_reports_reconciled": 13,
+  "crt_pairs_reconciled": 6,
+  "local_cover_witnesses_checked": 8,
+  "negative_counts_separate": {
+    "archive": 17,
+    "mocks": 152,
+    "cert_schema": 24
+  },
+  "scope": "Cross-reconciliation of actual live result and independent evidence; not global theorem or release."
+}

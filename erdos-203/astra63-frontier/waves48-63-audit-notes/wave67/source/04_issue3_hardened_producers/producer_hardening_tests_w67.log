@@ -1,0 +1,21 @@
+COMPILE stage_b_s18_w67: rc=0 warnings=0
+COMPILE stage_b_s20_w67: rc=0 warnings=0
+COMPILE gl_bypass_v4_w67: rc=0 warnings=0
+S18_UNIT_TEST: rc=0 | UNIT_TEST SUMMARY: 590/590 PASS (fail=0)
+PASS NEG s18_missing_input: rc=2 | FATAL: could not open input file /tmp/w67_cpp_d2whenkq/no_such.txt
+PASS NEG s18_empty_input: rc=2 | FATAL: input file has 0 valid rows: /tmp/w67_cpp_d2whenkq/empty.txt
+PASS NEG s18_missing_cnt_e: rc=2 | FATAL: could not open cnt_e file /tmp/w67_cpp_d2whenkq/no_cnt.txt
+PASS NEG s18_start_oob: rc=2 | FATAL: start_idx=1 out of range [0, 1)
+PASS NEG s18_count_zero: rc=2 | FATAL: count=0 is not allowed
+PASS NEG s18_malformed_tok: rc=2 | FATAL: malformed integer token in input file /tmp/w67_cpp_d2whenkq/bad.txt
+PASS NEG s20_missing_input: rc=2 | FATAL: could not open input file /tmp/w67_cpp_d2whenkq/no_such.txt
+PASS NEG s20_empty_input: rc=2 | FATAL: input file has 0 valid rows: /tmp/w67_cpp_d2whenkq/empty.txt
+PASS NEG s20_missing_cnt_e: rc=2 | FATAL: could not open cnt_e file /tmp/w67_cpp_d2whenkq/no_cnt.txt
+PASS NEG s20_start_oob: rc=2 | FATAL: start_idx=1 out of range [0, 1)
+PASS NEG s20_count_zero: rc=2 | FATAL: count=0 is not allowed
+PASS NEG s20_malformed_tok: rc=2 | FATAL: malformed integer token in input file /tmp/w67_cpp_d2whenkq/bad.txt
+PASS NEG gl_missing_input: rc=2 | FATAL: Cannot open input file /tmp/w67_cpp_d2whenkq/no_such.txt
+PASS NEG gl_empty_input: rc=2 | FATAL: Input file is empty: /tmp/w67_cpp_d2whenkq/empty.txt
+PASS NEG gl_header_only: rc=2 | FATAL: Input file has 0 valid rows: /tmp/w67_cpp_d2whenkq/hdr_only.tsv
+PASS NEG gl_malformed_row: rc=2 | FATAL: Malformed row in input file /tmp/w67_cpp_d2whenkq/bad_gl.tsv
+PRODUCER_HARDENING_SUMMARY: 3/3 compiled (0 warnings) | 590/590 S18 unit tests | 16/16 negative tests rejected | out_file_created=False

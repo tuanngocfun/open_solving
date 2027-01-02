@@ -1,0 +1,9 @@
+PINS: 7/7 PASS
+MR64 two implementations 137/137 PASS
+Pocklington: 17/17 PASS, 97 recursive nodes
+ECPP: {'links': 23, 'terminal': 2270707041304381, 'min_gap': 2268992688399492, 'elapsed_ms': 991}
+Exact target set: 155/155 tested moduli PRIME
+Scope: 269 distinct (row,q) root-bearing incidences vs 523 candidate incidences in W65 summary; 254 not represented by root-bearing cache.
+Row maxima not represented by cache: [('43', '147939959'), ('44', '1751621012430827'), ('46', '584349321811')]
+Composite tests 7/7 rejected
+Issue #4 remains OPEN: no all-support factorization or geometry completeness proof.

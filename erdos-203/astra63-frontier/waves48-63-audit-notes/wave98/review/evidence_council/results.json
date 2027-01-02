@@ -1,0 +1,67 @@
+{
+  "archive_files": [
+    "WAVE98_EXECUTION_PLAYBOOK.md",
+    "test_w98_master_regression.py",
+    "w98_cdcl_rup_solver.py",
+    "w98_compact_amo_binder.py",
+    "w98_decoupled_cegar_harness.py",
+    "w98_forest_overlap_dp.py",
+    "w98_issue4_bareiss_q43_audit.py",
+    "w98_m1_arithmetic_freeze.py",
+    "w98_redteam_and_manifest.py",
+    "w98_rup_lrat_checker.cpp",
+    "w98_rup_lrat_checker.py"
+  ],
+  "manifest_scope": {
+    "references_file_reader": false,
+    "references_fixture_pins": false
+  },
+  "master": {
+    "B": {
+      "children": 8,
+      "count": 12,
+      "mode": "-B",
+      "pass": true,
+      "stderr_empty": true,
+      "total": 12
+    },
+    "BO": {
+      "children": 8,
+      "count": 12,
+      "mode": "-BO",
+      "pass": true,
+      "stderr_empty": true,
+      "total": 12
+    }
+  },
+  "native_independent_receipt": {
+    "records": 8,
+    "routes_match": true,
+    "status": "PASS"
+  },
+  "native_peer_residual_receipt": {
+    "controls": 11,
+    "summary": "PASS 8 known 768 residual 6 bins 6 worst 209171/234600 10322400"
+  },
+  "partition": {
+    "canonical_disjoint_union": true,
+    "counts": {
+      "canary": 8,
+      "canonical": 557,
+      "finite_union": 160,
+      "inherited": 152,
+      "outside_claims": 344,
+      "remaining": 397,
+      "unverified_claims": 53
+    },
+    "duplicate_free": true,
+    "finite_disjoint_union": true,
+    "remaining_disjoint_union": true
+  },
+  "w92_pinned": {
+    "batch.tsv": true,
+    "direction.json": true,
+    "fold.tsv": true,
+    "join.json": true
+  }
+}

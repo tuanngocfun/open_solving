@@ -1,0 +1,9 @@
+Fresh independent small-geometry output matched committed log byte-for-byte.
+SHA256 c6a6bebe13cf1a873b8c5ac60a8fdffb79f7b7d81c455942bdade2b03041429d (both logs)
+case 4,11,7,6 q=13 m=2 A_reps=7 AB_pairs=42 covers=6 orbits=6,
+case 6,11,9,6 q=17 m=9 A_reps=49 AB_pairs=35672 covers=120 orbits=8,8,8,8,8,16,16,16,16,16,
+case 8,11,14,3 q=17 m=9 A_reps=95 AB_pairs=69160 covers=0 orbits=
+case 8,11,14,3 q=17 m=15 A_reps=95 AB_pairs=69160 covers=0 orbits=
+case 8,11,11,6 q=17 m=9 A_reps=95 AB_pairs=69160 covers=120 orbits=8,8,8,8,8,16,16,16,16,16,
+case 8,11,9,8 q=19 m=10 A_reps=228 AB_pairs=906984 covers=153 orbits=9,9,9,9,9,18,18,18,18,18,18,
+case 10,11,11,8 q=19 m=10 A_reps=280 AB_pairs=1113840 covers=153 orbits=9,9,9,9,9,18,18,18,18,18,18,

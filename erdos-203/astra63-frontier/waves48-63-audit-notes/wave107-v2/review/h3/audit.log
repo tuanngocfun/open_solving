@@ -1,0 +1,8 @@
+ledger 48 511 218 218 beta>q 43
+q counts {5: 31, 7: 12, 11: 25, 13: 10, 17: 11, 19: 12}
+direct small oracle PASS 150
+actual positive witnesses PASS 4/4
+q17 proof PASS 34 17 9 D lower 4 d 3
+q17 proof PASS 42 17 4 D lower 5 d 4
+q17 proof PASS 42 17 13 D lower 5 d 4
+See classification_count.log for exact disjoint 131 count.

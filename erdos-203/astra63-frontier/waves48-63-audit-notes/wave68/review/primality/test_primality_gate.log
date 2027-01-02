@@ -1,0 +1,9 @@
+Original accepts delete_row ['DISTINCT_MODULI: 153 (rows=47, pairs=503)', 'PRIMALITY_155_SUMMARY: 153/153 DETERMINISTICALLY PROVED PRIME | Erdos_203=OPEN']
+Pinned wrapper rejects delete_row by both digest and schema
+Original accepts empty_live ['DISTINCT_MODULI: 155 (rows=48, pairs=511)', 'PRIMALITY_155_SUMMARY: 155/155 DETERMINISTICALLY PROVED PRIME | Erdos_203=OPEN']
+Pinned wrapper rejects empty_live by both digest and schema
+Original accepts duplicate_pair ['DISTINCT_MODULI: 155 (rows=48, pairs=512)', 'PRIMALITY_155_SUMMARY: 155/155 DETERMINISTICALLY PROVED PRIME | Erdos_203=OPEN']
+Pinned wrapper rejects duplicate_pair by both digest and schema
+Original accepts delete_modulus ['DISTINCT_MODULI: 154 (rows=48, pairs=487)', 'PRIMALITY_155_SUMMARY: 154/154 DETERMINISTICALLY PROVED PRIME | Erdos_203=OPEN']
+Pinned wrapper rejects delete_modulus by both digest and schema
+4/4 original accepts (dependency stub for already certified primes); 4/4 strict pin/schema rejects.

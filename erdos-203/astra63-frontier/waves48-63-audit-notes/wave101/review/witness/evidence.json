@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "sha256": "38ca8e5ded9719caa805e2497f951b0a8a513916cdd9fadff0a9a1d7079bc5f0",
+  "rows": [
+    {
+      "L": 10249200,
+      "n": 800,
+      "H": 946,
+      "B": 799,
+      "margin": 1,
+      "assignments": 35,
+      "winning_assignments": 1,
+      "one_maximizer": [
+        2,
+        6
+      ]
+    },
+    {
+      "L": 10391040,
+      "n": 800,
+      "H": 964,
+      "B": 799,
+      "margin": 1,
+      "assignments": 35,
+      "winning_assignments": 1,
+      "one_maximizer": [
+        2,
+        6
+      ]
+    },
+    {
+      "L": 10395000,
+      "n": 2000,
+      "H": 2452,
+      "B": 1999,
+      "margin": 1,
+      "assignments": 35,
+      "winning_assignments": 1,
+      "one_maximizer": [
+        2,
+        6
+      ]
+    },
+    {
+      "L": 10763280,
+      "n": 800,
+      "H": 957,
+      "B": 799,
+      "margin": 1,
+      "assignments": 35,
+      "winning_assignments": 1,
+      "one_maximizer": [
+        2,
+        6
+      ]
+    }
+  ],
+  "total_assignments": 140
+}

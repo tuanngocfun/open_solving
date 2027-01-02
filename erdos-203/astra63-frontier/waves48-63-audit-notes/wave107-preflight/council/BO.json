@@ -1,0 +1,70 @@
+{
+  "sha256": "e6016e5f724cd3ed447c5386182fb8dc9942ed7a5bdf701c7155c54bde9bb8fb",
+  "head": "8fe3586c3dde19ea56c2dbac2525bb12e5bdc358",
+  "cases": [
+    {
+      "row": 4,
+      "q": 13,
+      "m": 2,
+      "raw_cases": 1226940,
+      "positive": 13,
+      "min_required_c": 7,
+      "witness": {
+        "A": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "B": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "C": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "D": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "row": 48,
+      "q": 13,
+      "m": 3,
+      "raw_cases": 22308,
+      "positive": 0,
+      "min_required_c": 11,
+      "witness": null
+    },
+    {
+      "row": 48,
+      "q": 13,
+      "m": 9,
+      "raw_cases": 22308,
+      "positive": 0,
+      "min_required_c": 11,
+      "witness": null
+    }
+  ]
+}

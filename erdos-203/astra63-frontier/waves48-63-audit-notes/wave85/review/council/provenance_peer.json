@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "wave84_manifest_membership": {
+    "source": 14,
+    "review": 89
+  },
+  "public_group_counts": {
+    "s17_ge100.txt": 183,
+    "s17_in95_100.txt": 191,
+    "s18_ge100.txt": 182,
+    "s18_in95_100.txt": 187,
+    "s19_ge100.txt": 192,
+    "s19_in95_100.txt": 191
+  },
+  "all_distinct": 1126,
+  "ge100_count": 557,
+  "new_verified_GCD_rows": 10,
+  "known_only_screens": 102,
+  "new_vs_screens_overlap": 0,
+  "new_ids_in_public_GE100": 10,
+  "screens_in_public_GE100": 102,
+  "W63_748_count_compatible_public_proxy_size": 748,
+  "W64_S17_delta_identity_matches": 191,
+  "historical_million_census_provenance": "not independently verified; public proxy not authenticated full historical per-period partition",
+  "historical_count_reduced": false,
+  "S19_replacement_gap_ids_exactly_joined": 85,
+  "S19_originals_restored": false
+}

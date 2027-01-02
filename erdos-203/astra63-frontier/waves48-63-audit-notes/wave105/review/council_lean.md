@@ -1,0 +1,11 @@
+# Council vote: Lean proof repair (Wave 105)
+
+**RELEASE separate repaired formalization, finite/conditional scope only. HOLD stock Wave 105 package and PR #2.**
+
+I independently verified the original and repaired byte sequences against the W104 repaired prefix. The original contains exactly one targeted `⟨2, List.mem_cons_of_mem 1 List.mem_cons_self, by omega⟩` occurrence. Replacing that sole proof term by `⟨2, List.mem_cons_of_mem 1 List.mem_cons_self, by change 1 < 2; decide⟩` reproduces every byte of the repaired file, preserving all theorem statements and the entire 38,309-byte W104 prefix. SHA-256 checks: original `36175d9af7fed8d2046181adbff91a57d1e80ca41179c62b843203cb1b1cc5cc`, repaired `90376482d80265a8122a2782244df236a567b333fbd2f28663d4ca87b188ab1b`, W104 prefix `ebec61f211c9860243c404dc3e248fd47a5656264525a34315fe31c04fd54280`.
+
+I separately invoked official Lean 4.19.0 on both files. Stock exit 1 with the same one diagnostic at line 979 (omega fails to reduce identity lambda); repaired exit 0 with empty log. The proof repair is valid: the changed goal is the definitional reduction of the original inequality, and `decide` proves the closed natural-number comparison. Reviewed all 63 lines from the specialist's axiom audit; no `sorryAx`, only propext, Quot.sound, Classical.choice. Independent compile logs and exit codes: `council_lean_evidence/`.
+
+The added lemmas distinguish witness-above-bound versus witness-below-bound and demonstrate why inferior local prefixes need not refute a global maximum. They are sound list-score statements, not a verification of certificate authentication, actual coverability, completeness of the external candidate pool, or a proof of the K ceiling. The inherited TopK theorem assumes an all-center bound, a distinct candidate sublist contained in a specified E, and length at most K. Its concrete L12 result covers only a 4×4 grid and at most two primes from E=[11,31,41,61].
+
+Acceptance next: compile the published repaired source in the pinned formal toolchain as a true CI gate, check no `sorryAx`, and bind finite arithmetic receipt input hashes and externally established hypotheses before any expanded mathematical claim. Keep Issues #3/#4 open; no implication to the general Erdős #203 result.

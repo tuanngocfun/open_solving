@@ -1,0 +1,66 @@
+{
+  "wave": 82,
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": "erdos-203-binomial-hybrids",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr_2_head_pinned": "914d2112fdab9a8c60398037a4931aeabf639b46",
+  "governance": {
+    "pr_2": "HOLD",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "erdos_203": "OPEN",
+    "no_private_queue_published": true,
+    "private_w62_688_accessed": false
+  },
+  "execution_accounting": {
+    "parallel_subagents_dispatched": 10,
+    "tracks_unified_gate": 9,
+    "transitive_pins_total": 577,
+    "prior_pins_w65_to_w80": 450,
+    "new_pins_w81_source": 15,
+    "new_pins_w81_review": 112
+  },
+  "wave82_deltas_over_wave81_council": {
+    "t01_specialization_78_roots": {
+      "total": 78,
+      "proven_inconsistent": 74,
+      "genuine_local_cover": 2,
+      "undecided_rank2": 2
+    },
+    "t01_remaining_8_w4_w6_exceptions": {
+      "total": 8,
+      "overlap_with_176_q_le_307": 8,
+      "proven_inconsistent_w12": 4,
+      "genuine_local_cover": 4,
+      "undecided": 0
+    },
+    "t02_cover_8_11_13_4_bridge": {
+      "forcing_rectangles_total": 22,
+      "min_hitting_set_size": 4,
+      "q17_drop_1_2_3_output_labels_consistent": 0,
+      "forced_d_lifts_with_singleton_abc_nonzero_t": 16,
+      "min_output_slots_with_singleton_abc_nonzero_t": 29,
+      "is_global_counterexample": false
+    },
+    "t03_ge100_overlap_pilot": {
+      "known_only_net_below_1_all_3_shards": true,
+      "full_certified_with_omitted_tail_below_1": false,
+      "s17_known_net": "1393033849/1470883050",
+      "s18_known_net": "3578393017/3785616000",
+      "s19_known_net": "5821937/6149520",
+      "non_coverability_proved": false
+    },
+    "t04_m6_genuine_capacity": {
+      "abstract_w64_sharp": 1412,
+      "genuine_w64_step_a_elim_4_witness_orders": 1424,
+      "genuine_w64_step_b_elim_123_130": 1503,
+      "width128_primitive_cofactor": 2135
+    },
+    "t08_gate_hardening": {
+      "w81_council_gaps_closed": 5,
+      "neg_tests_rejected": 134,
+      "neg_tests_total": 134,
+      "nested_repo_head_reconciled": true
+    }
+  }
+}

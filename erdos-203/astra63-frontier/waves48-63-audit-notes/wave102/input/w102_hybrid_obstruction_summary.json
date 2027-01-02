@@ -1,0 +1,1299 @@
+{
+  "track": "Wave 102 Track 8/10: Hybrid & Out-of-Pool Algebraic Obstruction Explorer",
+  "grid_definition": "S = {0, ..., 39} x {0, ..., 49} (unit-stride 1x1 box, |S| = n = 2000)",
+  "theorem": {
+    "name": "Out-of-Pool Perturbation Lemma",
+    "statement": "For any finite pool P, core C subseteq P, finite set S of size n, and finite set Q_ext disjoint from P: B_C(P union Q_ext, S) = B_C(P, S) + sum_{q in Q_ext} w_q(S) under the fixed-S tail bound, and for the remainder-tightened Wave-101 fan bound B_C^{rem}(P union Q_ext, S) = max_{r_C} (|U(r_C)| + sum_{q in (P union Q_ext)\\C} w_q(S\\U(r_C))) <= B_C^{rem}(P, S) + sum_{q in Q_ext} w_q(S). Hence if gap = n - B_C^{rem}(P, S) > 0, every Q_ext with sum_{q in Q_ext} w_q(S) < gap is simultaneously excluded from covering S alongside P.",
+    "note_on_missing_w101_binary": "/tmp/wave101_pkg/w101_fast_fan_optimizer.cpp was not present in this sandbox; used self-contained C++2048-bit exact remainder-based fan optimizer /tmp/w102_subagent8/fan_perturbation.cpp."
+  },
+  "periods": [
+    {
+      "L": 55440,
+      "type": "sub_GE100_exact",
+      "exact_completely_factored": true,
+      "pool_size": 55,
+      "pool_primes_sample_head": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37
+      ],
+      "pool_primes_max": 332641,
+      "sum_inv_H": 1.163041,
+      "grid": "40x50",
+      "n": 2000,
+      "core_primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "tail_size": 51,
+      "fan_result": {
+        "R": 40,
+        "T": 50,
+        "n": 2000,
+        "B_C": 1833,
+        "gap": 167,
+        "U_at_max": 947,
+        "tail_at_max": 886,
+        "assignments": 2880,
+        "argmax_res": [
+          2,
+          6,
+          7,
+          5
+        ]
+      },
+      "hybrid_mod5": {
+        "case_5_divides_m": {
+          "note": "q=5 never divides 2^a 3^b m + 1 when 5 | m",
+          "B_C": 1626,
+          "gap": 374,
+          "gap_gain_vs_unconstrained": 207
+        }
+      },
+      "out_of_pool_K_max": {
+        "100": {
+          "K_max_worst_case_actual": 5,
+          "sum_w_at_K_max": 147,
+          "remaining_margin_after_K_max": 20,
+          "K_max_fresh_primes_w_eq_1": 166,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 431,
+              "w_q_S": 47
+            },
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 167,
+              "w_q_S": 25
+            },
+            {
+              "q": 307,
+              "w_q_S": 24
+            },
+            {
+              "q": 191,
+              "w_q_S": 23
+            }
+          ],
+          "verification": null
+        },
+        "500": {
+          "K_max_worst_case_actual": 14,
+          "sum_w_at_K_max": 161,
+          "remaining_margin_after_K_max": 6,
+          "K_max_fresh_primes_w_eq_1": 166,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 647,
+              "w_q_S": 13
+            },
+            {
+              "q": 937,
+              "w_q_S": 13
+            },
+            {
+              "q": 643,
+              "w_q_S": 11
+            }
+          ],
+          "verification": {
+            "k_tested": 14,
+            "q_ext_sample": [
+              601,
+              6553,
+              647,
+              937,
+              643,
+              971,
+              503,
+              727,
+              547,
+              599
+            ],
+            "sum_w_ext": 161,
+            "additive_upper_bound": 1994,
+            "exact_B_C_augmented": 1955,
+            "exact_gap_augmented": 45,
+            "remainder_slack": 39,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        },
+        "1000": {
+          "K_max_worst_case_actual": 20,
+          "sum_w_at_K_max": 161,
+          "remaining_margin_after_K_max": 6,
+          "K_max_fresh_primes_w_eq_1": 166,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 1021,
+              "w_q_S": 8
+            },
+            {
+              "q": 1093,
+              "w_q_S": 8
+            },
+            {
+              "q": 1489,
+              "w_q_S": 8
+            },
+            {
+              "q": 2179,
+              "w_q_S": 8
+            }
+          ],
+          "verification": {
+            "k_tested": 20,
+            "q_ext_sample": [
+              6553,
+              1021,
+              1093,
+              1489,
+              2179,
+              2591,
+              3181,
+              3499,
+              4373,
+              6563
+            ],
+            "sum_w_ext": 161,
+            "additive_upper_bound": 1994,
+            "exact_B_C_augmented": 1962,
+            "exact_gap_augmented": 38,
+            "remainder_slack": 32,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        }
+      }
+    },
+    {
+      "L": 65520,
+      "type": "sub_GE100_exact",
+      "exact_completely_factored": true,
+      "pool_size": 56,
+      "pool_primes_sample_head": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        29,
+        31,
+        37,
+        41
+      ],
+      "pool_primes_max": 131041,
+      "sum_inv_H": 1.103541,
+      "grid": "40x50",
+      "n": 2000,
+      "core_primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "tail_size": 52,
+      "fan_result": {
+        "R": 40,
+        "T": 50,
+        "n": 2000,
+        "B_C": 1780,
+        "gap": 220,
+        "U_at_max": 983,
+        "tail_at_max": 797,
+        "assignments": 2880,
+        "argmax_res": [
+          1,
+          2,
+          6,
+          4
+        ]
+      },
+      "hybrid_mod5": {
+        "case_5_divides_m": {
+          "note": "q=5 never divides 2^a 3^b m + 1 when 5 | m",
+          "B_C": 1559,
+          "gap": 441,
+          "gap_gain_vs_unconstrained": 221
+        }
+      },
+      "out_of_pool_K_max": {
+        "100": {
+          "K_max_worst_case_actual": 8,
+          "sum_w_at_K_max": 213,
+          "remaining_margin_after_K_max": 7,
+          "K_max_fresh_primes_w_eq_1": 219,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 431,
+              "w_q_S": 47
+            },
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 167,
+              "w_q_S": 25
+            },
+            {
+              "q": 307,
+              "w_q_S": 24
+            },
+            {
+              "q": 191,
+              "w_q_S": 23
+            }
+          ],
+          "verification": null
+        },
+        "500": {
+          "K_max_worst_case_actual": 24,
+          "sum_w_at_K_max": 219,
+          "remaining_margin_after_K_max": 1,
+          "K_max_fresh_primes_w_eq_1": 219,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 647,
+              "w_q_S": 13
+            },
+            {
+              "q": 643,
+              "w_q_S": 11
+            },
+            {
+              "q": 971,
+              "w_q_S": 10
+            },
+            {
+              "q": 503,
+              "w_q_S": 9
+            }
+          ],
+          "verification": {
+            "k_tested": 24,
+            "q_ext_sample": [
+              601,
+              647,
+              643,
+              971,
+              503,
+              727,
+              599,
+              863,
+              997,
+              1021
+            ],
+            "sum_w_ext": 219,
+            "additive_upper_bound": 1999,
+            "exact_B_C_augmented": 1953,
+            "exact_gap_augmented": 47,
+            "remainder_slack": 46,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        },
+        "1000": {
+          "K_max_worst_case_actual": 32,
+          "sum_w_at_K_max": 217,
+          "remaining_margin_after_K_max": 3,
+          "K_max_fresh_primes_w_eq_1": 219,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 1021,
+              "w_q_S": 8
+            },
+            {
+              "q": 1489,
+              "w_q_S": 8
+            },
+            {
+              "q": 2179,
+              "w_q_S": 8
+            },
+            {
+              "q": 2591,
+              "w_q_S": 8
+            },
+            {
+              "q": 3181,
+              "w_q_S": 8
+            }
+          ],
+          "verification": {
+            "k_tested": 32,
+            "q_ext_sample": [
+              1021,
+              1489,
+              2179,
+              2591,
+              3181,
+              3499,
+              4373,
+              6563,
+              8747,
+              23327
+            ],
+            "sum_w_ext": 217,
+            "additive_upper_bound": 1997,
+            "exact_B_C_augmented": 1960,
+            "exact_gap_augmented": 40,
+            "remainder_slack": 37,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        }
+      }
+    },
+    {
+      "L": 10002960,
+      "type": "GE100_truncated_200k",
+      "exact_completely_factored": false,
+      "pool_size": 45,
+      "pool_primes_sample_head": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        31,
+        37,
+        41
+      ],
+      "pool_primes_max": 181873,
+      "sum_inv_H": 1.049162,
+      "grid": "40x50",
+      "n": 2000,
+      "core_primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "tail_size": 41,
+      "fan_result": {
+        "R": 40,
+        "T": 50,
+        "n": 2000,
+        "B_C": 1653,
+        "gap": 347,
+        "U_at_max": 982,
+        "tail_at_max": 671,
+        "assignments": 2880,
+        "argmax_res": [
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      "hybrid_mod5": {
+        "case_5_divides_m": {
+          "note": "q=5 never divides 2^a 3^b m + 1 when 5 | m",
+          "B_C": 1436,
+          "gap": 564,
+          "gap_gain_vs_unconstrained": 217
+        }
+      },
+      "out_of_pool_K_max": {
+        "100": {
+          "K_max_worst_case_actual": 15,
+          "sum_w_at_K_max": 344,
+          "remaining_margin_after_K_max": 3,
+          "K_max_fresh_primes_w_eq_1": 346,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 431,
+              "w_q_S": 47
+            },
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 167,
+              "w_q_S": 25
+            },
+            {
+              "q": 307,
+              "w_q_S": 24
+            },
+            {
+              "q": 191,
+              "w_q_S": 23
+            }
+          ],
+          "verification": null
+        },
+        "500": {
+          "K_max_worst_case_actual": 40,
+          "sum_w_at_K_max": 345,
+          "remaining_margin_after_K_max": 2,
+          "K_max_fresh_primes_w_eq_1": 346,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 647,
+              "w_q_S": 13
+            },
+            {
+              "q": 937,
+              "w_q_S": 13
+            },
+            {
+              "q": 643,
+              "w_q_S": 11
+            }
+          ],
+          "verification": {
+            "k_tested": 40,
+            "q_ext_sample": [
+              601,
+              6553,
+              647,
+              937,
+              643,
+              971,
+              503,
+              727,
+              547,
+              599
+            ],
+            "sum_w_ext": 345,
+            "additive_upper_bound": 1998,
+            "exact_B_C_augmented": 1926,
+            "exact_gap_augmented": 74,
+            "remainder_slack": 72,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        },
+        "1000": {
+          "K_max_worst_case_actual": 53,
+          "sum_w_at_K_max": 342,
+          "remaining_margin_after_K_max": 5,
+          "K_max_fresh_primes_w_eq_1": 346,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 1021,
+              "w_q_S": 8
+            },
+            {
+              "q": 1093,
+              "w_q_S": 8
+            },
+            {
+              "q": 1489,
+              "w_q_S": 8
+            },
+            {
+              "q": 2179,
+              "w_q_S": 8
+            }
+          ],
+          "verification": {
+            "k_tested": 53,
+            "q_ext_sample": [
+              6553,
+              1021,
+              1093,
+              1489,
+              2179,
+              2591,
+              3181,
+              3499,
+              4373,
+              6563
+            ],
+            "sum_w_ext": 342,
+            "additive_upper_bound": 1995,
+            "exact_B_C_augmented": 1938,
+            "exact_gap_augmented": 62,
+            "remainder_slack": 57,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        }
+      }
+    },
+    {
+      "L": 10004400,
+      "type": "GE100_truncated_200k",
+      "exact_completely_factored": false,
+      "pool_size": 63,
+      "pool_primes_sample_head": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        29,
+        31,
+        37,
+        41
+      ],
+      "pool_primes_max": 20008801,
+      "sum_inv_H": 1.067837,
+      "grid": "40x50",
+      "n": 2000,
+      "core_primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "tail_size": 59,
+      "fan_result": {
+        "R": 40,
+        "T": 50,
+        "n": 2000,
+        "B_C": 1722,
+        "gap": 278,
+        "U_at_max": 983,
+        "tail_at_max": 739,
+        "assignments": 2880,
+        "argmax_res": [
+          1,
+          2,
+          6,
+          4
+        ]
+      },
+      "hybrid_mod5": {
+        "case_5_divides_m": {
+          "note": "q=5 never divides 2^a 3^b m + 1 when 5 | m",
+          "B_C": 1490,
+          "gap": 510,
+          "gap_gain_vs_unconstrained": 232
+        }
+      },
+      "out_of_pool_K_max": {
+        "100": {
+          "K_max_worst_case_actual": 12,
+          "sum_w_at_K_max": 275,
+          "remaining_margin_after_K_max": 3,
+          "K_max_fresh_primes_w_eq_1": 277,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 431,
+              "w_q_S": 47
+            },
+            {
+              "q": 167,
+              "w_q_S": 25
+            },
+            {
+              "q": 307,
+              "w_q_S": 24
+            },
+            {
+              "q": 191,
+              "w_q_S": 23
+            },
+            {
+              "q": 103,
+              "w_q_S": 22
+            }
+          ],
+          "verification": null
+        },
+        "500": {
+          "K_max_worst_case_actual": 32,
+          "sum_w_at_K_max": 272,
+          "remaining_margin_after_K_max": 6,
+          "K_max_fresh_primes_w_eq_1": 277,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 647,
+              "w_q_S": 13
+            },
+            {
+              "q": 937,
+              "w_q_S": 13
+            },
+            {
+              "q": 643,
+              "w_q_S": 11
+            },
+            {
+              "q": 971,
+              "w_q_S": 10
+            }
+          ],
+          "verification": {
+            "k_tested": 32,
+            "q_ext_sample": [
+              6553,
+              647,
+              937,
+              643,
+              971,
+              503,
+              727,
+              547,
+              599,
+              863
+            ],
+            "sum_w_ext": 272,
+            "additive_upper_bound": 1994,
+            "exact_B_C_augmented": 1942,
+            "exact_gap_augmented": 58,
+            "remainder_slack": 52,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        },
+        "1000": {
+          "K_max_worst_case_actual": 40,
+          "sum_w_at_K_max": 275,
+          "remaining_margin_after_K_max": 3,
+          "K_max_fresh_primes_w_eq_1": 277,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 1021,
+              "w_q_S": 8
+            },
+            {
+              "q": 1093,
+              "w_q_S": 8
+            },
+            {
+              "q": 1489,
+              "w_q_S": 8
+            },
+            {
+              "q": 2179,
+              "w_q_S": 8
+            }
+          ],
+          "verification": {
+            "k_tested": 40,
+            "q_ext_sample": [
+              6553,
+              1021,
+              1093,
+              1489,
+              2179,
+              2591,
+              3181,
+              3499,
+              4373,
+              6563
+            ],
+            "sum_w_ext": 275,
+            "additive_upper_bound": 1997,
+            "exact_B_C_augmented": 1946,
+            "exact_gap_augmented": 54,
+            "remainder_slack": 51,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        }
+      }
+    },
+    {
+      "L": 10080000,
+      "type": "GE100_truncated_200k",
+      "exact_completely_factored": false,
+      "pool_size": 95,
+      "pool_primes_sample_head": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        29,
+        31,
+        37,
+        41
+      ],
+      "pool_primes_max": 20160001,
+      "sum_inv_H": 1.100452,
+      "grid": "40x50",
+      "n": 2000,
+      "core_primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "tail_size": 91,
+      "fan_result": {
+        "R": 40,
+        "T": 50,
+        "n": 2000,
+        "B_C": 1810,
+        "gap": 190,
+        "U_at_max": 944,
+        "tail_at_max": 866,
+        "assignments": 2880,
+        "argmax_res": [
+          2,
+          6,
+          8,
+          5
+        ]
+      },
+      "hybrid_mod5": {
+        "case_5_divides_m": {
+          "note": "q=5 never divides 2^a 3^b m + 1 when 5 | m",
+          "B_C": 1584,
+          "gap": 416,
+          "gap_gain_vs_unconstrained": 226
+        }
+      },
+      "out_of_pool_K_max": {
+        "100": {
+          "K_max_worst_case_actual": 7,
+          "sum_w_at_K_max": 180,
+          "remaining_margin_after_K_max": 10,
+          "K_max_fresh_primes_w_eq_1": 189,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 431,
+              "w_q_S": 47
+            },
+            {
+              "q": 167,
+              "w_q_S": 25
+            },
+            {
+              "q": 307,
+              "w_q_S": 24
+            },
+            {
+              "q": 191,
+              "w_q_S": 23
+            },
+            {
+              "q": 103,
+              "w_q_S": 22
+            }
+          ],
+          "verification": null
+        },
+        "500": {
+          "K_max_worst_case_actual": 20,
+          "sum_w_at_K_max": 189,
+          "remaining_margin_after_K_max": 1,
+          "K_max_fresh_primes_w_eq_1": 189,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 647,
+              "w_q_S": 13
+            },
+            {
+              "q": 937,
+              "w_q_S": 13
+            },
+            {
+              "q": 643,
+              "w_q_S": 11
+            },
+            {
+              "q": 971,
+              "w_q_S": 10
+            }
+          ],
+          "verification": {
+            "k_tested": 20,
+            "q_ext_sample": [
+              6553,
+              647,
+              937,
+              643,
+              971,
+              503,
+              727,
+              547,
+              599,
+              863
+            ],
+            "sum_w_ext": 189,
+            "additive_upper_bound": 1999,
+            "exact_B_C_augmented": 1961,
+            "exact_gap_augmented": 39,
+            "remainder_slack": 38,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        },
+        "1000": {
+          "K_max_worst_case_actual": 24,
+          "sum_w_at_K_max": 184,
+          "remaining_margin_after_K_max": 6,
+          "K_max_fresh_primes_w_eq_1": 189,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 1021,
+              "w_q_S": 8
+            },
+            {
+              "q": 1093,
+              "w_q_S": 8
+            },
+            {
+              "q": 1489,
+              "w_q_S": 8
+            },
+            {
+              "q": 2179,
+              "w_q_S": 8
+            }
+          ],
+          "verification": {
+            "k_tested": 24,
+            "q_ext_sample": [
+              6553,
+              1021,
+              1093,
+              1489,
+              2179,
+              2591,
+              3181,
+              3499,
+              4373,
+              6563
+            ],
+            "sum_w_ext": 184,
+            "additive_upper_bound": 1994,
+            "exact_B_C_augmented": 1957,
+            "exact_gap_augmented": 43,
+            "remainder_slack": 37,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        }
+      }
+    },
+    {
+      "L": 10208880,
+      "type": "GE100_truncated_200k",
+      "exact_completely_factored": false,
+      "pool_size": 36,
+      "pool_primes_sample_head": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        31,
+        37,
+        41
+      ],
+      "pool_primes_max": 10208881,
+      "sum_inv_H": 1.026288,
+      "grid": "40x50",
+      "n": 2000,
+      "core_primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "tail_size": 32,
+      "fan_result": {
+        "R": 40,
+        "T": 50,
+        "n": 2000,
+        "B_C": 1610,
+        "gap": 390,
+        "U_at_max": 982,
+        "tail_at_max": 628,
+        "assignments": 2880,
+        "argmax_res": [
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      "hybrid_mod5": {
+        "case_5_divides_m": {
+          "note": "q=5 never divides 2^a 3^b m + 1 when 5 | m",
+          "B_C": 1385,
+          "gap": 615,
+          "gap_gain_vs_unconstrained": 225
+        }
+      },
+      "out_of_pool_K_max": {
+        "100": {
+          "K_max_worst_case_actual": 17,
+          "sum_w_at_K_max": 378,
+          "remaining_margin_after_K_max": 12,
+          "K_max_fresh_primes_w_eq_1": 389,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 431,
+              "w_q_S": 47
+            },
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 167,
+              "w_q_S": 25
+            },
+            {
+              "q": 307,
+              "w_q_S": 24
+            },
+            {
+              "q": 191,
+              "w_q_S": 23
+            }
+          ],
+          "verification": null
+        },
+        "500": {
+          "K_max_worst_case_actual": 47,
+          "sum_w_at_K_max": 387,
+          "remaining_margin_after_K_max": 3,
+          "K_max_fresh_primes_w_eq_1": 389,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 647,
+              "w_q_S": 13
+            },
+            {
+              "q": 937,
+              "w_q_S": 13
+            },
+            {
+              "q": 643,
+              "w_q_S": 11
+            }
+          ],
+          "verification": {
+            "k_tested": 47,
+            "q_ext_sample": [
+              601,
+              6553,
+              647,
+              937,
+              643,
+              971,
+              503,
+              727,
+              547,
+              599
+            ],
+            "sum_w_ext": 387,
+            "additive_upper_bound": 1997,
+            "exact_B_C_augmented": 1916,
+            "exact_gap_augmented": 84,
+            "remainder_slack": 81,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        },
+        "1000": {
+          "K_max_worst_case_actual": 62,
+          "sum_w_at_K_max": 387,
+          "remaining_margin_after_K_max": 3,
+          "K_max_fresh_primes_w_eq_1": 389,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 1021,
+              "w_q_S": 8
+            },
+            {
+              "q": 1093,
+              "w_q_S": 8
+            },
+            {
+              "q": 1489,
+              "w_q_S": 8
+            },
+            {
+              "q": 2179,
+              "w_q_S": 8
+            }
+          ],
+          "verification": {
+            "k_tested": 62,
+            "q_ext_sample": [
+              6553,
+              1021,
+              1093,
+              1489,
+              2179,
+              2591,
+              3181,
+              3499,
+              4373,
+              6563
+            ],
+            "sum_w_ext": 387,
+            "additive_upper_bound": 1997,
+            "exact_B_C_augmented": 1934,
+            "exact_gap_augmented": 66,
+            "remainder_slack": 63,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        }
+      }
+    },
+    {
+      "L": 10462320,
+      "type": "GE100_truncated_200k",
+      "exact_completely_factored": false,
+      "pool_size": 34,
+      "pool_primes_sample_head": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        31,
+        37,
+        41
+      ],
+      "pool_primes_max": 118891,
+      "sum_inv_H": 1.02581,
+      "grid": "40x50",
+      "n": 2000,
+      "core_primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "tail_size": 30,
+      "fan_result": {
+        "R": 40,
+        "T": 50,
+        "n": 2000,
+        "B_C": 1606,
+        "gap": 394,
+        "U_at_max": 982,
+        "tail_at_max": 624,
+        "assignments": 2880,
+        "argmax_res": [
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      "hybrid_mod5": {
+        "case_5_divides_m": {
+          "note": "q=5 never divides 2^a 3^b m + 1 when 5 | m",
+          "B_C": 1381,
+          "gap": 619,
+          "gap_gain_vs_unconstrained": 225
+        }
+      },
+      "out_of_pool_K_max": {
+        "100": {
+          "K_max_worst_case_actual": 18,
+          "sum_w_at_K_max": 393,
+          "remaining_margin_after_K_max": 1,
+          "K_max_fresh_primes_w_eq_1": 393,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 431,
+              "w_q_S": 47
+            },
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 167,
+              "w_q_S": 25
+            },
+            {
+              "q": 307,
+              "w_q_S": 24
+            },
+            {
+              "q": 191,
+              "w_q_S": 23
+            }
+          ],
+          "verification": null
+        },
+        "500": {
+          "K_max_worst_case_actual": 48,
+          "sum_w_at_K_max": 393,
+          "remaining_margin_after_K_max": 1,
+          "K_max_fresh_primes_w_eq_1": 393,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 601,
+              "w_q_S": 28
+            },
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 647,
+              "w_q_S": 13
+            },
+            {
+              "q": 937,
+              "w_q_S": 13
+            },
+            {
+              "q": 643,
+              "w_q_S": 11
+            }
+          ],
+          "verification": {
+            "k_tested": 48,
+            "q_ext_sample": [
+              601,
+              6553,
+              647,
+              937,
+              643,
+              971,
+              503,
+              727,
+              547,
+              599
+            ],
+            "sum_w_ext": 393,
+            "additive_upper_bound": 1999,
+            "exact_B_C_augmented": 1917,
+            "exact_gap_augmented": 83,
+            "remainder_slack": 82,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        },
+        "1000": {
+          "K_max_worst_case_actual": 63,
+          "sum_w_at_K_max": 392,
+          "remaining_margin_after_K_max": 2,
+          "K_max_fresh_primes_w_eq_1": 393,
+          "top5_heaviest_out_of_pool": [
+            {
+              "q": 6553,
+              "w_q_S": 20
+            },
+            {
+              "q": 1021,
+              "w_q_S": 8
+            },
+            {
+              "q": 1093,
+              "w_q_S": 8
+            },
+            {
+              "q": 1489,
+              "w_q_S": 8
+            },
+            {
+              "q": 2179,
+              "w_q_S": 8
+            }
+          ],
+          "verification": {
+            "k_tested": 63,
+            "q_ext_sample": [
+              6553,
+              1021,
+              1093,
+              1489,
+              2179,
+              2591,
+              3181,
+              3499,
+              4373,
+              6563
+            ],
+            "sum_w_ext": 392,
+            "additive_upper_bound": 1998,
+            "exact_B_C_augmented": 1934,
+            "exact_gap_augmented": 66,
+            "remainder_slack": 64,
+            "perturbation_lemma_holds": true,
+            "strict_exclusion_holds": true
+          }
+        }
+      }
+    }
+  ]
+}

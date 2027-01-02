@@ -1,0 +1,10 @@
+{
+  "status": "PASS_SCOPED",
+  "optimization": 1,
+  "p0_1_primewise_supports": 112000,
+  "p0_2_projective_pairs": 8257,
+  "p0_3_independent_polynomial_cases": 1000,
+  "full_original_matrix_determinant": "-2*eps*r**2*(eps - 1)*(2*r + 1)",
+  "original_modular_matrix_checks": 1862,
+  "r1_inhomogeneous_d1_lead": "c*(c - 2)*(c - 1)*(c + 1)/24"
+}

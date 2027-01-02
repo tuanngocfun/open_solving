@@ -1,0 +1,16 @@
+Inconsistent numeric summary, no repo/ZIP supplied; return code 0
+[1/7] BYTECODE_AND_AST: 6/6 Python files AST 0/0/0; bytecode=0
+[2/7] SELECTED_TOKEN_SCAN: 9/9 text files clean (selected forbidden tokens)
+OK q= 5 tilts=10 hits=48510 (odd=6253) K1_ceil_1e9=194369827 Kinf_ceil_1e9=0 FarkasGap_floor_1e9=951407543
+OK q= 7 tilts=14 hits=17536 (odd=2289) K1_ceil_1e9=219284885 Kinf_ceil_1e9=509151698 FarkasGap_floor_1e9=963452519
+OK q=11 tilts=22 hits= 4407 (odd= 535) K1_ceil_1e9=89175565 Kinf_ceil_1e9=216952986 FarkasGap_floor_1e9=991082443
+OK q=13 tilts=26 hits= 2682 (odd= 386) K1_ceil_1e9=557627879 Kinf_ceil_1e9=691874489 FarkasGap_floor_1e9=953531010
+OK q=17 tilts=34 hits= 1263 (odd= 162) K1_ceil_1e9=182903895 Kinf_ceil_1e9=244140091 FarkasGap_floor_1e9=988568506
+OK q=19 tilts=38 hits=  851 (odd= 108) K1_ceil_1e9=71300103 Kinf_ceil_1e9=127401032 FarkasGap_floor_1e9=996038883
+PASS: W72_WEIGHTED_FIBER_AND_FARKAS_DUAL_VERIFIED 6/6
+[3/7] WEIGHTED_FIBER_AND_FARKAS_DUAL: LIVE PASS
+[4/7]..[6/7] REPO_PIN_TRACKS: SKIPPED (non-release)
+[7/7] ARCHIVE_COMPLETENESS: SKIPPED (non-release)
+PASS: W72_SELF_EXECUTING_UNIFIED_GATE_VERIFIED 7/7
+
+Release without mandatory arguments; return code 1

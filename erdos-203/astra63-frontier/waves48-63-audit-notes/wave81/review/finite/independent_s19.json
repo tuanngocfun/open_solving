@@ -1,0 +1,1 @@
+{"distinct_primes": 2633, "gap_count": 85, "ge100": 557, "groups": {"s17_ge100.txt": 183, "s17_in95_100.txt": 191, "s18_ge100.txt": 182, "s18_in95_100.txt": 187, "s19_ge100.txt": 192, "s19_in95_100.txt": 191}, "max_valuation": 6, "occurrences": 6081, "public_ids": 1126, "status": "PASS", "sum_of_exponents": 6328, "worst_period": 10713780, "worst_qtot": "194447/194796"}

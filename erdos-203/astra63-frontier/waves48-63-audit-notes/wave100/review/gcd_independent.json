@@ -1,0 +1,904 @@
+{
+  "g1_count": 89,
+  "g1_periods": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    9,
+    13,
+    14,
+    15,
+    17,
+    19,
+    21,
+    25,
+    26,
+    27,
+    29,
+    31,
+    34,
+    37,
+    38,
+    39,
+    41,
+    45,
+    47,
+    49,
+    51,
+    53,
+    57,
+    59,
+    61,
+    62,
+    63,
+    65,
+    67,
+    71,
+    73,
+    74,
+    79,
+    81,
+    85,
+    87,
+    89,
+    91,
+    93,
+    94,
+    97,
+    98,
+    101,
+    103,
+    107,
+    109,
+    111,
+    113,
+    118,
+    122,
+    123,
+    125,
+    127,
+    133,
+    134,
+    135,
+    137,
+    139,
+    141,
+    142,
+    145,
+    147,
+    149,
+    151,
+    153,
+    157,
+    158,
+    159,
+    163,
+    167,
+    169,
+    171,
+    173,
+    177,
+    181,
+    182,
+    183,
+    185,
+    189,
+    193,
+    194,
+    195,
+    197,
+    199
+  ],
+  "invalid_periods_rejected": 8,
+  "large_records": {
+    "55440": {
+      "g_sha256": "e358033c71607b7419f6065c76befdd07de5cfc983081ed8db8a18a02b54e7ff",
+      "gcd_bit_length": 489,
+      "period": 55440,
+      "prime_count": 55,
+      "prime_records": [
+        {
+          "joint_order": 4,
+          "ord2": 4,
+          "ord3": 4,
+          "p": 5,
+          "valuation": 2
+        },
+        {
+          "joint_order": 6,
+          "ord2": 3,
+          "ord3": 6,
+          "p": 7,
+          "valuation": 2
+        },
+        {
+          "joint_order": 10,
+          "ord2": 10,
+          "ord3": 5,
+          "p": 11,
+          "valuation": 2
+        },
+        {
+          "joint_order": 12,
+          "ord2": 12,
+          "ord3": 3,
+          "p": 13,
+          "valuation": 1
+        },
+        {
+          "joint_order": 16,
+          "ord2": 8,
+          "ord3": 16,
+          "p": 17,
+          "valuation": 1
+        },
+        {
+          "joint_order": 18,
+          "ord2": 18,
+          "ord3": 18,
+          "p": 19,
+          "valuation": 1
+        },
+        {
+          "joint_order": 11,
+          "ord2": 11,
+          "ord3": 11,
+          "p": 23,
+          "valuation": 1
+        },
+        {
+          "joint_order": 28,
+          "ord2": 28,
+          "ord3": 28,
+          "p": 29,
+          "valuation": 1
+        },
+        {
+          "joint_order": 30,
+          "ord2": 5,
+          "ord3": 30,
+          "p": 31,
+          "valuation": 1
+        },
+        {
+          "joint_order": 36,
+          "ord2": 36,
+          "ord3": 18,
+          "p": 37,
+          "valuation": 1
+        },
+        {
+          "joint_order": 40,
+          "ord2": 20,
+          "ord3": 8,
+          "p": 41,
+          "valuation": 1
+        },
+        {
+          "joint_order": 42,
+          "ord2": 14,
+          "ord3": 42,
+          "p": 43,
+          "valuation": 1
+        },
+        {
+          "joint_order": 60,
+          "ord2": 60,
+          "ord3": 10,
+          "p": 61,
+          "valuation": 1
+        },
+        {
+          "joint_order": 66,
+          "ord2": 66,
+          "ord3": 22,
+          "p": 67,
+          "valuation": 1
+        },
+        {
+          "joint_order": 35,
+          "ord2": 35,
+          "ord3": 35,
+          "p": 71,
+          "valuation": 1
+        },
+        {
+          "joint_order": 36,
+          "ord2": 9,
+          "ord3": 12,
+          "p": 73,
+          "valuation": 1
+        },
+        {
+          "joint_order": 88,
+          "ord2": 11,
+          "ord3": 88,
+          "p": 89,
+          "valuation": 1
+        },
+        {
+          "joint_order": 48,
+          "ord2": 48,
+          "ord3": 48,
+          "p": 97,
+          "valuation": 1
+        },
+        {
+          "joint_order": 112,
+          "ord2": 28,
+          "ord3": 112,
+          "p": 113,
+          "valuation": 1
+        },
+        {
+          "joint_order": 126,
+          "ord2": 7,
+          "ord3": 126,
+          "p": 127,
+          "valuation": 1
+        },
+        {
+          "joint_order": 180,
+          "ord2": 180,
+          "ord3": 45,
+          "p": 181,
+          "valuation": 1
+        },
+        {
+          "joint_order": 198,
+          "ord2": 99,
+          "ord3": 198,
+          "p": 199,
+          "valuation": 1
+        },
+        {
+          "joint_order": 210,
+          "ord2": 210,
+          "ord3": 210,
+          "p": 211,
+          "valuation": 1
+        },
+        {
+          "joint_order": 120,
+          "ord2": 24,
+          "ord3": 120,
+          "p": 241,
+          "valuation": 1
+        },
+        {
+          "joint_order": 280,
+          "ord2": 70,
+          "ord3": 280,
+          "p": 281,
+          "valuation": 1
+        },
+        {
+          "joint_order": 330,
+          "ord2": 30,
+          "ord3": 330,
+          "p": 331,
+          "valuation": 1
+        },
+        {
+          "joint_order": 168,
+          "ord2": 21,
+          "ord3": 168,
+          "p": 337,
+          "valuation": 1
+        },
+        {
+          "joint_order": 396,
+          "ord2": 44,
+          "ord3": 198,
+          "p": 397,
+          "valuation": 1
+        },
+        {
+          "joint_order": 420,
+          "ord2": 420,
+          "ord3": 105,
+          "p": 421,
+          "valuation": 1
+        },
+        {
+          "joint_order": 462,
+          "ord2": 231,
+          "ord3": 462,
+          "p": 463,
+          "valuation": 1
+        },
+        {
+          "joint_order": 144,
+          "ord2": 144,
+          "ord3": 48,
+          "p": 577,
+          "valuation": 1
+        },
+        {
+          "joint_order": 616,
+          "ord2": 154,
+          "ord3": 616,
+          "p": 617,
+          "valuation": 1
+        },
+        {
+          "joint_order": 630,
+          "ord2": 45,
+          "ord3": 630,
+          "p": 631,
+          "valuation": 1
+        },
+        {
+          "joint_order": 660,
+          "ord2": 660,
+          "ord3": 22,
+          "p": 661,
+          "valuation": 1
+        },
+        {
+          "joint_order": 336,
+          "ord2": 48,
+          "ord3": 168,
+          "p": 673,
+          "valuation": 1
+        },
+        {
+          "joint_order": 880,
+          "ord2": 55,
+          "ord3": 880,
+          "p": 881,
+          "valuation": 1
+        },
+        {
+          "joint_order": 990,
+          "ord2": 495,
+          "ord3": 330,
+          "p": 991,
+          "valuation": 1
+        },
+        {
+          "joint_order": 504,
+          "ord2": 504,
+          "ord3": 168,
+          "p": 1009,
+          "valuation": 1
+        },
+        {
+          "joint_order": 660,
+          "ord2": 60,
+          "ord3": 55,
+          "p": 1321,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1008,
+          "ord2": 336,
+          "ord3": 1008,
+          "p": 2017,
+          "valuation": 1
+        },
+        {
+          "joint_order": 2310,
+          "ord2": 1155,
+          "ord3": 2310,
+          "p": 2311,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1260,
+          "ord2": 1260,
+          "ord3": 126,
+          "p": 2521,
+          "valuation": 1
+        },
+        {
+          "joint_order": 990,
+          "ord2": 110,
+          "ord3": 990,
+          "p": 2971,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1584,
+          "ord2": 1584,
+          "ord3": 792,
+          "p": 3169,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1680,
+          "ord2": 168,
+          "ord3": 1680,
+          "p": 3361,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1848,
+          "ord2": 1848,
+          "ord3": 231,
+          "p": 3697,
+          "valuation": 1
+        },
+        {
+          "joint_order": 4620,
+          "ord2": 4620,
+          "ord3": 2310,
+          "p": 4621,
+          "valuation": 1
+        },
+        {
+          "joint_order": 2640,
+          "ord2": 2640,
+          "ord3": 1320,
+          "p": 5281,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1848,
+          "ord2": 264,
+          "ord3": 616,
+          "p": 7393,
+          "valuation": 1
+        },
+        {
+          "joint_order": 2310,
+          "ord2": 2310,
+          "ord3": 1155,
+          "p": 9241,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1680,
+          "ord2": 1680,
+          "ord3": 336,
+          "p": 13441,
+          "valuation": 1
+        },
+        {
+          "joint_order": 9240,
+          "ord2": 2310,
+          "ord3": 280,
+          "p": 18481,
+          "valuation": 1
+        },
+        {
+          "joint_order": 4620,
+          "ord2": 385,
+          "ord3": 4620,
+          "p": 55441,
+          "valuation": 1
+        },
+        {
+          "joint_order": 11088,
+          "ord2": 1232,
+          "ord3": 11088,
+          "p": 110881,
+          "valuation": 1
+        },
+        {
+          "joint_order": 55440,
+          "ord2": 9240,
+          "ord3": 55440,
+          "p": 332641,
+          "valuation": 1
+        }
+      ],
+      "receipt_sha256": "77eb1ed9b5c3c398803deee396ee7720778a405f188ea1c5693d9de0f807c4d1",
+      "schema_version": "w100_m1_arithmetic_receipt_v1",
+      "sum_inv_lcm": "21493/18480",
+      "sum_inv_pm1": "281857/266112",
+      "table_sha256": "609ed2b61fcc4a6298cc12381645b13a5c20861666e1960aa0bce2d9606ee1bb"
+    },
+    "65520": {
+      "g_sha256": "6ab68c5d2b7873a494a22911079e1cdc9250f072d5ce1036f876588cdf0ebff0",
+      "gcd_bit_length": 506,
+      "period": 65520,
+      "prime_count": 56,
+      "prime_records": [
+        {
+          "joint_order": 4,
+          "ord2": 4,
+          "ord3": 4,
+          "p": 5,
+          "valuation": 2
+        },
+        {
+          "joint_order": 6,
+          "ord2": 3,
+          "ord3": 6,
+          "p": 7,
+          "valuation": 2
+        },
+        {
+          "joint_order": 10,
+          "ord2": 10,
+          "ord3": 5,
+          "p": 11,
+          "valuation": 1
+        },
+        {
+          "joint_order": 12,
+          "ord2": 12,
+          "ord3": 3,
+          "p": 13,
+          "valuation": 2
+        },
+        {
+          "joint_order": 16,
+          "ord2": 8,
+          "ord3": 16,
+          "p": 17,
+          "valuation": 1
+        },
+        {
+          "joint_order": 18,
+          "ord2": 18,
+          "ord3": 18,
+          "p": 19,
+          "valuation": 1
+        },
+        {
+          "joint_order": 28,
+          "ord2": 28,
+          "ord3": 28,
+          "p": 29,
+          "valuation": 1
+        },
+        {
+          "joint_order": 30,
+          "ord2": 5,
+          "ord3": 30,
+          "p": 31,
+          "valuation": 1
+        },
+        {
+          "joint_order": 36,
+          "ord2": 36,
+          "ord3": 18,
+          "p": 37,
+          "valuation": 1
+        },
+        {
+          "joint_order": 40,
+          "ord2": 20,
+          "ord3": 8,
+          "p": 41,
+          "valuation": 1
+        },
+        {
+          "joint_order": 42,
+          "ord2": 14,
+          "ord3": 42,
+          "p": 43,
+          "valuation": 1
+        },
+        {
+          "joint_order": 52,
+          "ord2": 52,
+          "ord3": 52,
+          "p": 53,
+          "valuation": 1
+        },
+        {
+          "joint_order": 60,
+          "ord2": 60,
+          "ord3": 10,
+          "p": 61,
+          "valuation": 1
+        },
+        {
+          "joint_order": 35,
+          "ord2": 35,
+          "ord3": 35,
+          "p": 71,
+          "valuation": 1
+        },
+        {
+          "joint_order": 36,
+          "ord2": 9,
+          "ord3": 12,
+          "p": 73,
+          "valuation": 1
+        },
+        {
+          "joint_order": 78,
+          "ord2": 39,
+          "ord3": 78,
+          "p": 79,
+          "valuation": 1
+        },
+        {
+          "joint_order": 48,
+          "ord2": 48,
+          "ord3": 48,
+          "p": 97,
+          "valuation": 1
+        },
+        {
+          "joint_order": 112,
+          "ord2": 28,
+          "ord3": 112,
+          "p": 113,
+          "valuation": 1
+        },
+        {
+          "joint_order": 126,
+          "ord2": 7,
+          "ord3": 126,
+          "p": 127,
+          "valuation": 1
+        },
+        {
+          "joint_order": 130,
+          "ord2": 130,
+          "ord3": 65,
+          "p": 131,
+          "valuation": 1
+        },
+        {
+          "joint_order": 156,
+          "ord2": 52,
+          "ord3": 78,
+          "p": 157,
+          "valuation": 1
+        },
+        {
+          "joint_order": 180,
+          "ord2": 180,
+          "ord3": 45,
+          "p": 181,
+          "valuation": 1
+        },
+        {
+          "joint_order": 210,
+          "ord2": 210,
+          "ord3": 210,
+          "p": 211,
+          "valuation": 1
+        },
+        {
+          "joint_order": 120,
+          "ord2": 24,
+          "ord3": 120,
+          "p": 241,
+          "valuation": 1
+        },
+        {
+          "joint_order": 280,
+          "ord2": 70,
+          "ord3": 280,
+          "p": 281,
+          "valuation": 1
+        },
+        {
+          "joint_order": 156,
+          "ord2": 156,
+          "ord3": 39,
+          "p": 313,
+          "valuation": 1
+        },
+        {
+          "joint_order": 168,
+          "ord2": 21,
+          "ord3": 168,
+          "p": 337,
+          "valuation": 1
+        },
+        {
+          "joint_order": 420,
+          "ord2": 420,
+          "ord3": 105,
+          "p": 421,
+          "valuation": 1
+        },
+        {
+          "joint_order": 520,
+          "ord2": 260,
+          "ord3": 520,
+          "p": 521,
+          "valuation": 1
+        },
+        {
+          "joint_order": 546,
+          "ord2": 546,
+          "ord3": 14,
+          "p": 547,
+          "valuation": 1
+        },
+        {
+          "joint_order": 144,
+          "ord2": 144,
+          "ord3": 48,
+          "p": 577,
+          "valuation": 1
+        },
+        {
+          "joint_order": 630,
+          "ord2": 45,
+          "ord3": 630,
+          "p": 631,
+          "valuation": 1
+        },
+        {
+          "joint_order": 336,
+          "ord2": 48,
+          "ord3": 168,
+          "p": 673,
+          "valuation": 1
+        },
+        {
+          "joint_order": 455,
+          "ord2": 91,
+          "ord3": 455,
+          "p": 911,
+          "valuation": 1
+        },
+        {
+          "joint_order": 234,
+          "ord2": 117,
+          "ord3": 234,
+          "p": 937,
+          "valuation": 1
+        },
+        {
+          "joint_order": 504,
+          "ord2": 504,
+          "ord3": 168,
+          "p": 1009,
+          "valuation": 1
+        },
+        {
+          "joint_order": 364,
+          "ord2": 364,
+          "ord3": 7,
+          "p": 1093,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1170,
+          "ord2": 1170,
+          "ord3": 234,
+          "p": 1171,
+          "valuation": 1
+        },
+        {
+          "joint_order": 624,
+          "ord2": 156,
+          "ord3": 208,
+          "p": 1249,
+          "valuation": 1
+        },
+        {
+          "joint_order": 936,
+          "ord2": 936,
+          "ord3": 936,
+          "p": 1873,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1008,
+          "ord2": 336,
+          "ord3": 1008,
+          "p": 2017,
+          "valuation": 1
+        },
+        {
+          "joint_order": 780,
+          "ord2": 780,
+          "ord3": 195,
+          "p": 2341,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1260,
+          "ord2": 1260,
+          "ord3": 126,
+          "p": 2521,
+          "valuation": 1
+        },
+        {
+          "joint_order": 2730,
+          "ord2": 26,
+          "ord3": 2730,
+          "p": 2731,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1560,
+          "ord2": 156,
+          "ord3": 1560,
+          "p": 3121,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1680,
+          "ord2": 168,
+          "ord3": 1680,
+          "p": 3361,
+          "valuation": 1
+        },
+        {
+          "joint_order": 117,
+          "ord2": 117,
+          "ord3": 39,
+          "p": 6553,
+          "valuation": 1
+        },
+        {
+          "joint_order": 910,
+          "ord2": 13,
+          "ord3": 910,
+          "p": 8191,
+          "valuation": 1
+        },
+        {
+          "joint_order": 4368,
+          "ord2": 4368,
+          "ord3": 182,
+          "p": 8737,
+          "valuation": 1
+        },
+        {
+          "joint_order": 1680,
+          "ord2": 1680,
+          "ord3": 336,
+          "p": 13441,
+          "valuation": 1
+        },
+        {
+          "joint_order": 16380,
+          "ord2": 16380,
+          "ord3": 1170,
+          "p": 16381,
+          "valuation": 1
+        },
+        {
+          "joint_order": 2184,
+          "ord2": 156,
+          "ord3": 2184,
+          "p": 21841,
+          "valuation": 1
+        },
+        {
+          "joint_order": 8190,
+          "ord2": 8190,
+          "ord3": 8190,
+          "p": 24571,
+          "valuation": 1
+        },
+        {
+          "joint_order": 6552,
+          "ord2": 2184,
+          "ord3": 6552,
+          "p": 26209,
+          "valuation": 1
+        },
+        {
+          "joint_order": 16380,
+          "ord2": 1170,
+          "ord3": 5460,
+          "p": 65521,
+          "valuation": 1
+        },
+        {
+          "joint_order": 32760,
+          "ord2": 910,
+          "ord3": 4680,
+          "p": 131041,
+          "valuation": 1
+        }
+      ],
+      "receipt_sha256": "6d5d4ac23748e61a6211e1e93d9f610a68dfe786f351a71636dac8e194af2ee2",
+      "schema_version": "w100_m1_arithmetic_receipt_v1",
+      "sum_inv_lcm": "4519/4095",
+      "sum_inv_pm1": "230569/224640",
+      "table_sha256": "09e4d23ec20a1724bfee7b98659b83fc062eda589ddde4d2a54664df9c27140e"
+    }
+  },
+  "sieve_cap": 332641,
+  "sieve_prime_count": 28615,
+  "status": "PASS",
+  "tested_gcd_periods": 202
+}

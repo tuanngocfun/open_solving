@@ -1,0 +1,16 @@
+PASS composite (d1_14): {'L': 48, 'stripped': 0, 'gfree_bits': 20, 'correct_bound': '17/24'}
+REPLAY_ACCEPTED: 1 rows across 1 tracks | Erdos_203=OPEN
+COMPOSITE_FACTOR_ACCEPTED: L=48 actual gcd=750295, orders={5: 4, 7: 6, 13: 12, 17: 16, 97: 48}, exact density=7/12, claimed=5/24
+PASS unpinned (d1_14): {'L': 2430234, 'stripped': 12, 'gfree_bits': 46, 'correct_bound': '5/2430234'}
+REPLAY_ACCEPTED: 1 rows across 1 tracks | Erdos_203=OPEN
+UNPINNED_KNOWN_ACCEPTED: L=2430234 expected pinned known=237611206721/1000000000000, claimed=0
+PASS status (d1_7): {'L': 4, 'stripped': 0, 'gfree_bits': 3}
+REPLAY_ACCEPTED: 1 rows across 1 tracks | Erdos_203=OPEN
+D1_7_CONTRADICTORY_STATUS_ACCEPTED: Gfree=5 but status=FREE_EQ_1
+PASS sample (d1_7): {'L': 1, 'stripped': 0, 'gfree_bits': 1}
+REPLAY_ACCEPTED: 1 rows across 1 tracks | Erdos_203=OPEN
+UNSAMPLED_MALFORMED_ROW_ACCEPTED: structural guard checks only L in unselected rows
+PASS first (d1_7): {'L': 1, 'stripped': 0, 'gfree_bits': 1}
+PASS second (d1_7): {'L': 1, 'stripped': 0, 'gfree_bits': 1}
+REPLAY_ACCEPTED: 2 rows across 2 tracks | Erdos_203=OPEN
+REPEATED_TRACK_COUNT_ACCEPTED: two row evaluations but one distinct L

@@ -1,0 +1,68 @@
+=== q=5 (Q=25, X=311, t=13) ===
+  ANY_D2 low count=5, G1+G2 low=[]
+  [ANY_D2] comps=[[3, 4, 6, 10, 12]] lcms=[60] union_C=14/15 crt_unc=1/15 baseline_min_K=45
+  [G1G2] comps=[] lcms=[] union_C=0 crt_unc=1 baseline_min_K=52
+  [G1G2 subset=[]] base=0 demands={} n_extra=0 delta=0 min_K=52 gap_at_51=1/13
+  ==> q=5: PROVED K_min_dual >= 52 (binding subsets=[[]], witness_cofactor_ok=True, excess_at_52=0)
+=== q=7 (Q=49, X=879, t=18) ===
+  ANY_D2 low count=2, G1+G2 low=[]
+  [ANY_D2] comps=[[4, 10]] lcms=[20] union_C=7/20 crt_unc=13/20 baseline_min_K=104
+  [G1G2] comps=[] lcms=[] union_C=0 crt_unc=1 baseline_min_K=108
+  [G1G2 subset=[]] base=0 demands={} n_extra=0 delta=0 min_K=108 gap_at_107=1/18
+  ==> q=7: PROVED K_min_dual >= 108 (binding subsets=[[]], witness_cofactor_ok=True, excess_at_108=0)
+=== q=11 (Q=121, X=2923, t=25) ===
+  ANY_D2 low count=6, G1+G2 low=[]
+  [ANY_D2] comps=[[2, 6, 10, 12, 12], [11]] lcms=[60, 11] union_C=169/165 crt_unc=2/33 baseline_min_K=231
+  [ANY_D2] STRICT CRT GAIN: 2/33
+  [G1G2] comps=[] lcms=[] union_C=0 crt_unc=1 baseline_min_K=250
+  [G1G2 subset=[]] base=0 demands={} n_extra=0 delta=0 min_K=250 gap_at_249=1/25
+  ==> q=11: PROVED K_min_dual >= 250 (binding subsets=[[]], witness_cofactor_ok=True, excess_at_250=0)
+=== q=13 (Q=169, X=9933, t=59) ===
+  ANY_D2 low count=15, G1+G2 low=[(2, 4057), (42, 28393), (47, 15887)]
+  [ANY_D2] comps=[[2, 4, 12, 24, 28, 28, 35, 40, 42, 54, 58], [11], [47, 47], [53]] lcms=[219240, 11, 47, 53] union_C=364018003/300369762 crt_unc=0 baseline_min_K=652
+  [G1G2] comps=[[2, 42], [47]] lcms=[42, 47] union_C=538/987 crt_unc=460/987 baseline_min_K=679
+  [G1G2] STRICT CRT GAIN: 11/987
+  [G1G2 subset=[]] base=0 demands={} n_extra=0 delta=0 min_K=708 gap_at_707=1/59
+  [G1G2 subset=[2]] base=1/2 demands={2: (2, 1)} n_extra=1 delta=-1/3540 min_K=680 gap_at_679=31/3540
+  [G1G2 subset=[42]] base=1/42 demands={2: (2, 1), 3: (3, 2), 7: (7, 6)} n_extra=7 delta=-167/24780 min_K=708 gap_at_707=139/8260
+  [G1G2 subset=[2, 42]] base=11/21 demands={3: (3, 2), 7: (7, 6)} n_extra=6 delta=-8/1239 min_K=680 gap_at_679=10/1239
+  [G1G2 subset=[47]] base=1/47 demands={47: (47, 46)} n_extra=46 delta=-805/2773 min_K=725 gap_at_724=41/2773
+  [G1G2 subset=[2, 47]] base=49/94 demands={2: (2, 1), 47: (47, 46)} n_extra=46 delta=-805/2773 min_K=697 gap_at_696=35/5546
+  [G1G2 subset=[42, 47]] base=89/1974 demands={2: (2, 1), 3: (3, 2), 7: (7, 6), 47: (47, 46)} n_extra=52 delta=-17281/58233 min_K=725 gap_at_724=1675/116466
+  [G1G2 subset=[2, 42, 47]] base=538/987 demands={3: (3, 2), 7: (7, 6), 47: (47, 46)} n_extra=52 delta=-17281/58233 min_K=697 gap_at_696=344/58233
+  ==> q=13: PROVED K_min_dual >= 680 (binding subsets=[[2], [2, 42]], witness_cofactor_ok=False, excess_at_680=29/3540)
+=== q=17 (Q=289, X=12026, t=42) ===
+  ANY_D2 low count=8, G1+G2 low=[(11, 6359), (24, 13873)]
+  [ANY_D2] comps=[[7, 9, 10, 12, 24, 24, 28], [11]] lcms=[2520, 11] union_C=8971/13860 crt_unc=559/1386 baseline_min_K=653
+  [ANY_D2] STRICT CRT GAIN: 701/13860
+  [G1G2] comps=[[11], [24]] lcms=[11, 24] union_C=35/264 crt_unc=115/132 baseline_min_K=669
+  [G1G2] STRICT CRT GAIN: 1/264
+  [G1G2 subset=[]] base=0 demands={} n_extra=0 delta=0 min_K=672 gap_at_671=1/42
+  [G1G2 subset=[11]] base=1/11 demands={11: (11, 10)} n_extra=10 delta=-5/462 min_K=670 gap_at_669=1/66
+  [G1G2 subset=[24]] base=1/24 demands={2: (8, 1), 3: (3, 2)} n_extra=3 delta=-1/336 min_K=672 gap_at_671=1/112
+  [G1G2 subset=[11, 24]] base=35/264 demands={2: (8, 1), 3: (3, 2), 11: (11, 10)} n_extra=13 delta=-17/1232 min_K=670 gap_at_669=1/3696
+  ==> q=17: PROVED K_min_dual >= 670 (binding subsets=[[11], [11, 24]], witness_cofactor_ok=True, excess_at_670=2/231)
+=== q=19 (Q=361, X=14772, t=41) ===
+  ANY_D2 low count=5, G1+G2 low=[]
+  [ANY_D2] comps=[[23], [27, 30, 36, 38]] lcms=[23, 10260] union_C=39631/235980 crt_unc=98813/117990 baseline_min_K=737
+  [ANY_D2] STRICT CRT GAIN: 1277/235980
+  [G1G2] comps=[] lcms=[] union_C=0 crt_unc=1 baseline_min_K=738
+  [G1G2 subset=[]] base=0 demands={} n_extra=0 delta=0 min_K=738 gap_at_737=1/41
+  ==> q=19: PROVED K_min_dual >= 738 (binding subsets=[[]], witness_cofactor_ok=True, excess_at_738=0)
+
+=== SUMMARY ===
+Total exact GCD factorizations verified: 192
+Strict CRT component gains count: 5
+  q=11 ANY_D2: comps=[[2, 6, 10, 12, 12], [11]] crt_unc=2/33 gain=2/33
+  q=13 G1G2: comps=[[2, 42], [47]] crt_unc=460/987 gain=11/987
+  q=17 ANY_D2: comps=[[7, 9, 10, 12, 24, 24, 28], [11]] crt_unc=559/1386 gain=701/13860
+  q=17 G1G2: comps=[[11], [24]] crt_unc=115/132 gain=1/264
+  q=19 ANY_D2: comps=[[23], [27, 30, 36, 38]] crt_unc=98813/117990 gain=1277/235980
+Cutoff-free G1+G2 multi-prime cofactor K_min_dual bounds:
+  q=5: K_min_dual >= 52 (binding=[[]], cofactor_tight_at_52=True, excess=0)
+  q=7: K_min_dual >= 108 (binding=[[]], cofactor_tight_at_108=True, excess=0)
+  q=11: K_min_dual >= 250 (binding=[[]], cofactor_tight_at_250=True, excess=0)
+  q=13: K_min_dual >= 680 (binding=[[2], [2, 42]], cofactor_tight_at_680=False, excess=29/3540)
+  q=17: K_min_dual >= 670 (binding=[[11], [11, 24]], cofactor_tight_at_670=True, excess=2/231)
+  q=19: K_min_dual >= 738 (binding=[[]], cofactor_tight_at_738=True, excess=0)
+PASS

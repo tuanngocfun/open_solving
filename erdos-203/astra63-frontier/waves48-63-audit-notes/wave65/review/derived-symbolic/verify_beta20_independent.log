@@ -1,0 +1,4 @@
+p=1000000007 m=1234567 beta=20..20 tuples=243 M2_rank3=243 histogram={4: 236, 6: 2, 8: 2, 10: 2, 12: 1} survivors=0
+p=1000000009 m=2345678 beta=20..20 tuples=243 M2_rank3=243 histogram={4: 236, 6: 2, 8: 2, 10: 2, 12: 1} survivors=0
+p=1000000007 m=1234567 beta=3..19 tuples=1341 M2_rank3=1341 histogram={4: 1292, 6: 24, 8: 16, 10: 8, 12: 1} survivors=0
+PASS: generic normalized nonzero-v2 obstruction witnesses only

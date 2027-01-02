@@ -1,0 +1,43 @@
+{
+  "W101_count": 557,
+  "W102_count": 32,
+  "W101_W102_exact_overlap": [],
+  "W102_divides_W101": [],
+  "W101_divides_W102": [],
+  "W102_internal_divisor_pairs": [],
+  "W102_named_prior_divisor_overlaps": [],
+  "W102_16_register_exact_overlap": [],
+  "W102_16_register_divisor_pairs": [],
+  "register_divides_N19": [
+    12252240,
+    232792560,
+    6846840,
+    116396280
+  ],
+  "divisor_family_sizes": {
+    "W101": 37097,
+    "W102": 3887,
+    "W102_also_W101": 3390,
+    "W102_also_N17": 372,
+    "W102_also_N19": 588,
+    "W102_also_W100": 168,
+    "W102_also_any_listed_prior": 3391,
+    "W102_only_vs_listed_prior": 496,
+    "W102_aggregate_family_count": 12218
+  },
+  "min_pool": 148,
+  "max_pool": 179,
+  "all_below_cardinality_1200": true,
+  "prior_N17_factor_pairs_match": 192,
+  "prior_N19_factor_pairs_match": 322,
+  "prior_N19_bound_fraction": [
+    71495179,
+    119439360
+  ],
+  "prior_N17_bound_fraction": [
+    93511,
+    165888
+  ],
+  "order_cap35000_ids": [],
+  "order_cap100000_smooth53_ids": []
+}

@@ -1,0 +1,13 @@
+0..35k 5713 1300 PASS
+35k..50k 2158 537 PASS
+50k..60k 1428 326 PASS
+0..60k 9299 2163 PASS
+60k..80k 2784 647 PASS
+80k..100k 2773 609 PASS
+0..80k 12083 2810 PASS
+0..100k 14856 3419 PASS
+track6_mod36_cap60000/order60000_pool.txt 9299 exact
+track7_cardinality1506/data/order60000_pool.txt 9299 exact
+track7_cardinality1506/data/order35000_pool.txt 5713 exact
+primes 14856 total order rows 14856
+cofactor 88740 71 bits [88741, 177481, 443701, 266221] exact

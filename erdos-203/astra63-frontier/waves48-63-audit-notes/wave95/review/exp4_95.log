@@ -1,0 +1,18 @@
+CAPELLI_ORACLE 2331 PASS
+ROOT_ORACLE 2871 PASS
+PRIME_ORACLE 10011 PASS
+COMPLETE 55440 489 55 281857/266112 21493/18480 PASS
+COMPLETE 65520 506 56 230569/224640 4519/4095 PASS
+SOURCE_SELFTEST 12 PASS
+MUTATION EXCEEDS misclassified KILLED ['E_CHECK_FAILED:complete_55440', 'E_CHECK_FAILED:complete_65520', 'E_CHECK_FAILED:partial_55440_base', 'E_CHECK_FAILED:partial_55440_ext', 'E_CHECK_FAILED:partial_65520_ext4']
+MUTATION EQUAL misclassified KILLED ['E_CHECK_FAILED:mutant_partial_exactly_one']
+MUTATION bounded scan false KILLED ['E_CHECK_FAILED:complete_55440', 'E_CHECK_FAILED:complete_65520']
+MUTATION negative odd disabled KILLED ['E_CHECK_FAILED:capelli_x3_minus_8', 'E_CHECK_FAILED:capelli_x2_minus_4']
+MUTATION even square disabled KILLED ['E_CHECK_FAILED:capelli_x2_minus_4']
+MUTATION odd positive disabled KILLED ['E_CHECK_FAILED:capelli_x3_plus_8']
+MUTATION Sophie Germain disabled KILLED ['E_CHECK_FAILED:capelli_x4_plus_4']
+MUTATION partial count fabricated SURVIVED []
+MUTATION partial weights fabricated same class SURVIVED []
+MUTATION partial label fabricated SURVIVED []
+PARTIAL_BENCHMARKS_RECEIPT_MATCH 4 PASS, not raw-prime replay
+MIXED_CLI_EXIT 2

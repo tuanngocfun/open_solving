@@ -1,0 +1,30 @@
+{
+  "stock": {
+    "mismatched_rows": [
+      32
+    ],
+    "roots": 508,
+    "live": 216,
+    "unfactored": 1,
+    "closed": 0,
+    "p0_equal": true,
+    "w78_equal": true
+  },
+  "support_pinned": {
+    "mismatched_rows": [],
+    "roots": 511,
+    "live": 218,
+    "unfactored": 0,
+    "closed": 0,
+    "p0_equal": true,
+    "w78_equal": true
+  },
+  "witness": {
+    "q": 13,
+    "m": 2,
+    "covered": 44,
+    "total": 44,
+    "A6": 7,
+    "active_A6": false
+  }
+}

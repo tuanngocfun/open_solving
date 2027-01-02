@@ -1,0 +1,20 @@
+{
+  "wave": 71,
+  "anchor_commit": "f1303f07fcd3b967989dbe1926183c5eedd9d985",
+  "default_branch": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr2_status": "HOLD",
+  "issue3_status": "OPEN",
+  "issue4_status": "OPEN",
+  "erdos_203_status": "OPEN",
+  "no_private_queue_published": true,
+  "d1_locked_250_full_gmp": "PASS_250_OF_250_186_EQ1_64_GT1_LOCKED_5M",
+  "d1_worst_charge": "796123552721/1000000000000",
+  "primality_6_of_6_pins": "PASS_155_OF_155_PRIME",
+  "covector_classes": 431,
+  "s18_fresh_producer_127": "PASS_127_OF_127_1143_FIELDS_LF_ONLY",
+  "s18_public_union_187": "PASS_187_OF_187_1683_FIELDS",
+  "s18_private_delta_remaining": 678,
+  "general_m_50m_primes_gt3": 3001132,
+  "general_m_50m_missing_tilts": 0,
+  "issue4_unenumerated_nonroot_incidences": 251
+}

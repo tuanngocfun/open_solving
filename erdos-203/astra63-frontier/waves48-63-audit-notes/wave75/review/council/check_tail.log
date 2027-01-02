@@ -1,0 +1,14 @@
+width=8 q=5 tight=False low=[] caps=[0, 1, 1, 4, 0, 4, 0, 3] K>=82 margin=1/630
+width=8 q=5 tight=True low=[] caps=[0, 1, 0, 3, 0, 4, 0, 2] K>=82 margin=191/5040
+width=8 q=7 tight=False low=[] caps=[4, 1, 3, 0, 0, 0, 3, 0] K>=153 margin=2407/88920
+width=8 q=7 tight=True low=[] caps=[4, 1, 3, 0, 0, 0, 3, 0] K>=153 margin=2407/88920
+width=8 q=11 tight=False low=[] caps=[0, 2, 0, 2, 0, 5, 0, 2] K>=329 margin=263/16016
+width=8 q=11 tight=True low=[] caps=[0, 2, 0, 2, 0, 5, 0, 2] K>=329 margin=263/16016
+width=8 q=13 tight=False low=[(4057, 2), (15887, 47), (28393, 42)] caps=[0, 9, 0, 0, 0, 2, 0, 3] K>=770 margin=503809/116387040
+width=8 q=13 tight=True low=[(4057, 2), (15887, 47), (28393, 42)] caps=[0, 8, 0, 0, 0, 2, 0, 3] K>=770 margin=235491/38795680
+width=8 q=17 tight=False low=[(6359, 11), (13873, 24)] caps=[3, 0, 1, 1, 0, 0, 8, 1] K>=795 margin=3853/970200
+width=8 q=17 tight=True low=[(6359, 11), (13873, 24)] caps=[3, 0, 1, 0, 0, 0, 7, 1] K>=795 margin=303/43120
+width=8 q=19 tight=False low=[] caps=[0, 0, 0, 2, 0, 1, 0, 2] K>=882 margin=4043/297528
+width=8 q=19 tight=True low=[] caps=[0, 0, 0, 2, 0, 1, 0, 2] K>=882 margin=4043/297528
+Abstract q13 top-layer count witness charge excess: 5/708
+PASS independent arithmetic 192 orders and both capacity variants

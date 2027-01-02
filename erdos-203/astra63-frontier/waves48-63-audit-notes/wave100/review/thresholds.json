@@ -1,0 +1,3309 @@
+{
+  "rows": [
+    {
+      "coarse_trials": [
+        {
+          "H": 519,
+          "H_minus_n": 119,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 441,
+          "gap": 41,
+          "min_cost": 78,
+          "n": 400,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 548,
+          "H_minus_n": 123,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 466,
+          "gap": 41,
+          "min_cost": 82,
+          "n": 425,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 570,
+          "H_minus_n": 120,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 487,
+          "gap": 37,
+          "min_cost": 83,
+          "n": 450,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 603,
+          "H_minus_n": 128,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 512,
+          "gap": 37,
+          "min_cost": 91,
+          "n": 475,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 633,
+          "H_minus_n": 133,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 531,
+          "gap": 31,
+          "min_cost": 102,
+          "n": 500,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 660,
+          "H_minus_n": 135,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 553,
+          "gap": 28,
+          "min_cost": 107,
+          "n": 525,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 676,
+          "H_minus_n": 126,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 570,
+          "gap": 20,
+          "min_cost": 106,
+          "n": 550,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 697,
+          "H_minus_n": 122,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 586,
+          "gap": 11,
+          "min_cost": 111,
+          "n": 575,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 736,
+          "H_minus_n": 136,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 616,
+          "gap": 16,
+          "min_cost": 120,
+          "n": 600,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 766,
+          "H_minus_n": 141,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 641,
+          "gap": 16,
+          "min_cost": 125,
+          "n": 625,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 802,
+          "H_minus_n": 152,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 671,
+          "gap": 21,
+          "min_cost": 131,
+          "n": 650,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 825,
+          "H_minus_n": 150,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 695,
+          "gap": 20,
+          "min_cost": 130,
+          "n": 675,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 858,
+          "H_minus_n": 158,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 715,
+          "gap": 15,
+          "min_cost": 143,
+          "n": 700,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 891,
+          "H_minus_n": 166,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 742,
+          "gap": 17,
+          "min_cost": 149,
+          "n": 725,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 911,
+          "H_minus_n": 161,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 763,
+          "gap": 13,
+          "min_cost": 148,
+          "n": 750,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 935,
+          "H_minus_n": 160,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 783,
+          "gap": 8,
+          "min_cost": 152,
+          "n": 775,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 974,
+          "H_minus_n": 174,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 811,
+          "gap": 11,
+          "min_cost": 163,
+          "n": 800,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1007,
+          "H_minus_n": 182,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 843,
+          "gap": 18,
+          "min_cost": 164,
+          "n": 825,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1023,
+          "H_minus_n": 173,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 858,
+          "gap": 8,
+          "min_cost": 165,
+          "n": 850,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1053,
+          "H_minus_n": 178,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 884,
+          "gap": 9,
+          "min_cost": 169,
+          "n": 875,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1097,
+          "H_minus_n": 197,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 909,
+          "gap": 9,
+          "min_cost": 188,
+          "n": 900,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1116,
+          "H_minus_n": 191,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 926,
+          "gap": 1,
+          "min_cost": 190,
+          "n": 925,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1156,
+          "H_minus_n": 206,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 958,
+          "gap": 8,
+          "min_cost": 198,
+          "n": 950,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1172,
+          "H_minus_n": 197,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 975,
+          "gap": 0,
+          "min_cost": 197,
+          "n": 975,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1204,
+          "H_minus_n": 204,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1001,
+          "gap": 1,
+          "min_cost": 203,
+          "n": 1000,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1243,
+          "H_minus_n": 218,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1027,
+          "gap": 2,
+          "min_cost": 216,
+          "n": 1025,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1262,
+          "H_minus_n": 212,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1044,
+          "gap": -6,
+          "min_cost": 218,
+          "n": 1050,
+          "period": 65520,
+          "strict_unsat": true
+        }
+      ],
+      "original_n": 1200,
+      "period": 65520,
+      "refined_trials": [
+        {
+          "H": 1244,
+          "H_minus_n": 218,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1028,
+          "gap": 2,
+          "min_cost": 216,
+          "n": 1026,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1245,
+          "H_minus_n": 218,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1029,
+          "gap": 2,
+          "min_cost": 216,
+          "n": 1027,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1245,
+          "H_minus_n": 217,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1029,
+          "gap": 1,
+          "min_cost": 216,
+          "n": 1028,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1247,
+          "H_minus_n": 218,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1031,
+          "gap": 2,
+          "min_cost": 216,
+          "n": 1029,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1249,
+          "H_minus_n": 219,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1032,
+          "gap": 2,
+          "min_cost": 217,
+          "n": 1030,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1249,
+          "H_minus_n": 218,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1033,
+          "gap": 2,
+          "min_cost": 216,
+          "n": 1031,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1249,
+          "H_minus_n": 217,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1034,
+          "gap": 2,
+          "min_cost": 215,
+          "n": 1032,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1251,
+          "H_minus_n": 218,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1034,
+          "gap": 1,
+          "min_cost": 217,
+          "n": 1033,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1251,
+          "H_minus_n": 217,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1035,
+          "gap": 1,
+          "min_cost": 216,
+          "n": 1034,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1252,
+          "H_minus_n": 217,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1036,
+          "gap": 1,
+          "min_cost": 216,
+          "n": 1035,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1253,
+          "H_minus_n": 217,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1036,
+          "gap": 0,
+          "min_cost": 217,
+          "n": 1036,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1254,
+          "H_minus_n": 217,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1037,
+          "gap": 0,
+          "min_cost": 217,
+          "n": 1037,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1254,
+          "H_minus_n": 216,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1038,
+          "gap": 0,
+          "min_cost": 216,
+          "n": 1038,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 1254,
+          "H_minus_n": 215,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1038,
+          "gap": -1,
+          "min_cost": 216,
+          "n": 1039,
+          "period": 65520,
+          "strict_unsat": true
+        }
+      ],
+      "width": 2,
+      "winner": {
+        "H": 1254,
+        "H_minus_n": 215,
+        "actual_witness_union": 775,
+        "assignments": 35,
+        "centers": [
+          5,
+          7
+        ],
+        "fan_upper": 1038,
+        "gap": -1,
+        "min_cost": 216,
+        "n": 1039,
+        "period": 65520,
+        "point_digest": "abf54ba2e6ba86f3ef10b587528ee18085a0468ebe674db99f42f22d0b9fcdf8",
+        "prime_count": 56,
+        "strict_unsat": true,
+        "witness": {
+          "5": 2,
+          "7": 1,
+          "11": 6,
+          "13": 12,
+          "17": 16,
+          "19": 10,
+          "29": 28,
+          "31": 24,
+          "37": 25,
+          "41": 40,
+          "43": 32,
+          "53": 52,
+          "61": 27,
+          "71": 53,
+          "73": 72,
+          "79": 66,
+          "97": 96,
+          "113": 49,
+          "127": 114,
+          "131": 69,
+          "157": 89,
+          "181": 127,
+          "211": 153,
+          "241": 141,
+          "281": 231,
+          "313": 158,
+          "337": 311,
+          "421": 304,
+          "521": 516,
+          "547": 546,
+          "577": 9,
+          "631": 554,
+          "673": 672,
+          "911": 607,
+          "937": 232,
+          "1009": 967,
+          "1093": 1066,
+          "1171": 390,
+          "1249": 1232,
+          "1873": 1872,
+          "2017": 1971,
+          "2341": 1828,
+          "2521": 2520,
+          "2731": 2730,
+          "3121": 3120,
+          "3361": 3360,
+          "6553": 721,
+          "8191": 7224,
+          "8737": 8736,
+          "13441": 13440,
+          "16381": 15808,
+          "21841": 21802,
+          "24571": 24570,
+          "26209": 25563,
+          "65521": 63310,
+          "131041": 131040
+        }
+      }
+    },
+    {
+      "coarse_trials": [
+        {
+          "H": 519,
+          "H_minus_n": 119,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 432,
+          "gap": 32,
+          "min_cost": 87,
+          "n": 400,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 548,
+          "H_minus_n": 123,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 456,
+          "gap": 31,
+          "min_cost": 92,
+          "n": 425,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 570,
+          "H_minus_n": 120,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 478,
+          "gap": 28,
+          "min_cost": 92,
+          "n": 450,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 603,
+          "H_minus_n": 128,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 503,
+          "gap": 28,
+          "min_cost": 100,
+          "n": 475,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 633,
+          "H_minus_n": 133,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 523,
+          "gap": 23,
+          "min_cost": 110,
+          "n": 500,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 660,
+          "H_minus_n": 135,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 544,
+          "gap": 19,
+          "min_cost": 116,
+          "n": 525,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 676,
+          "H_minus_n": 126,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 562,
+          "gap": 12,
+          "min_cost": 114,
+          "n": 550,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 697,
+          "H_minus_n": 122,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 578,
+          "gap": 3,
+          "min_cost": 119,
+          "n": 575,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 736,
+          "H_minus_n": 136,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 604,
+          "gap": 4,
+          "min_cost": 132,
+          "n": 600,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 766,
+          "H_minus_n": 141,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 627,
+          "gap": 2,
+          "min_cost": 139,
+          "n": 625,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 802,
+          "H_minus_n": 152,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 657,
+          "gap": 7,
+          "min_cost": 145,
+          "n": 650,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 825,
+          "H_minus_n": 150,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 679,
+          "gap": 4,
+          "min_cost": 146,
+          "n": 675,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 858,
+          "H_minus_n": 158,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 698,
+          "gap": -2,
+          "min_cost": 160,
+          "n": 700,
+          "period": 65520,
+          "strict_unsat": true
+        }
+      ],
+      "original_n": 800,
+      "period": 65520,
+      "refined_trials": [
+        {
+          "H": 838,
+          "H_minus_n": 162,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 679,
+          "gap": 3,
+          "min_cost": 159,
+          "n": 676,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 839,
+          "H_minus_n": 162,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 680,
+          "gap": 3,
+          "min_cost": 159,
+          "n": 677,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 842,
+          "H_minus_n": 164,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 680,
+          "gap": 2,
+          "min_cost": 162,
+          "n": 678,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 842,
+          "H_minus_n": 163,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 681,
+          "gap": 2,
+          "min_cost": 161,
+          "n": 679,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 842,
+          "H_minus_n": 162,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 682,
+          "gap": 2,
+          "min_cost": 160,
+          "n": 680,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 844,
+          "H_minus_n": 163,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 683,
+          "gap": 2,
+          "min_cost": 161,
+          "n": 681,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 845,
+          "H_minus_n": 163,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 684,
+          "gap": 2,
+          "min_cost": 161,
+          "n": 682,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 845,
+          "H_minus_n": 162,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 685,
+          "gap": 2,
+          "min_cost": 160,
+          "n": 683,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 845,
+          "H_minus_n": 161,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 685,
+          "gap": 1,
+          "min_cost": 160,
+          "n": 684,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 846,
+          "H_minus_n": 161,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 686,
+          "gap": 1,
+          "min_cost": 160,
+          "n": 685,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 847,
+          "H_minus_n": 161,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 686,
+          "gap": 0,
+          "min_cost": 161,
+          "n": 686,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 848,
+          "H_minus_n": 161,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 688,
+          "gap": 1,
+          "min_cost": 160,
+          "n": 687,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 850,
+          "H_minus_n": 162,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 689,
+          "gap": 1,
+          "min_cost": 161,
+          "n": 688,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 851,
+          "H_minus_n": 162,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 690,
+          "gap": 1,
+          "min_cost": 161,
+          "n": 689,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 851,
+          "H_minus_n": 161,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 691,
+          "gap": 1,
+          "min_cost": 160,
+          "n": 690,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 851,
+          "H_minus_n": 160,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 691,
+          "gap": 0,
+          "min_cost": 160,
+          "n": 691,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 851,
+          "H_minus_n": 159,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 692,
+          "gap": 0,
+          "min_cost": 159,
+          "n": 692,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 852,
+          "H_minus_n": 159,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 692,
+          "gap": -1,
+          "min_cost": 160,
+          "n": 693,
+          "period": 65520,
+          "strict_unsat": true
+        }
+      ],
+      "width": 3,
+      "winner": {
+        "H": 852,
+        "H_minus_n": 159,
+        "actual_witness_union": 547,
+        "assignments": 385,
+        "centers": [
+          5,
+          7,
+          11
+        ],
+        "fan_upper": 692,
+        "gap": -1,
+        "min_cost": 160,
+        "n": 693,
+        "period": 65520,
+        "point_digest": "8e8e3e9c40cd7269259f1d08af5a7a0eba99e50a9b20afcfb1fb5c2cc9fb0f3c",
+        "prime_count": 56,
+        "strict_unsat": true,
+        "witness": {
+          "5": 4,
+          "7": 3,
+          "11": 5,
+          "13": 4,
+          "17": 6,
+          "19": 11,
+          "29": 17,
+          "31": 20,
+          "37": 26,
+          "41": 27,
+          "43": 14,
+          "53": 35,
+          "61": 1,
+          "71": 35,
+          "73": 46,
+          "79": 72,
+          "97": 79,
+          "113": 54,
+          "127": 107,
+          "131": 97,
+          "157": 152,
+          "181": 167,
+          "211": 43,
+          "241": 30,
+          "281": 279,
+          "313": 163,
+          "337": 321,
+          "421": 23,
+          "521": 487,
+          "547": 542,
+          "577": 506,
+          "631": 608,
+          "673": 470,
+          "911": 797,
+          "937": 889,
+          "1009": 974,
+          "1093": 1070,
+          "1171": 1066,
+          "1249": 1199,
+          "1873": 1860,
+          "2017": 2009,
+          "2341": 2335,
+          "2521": 2438,
+          "2731": 2724,
+          "3121": 3116,
+          "3361": 3356,
+          "6553": 2184,
+          "8191": 7952,
+          "8737": 8724,
+          "13441": 7965,
+          "16381": 15999,
+          "21841": 20437,
+          "24571": 24426,
+          "26209": 25460,
+          "65521": 65430,
+          "131041": 130266
+        }
+      }
+    },
+    {
+      "coarse_trials": [
+        {
+          "H": 519,
+          "H_minus_n": 119,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 424,
+          "gap": 24,
+          "min_cost": 95,
+          "n": 400,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 548,
+          "H_minus_n": 123,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 447,
+          "gap": 22,
+          "min_cost": 101,
+          "n": 425,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 570,
+          "H_minus_n": 120,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 470,
+          "gap": 20,
+          "min_cost": 100,
+          "n": 450,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 603,
+          "H_minus_n": 128,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 492,
+          "gap": 17,
+          "min_cost": 111,
+          "n": 475,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 633,
+          "H_minus_n": 133,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 511,
+          "gap": 11,
+          "min_cost": 122,
+          "n": 500,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 660,
+          "H_minus_n": 135,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 532,
+          "gap": 7,
+          "min_cost": 128,
+          "n": 525,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 676,
+          "H_minus_n": 126,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 550,
+          "gap": 0,
+          "min_cost": 126,
+          "n": 550,
+          "period": 65520,
+          "strict_unsat": false
+        },
+        {
+          "H": 697,
+          "H_minus_n": 122,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 566,
+          "gap": -9,
+          "min_cost": 131,
+          "n": 575,
+          "period": 65520,
+          "strict_unsat": true
+        }
+      ],
+      "original_n": 600,
+      "period": 65520,
+      "refined_trials": [
+        {
+          "H": 676,
+          "H_minus_n": 125,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 550,
+          "gap": -1,
+          "min_cost": 126,
+          "n": 551,
+          "period": 65520,
+          "strict_unsat": true
+        }
+      ],
+      "width": 4,
+      "winner": {
+        "H": 676,
+        "H_minus_n": 125,
+        "actual_witness_union": 441,
+        "assignments": 5005,
+        "centers": [
+          5,
+          7,
+          11,
+          13
+        ],
+        "fan_upper": 550,
+        "gap": -1,
+        "min_cost": 126,
+        "n": 551,
+        "period": 65520,
+        "point_digest": "c010013578b10157b00c0e9559fb32bf97ac98e2cc8ae11c7eaa09a2de5f5bd4",
+        "prime_count": 56,
+        "strict_unsat": true,
+        "witness": {
+          "5": 4,
+          "7": 3,
+          "11": 5,
+          "13": 9,
+          "17": 6,
+          "19": 11,
+          "29": 17,
+          "31": 25,
+          "37": 26,
+          "41": 38,
+          "43": 38,
+          "53": 51,
+          "61": 9,
+          "71": 65,
+          "73": 70,
+          "79": 51,
+          "97": 79,
+          "113": 78,
+          "127": 107,
+          "131": 97,
+          "157": 156,
+          "181": 173,
+          "211": 185,
+          "241": 212,
+          "281": 130,
+          "313": 185,
+          "337": 312,
+          "421": 366,
+          "521": 487,
+          "547": 540,
+          "577": 506,
+          "631": 608,
+          "673": 450,
+          "911": 906,
+          "937": 879,
+          "1009": 674,
+          "1093": 1060,
+          "1171": 1066,
+          "1249": 882,
+          "1873": 1860,
+          "2017": 1986,
+          "2341": 2324,
+          "2521": 2438,
+          "2731": 2724,
+          "3121": 3116,
+          "3361": 3356,
+          "6553": 6457,
+          "8191": 7952,
+          "8737": 8724,
+          "13441": 13433,
+          "16381": 15068,
+          "21841": 17322,
+          "24571": 24316,
+          "26209": 23556,
+          "65521": 65430,
+          "131041": 129710
+        }
+      }
+    },
+    {
+      "coarse_trials": [
+        {
+          "H": 538,
+          "H_minus_n": 138,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 450,
+          "gap": 50,
+          "min_cost": 88,
+          "n": 400,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 569,
+          "H_minus_n": 144,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 479,
+          "gap": 54,
+          "min_cost": 90,
+          "n": 425,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 591,
+          "H_minus_n": 141,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 501,
+          "gap": 51,
+          "min_cost": 90,
+          "n": 450,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 624,
+          "H_minus_n": 149,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 524,
+          "gap": 49,
+          "min_cost": 100,
+          "n": 475,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 657,
+          "H_minus_n": 157,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 547,
+          "gap": 47,
+          "min_cost": 110,
+          "n": 500,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 685,
+          "H_minus_n": 160,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 569,
+          "gap": 44,
+          "min_cost": 116,
+          "n": 525,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 703,
+          "H_minus_n": 153,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 587,
+          "gap": 37,
+          "min_cost": 116,
+          "n": 550,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 726,
+          "H_minus_n": 151,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 603,
+          "gap": 28,
+          "min_cost": 123,
+          "n": 575,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 767,
+          "H_minus_n": 167,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 636,
+          "gap": 36,
+          "min_cost": 131,
+          "n": 600,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 797,
+          "H_minus_n": 172,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 662,
+          "gap": 37,
+          "min_cost": 135,
+          "n": 625,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 834,
+          "H_minus_n": 184,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 692,
+          "gap": 42,
+          "min_cost": 142,
+          "n": 650,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 857,
+          "H_minus_n": 182,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 717,
+          "gap": 42,
+          "min_cost": 140,
+          "n": 675,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 893,
+          "H_minus_n": 193,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 738,
+          "gap": 38,
+          "min_cost": 155,
+          "n": 700,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 926,
+          "H_minus_n": 201,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 764,
+          "gap": 39,
+          "min_cost": 162,
+          "n": 725,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 945,
+          "H_minus_n": 195,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 784,
+          "gap": 34,
+          "min_cost": 161,
+          "n": 750,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 973,
+          "H_minus_n": 198,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 806,
+          "gap": 31,
+          "min_cost": 167,
+          "n": 775,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1009,
+          "H_minus_n": 209,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 832,
+          "gap": 32,
+          "min_cost": 177,
+          "n": 800,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1045,
+          "H_minus_n": 220,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 864,
+          "gap": 39,
+          "min_cost": 181,
+          "n": 825,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1063,
+          "H_minus_n": 213,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 880,
+          "gap": 30,
+          "min_cost": 183,
+          "n": 850,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1094,
+          "H_minus_n": 219,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 906,
+          "gap": 31,
+          "min_cost": 188,
+          "n": 875,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1137,
+          "H_minus_n": 237,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 929,
+          "gap": 29,
+          "min_cost": 208,
+          "n": 900,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1157,
+          "H_minus_n": 232,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 949,
+          "gap": 24,
+          "min_cost": 208,
+          "n": 925,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1200,
+          "H_minus_n": 250,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 982,
+          "gap": 32,
+          "min_cost": 218,
+          "n": 950,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1216,
+          "H_minus_n": 241,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1000,
+          "gap": 25,
+          "min_cost": 216,
+          "n": 975,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1248,
+          "H_minus_n": 248,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1024,
+          "gap": 24,
+          "min_cost": 224,
+          "n": 1000,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1291,
+          "H_minus_n": 266,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1051,
+          "gap": 26,
+          "min_cost": 240,
+          "n": 1025,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1311,
+          "H_minus_n": 261,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1070,
+          "gap": 20,
+          "min_cost": 241,
+          "n": 1050,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1349,
+          "H_minus_n": 274,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1098,
+          "gap": 23,
+          "min_cost": 251,
+          "n": 1075,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1365,
+          "H_minus_n": 265,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1115,
+          "gap": 15,
+          "min_cost": 250,
+          "n": 1100,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1401,
+          "H_minus_n": 276,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1142,
+          "gap": 17,
+          "min_cost": 259,
+          "n": 1125,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1424,
+          "H_minus_n": 274,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1158,
+          "gap": 8,
+          "min_cost": 266,
+          "n": 1150,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1461,
+          "H_minus_n": 286,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1186,
+          "gap": 11,
+          "min_cost": 275,
+          "n": 1175,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1487,
+          "H_minus_n": 287,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1206,
+          "gap": 6,
+          "min_cost": 281,
+          "n": 1200,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1507,
+          "H_minus_n": 282,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1227,
+          "gap": 2,
+          "min_cost": 280,
+          "n": 1225,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1532,
+          "H_minus_n": 282,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1250,
+          "gap": 0,
+          "min_cost": 282,
+          "n": 1250,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1558,
+          "H_minus_n": 283,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1266,
+          "gap": -9,
+          "min_cost": 292,
+          "n": 1275,
+          "period": 55440,
+          "strict_unsat": true
+        }
+      ],
+      "original_n": 1600,
+      "period": 55440,
+      "refined_trials": [
+        {
+          "H": 1535,
+          "H_minus_n": 284,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1251,
+          "gap": 0,
+          "min_cost": 284,
+          "n": 1251,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1535,
+          "H_minus_n": 283,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1252,
+          "gap": 0,
+          "min_cost": 283,
+          "n": 1252,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1536,
+          "H_minus_n": 283,
+          "assignments": 35,
+          "centers": [
+            5,
+            7
+          ],
+          "fan_upper": 1252,
+          "gap": -1,
+          "min_cost": 284,
+          "n": 1253,
+          "period": 55440,
+          "strict_unsat": true
+        }
+      ],
+      "width": 2,
+      "winner": {
+        "H": 1536,
+        "H_minus_n": 283,
+        "actual_witness_union": 942,
+        "assignments": 35,
+        "centers": [
+          5,
+          7
+        ],
+        "fan_upper": 1252,
+        "gap": -1,
+        "min_cost": 284,
+        "n": 1253,
+        "period": 55440,
+        "point_digest": "c6ff344e5d7e00696ef8d4b84102831a585ec5fafa3f5539eae586957694fdf1",
+        "prime_count": 55,
+        "strict_unsat": true,
+        "witness": {
+          "5": 2,
+          "7": 1,
+          "11": 10,
+          "13": 12,
+          "17": 16,
+          "19": 15,
+          "23": 15,
+          "29": 24,
+          "31": 30,
+          "37": 34,
+          "41": 40,
+          "43": 19,
+          "61": 16,
+          "67": 52,
+          "71": 68,
+          "73": 72,
+          "89": 84,
+          "97": 96,
+          "113": 91,
+          "127": 126,
+          "181": 127,
+          "199": 186,
+          "211": 135,
+          "241": 16,
+          "281": 264,
+          "331": 154,
+          "337": 324,
+          "397": 396,
+          "421": 395,
+          "463": 428,
+          "577": 541,
+          "617": 616,
+          "631": 630,
+          "661": 551,
+          "673": 1,
+          "881": 880,
+          "991": 990,
+          "1009": 1002,
+          "1321": 1080,
+          "2017": 1971,
+          "2311": 2235,
+          "2521": 2520,
+          "2971": 2962,
+          "3169": 3000,
+          "3361": 3360,
+          "3697": 3263,
+          "4621": 4616,
+          "5281": 5280,
+          "7393": 6067,
+          "9241": 8585,
+          "13441": 13440,
+          "18481": 18480,
+          "55441": 55440,
+          "110881": 110880,
+          "332641": 332640
+        }
+      }
+    },
+    {
+      "coarse_trials": [
+        {
+          "H": 538,
+          "H_minus_n": 138,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 440,
+          "gap": 40,
+          "min_cost": 98,
+          "n": 400,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 569,
+          "H_minus_n": 144,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 469,
+          "gap": 44,
+          "min_cost": 100,
+          "n": 425,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 591,
+          "H_minus_n": 141,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 489,
+          "gap": 39,
+          "min_cost": 102,
+          "n": 450,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 624,
+          "H_minus_n": 149,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 516,
+          "gap": 41,
+          "min_cost": 108,
+          "n": 475,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 657,
+          "H_minus_n": 157,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 535,
+          "gap": 35,
+          "min_cost": 122,
+          "n": 500,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 685,
+          "H_minus_n": 160,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 557,
+          "gap": 32,
+          "min_cost": 128,
+          "n": 525,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 703,
+          "H_minus_n": 153,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 577,
+          "gap": 27,
+          "min_cost": 126,
+          "n": 550,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 726,
+          "H_minus_n": 151,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 593,
+          "gap": 18,
+          "min_cost": 133,
+          "n": 575,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 767,
+          "H_minus_n": 167,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 622,
+          "gap": 22,
+          "min_cost": 145,
+          "n": 600,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 797,
+          "H_minus_n": 172,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 645,
+          "gap": 20,
+          "min_cost": 152,
+          "n": 625,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 834,
+          "H_minus_n": 184,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 673,
+          "gap": 23,
+          "min_cost": 161,
+          "n": 650,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 857,
+          "H_minus_n": 182,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 698,
+          "gap": 23,
+          "min_cost": 159,
+          "n": 675,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 893,
+          "H_minus_n": 193,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 718,
+          "gap": 18,
+          "min_cost": 175,
+          "n": 700,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 926,
+          "H_minus_n": 201,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 740,
+          "gap": 15,
+          "min_cost": 186,
+          "n": 725,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 945,
+          "H_minus_n": 195,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 760,
+          "gap": 10,
+          "min_cost": 185,
+          "n": 750,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 973,
+          "H_minus_n": 198,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 783,
+          "gap": 8,
+          "min_cost": 190,
+          "n": 775,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1009,
+          "H_minus_n": 209,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 809,
+          "gap": 9,
+          "min_cost": 200,
+          "n": 800,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1045,
+          "H_minus_n": 220,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 837,
+          "gap": 12,
+          "min_cost": 208,
+          "n": 825,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1063,
+          "H_minus_n": 213,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 859,
+          "gap": 9,
+          "min_cost": 204,
+          "n": 850,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1094,
+          "H_minus_n": 219,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 880,
+          "gap": 5,
+          "min_cost": 214,
+          "n": 875,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1137,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 902,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 900,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1157,
+          "H_minus_n": 232,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 923,
+          "gap": -2,
+          "min_cost": 234,
+          "n": 925,
+          "period": 55440,
+          "strict_unsat": true
+        }
+      ],
+      "original_n": 1000,
+      "period": 55440,
+      "refined_trials": [
+        {
+          "H": 1139,
+          "H_minus_n": 238,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 903,
+          "gap": 2,
+          "min_cost": 236,
+          "n": 901,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1141,
+          "H_minus_n": 239,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 904,
+          "gap": 2,
+          "min_cost": 237,
+          "n": 902,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1141,
+          "H_minus_n": 238,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 905,
+          "gap": 2,
+          "min_cost": 236,
+          "n": 903,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1141,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 906,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 904,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1142,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 907,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 905,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1143,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 908,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 906,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1144,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 909,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 907,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1145,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 910,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 908,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1147,
+          "H_minus_n": 238,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 911,
+          "gap": 2,
+          "min_cost": 236,
+          "n": 909,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1147,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 912,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 910,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1148,
+          "H_minus_n": 237,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 913,
+          "gap": 2,
+          "min_cost": 235,
+          "n": 911,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1148,
+          "H_minus_n": 236,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 914,
+          "gap": 2,
+          "min_cost": 234,
+          "n": 912,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1149,
+          "H_minus_n": 236,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 914,
+          "gap": 1,
+          "min_cost": 235,
+          "n": 913,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1150,
+          "H_minus_n": 236,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 915,
+          "gap": 1,
+          "min_cost": 235,
+          "n": 914,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1150,
+          "H_minus_n": 235,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 916,
+          "gap": 1,
+          "min_cost": 234,
+          "n": 915,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1151,
+          "H_minus_n": 235,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 917,
+          "gap": 1,
+          "min_cost": 234,
+          "n": 916,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1152,
+          "H_minus_n": 235,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 918,
+          "gap": 1,
+          "min_cost": 234,
+          "n": 917,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1152,
+          "H_minus_n": 234,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 918,
+          "gap": 0,
+          "min_cost": 234,
+          "n": 918,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1152,
+          "H_minus_n": 233,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 919,
+          "gap": 0,
+          "min_cost": 233,
+          "n": 919,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1155,
+          "H_minus_n": 235,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 920,
+          "gap": 0,
+          "min_cost": 235,
+          "n": 920,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1156,
+          "H_minus_n": 235,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 921,
+          "gap": 0,
+          "min_cost": 235,
+          "n": 921,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 1156,
+          "H_minus_n": 234,
+          "assignments": 385,
+          "centers": [
+            5,
+            7,
+            11
+          ],
+          "fan_upper": 921,
+          "gap": -1,
+          "min_cost": 235,
+          "n": 922,
+          "period": 55440,
+          "strict_unsat": true
+        }
+      ],
+      "width": 3,
+      "winner": {
+        "H": 1156,
+        "H_minus_n": 234,
+        "actual_witness_union": 712,
+        "assignments": 385,
+        "centers": [
+          5,
+          7,
+          11
+        ],
+        "fan_upper": 921,
+        "gap": -1,
+        "min_cost": 235,
+        "n": 922,
+        "period": 55440,
+        "point_digest": "6a5abda91e9ee1da39490e21baf9ffb0018ba2a6272ffe214734af6263e69bca",
+        "prime_count": 55,
+        "strict_unsat": true,
+        "witness": {
+          "5": 2,
+          "7": 4,
+          "11": 3,
+          "13": 12,
+          "17": 16,
+          "19": 18,
+          "23": 22,
+          "29": 16,
+          "31": 27,
+          "37": 25,
+          "41": 40,
+          "43": 42,
+          "61": 60,
+          "67": 66,
+          "71": 23,
+          "73": 37,
+          "89": 42,
+          "97": 61,
+          "113": 91,
+          "127": 111,
+          "181": 176,
+          "199": 149,
+          "211": 197,
+          "241": 64,
+          "281": 167,
+          "331": 327,
+          "337": 296,
+          "397": 396,
+          "421": 140,
+          "463": 416,
+          "577": 9,
+          "617": 616,
+          "631": 538,
+          "661": 660,
+          "673": 600,
+          "881": 762,
+          "991": 990,
+          "1009": 634,
+          "1321": 1080,
+          "2017": 2016,
+          "2311": 2310,
+          "2521": 2520,
+          "2971": 2970,
+          "3169": 3072,
+          "3361": 3360,
+          "3697": 3666,
+          "4621": 4576,
+          "5281": 5280,
+          "7393": 7392,
+          "9241": 9240,
+          "13441": 13440,
+          "18481": 18480,
+          "55441": 55440,
+          "110881": 110880,
+          "332641": 332640
+        }
+      }
+    },
+    {
+      "coarse_trials": [
+        {
+          "H": 538,
+          "H_minus_n": 138,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 430,
+          "gap": 30,
+          "min_cost": 108,
+          "n": 400,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 569,
+          "H_minus_n": 144,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 457,
+          "gap": 32,
+          "min_cost": 112,
+          "n": 425,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 591,
+          "H_minus_n": 141,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 478,
+          "gap": 28,
+          "min_cost": 113,
+          "n": 450,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 624,
+          "H_minus_n": 149,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 503,
+          "gap": 28,
+          "min_cost": 121,
+          "n": 475,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 657,
+          "H_minus_n": 157,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 523,
+          "gap": 23,
+          "min_cost": 134,
+          "n": 500,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 685,
+          "H_minus_n": 160,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 543,
+          "gap": 18,
+          "min_cost": 142,
+          "n": 525,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 703,
+          "H_minus_n": 153,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 562,
+          "gap": 12,
+          "min_cost": 141,
+          "n": 550,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 726,
+          "H_minus_n": 151,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 579,
+          "gap": 4,
+          "min_cost": 147,
+          "n": 575,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 767,
+          "H_minus_n": 167,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 607,
+          "gap": 7,
+          "min_cost": 160,
+          "n": 600,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 797,
+          "H_minus_n": 172,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 630,
+          "gap": 5,
+          "min_cost": 167,
+          "n": 625,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 834,
+          "H_minus_n": 184,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 652,
+          "gap": 2,
+          "min_cost": 182,
+          "n": 650,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 857,
+          "H_minus_n": 182,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 676,
+          "gap": 1,
+          "min_cost": 181,
+          "n": 675,
+          "period": 55440,
+          "strict_unsat": false
+        },
+        {
+          "H": 893,
+          "H_minus_n": 193,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 696,
+          "gap": -4,
+          "min_cost": 197,
+          "n": 700,
+          "period": 55440,
+          "strict_unsat": true
+        }
+      ],
+      "original_n": 800,
+      "period": 55440,
+      "refined_trials": [
+        {
+          "H": 872,
+          "H_minus_n": 196,
+          "assignments": 5005,
+          "centers": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "fan_upper": 675,
+          "gap": -1,
+          "min_cost": 197,
+          "n": 676,
+          "period": 55440,
+          "strict_unsat": true
+        }
+      ],
+      "width": 4,
+      "winner": {
+        "H": 872,
+        "H_minus_n": 196,
+        "actual_witness_union": 534,
+        "assignments": 5005,
+        "centers": [
+          5,
+          7,
+          11,
+          13
+        ],
+        "fan_upper": 675,
+        "gap": -1,
+        "min_cost": 197,
+        "n": 676,
+        "period": 55440,
+        "point_digest": "be3a25929dd60c9b0c28d5c661be29ef562ed5020921843367b5d5fc38a612e9",
+        "prime_count": 55,
+        "strict_unsat": true,
+        "witness": {
+          "5": 2,
+          "7": 2,
+          "11": 9,
+          "13": 3,
+          "17": 15,
+          "19": 18,
+          "23": 21,
+          "29": 4,
+          "31": 27,
+          "37": 36,
+          "41": 5,
+          "43": 2,
+          "61": 41,
+          "67": 52,
+          "71": 70,
+          "73": 72,
+          "89": 84,
+          "97": 96,
+          "113": 49,
+          "127": 111,
+          "181": 139,
+          "199": 185,
+          "211": 197,
+          "241": 15,
+          "281": 280,
+          "331": 273,
+          "337": 329,
+          "397": 386,
+          "421": 342,
+          "463": 455,
+          "577": 9,
+          "617": 606,
+          "631": 608,
+          "661": 660,
+          "673": 600,
+          "881": 880,
+          "991": 990,
+          "1009": 922,
+          "1321": 963,
+          "2017": 2016,
+          "2311": 2310,
+          "2521": 2520,
+          "2971": 2970,
+          "3169": 2846,
+          "3361": 3360,
+          "3697": 3680,
+          "4621": 4491,
+          "5281": 5280,
+          "7393": 7392,
+          "9241": 9240,
+          "13441": 13440,
+          "18481": 18480,
+          "55441": 55440,
+          "110881": 110880,
+          "332641": 332640
+        }
+      }
+    }
+  ],
+  "scope": "first passing size on tested grid and final ascending bracket only"
+}

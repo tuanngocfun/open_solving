@@ -1,0 +1,6 @@
+OK PIN wave67/review/derived-finite/d1_strict_corrected_w66_250.tsv sha=af115f8341cbb0c9
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_14col.tsv sha=bea5052c7f2ec7c2
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_raw.tsv sha=2bf30c797151dde5
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/chunk_2m_w66_250_in.tsv sha=52d6329063129985
+OK PIN wave70/review/d1/independent_d1_full.py sha=9860ea7ba32faa58
+PASS: W72_D1_5_OF_5_PINS_AND_250_ROWS_VERIFIED

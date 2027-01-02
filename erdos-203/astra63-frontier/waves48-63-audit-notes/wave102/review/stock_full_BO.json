@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "code": "OK",
+  "rows_verified": 32,
+  "unique_primes_verified": 1354,
+  "gcd_exact_verified": 32,
+  "fan_bounds_verified": 32,
+  "fan_mode": "cpp_fan_bin",
+  "summary_verified": {
+    "row_count": 32,
+    "unique_prime_count": 1354,
+    "total_valuation_count": 4962,
+    "min_prime": 5,
+    "max_prime": 594594001,
+    "width_2_count": 29,
+    "width_3_count": 3,
+    "min_margin": 1,
+    "max_margin": 162
+  }
+}

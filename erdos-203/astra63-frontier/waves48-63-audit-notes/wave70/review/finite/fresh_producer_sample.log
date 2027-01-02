@@ -1,0 +1,9 @@
+Independent bounded fresh strict-producer execution (not --verify-only; exact executed stdout excerpt, temporary paths omitted):
+fresh census exact hash; elapsed 10.55
+[PASS] pow3_mod_fermat(e=2, m=2, mod=5) got=4 expected=4 (2^m=4)
+UNIT_TEST SUMMARY: 590/590 PASS (fail=0)
+CNT_E cross-check vs fresh scratch census: mismatches=0
+STAGE_B prep done in 5.3s | range=[60, 80) N=20
+  [20/20] closed=20 open=0 el=83.8s avg=4.190s/L
+STAGE_B CHUNK COMPLETE: [60, 80) closed=20 open=0 total_t=83.8s
+FRESH NON-VERIFY-ONLY PRODUCER REPLAY PASS: 20/20 rows 180/180 fields 10428660 10470600 elapsed 180.87

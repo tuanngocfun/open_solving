@@ -1,0 +1,11 @@
+certify_beta11_h3_all_minors.py -- Erdos #203 W65 H3 candidate accounting
+GUARDRAIL: Erdos Problem #203 remains OPEN; local F_q^2 results do NOT solve global #203.
+==============================================================================
+ORACLE SELF-CHECKS PASSED: P0-1 union, P0-2 proj roots (q in 5..17), P0-3 countermodel + RHS4/5/6 vs 4-poly oracle
+H_3 \ K_0 factors [32] of 48
+  32. (9, 11, 10, 8)   deg=24 nc4=4 W5=1,W6=1 | R4= 751d cof4=294d g_nz= 1d g_z= 1d g_u= 1d | bad_p=12 (max=1760852006599762566813775639147537) | unfac=0 | tested=10 live=7 w6_q11=0
+WROTE TSV: row32_pinned.tsv (1 rows)
+SUMMARY: 1 factors | unfac=0 | tested=10 | live=7 | w6_surv_q>=11=0 | status_hist={'LIVE_LOW_RK1': 5, 'LIVE_LOW_RK3': 1, 'LIVE_W6_SURV': 1, 'W4_ELIM': 3}
+LIVE_W6_SURV (q >= 11, rk1 >= 2): 0
+SELF-AST AUDIT (fl+oat / Assert / Div): 0/0/0
+==============================================================================

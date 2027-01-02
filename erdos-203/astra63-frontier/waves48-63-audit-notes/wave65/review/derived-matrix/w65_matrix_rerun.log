@@ -1,0 +1,80 @@
+prove_all_k_step2_from_matrices.py — Erdos #203 Wave 64 Phase 1 (W64-S2)
+GUARDRAIL: Erdos Problem #203 remains OPEN; local F_q^2 results do NOT solve global #203.
+
+========================================================================
+STEP 1: MATRIX ENTRY REDUCTION (B, C, D_hat ON ROWS s = 0, 1, 2)
+========================================================================
+  B0 = [1, c, binomial(c, 2)]
+  C0 = [1, c - 2*r, binomial(c - 2*r, 2)]
+  D0 = [1, c, binomial(c, 2)]
+  diff_DB_eps0 = [0, 0, 0]
+  diff_DB_eps1 = [0, -2*r, -2*c*r]
+  diff_DB_eps2 = [0, 0, -binomial(d, 2) + binomial(d - 2*r, 2)]
+
+========================================================================
+STEP 2: TRIPLE PRODUCT, DETERMINANT VALUATION & SINGULAR LOCI
+========================================================================
+  triple_product = r*(-2*r - 1)
+  triple_magnitude = r*(2*r + 1)
+  minor_2x2_V_lin_indep = -2*r
+  det_eps0 = 0
+  det_eps1 = 2*r**2*(2*r + 1)
+  det_eps2 = -2*r**2*(2*r + 1)
+  det_eps3 = 0
+  det_eps1_roots = [-1/2, 0]
+  minor_2x2_roots = [0]
+  invertible_for_all_r_ge_1 = True (valuation(det) == 1, LC = 2*r^2*(2r+1) > 0)
+
+========================================================================
+STEP 3: EXPLICIT r = 1 BASE CASE DIRECTLY FROM M_2
+========================================================================
+  lhs_det_r1 = 6
+  rhs_det_r1 = c*(c - 2)*(c - 1)*(c + 1)/4
+  d_1_sol = c*(c - 2)*(c - 1)*(c + 1)/24
+  b_1_sol = -(c*(c - 2)*(c - 1)*(c + 1)/24)
+  c_1_sol = 0
+  cramer_vs_triple = EXACT MATCH (0)
+  L_k_roots = [-1/2, 0, 1/2, 1]
+  L_k_ge2_positive = True
+
+========================================================================
+STEP 4: VALUATION & CANCELLATION INDUCTION FOR ALL 2 <= r <= k
+========================================================================
+  exp_cancel_n_ge_1 = 0 (verified symbolically)
+  b_r_sol = (-L)**r/factorial(r)
+  c_r_sol = 0
+  d_r_sol = L**r/factorial(r)
+  da_ge_2_cancellation = sum_{p=0}^{r-1} b_p d_{r-1-p} == 0 for r >= 2
+  dc_ge_2_cancellation = sum_{p=0}^{r-q} b_p d_{r-q-p} == 0 for 1 <= q <= r-1
+
+========================================================================
+STEP 5: 2x2 MINOR AT w = 2k+2 & STRICT NEGATIVITY (ALL k >= 2)
+========================================================================
+  B0 = 1
+  B1 = c + d*eps
+  minor_eps_minus_k_minus_1 = 0 (exact cancellation)
+  minor_eps_minus_k = -T1
+  T1_sym = 2*L**(k + 1)/factorial(k)
+  LC_norm_sym = -2*L**(k + 1)/factorial(k)
+  strictly_negative_all_k_ge_2 = True (is_negative=True)
+
+========================================================================
+STEP 6: FULL SYMBOLIC MATRIX ELIMINATION CROSS-CHECKS (k = 2, 3, 4, 5)
+========================================================================
+  k=2 (3, 7, 4, 4) w=6 L=5 deg_inf=10 LC_norm=-125 MATCH=True
+  k=3 (3, 11, 6, 6) w=8 L=35 deg_inf=15 LC_norm=-1500625/3 MATCH=True
+  k=4 (3, 15, 8, 8) w=10 L=126 deg_inf=20 LC_norm=-2646497448 MATCH=True
+  k=5 (3, 19, 10, 10) w=12 L=330 deg_inf=25 LC_norm=-21524466150000 MATCH=True
+
+========================================================================
+STEP 7: LAURENT RECURRENCE CROSS-CHECKS (k = 10, 11)
+========================================================================
+  k=10 (3, 39, 20, 20) w=22 L=5985 deg_inf=50 LC_norm=-24899041818144145691367043532537109375/128 MATCH=True
+  k=11 (3, 43, 22, 22) w=24 L=8855 deg_inf=55 LC_norm=-120734684751377620332749093773993177080078125/10368 MATCH=True
+
+========================================================================
+AST AUDIT: floats=0 bare_asserts=0 truedivs=0
+SHA-256: d333bef485cbd5651bca92ca0a08dfa9e08fe03c5c59f273cb9285e51cce332d
+ELAPSED_SEC: 8
+ALL FIRST-PRINCIPLES MATRIX-TO-RECURRENCE PROOF CERTIFICATES PASSED.
+========================================================================

@@ -1,0 +1,212 @@
+{
+  "track": "Wave 105 Track 1 \u2014 Proof-Carrying Receipt Gate v4",
+  "gate_script": "/tmp/w105_subagent1/w105_proof_carrying_receipt_gate.py",
+  "hygiene": {
+    "asserts": 0,
+    "bare_excepts": 0,
+    "hardcoded_tmp_hits": [],
+    "hardcoded_working_dir_hits": [],
+    "syntax_warnings": 0,
+    "sha256": "3ce3f7f2257ee88b44ba8236714be00464397c0ad6b0cdcb09dd3821b4e3e8fd",
+    "ok": true
+  },
+  "receipt_mode_cli_tests": {
+    "-B": {
+      "passed": 12,
+      "total": 12,
+      "cases": {
+        "cs_1x1_all_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": 2,
+          "expected": 2
+        },
+        "cs_1x1_nonempty_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": 1,
+          "expected": 1
+        },
+        "cs_1x1_convention_mismatch": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_CENTER_CONVENTION_MISMATCH",
+          "expected": "W105_RECEIPT_ERR_CENTER_CONVENTION_MISMATCH"
+        },
+        "codex_b7_exhaustive_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": 7,
+          "expected": 7
+        },
+        "codex_b7_witness_q17_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": "OBSERVED_WITNESS_ONLY",
+          "expected": "OBSERVED_WITNESS_ONLY"
+        },
+        "false_witness_cert": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_WITNESS_CANNOT_CERTIFY_BOUND",
+          "expected": "W105_RECEIPT_ERR_WITNESS_CANNOT_CERTIFY_BOUND"
+        },
+        "refutation_not_strict": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_REFUTATION_NOT_STRICT",
+          "expected": "W105_RECEIPT_ERR_REFUTATION_NOT_STRICT"
+        },
+        "refutation_strict_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": "REFUTATION_CONFIRMED",
+          "expected": "REFUTATION_CONFIRMED"
+        },
+        "missing_manifest_sha256": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_MISSING_MANIFEST_SHA256",
+          "expected": "W105_RECEIPT_ERR_MISSING_MANIFEST_SHA256"
+        },
+        "missing_support": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_MISSING_SUPPORT",
+          "expected": "W105_RECEIPT_ERR_MISSING_SUPPORT"
+        },
+        "missing_center_convention": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_MISSING_CENTER_CONVENTION",
+          "expected": "W105_RECEIPT_ERR_MISSING_CENTER_CONVENTION"
+        },
+        "invalid_k_premise": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_INVALID_K_PREMISE",
+          "expected": "W105_RECEIPT_ERR_INVALID_K_PREMISE"
+        }
+      }
+    },
+    "-BO": {
+      "passed": 12,
+      "total": 12,
+      "cases": {
+        "cs_1x1_all_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": 2,
+          "expected": 2
+        },
+        "cs_1x1_nonempty_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": 1,
+          "expected": 1
+        },
+        "cs_1x1_convention_mismatch": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_CENTER_CONVENTION_MISMATCH",
+          "expected": "W105_RECEIPT_ERR_CENTER_CONVENTION_MISMATCH"
+        },
+        "codex_b7_exhaustive_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": 7,
+          "expected": 7
+        },
+        "codex_b7_witness_q17_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": "OBSERVED_WITNESS_ONLY",
+          "expected": "OBSERVED_WITNESS_ONLY"
+        },
+        "false_witness_cert": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_WITNESS_CANNOT_CERTIFY_BOUND",
+          "expected": "W105_RECEIPT_ERR_WITNESS_CANNOT_CERTIFY_BOUND"
+        },
+        "refutation_not_strict": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_REFUTATION_NOT_STRICT",
+          "expected": "W105_RECEIPT_ERR_REFUTATION_NOT_STRICT"
+        },
+        "refutation_strict_valid": {
+          "ok": true,
+          "rc": 0,
+          "expect_rc": 0,
+          "observed": "REFUTATION_CONFIRMED",
+          "expected": "REFUTATION_CONFIRMED"
+        },
+        "missing_manifest_sha256": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_MISSING_MANIFEST_SHA256",
+          "expected": "W105_RECEIPT_ERR_MISSING_MANIFEST_SHA256"
+        },
+        "missing_support": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_MISSING_SUPPORT",
+          "expected": "W105_RECEIPT_ERR_MISSING_SUPPORT"
+        },
+        "missing_center_convention": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_MISSING_CENTER_CONVENTION",
+          "expected": "W105_RECEIPT_ERR_MISSING_CENTER_CONVENTION"
+        },
+        "invalid_k_premise": {
+          "ok": true,
+          "rc": 1,
+          "expect_rc": 1,
+          "observed": "W105_RECEIPT_ERR_INVALID_K_PREMISE",
+          "expected": "W105_RECEIPT_ERR_INVALID_K_PREMISE"
+        }
+      }
+    }
+  },
+  "dual_mode_missing_input_check": {
+    "-B": {
+      "rc": 1,
+      "error_code": "W105_DUAL_ERR_MISSING_INPUT",
+      "ok": true
+    },
+    "-BO": {
+      "rc": 1,
+      "error_code": "W105_DUAL_ERR_MISSING_INPUT",
+      "ok": true
+    }
+  },
+  "w102_dual_32_replay": {
+    "status": "SKIPPED_MISSING_INPUT",
+    "reason": "Neither wave104_pkg (w103_exact_gcd_verifier.cpp, w103_fast_fan_engine.cpp, w104_hardened_verifier_v3_1.py) nor wave102_pkg (w102_beyond_ge100_hard_certificates.json) is staged in this sandbox container."
+  },
+  "overall_status": "SCOPED_PASS_WITH_MISSING_EXTERNAL_DUAL32_INPUTS"
+}

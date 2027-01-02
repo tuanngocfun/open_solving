@@ -1,0 +1,42 @@
+{
+  "BASE->W96": {
+    "from": "b4437020f3761252f5f7538008176fa3496f2009",
+    "to": "817a414600f7f38b698587624d8a4b8406aea408",
+    "is_ancestor": true
+  },
+  "W96->W97": {
+    "from": "817a414600f7f38b698587624d8a4b8406aea408",
+    "to": "ea435c8bc3c35a492f63a6b3de8ae385d71ad8a0",
+    "is_ancestor": true
+  },
+  "W97->W98": {
+    "from": "ea435c8bc3c35a492f63a6b3de8ae385d71ad8a0",
+    "to": "38021833ceb0e06531bf9191089b47d2d1738814",
+    "is_ancestor": true
+  },
+  "W98->W99": {
+    "from": "38021833ceb0e06531bf9191089b47d2d1738814",
+    "to": "98634971af2f17aea98ada06fa72a9f8959e0e5e",
+    "is_ancestor": true
+  },
+  "W99->W100": {
+    "from": "98634971af2f17aea98ada06fa72a9f8959e0e5e",
+    "to": "4f705c30287525af7f9e0d200df6646a1fb057f1",
+    "is_ancestor": true
+  },
+  "W100->W101": {
+    "from": "4f705c30287525af7f9e0d200df6646a1fb057f1",
+    "to": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+    "is_ancestor": true
+  },
+  "W101->W102": {
+    "from": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+    "to": "a40eaa48269bd25670b9a9439299322da7969bfb",
+    "is_ancestor": true
+  },
+  "W102->W103": {
+    "from": "a40eaa48269bd25670b9a9439299322da7969bfb",
+    "to": "9e7f61aebfb04cf51a8e518e4de1b9ccf01c3bf8",
+    "is_ancestor": true
+  }
+}

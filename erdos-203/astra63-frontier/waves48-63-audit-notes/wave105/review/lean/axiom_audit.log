@@ -1,0 +1,63 @@
+'W102FanBound.filter_length_add_not' depends on axioms: [propext, Quot.sound]
+'W102FanBound.filter_length_mono' depends on axioms: [propext, Quot.sound]
+'W102FanBound.foldl_max_ge_init' depends on axioms: [propext]
+'W102FanBound.foldl_max_ge_mem' depends on axioms: [propext]
+'W102FanBound.fanContribution_le_fanMax' depends on axioms: [propext, Quot.sound]
+'W102FanBound.list_sum_le_of_forall' depends on axioms: [propext, Quot.sound]
+'W102FanBound.union_bound_on_list' depends on axioms: [propext, Quot.sound]
+'W102FanBound.fan_upper_bound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W102FanBound.fan_upper_bound_sound_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W102FanBound.dvd_iff_erdos203Cover' depends on axioms: [propext, Quot.sound]
+'W102FanBound.erdos203_no_covering_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.filter_const_true' does not depend on any axioms
+'W103FanBoundConcrete.filter_const_false' does not depend on any axioms
+'W103FanBoundConcrete.centerCovered_nil' depends on axioms: [Quot.sound]
+'W103FanBoundConcrete.uncovered_nil' depends on axioms: [Quot.sound]
+'W103FanBoundConcrete.fanUpperBound_nil' depends on axioms: [Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.grid4x4_length' does not depend on any axioms
+'W103FanBoundConcrete.P12_pos' depends on axioms: [propext, Quot.sound]
+'W103FanBoundConcrete.P60_pos' depends on axioms: [propext, Quot.sound]
+'W103FanBoundConcrete.P60_exact_pos' depends on axioms: [propext, Quot.sound]
+'W103FanBoundConcrete.fanMax_grid4x4_5' does not depend on any axioms
+'W103FanBoundConcrete.fanMax_grid4x4_7' does not depend on any axioms
+'W103FanBoundConcrete.fanMax_grid4x4_11' does not depend on any axioms
+'W103FanBoundConcrete.fanMax_grid4x4_13' does not depend on any axioms
+'W103FanBoundConcrete.fanMax_grid4x4_31' does not depend on any axioms
+'W103FanBoundConcrete.fanMax_grid4x4_41' does not depend on any axioms
+'W103FanBoundConcrete.fanMax_grid4x4_61' does not depend on any axioms
+'W103FanBoundConcrete.B_direct_L12_grid4x4' does not depend on any axioms
+'W103FanBoundConcrete.B_direct_L60_grid4x4' does not depend on any axioms
+'W103FanBoundConcrete.B_direct_L60_exact_grid4x4' does not depend on any axioms
+'W103FanBoundConcrete.erdos203_no_covering_L12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_L60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W103FanBoundConcrete.erdos203_no_covering_L60_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W104TopKResidual.sortedDesc_tail' does not depend on any axioms
+'W104TopKResidual.sortedDesc_insertDesc' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sortedDesc_sortDesc' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sum_take_le_sum_take_cons_of_sortedDesc' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sum_take_le_sum_take_insertDesc' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.add_sum_take_le_sum_take_insertDesc' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sum_sublist_le_sumTopK' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.mem_of_mem_eraseFirst' depends on axioms: [propext]
+'W104TopKResidual.ne_of_mem_eraseFirst' depends on axioms: [propext]
+'W104TopKResidual.nodup_eraseFirst' depends on axioms: [propext]
+'W104TopKResidual.length_eraseFirst_add_one' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sum_map_eraseFirst' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sum_map_le_sumTopK_of_nodup_subset' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.sum_append_nat' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.fanUpperBound_le_topKResidualBound' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.topk_residual_bound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W104TopKResidual.erdos203_no_covering_topk_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W104TopKResidual.E_small_pos' depends on axioms: [propext, Quot.sound]
+'W104TopKResidual.E_small_fanMax_grid4x4' does not depend on any axioms
+'W104TopKResidual.sumTopK_E_small_2' does not depend on any axioms
+'W104TopKResidual.topKResidualBound_L12_E_small_2' depends on axioms: [Quot.sound]
+'W104TopKResidual.erdos203_no_covering_L12_plus_top2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W105ReceiptSoundness.foldl_max_ge_init' depends on axioms: [propext]
+'W105ReceiptSoundness.mem_le_foldl_max' depends on axioms: [propext]
+'W105ReceiptSoundness.mem_le_listMax' depends on axioms: [propext]
+'W105ReceiptSoundness.witness_gt_refutes_upper_bound' depends on axioms: [propext, Quot.sound]
+'W105ReceiptSoundness.witness_le_insufficient_for_upper_bound' depends on axioms: [propext, Quot.sound]
+'W105ReceiptSoundness.pointwise_inferior_prefix_preserves_global_max' does not depend on any axioms
+'W105ReceiptSoundness.witness_gt_refutes_listMax_le' depends on axioms: [propext, Quot.sound]

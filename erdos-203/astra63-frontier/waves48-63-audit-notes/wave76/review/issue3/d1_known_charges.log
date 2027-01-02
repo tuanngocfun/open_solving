@@ -1,0 +1,10 @@
+primes=348511
+order bins 341029 prime count 348511
+counts {'exact_ceil': 1, 'ceil_each_order': 197, 'ceil_each_prime': 107, 'valid_upper': 250} of 250 worst upper excess (Fraction(131200001599801, 486591000000000000), 2432955) first 3 [(2430234, 246870465980, [246868408557, 246868408564, 246868408565], '299974/1215117'), (2430240, 806550381868, [806550381856, 806550381868, 806550381868], '1960111/2430240'), (2430252, 771772639233, [771771404777, 771771404793, 771771404795], '170509/220932')]
+below independently computed exact sum 0 []
+NO-SAVING closures from exact known charge plus pinned corrected residual charge 248 of 250 worst passing (Fraction(259783, 270200), 2431800) require savings 2
+still requires nonzero savings [(2431440, '14203/13815', '388/13815'), (2433600, '2494751/2433600', '61151/2433600')]
+p5/p7 joint fiber counts: 24/24 residues have six out of 144, overlap 1/24
+independent pair closure 2431440 raw 14203/13815 minus unavoidable 1/24 = 109019/110520 margin 1501/110520
+independent pair closure 2433600 raw 2494751/2433600 minus unavoidable 1/24 = 2393351/2433600 margin 40249/2433600
+PASS 250/250 scoped finite D1 union bounds independent of archived saving values; residual equality/charge separately replayed by T08 with GMP

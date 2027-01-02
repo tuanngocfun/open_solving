@@ -1,0 +1,27 @@
+{
+  "base": "035e23d5e6073bad03737d4460c7500e370c69a0",
+  "git_blobs_exact": 664,
+  "status": "PASS",
+  "unique_pins": 664,
+  "wave_counts": {
+    "wave65": 4,
+    "wave66": 5,
+    "wave67": 6,
+    "wave68": 1,
+    "wave69": 1,
+    "wave70": 2,
+    "wave71": 1,
+    "wave72": 2,
+    "wave73": 6,
+    "wave74": 14,
+    "wave75": 22,
+    "wave76": 76,
+    "wave77": 82,
+    "wave78": 79,
+    "wave79": 74,
+    "wave80": 75,
+    "wave81": 127,
+    "wave82": 87
+  },
+  "worktree_exact": 664
+}

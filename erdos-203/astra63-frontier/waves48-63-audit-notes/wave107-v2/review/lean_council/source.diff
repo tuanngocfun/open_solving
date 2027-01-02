@@ -1,0 +1,10 @@
+--- /tmp/w107v2/input/track9_lean4/W107Extensions.lean	2027-01-03 00:36:44.691617893 +0700
++++ /tmp/w107v2/review/root/W107Extensions_repaired.lean	2027-01-03 00:38:53.073278411 +0700
+@@ -255,6 +255,7 @@
+   rw [int_sq, Int.mul_sub, Int.mul_one]
+   rw [← Int.mul_assoc w (w * (w + 1)) e, ← Int.mul_assoc w w (w + 1)]
+   rw [← Int.mul_assoc w (w * (w + 1) * e) e]
++  simp only [Int.mul_assoc]
+ 
+ /-- Specialization of `unbalanced_det_w1_identity` at `w = 1`:
+     the denominator-cleared determinant equals `2 * e * (1 - e)`. -/

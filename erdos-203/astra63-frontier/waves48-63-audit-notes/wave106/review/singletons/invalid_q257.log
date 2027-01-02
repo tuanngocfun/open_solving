@@ -1,0 +1,134 @@
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:169:55: runtime error: index 256 out of bounds for type 'int [256][3]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:169:40: runtime error: index 256 out of bounds for type 'int [256][3]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:169:25: runtime error: index 256 out of bounds for type 'int [256][3]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:178:29: runtime error: index 256 out of bounds for type 'int [256][3]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:105:46: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:105:61: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:111:38: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:112:42: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:110:30: runtime error: index 256 out of bounds for type 'int [256][3]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:63:24: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:67:23: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:64:23: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:76:33: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:72:28: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:74:30: runtime error: index 256 out of bounds for type 'int [256][3]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:92:29: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:95:24: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:118:28: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:90:26: runtime error: index 256 out of bounds for type 'int [256][3]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:93:48: runtime error: index 256 out of bounds for type 'int [256]'
+/tmp/w106/input/track3_h3_singletons/h3_fast.cpp:94:24: runtime error: index 256 out of bounds for type 'int [256]'
+=================================================================
+==7==ERROR: AddressSanitizer: stack-buffer-overflow on address 0x7f0723d007e8 at pc 0x562d70ec795e bp 0x7fff4cc0b520 sp 0x7fff4cc0b518
+READ of size 4 at 0x7f0723d007e8 thread T0
+    #0 0x562d70ec795d in HK::bfs() /tmp/w106/input/track3_h3_singletons/h3_fast.cpp:74
+    #1 0x562d70ec8a5d in HK::max_matching(int) /tmp/w106/input/track3_h3_singletons/h3_fast.cpp:116
+    #2 0x562d70ec4d9f in run_prime /tmp/w106/input/track3_h3_singletons/h3_fast.cpp:181
+    #3 0x562d70ec724e in main /tmp/w106/input/track3_h3_singletons/h3_fast.cpp:214
+    #4 0x7f0725774ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: e907bd205d03af51e2d0b55c81ba97353bd2e3f5)
+    #5 0x7f0725774d64 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x29d64) (BuildId: e907bd205d03af51e2d0b55c81ba97353bd2e3f5)
+    #6 0x562d70ec1320 in _start (/tmp/w106/review/singletons/h3_san+0x1e320) (BuildId: 643124a28bfb25030d0a35cc75a952270f4d3d21)
+
+Address 0x7f0723d007e8 is located in stack of thread T0 at offset 2024 in frame
+    #0 0x562d70ec13f8 in run_prime /tmp/w106/input/track3_h3_singletons/h3_fast.cpp:129
+
+  This frame has 63 object(s):
+    [48, 52) 'mult' (line 136)
+    [64, 68) 'm' (line 157)
+    [80, 84) 'minv' (line 158)
+    [96, 100) '<unknown>'
+    [112, 116) '<unknown>'
+    [128, 132) 'best0' (line 40)
+    [144, 148) 'best1' (line 40)
+    [160, 164) 'x1' (line 32)
+    [176, 180) 'x2' (line 33)
+    [192, 200) 't0' (line 130)
+    [224, 232) '__for_begin' (line 145)
+    [256, 264) '__for_end' (line 145)
+    [288, 296) '__for_begin' (line 163)
+    [320, 328) '__for_end' (line 163)
+    [352, 360) '<unknown>'
+    [384, 392) '<unknown>'
+    [416, 424) '<unknown>'
+    [448, 456) '<unknown>'
+    [480, 488) '<unknown>'
+    [512, 520) '<unknown>'
+    [544, 552) '<unknown>'
+    [576, 584) '<unknown>'
+    [608, 616) '<unknown>'
+    [640, 648) '<unknown>'
+    [672, 680) '<unknown>'
+    [704, 712) '<unknown>'
+    [736, 744) '<unknown>'
+    [768, 776) '<unknown>'
+    [800, 808) '<unknown>'
+    [832, 840) '<unknown>'
+    [864, 872) '__n' (line 129)
+    [896, 904) '<unknown>'
+    [928, 936) '__diffmax'
+    [960, 968) '__allocmax'
+    [992, 1000) '__diffmax'
+    [1024, 1032) '__allocmax'
+    [1056, 1064) '__diffmax'
+    [1088, 1096) '__allocmax'
+    [1120, 1128) '<unknown>'
+    [1152, 1160) '<unknown>'
+    [1184, 1192) '<unknown>'
+    [1216, 1224) '<unknown>'
+    [1248, 1256) '<unknown>'
+    [1280, 1288) '__first' (line 129)
+    [1312, 1320) '__last' (line 129)
+    [1344, 1352) '<unknown>'
+    [1376, 1384) '<unknown>'
+    [1408, 1416) '<unknown>'
+    [1440, 1448) '<unknown>'
+    [1472, 1480) '<unknown>'
+    [1504, 1512) '<unknown>'
+    [1536, 1544) '<unknown>'
+    [1568, 1576) '<unknown>'
+    [1600, 1608) '<unknown>'
+    [1632, 1644) '<unknown>'
+    [1664, 1676) 'A' (line 164)
+    [1696, 1708) 's' (line 166)
+    [1728, 1740) 'e' (line 28)
+    [1760, 1784) 'orbits' (line 133)
+    [1824, 1848) 'deficit_slopes' (line 154)
+    [1888, 1912) '__guard'
+    [1952, 2000) 'vals' (line 27)
+    [2032, 9204) 'hk' (line 156) <== Memory access at offset 2024 underflows this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-overflow /tmp/w106/input/track3_h3_singletons/h3_fast.cpp:74 in HK::bfs()
+Shadow bytes around the buggy address:
+  0x7f0723d00500: 00 f2 f2 f2 00 f2 f2 f2 00 f2 f2 f2 00 f2 f2 f2
+  0x7f0723d00580: 00 f2 f2 f2 00 f2 f2 f2 00 f2 f2 f2 00 f2 f2 f2
+  0x7f0723d00600: 00 f2 f2 f2 00 f2 f2 f2 00 f2 f2 f2 f8 f8 f2 f2
+  0x7f0723d00680: 00 04 f2 f2 00 04 f2 f2 f8 f8 f2 f2 00 00 00 f2
+  0x7f0723d00700: f2 f2 f2 f2 00 00 00 f2 f2 f2 f2 f2 f8 f8 f8 f2
+=>0x7f0723d00780: f2 f2 f2 f2 f8 f8 f8 f8 f8 f8 f2 f2 f2[f2]00 00
+  0x7f0723d00800: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f0723d00880: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f0723d00900: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f0723d00980: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f0723d00a00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==7==ABORTING

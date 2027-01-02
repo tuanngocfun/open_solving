@@ -1,0 +1,10 @@
+{
+  "primes": 1227,
+  "slope_safe": 155,
+  "slope_hits": 83,
+  "distinct_primes": 39,
+  "consistent": 25,
+  "inconsistent": 58,
+  "all_25_match": true,
+  "p23_slope_safe": true
+}

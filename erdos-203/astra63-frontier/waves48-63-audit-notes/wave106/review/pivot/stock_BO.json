@@ -1,0 +1,68 @@
+{
+  "codex_p23_1350": {
+    "bound_exact": "1102520570029/1142762100480",
+    "bound_float": 0.964785732364,
+    "cap": 1350,
+    "peel_steps": 72,
+    "pool_size": 312,
+    "residual_size": 108,
+    "states": 5005,
+    "strict_lt_1": true,
+    "transverse": false
+  },
+  "codex_p23_1400": {
+    "bound_exact": "3406922048671411/3399717248928000",
+    "bound_float": 1.002119234988,
+    "cap": 1400,
+    "peel_steps": 73,
+    "pool_size": 320,
+    "residual_size": 127,
+    "states": 5005,
+    "strict_lt_1": false,
+    "transverse": false
+  },
+  "transverse_p23_1350": {
+    "bound_exact": "60412763947651/62851915526400",
+    "bound_float": 0.961192088446,
+    "cap": 1350,
+    "peel_steps": 72,
+    "pool_size": 312,
+    "residual_size": 108,
+    "states": 5005,
+    "strict_lt_1": true,
+    "transverse": true
+  },
+  "transverse_p23_1400": {
+    "bound_exact": "7467200482645861/7479377947641600",
+    "bound_float": 0.998371861259,
+    "cap": 1400,
+    "peel_steps": 73,
+    "pool_size": 320,
+    "residual_size": 127,
+    "states": 5005,
+    "strict_lt_1": true,
+    "transverse": true
+  },
+  "transverse_p23_1420": {
+    "bound_exact": "7470580883319511/7479377947641600",
+    "bound_float": 0.998823824069,
+    "cap": 1420,
+    "peel_steps": 73,
+    "pool_size": 321,
+    "residual_size": 128,
+    "states": 5005,
+    "strict_lt_1": true,
+    "transverse": true
+  },
+  "transverse_p23_1440": {
+    "bound_exact": "7480262617781911/7479377947641600",
+    "bound_float": 1.000118281246,
+    "cap": 1440,
+    "peel_steps": 74,
+    "pool_size": 328,
+    "residual_size": 131,
+    "states": 5005,
+    "strict_lt_1": false,
+    "transverse": true
+  }
+}

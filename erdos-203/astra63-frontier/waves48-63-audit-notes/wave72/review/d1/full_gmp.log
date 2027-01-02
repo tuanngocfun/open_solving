@@ -1,0 +1,35 @@
+[1] D1_PINS: 5/5 VERIFIED (4 data inputs + independent_d1_full.py); P_cutoff locked at 5000000
+witness [(5670547, 810078), (9720937, 1215117)] sumfree 5/2430234
+independent exact arithmetic 250 fixed 64 unique primes 76 worst (Fraction(796123552721, 1000000000000), 2433600)
+prime census 348511 segments 2723
+direct independent GMP/segmented sieve 10 /250 7 3 elapsed 4.66
+direct independent GMP/segmented sieve 20 /250 14 6 elapsed 7.8
+direct independent GMP/segmented sieve 30 /250 22 8 elapsed 11.16
+direct independent GMP/segmented sieve 40 /250 28 12 elapsed 14.3
+direct independent GMP/segmented sieve 50 /250 35 15 elapsed 16.65
+direct independent GMP/segmented sieve 60 /250 44 16 elapsed 18.82
+direct independent GMP/segmented sieve 70 /250 53 17 elapsed 23.51
+direct independent GMP/segmented sieve 80 /250 59 21 elapsed 26.96
+direct independent GMP/segmented sieve 90 /250 65 25 elapsed 29.56
+direct independent GMP/segmented sieve 100 /250 73 27 elapsed 31.39
+direct independent GMP/segmented sieve 110 /250 81 29 elapsed 34.47
+direct independent GMP/segmented sieve 120 /250 89 31 elapsed 37.96
+direct independent GMP/segmented sieve 130 /250 97 33 elapsed 41.03
+direct independent GMP/segmented sieve 140 /250 103 37 elapsed 42.3
+direct independent GMP/segmented sieve 150 /250 110 40 elapsed 43.65
+direct independent GMP/segmented sieve 160 /250 118 42 elapsed 44.87
+direct independent GMP/segmented sieve 170 /250 124 46 elapsed 46.42
+direct independent GMP/segmented sieve 180 /250 129 51 elapsed 47.84
+direct independent GMP/segmented sieve 190 /250 136 54 elapsed 48.96
+direct independent GMP/segmented sieve 200 /250 145 55 elapsed 50.41
+direct independent GMP/segmented sieve 210 /250 151 59 elapsed 51.71
+direct independent GMP/segmented sieve 220 /250 159 61 elapsed 53.2
+direct independent GMP/segmented sieve 230 /250 169 61 elapsed 54.96
+direct independent GMP/segmented sieve 240 /250 179 61 elapsed 56.15
+direct independent GMP/segmented sieve 250 /250 186 64 elapsed 57.44
+complete 186 64 57.45
+PASS: W71_D1_LOCKED_250_OF_250_FULL_GMP_VERIFIED
+
+real	0m59.332s
+user	3m48.702s
+sys	0m0.945s

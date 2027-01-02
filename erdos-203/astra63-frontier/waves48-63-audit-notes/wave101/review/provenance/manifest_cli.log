@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/tmp/w101/input/w101_provenance_manifest_v5.py", line 561, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/tmp/w101/input/w101_provenance_manifest_v5.py", line 551, in main
+    manifest = build_manifest_v5()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/tmp/w101/input/w101_provenance_manifest_v5.py", line 428, in build_manifest_v5
+    join_sha, _, _, _ = load_and_verify_join_json(join_json_path)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/w101/input/w101_provenance_manifest_v5.py", line 376, in load_and_verify_join_json
+    raise ManifestValidationError(f"join.json not found at {join_json_path}")
+ManifestValidationError: join.json not found at /tmp/w101_join.json

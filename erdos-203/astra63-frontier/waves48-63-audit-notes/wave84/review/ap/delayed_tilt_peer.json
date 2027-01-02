@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "counts": {
+    "configs": 1016,
+    "terms": 8009,
+    "contradictions": 1012,
+    "toy_unit_checks": 121440,
+    "construction_checks": 672,
+    "families": 4,
+    "q17_terms": 4330,
+    "q17_covers": 224
+  },
+  "contradictions_by_added_active_labels": {
+    "0": 4,
+    "1": 88,
+    "2": 920
+  },
+  "unit_abs_rhs": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10
+  ],
+  "families": [
+    [
+      -10,
+      -9
+    ],
+    [
+      -10,
+      9
+    ],
+    [
+      -9,
+      10
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "scope": "q>=23, retained AP projected singleton A/B/C/D, at most two new distinct projected output labels, every r>=2 and every m=-1 mod q but not -1 mod q^r"
+}

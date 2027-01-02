@@ -1,0 +1,15 @@
+Representative ((1, 2, 11, 12), (0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12), (0, 1, 2, 6, 7, 11, 12), (4, 5, 6, 7, 8, 9))
+extra C 0 branches 2 choice_rows 10 lift None
+extra C 1 branches 6 choice_rows 9 lift None
+extra C 2 branches 6 choice_rows 8 lift None
+extra C 6 branches 6 choice_rows 9 lift None
+extra C 7 branches 2 choice_rows 9 lift None
+extra C 11 branches 17 choice_rows 8 lift None
+extra C 12 branches 2 choice_rows 9 lift None
+extra D 4 branches 6 choice_rows 9 lift None
+extra D 5 branches 6 choice_rows 9 lift None
+extra D 6 branches 6 choice_rows 9 lift None
+extra D 7 branches 6 choice_rows 9 lift None
+extra D 8 branches 11 choice_rows 9 lift None
+extra D 9 branches 6 choice_rows 9 lift None
+SUMMARY {'nodes': 82, 'classes': 13}

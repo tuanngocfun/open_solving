@@ -1,0 +1,213 @@
+{
+  "rows": [
+    {
+      "L": 10117800,
+      "known_count": 106,
+      "known_bound": "41215807/60706800",
+      "tail": "1/4380",
+      "total": "41229667/60706800",
+      "residual_factors": [
+        [
+          38368801,
+          21900,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10133760,
+      "known_count": 96,
+      "known_bound": "3643877/6755840",
+      "tail": "1/337792",
+      "total": "3643897/6755840",
+      "residual_factors": [
+        [
+          23645441,
+          3377920,
+          1
+        ],
+        [
+          131738881,
+          2533440,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10161360,
+      "known_count": 40,
+      "known_bound": "622723/1129040",
+      "tail": "1/254034",
+      "total": "5604547/10161360",
+      "residual_factors": [
+        [
+          317542501,
+          2540340,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10193040,
+      "known_count": 123,
+      "known_bound": "43763807/61158240",
+      "tail": "0",
+      "total": "43763807/61158240",
+      "residual_factors": [],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10221120,
+      "known_count": 124,
+      "known_bound": "44701639/61326720",
+      "tail": "1/1022112",
+      "total": "6385957/8760960",
+      "residual_factors": [
+        [
+          858574081,
+          10221120,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10224720,
+      "known_count": 43,
+      "known_bound": "33840677/61348320",
+      "tail": "1/127809",
+      "total": "33841157/61348320",
+      "residual_factors": [
+        [
+          35786521,
+          1278090,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10239600,
+      "known_count": 91,
+      "known_bound": "629149/1159200",
+      "tail": "0",
+      "total": "629149/1159200",
+      "residual_factors": [],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10261680,
+      "known_count": 76,
+      "known_bound": "163327/296010",
+      "tail": "0",
+      "total": "163327/296010",
+      "residual_factors": [],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10272240,
+      "known_count": 41,
+      "known_bound": "16999981/30816720",
+      "tail": "13/513612",
+      "total": "17000761/30816720",
+      "residual_factors": [
+        [
+          51361201,
+          5136120,
+          1
+        ],
+        [
+          80465881,
+          428010,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10281600,
+      "known_count": 155,
+      "known_bound": "1737401/2284800",
+      "tail": "0",
+      "total": "1737401/2284800",
+      "residual_factors": [],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10293360,
+      "known_count": 56,
+      "known_bound": "756587/1403640",
+      "tail": "2/128667",
+      "total": "8322697/15440040",
+      "residual_factors": [
+        [
+          123520321,
+          1286670,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10296000,
+      "known_count": 126,
+      "known_bound": "10573229/14256000",
+      "tail": "1/772200",
+      "total": "137452217/185328000",
+      "residual_factors": [
+        [
+          51480001,
+          5148000,
+          1
+        ],
+        [
+          1276704001,
+          5148000,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10303920,
+      "known_count": 37,
+      "known_bound": "8522119/15455880",
+      "tail": "0",
+      "total": "8522119/15455880",
+      "residual_factors": [],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10311840,
+      "known_count": 147,
+      "known_bound": "3291437/4124736",
+      "tail": "1/343728",
+      "total": "470207/589248",
+      "residual_factors": [
+        [
+          51559201,
+          1031184,
+          1
+        ],
+        [
+          391849921,
+          10311840,
+          1
+        ]
+      ],
+      "source_gcd_matches": true
+    },
+    {
+      "L": 10316880,
+      "known_count": 85,
+      "known_bound": "5909723/8843040",
+      "tail": "0",
+      "total": "5909723/8843040",
+      "residual_factors": [],
+      "source_gcd_matches": true
+    }
+  ]
+}

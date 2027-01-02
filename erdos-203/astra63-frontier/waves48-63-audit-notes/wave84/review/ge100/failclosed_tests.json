@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "factor_cases": [
+    {
+      "n": 1,
+      "cert": [],
+      "uncert": []
+    },
+    {
+      "n": 40273921,
+      "cert": [
+        [
+          40273921,
+          1,
+          "trial_division_certified_prime"
+        ]
+      ],
+      "uncert": []
+    },
+    {
+      "n": 60852481,
+      "cert": [
+        [
+          60852481,
+          1,
+          "trial_division_certified_prime"
+        ]
+      ],
+      "uncert": []
+    },
+    {
+      "n": 2305843009213693951,
+      "cert": [],
+      "uncert": [
+        2305843009213693951
+      ]
+    },
+    {
+      "n": 1000036000099,
+      "cert": [
+        [
+          1000003,
+          1,
+          "trial_division_certified_prime"
+        ],
+        [
+          1000033,
+          1,
+          "trial_division_certified_prime"
+        ]
+      ],
+      "uncert": []
+    },
+    {
+      "n": 1621988712714241,
+      "cert": [
+        [
+          40273921,
+          2,
+          "trial_division_certified_prime"
+        ]
+      ],
+      "uncert": []
+    }
+  ],
+  "ap_boundary_checks": 800
+}

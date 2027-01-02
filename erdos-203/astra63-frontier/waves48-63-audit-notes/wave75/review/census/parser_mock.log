@@ -1,0 +1,13 @@
+REJECTED header_wrong: Unexpected header: 'CENSUS 3001131'
+REJECTED missing_row: Expected 67 lines, got 66
+REJECTED duplicate_row_same_length: Duplicate key rejected: (5, 'A', 'W73_EXACT')
+REJECTED extra_field: Malformed line: 'RES q=5 pool=A mode=W73_EXACT init=48510 ng=48510 rounds=4 grp_c1=12127 grp_c2=2 grp_c3=0 surv=7202 d0=0 d1=0 d2=7202 ch0=0 ch1=0 ch2=474345799 bogus=0'
+REJECTED duplicate_field: Field set mismatch in: 'RES q=5 pool=A mode=W73_EXACT init=48510 ng=48510 rounds=4 grp_c1=12127 grp_c2=2 grp_c3=0 surv=7202 d0=0 d1=0 d2=7202 ch0=0 ch1=0 ch1=474345799'
+REJECTED negative_count: Non-integer value surv='-7202' in (5, 'A', 'W73_EXACT')
+REJECTED wrong_charge: Row mismatch (5, 'A', 'W73_EXACT'): got=(48510, 48510, 4, 12127, 2, 0, 7202, 0, 0, 7202, 0, 0, 474345800) exp=(48510, 48510, 4, 12127, 2, 0, 7202, 0, 0, 7202, 0, 0, 474345799)
+REJECTED wrong_mode: Cartesian universe mismatch: missing={(5, 'A', 'W73_EXACT')} extra={(5, 'A', 'FAKE')}
+REJECTED wrong_pool: Cartesian universe mismatch: missing={(5, 'A', 'W73_EXACT')} extra={(5, 'Z', 'W73_EXACT')}
+REJECTED nonzero_mode_c3: nonzero grp_c3 for non-T2 mode (5, 'A', 'W73_EXACT')
+REJECTED wrong_depth: surv != d0+d1+d2 for (5, 'A', 'W73_EXACT')
+REJECTED blank_row: Malformed line: ''
+PASS known-good mock plus 12/12 malformed mock process outputs rejected (not numerical proof)

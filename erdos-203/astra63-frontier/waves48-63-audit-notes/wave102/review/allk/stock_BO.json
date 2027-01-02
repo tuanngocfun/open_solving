@@ -1,0 +1,399 @@
+{
+  "task": "Wave 102 Track 6/10: Issue #4 All-k Step 2 Symbolic Matrix Reduction & Proof Completeness",
+  "python_version": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "sympy_version": "1.14.0",
+  "optimize_flag": 1,
+  "vectors": {
+    "V(x)": "[1, x, x*(x-1)/2]",
+    "W(c)": "[0, 1, c]",
+    "B": "V(c)",
+    "C": "V(c - 2*r)",
+    "D": "V(c) - 2*r*eps*W(c) + eps^2*(d0, d1, d2) + O(eps^3)"
+  },
+  "column_reduction": {
+    "C_minus_B": [
+      "0",
+      "-2*r",
+      "r*(-2*c + 2*r + 1)"
+    ],
+    "D_minus_B_over_eps": [
+      "d0*eps",
+      "d1*eps - 2*r",
+      "-2*c*r + d2*eps"
+    ],
+    "D_reduced_leading_eps0": [
+      "0",
+      "-2*r",
+      "-2*c*r"
+    ],
+    "det_BCD_coeff_eps0": "0",
+    "det_BCD_coeff_eps1": "2*r**2*(2*r + 1)",
+    "det_BCD_coeff_eps2": "r*(-c**2*d0 + 2*c*d0*r + 2*c*d1 - 2*d1*r - d1 - 2*d2)"
+  },
+  "determinants": {
+    "det([V(c), V(c-2r), W(c)])": "-r*(2*r + 1)",
+    "magnitude_det_norm": "r*(2*r + 1) for r > 0",
+    "det([V(c), V(c-2r), -2r*W(c)])": "2*r**2*(2*r + 1)",
+    "det([V(c-2r), V(c), W(c)])": "r*(2*r + 1)",
+    "cross(V(c), V(c-2r))": [
+      "c*r*(-c + 2*r)",
+      "-r*(-2*c + 2*r + 1)",
+      "-2*r"
+    ],
+    "scalar_triple_product_(V(c) x V(c-2r)).W(c)": "-r*(2*r + 1)",
+    "det_2x2_minor_after_col1_minus_col0": "-r*(2*r + 1)",
+    "cleared_denom_diag(1,1,2)_det_norm": "-2*r*(2*r + 1)",
+    "cleared_denom_diag(1,1,2)_det_scaled": "4*r**2*(2*r + 1)",
+    "audit_comparison_with_Vprime_c": {
+      "V_prime(c)": [
+        "0",
+        "1",
+        "c - 1/2"
+      ],
+      "W(c)_minus_V_prime(c)": [
+        "0",
+        "0",
+        "1/2"
+      ],
+      "det([V(c), V(c-2r), V_prime(c)])": "-2*r**2",
+      "note": "W(c) = (0, 1, c) differs from V'(c) = (0, 1, c - 1/2) by (0, 0, 1/2). Using W(c) gives det = -r(2r+1); using V'(c) gives det = -2r^2."
+    }
+  },
+  "singular_loci_and_denominators": {
+    "roots_det_norm_in_r": [
+      "-1/2",
+      "0"
+    ],
+    "roots_det_scaled_in_r": [
+      "-1/2",
+      "0"
+    ],
+    "c_dependence": "None (determinant is identically independent of c).",
+    "characteristic_p_norm": "p | r(2r+1) (i.e. p | r or p | 2r+1), plus p = 2 if using the un-cleared 1/2 entry in V(x).",
+    "characteristic_p_scaled": "p = 2, p | r, or p | 2r+1 (equivalently p | 2*r^2*(2*r+1)).",
+    "denominator_conditions": [
+      "eps != 0 when replacing column D by (D - B)/eps to extract the leading term -2r*W(c).",
+      "2 != 0 (char(K) != 2) if writing V(x) = (1, x, x(x-1)/2) over a field K; over Z, use binomial coefficient C(x,2) or clear row 2 by factor 2 (multiplying det by 2).",
+      "Higher-order term O(eps^2) in D - B contributes eps^2 * det([V(c), V(c-2r), R2]) to det([B, C, D]) and must be strictly higher valuation than eps^1 (i.e., eps * 2r^2(2r+1) != 0)."
+    ],
+    "coprimality_note": "For all integers r, gcd(r, 2r+1) = 1, so primes dividing r and primes dividing 2r+1 are disjoint."
+  },
+  "base_case_r_eq_1": {
+    "V(c)": [
+      "1",
+      "c",
+      "c*(c - 1)/2"
+    ],
+    "V(c-2)": [
+      "1",
+      "c - 2",
+      "(c - 3)*(c - 2)/2"
+    ],
+    "W(c)": [
+      "0",
+      "1",
+      "c"
+    ],
+    "cross(V(c), V(c-2))": [
+      "-c*(c - 2)",
+      "2*c - 3",
+      "-2"
+    ],
+    "det_norm": "-3",
+    "abs_det_norm": 3,
+    "det_scaled": "6",
+    "singular_primes_norm": [
+      3
+    ],
+    "singular_primes_scaled": [
+      2,
+      3
+    ],
+    "c_samples": [
+      {
+        "c": "0",
+        "det_norm": "-3",
+        "det_scaled": "6",
+        "triple_product": "-3"
+      },
+      {
+        "c": "1",
+        "det_norm": "-3",
+        "det_scaled": "6",
+        "triple_product": "-3"
+      },
+      {
+        "c": "2",
+        "det_norm": "-3",
+        "det_scaled": "6",
+        "triple_product": "-3"
+      },
+      {
+        "c": "3",
+        "det_norm": "-3",
+        "det_scaled": "6",
+        "triple_product": "-3"
+      },
+      {
+        "c": "5",
+        "det_norm": "-3",
+        "det_scaled": "6",
+        "triple_product": "-3"
+      },
+      {
+        "c": "-4",
+        "det_norm": "-3",
+        "det_scaled": "6",
+        "triple_product": "-3"
+      },
+      {
+        "c": "7/3",
+        "det_norm": "-3",
+        "det_scaled": "6",
+        "triple_product": "-3"
+      }
+    ]
+  },
+  "r_sweep_1_to_12": [
+    {
+      "r": 1,
+      "det_norm": -3,
+      "abs_det_norm": 3,
+      "det_scaled": 6,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        3
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3
+      ],
+      "first_nonsingular_prime": 5,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 2,
+      "det_norm": -10,
+      "abs_det_norm": 10,
+      "det_scaled": 40,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        2,
+        5
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        5
+      ],
+      "first_nonsingular_prime": 3,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 3,
+      "det_norm": -21,
+      "abs_det_norm": 21,
+      "det_scaled": 126,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        3,
+        7
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3,
+        7
+      ],
+      "first_nonsingular_prime": 5,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 4,
+      "det_norm": -36,
+      "abs_det_norm": 36,
+      "det_scaled": 288,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        2,
+        3
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3
+      ],
+      "first_nonsingular_prime": 5,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 5,
+      "det_norm": -55,
+      "abs_det_norm": 55,
+      "det_scaled": 550,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        5,
+        11
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        5,
+        11
+      ],
+      "first_nonsingular_prime": 3,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 6,
+      "det_norm": -78,
+      "abs_det_norm": 78,
+      "det_scaled": 936,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        2,
+        3,
+        13
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3,
+        13
+      ],
+      "first_nonsingular_prime": 5,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 7,
+      "det_norm": -105,
+      "abs_det_norm": 105,
+      "det_scaled": 1470,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        3,
+        5,
+        7
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "first_nonsingular_prime": 11,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 8,
+      "det_norm": -136,
+      "abs_det_norm": 136,
+      "det_scaled": 2176,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        2,
+        17
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        17
+      ],
+      "first_nonsingular_prime": 3,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 9,
+      "det_norm": -171,
+      "abs_det_norm": 171,
+      "det_scaled": 3078,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        3,
+        19
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3,
+        19
+      ],
+      "first_nonsingular_prime": 5,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 10,
+      "det_norm": -210,
+      "abs_det_norm": 210,
+      "det_scaled": 4200,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "first_nonsingular_prime": 11,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 11,
+      "det_norm": -253,
+      "abs_det_norm": 253,
+      "det_scaled": 5566,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        11,
+        23
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        11,
+        23
+      ],
+      "first_nonsingular_prime": 3,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    },
+    {
+      "r": 12,
+      "det_norm": -300,
+      "abs_det_norm": 300,
+      "det_scaled": 7200,
+      "gcd_r_2r_plus_1": 1,
+      "singular_primes_det_norm": [
+        2,
+        3,
+        5
+      ],
+      "singular_primes_det_scaled": [
+        2,
+        3,
+        5
+      ],
+      "first_nonsingular_prime": 7,
+      "all_c_values_exact_match": true,
+      "mod_checks_ok": true
+    }
+  ],
+  "c_test_values_fraction": [
+    "0",
+    "1",
+    "5",
+    "-3",
+    "11/7"
+  ],
+  "failure_count": 0,
+  "failures": [],
+  "status": "PASS"
+}

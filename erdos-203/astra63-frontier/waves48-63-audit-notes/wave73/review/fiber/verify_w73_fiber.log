@@ -1,0 +1,16 @@
+q 5 known [] B 10/13 Kmin 52 52
+q 7 known [] B 7/9 Kmin 108 108
+q11 CRT components total 169/165 uncovered lower 2/33
+q 11 known [] B 22/25 Kmin 250 250
+q13 minimal cover <=679: absent bound 14866/1239 present bound 682049/58233
+q 13 known [2, 42, 47] B 54443/58233 Kmin 679 680
+q 17 known [11, 24] B 551/616 Kmin 669 669
+q 19 known [] B 38/41 Kmin 738 738
+PASS 192 exact factor products, six exact bounds and q13 split
+q 5 finite aggregate PASS 48510 6253 91828776
+q 7 finite aggregate PASS 17536 2289 49005845
+q 11 finite aggregate PASS 4407 535 49101967
+q 13 finite aggregate PASS 2682 386 46437743
+q 17 finite aggregate PASS 1263 162 105530972
+q 19 finite aggregate PASS 851 108 14401943
+PASS six live-census aggregate comparisons

@@ -1,0 +1,244 @@
+{
+  "passed": 24,
+  "schema_version": "w100.canonical_receipt.v2",
+  "status": "PASS",
+  "tests": {
+    "G1_L5_1pt_minimal_pass": {
+      "detail": {
+        "canonical_receipt_sha256": "eef5dd106520f3de65322ecf1c17315796e57948b633fb0b302efbcf66f24fe3",
+        "encoding": "commander4",
+        "g_mod": 1,
+        "period": 5,
+        "result": "UNSAT",
+        "schema_version": "w100.canonical_receipt.v2",
+        "status": "PASS"
+      },
+      "ok": true
+    },
+    "G1_L5_2pt_claimed_minimal_rejected": {
+      "detail": {
+        "error_code": "W100_ERR_G1_NOT_MINIMAL",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "G1_L5_2pt_nonminimal_pass": {
+      "detail": {
+        "canonical_receipt_sha256": "56f46a3a49e933880634a871520ec0f20c7bea38445c106701c535cf77da1b28",
+        "encoding": "commander4",
+        "g_mod": 1,
+        "period": 5,
+        "result": "UNSAT",
+        "schema_version": "w100.canonical_receipt.v2",
+        "status": "PASS"
+      },
+      "ok": true
+    },
+    "L12_minimal_unsat_pass": {
+      "detail": {
+        "canonical_receipt_sha256": "1e0e0ec1f331647ec78c6843e36bb832516cbb51bfaf9bca44f7a7538ebb9eff",
+        "encoding": "commander4",
+        "g_mod": 455,
+        "period": 12,
+        "result": "UNSAT",
+        "schema_version": "w100.canonical_receipt.v2",
+        "status": "PASS"
+      },
+      "ok": true
+    },
+    "L24_minimal_unsat_pass": {
+      "detail": {
+        "canonical_receipt_sha256": "73694683b70fecd738bc21c04a434a1c6e80a38eeeb4e5e21eba1548ed093fd3",
+        "encoding": "commander4",
+        "g_mod": 455,
+        "period": 24,
+        "result": "UNSAT",
+        "schema_version": "w100.canonical_receipt.v2",
+        "status": "PASS"
+      },
+      "ok": true
+    },
+    "L24_sat_regression_m51_pass": {
+      "detail": {
+        "expected_m_valid": true,
+        "solver_m": 51,
+        "verifier": {
+          "canonical_receipt_sha256": "c38ba643094f8702559530d2ee136f8f6f81329910b112fe9c5df7c7a6f56a14",
+          "encoding": "commander4",
+          "g_mod": 455,
+          "period": 24,
+          "result": "SAT",
+          "schema_version": "w100.canonical_receipt.v2",
+          "status": "PASS"
+        }
+      },
+      "ok": true
+    },
+    "L36_minimal_unsat_pass": {
+      "detail": {
+        "canonical_receipt_sha256": "a58dd27becde13d6151391ddba8596e3a52fc180f708e62cd8c89adf583d6d0f",
+        "encoding": "commander4",
+        "g_mod": 23350145,
+        "period": 36,
+        "result": "UNSAT",
+        "schema_version": "w100.canonical_receipt.v2",
+        "status": "PASS"
+      },
+      "ok": true
+    },
+    "L48_minimal_unsat_pass": {
+      "detail": {
+        "canonical_receipt_sha256": "50cffb23c91f2e9fa205cf106d5fe233f1a4b01f60bf61acaa81b26606041659",
+        "encoding": "commander4",
+        "g_mod": 750295,
+        "period": 48,
+        "result": "UNSAT",
+        "schema_version": "w100.canonical_receipt.v2",
+        "status": "PASS"
+      },
+      "ok": true
+    },
+    "L48_sat_regression_m329913_pass": {
+      "detail": {
+        "expected_m_valid": true,
+        "solver_m": 93346,
+        "verifier": {
+          "canonical_receipt_sha256": "336dde42c8cd8fce2e4cfae62b5026ce7c5291e164ef9c57ef62d7fdd2347c71",
+          "encoding": "commander4",
+          "g_mod": 750295,
+          "period": 48,
+          "result": "SAT",
+          "schema_version": "w100.canonical_receipt.v2",
+          "status": "PASS"
+        }
+      },
+      "ok": true
+    },
+    "L6_minimal_unsat_pass": {
+      "detail": {
+        "canonical_receipt_sha256": "71003bb2519c554ca59d9de21330e0c3a2d93338c3ed84fea0ea1c129956e7a8",
+        "encoding": "commander4",
+        "g_mod": 7,
+        "period": 6,
+        "result": "UNSAT",
+        "schema_version": "w100.canonical_receipt.v2",
+        "status": "PASS"
+      },
+      "ok": true
+    },
+    "tamper_gap1_del_witness_bool": {
+      "detail": {
+        "error_code": "W100_ERR_DEL_WITNESS_OUT_OF_RANGE",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap1_del_witness_covers_deleted_pt": {
+      "detail": {
+        "error_code": "W100_ERR_DEL_WITNESS_COVERS_DELETED_PT",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap1_del_witness_ge_G": {
+      "detail": {
+        "error_code": "W100_ERR_DEL_WITNESS_OUT_OF_RANGE",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap1_del_witness_negative": {
+      "detail": {
+        "error_code": "W100_ERR_DEL_WITNESS_OUT_OF_RANGE",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap1_sat_witness_ge_G": {
+      "detail": {
+        "error_code": "W100_ERR_SAT_WITNESS_OUT_OF_RANGE",
+        "result": "SAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap2_extra_top_key": {
+      "detail": {
+        "error_code": "W100_ERR_SCHEMA_EXTRA_KEYS",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap2_extra_witness_key": {
+      "detail": {
+        "error_code": "W100_ERR_WITNESS_SCHEMA_INVALID",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap2_missing_top_key": {
+      "detail": {
+        "error_code": "W100_ERR_SCHEMA_MISSING_KEYS",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap3_num_clauses_mismatch": {
+      "detail": {
+        "error_code": "W100_ERR_NUM_CLAUSES_MISMATCH",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap3_num_vars_bool": {
+      "detail": {
+        "error_code": "W100_ERR_NUM_VARS_MISMATCH",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_gap3_num_vars_mismatch": {
+      "detail": {
+        "error_code": "W100_ERR_NUM_VARS_MISMATCH",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_hygiene_float_point": {
+      "detail": {
+        "error_code": "W100_ERR_BINDER_POINTS_INVALID",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_hygiene_nonbool_claimed_min": {
+      "detail": {
+        "error_code": "W100_ERR_INVALID_CLAIMED_MINIMAL",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    },
+    "tamper_hygiene_stray_del_witness": {
+      "detail": {
+        "error_code": "W100_ERR_WITNESS_SCHEMA_INVALID",
+        "result": "UNSAT",
+        "status": "REJECTED"
+      },
+      "ok": true
+    }
+  },
+  "total": 24
+}

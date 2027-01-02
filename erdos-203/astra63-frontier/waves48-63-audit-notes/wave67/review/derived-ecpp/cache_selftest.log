@@ -1,0 +1,7 @@
+PASS valid_pinned_cache: rows=48 pairs=511 live=48
+PASS missing_file: Cache file missing or not a regular file: /tmp/w67_cache_nur8owz3/missing.json
+PASS empty_json_even_if_hash_pinned: Cache row count mismatch: expected=48, actual=0
+PASS wrong_sha256_pin: Cache SHA-256 mismatch: expected=0000000000000000000000000000000000000000000000000000000000000000, actual=d63738d7aae1a3b750a46a63d69da7231203bddd87e43aad107d05e1b8afcaf4
+PASS unpinned_hash_empty_str: expected_sha256 must be a pinned 64-char lowercase hex SHA-256 digest
+PASS wrong_pair_count_510: Cache pair count mismatch: expected=511, actual=510
+CACHE_SELFTEST_SUMMARY: 5/5 negative cases rejected

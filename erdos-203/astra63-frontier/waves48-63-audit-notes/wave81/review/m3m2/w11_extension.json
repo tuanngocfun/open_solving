@@ -1,0 +1,61 @@
+[
+  {
+    "shape": [
+      8,
+      11,
+      13,
+      4
+    ],
+    "f": "m + 1",
+    "weights": [
+      {
+        "w": 4,
+        "active": 4,
+        "rank": 4,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 7,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 8,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 9,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 10,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 11,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      }
+    ]
+  }
+]

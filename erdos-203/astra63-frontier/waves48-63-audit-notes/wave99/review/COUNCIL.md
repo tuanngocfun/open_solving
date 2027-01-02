@@ -1,0 +1,3 @@
+# Wave 99 specialist and council record
+
+21 completed distinct reviews: 14 specialists (QR analytic theorem, M1, minimal cores, binder, junction-tree DP, CEGAR, provenance, RUP, large fan, archive replay, QR peer, AMO peer, arbitrary-width generalization, H3 scope) and 7 council reviews (cores, tree, provenance, QR, CEGAR, release, numeric). All council reviewers support release of independently scoped mathematical evidence and HOLD of PR #2 and the two open issues. The tree council extended the best fixed-width result via conditioning; the numeric council independently checked witness values and the core minima. The separate reports document their actual tests and conclusions, not votes in lieu of proof.

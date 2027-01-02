@@ -1,0 +1,121 @@
+{
+  "wave": 76,
+  "title": "Wave 76 Mega-Swarm: Repaired W75 Defects, Width-128 Gp:prime Tail Bounds, 8/8 Large Resultants Closed, q>t^2 & Irredundancy, Inverse-Image Lift, M6 No-Double-Counting, Issue #3 Provenance Ledger, Live 50M 66/66 Census, and Fail-Closed 11-Step All-Tracks Gate",
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": {
+    "name": "erdos-203-binomial-hybrids",
+    "head_sha": "b4437020f3761252f5f7538008176fa3496f2009",
+    "status": "UNTOUCHED"
+  },
+  "pr2": {
+    "number": 2,
+    "branch": "review/waves48-63-audit-notes-20261227",
+    "head_sha": "6f0d55236d40769fbd259e2c689ec99a5e0363c3",
+    "prior_wave75_base_sha": "d2f356e74a7061ca528047696392e9efad368655",
+    "status": "HOLD"
+  },
+  "issue_3_status": "OPEN",
+  "issue_4_status": "OPEN",
+  "erdos_203_status": "OPEN",
+  "no_private_queue_published": true,
+  "agents_dispatched": 10,
+  "agents_completed": 10,
+  "wave75_defects_repaired": [
+    "T01: v2=0 active columns only (0 zero augmented minor rows, down from 24), content-preserving QQ[m]/(f_p), LC tracking, exact h_4 recurrence verified",
+    "T02: Fail-closed rank checker with 0 swallowed exceptions, 36/36 trial-certified primes, 42/42 M2 eliminations (17 w4 + 25x2=50 w6 roots), known M3 q=35837 included",
+    "T04: Exact boundary pair count reconciled to 41 distinct (shape,q) pairs (16 trivial + 25 CD exclusions, not 51) and all 8 large M_{1,CD} resultants (>140b, up to 284b) factored & closed",
+    "Gate: Fail-closed 11-step gate running ALL tracks T01-T09 live with zero skipped tracks, external trust anchor, and 64/64 transitive SHA-256 pins at 6f0d552"
+  ],
+  "key_results": {
+    "t01_v2zero": {
+      "canonical_shapes": 61,
+      "w65_factors": 48,
+      "no_outside_k0_factor": 13,
+      "gcd_k0_h3_pos": 17,
+      "zero_aug_minor_rows": 0,
+      "ledger_511_proper_q_gt_max": 413,
+      "ledger_511_k0_zero_proper": 10,
+      "w6_elim": 5,
+      "w6_surv": 5,
+      "residual_gt1_after_strip_le19": 45
+    },
+    "t02_rank_and_m2": {
+      "trial_certified_primes": 36,
+      "m2_cases": 42,
+      "m2_w4_elim": 17,
+      "m2_w6_cases": 25,
+      "m2_w6_projective_roots_elim": 50,
+      "known_m3_q35837": "ELIMINATED"
+    },
+    "t03_centering_all61": {
+      "variable_incidences": 51,
+      "distinct_boundary_pairs": 41,
+      "trivial_full_diagonal": 16,
+      "proper_cd_exclusions": 25,
+      "large_resultants_closed": 8,
+      "primes_gt_max": [],
+      "ledger_511_q_gt_max_k0_zero": 0
+    },
+    "t04_tail_capacity": {
+      "exact_gcds": 192,
+      "primitive_gcd_mismatches": 0,
+      "crt_gains": 5,
+      "width_32_council_repro": {"5": 146, "7": 273, "11": 547, "13": 1032, "17": 1163, "19": 1307},
+      "width_128_G_prime": {"5": 263, "7": 642, "11": 1307, "13": 2002, "17": 2560, "19": 2951},
+      "width_32_Gp_prime": {"5": 175, "7": 293, "11": 566, "13": 1045, "17": 1176, "19": 1312},
+      "width_64_Gp_prime": {"5": 290, "7": 471, "11": 877, "13": 1408, "17": 1680, "19": 1882},
+      "width_128_Gp_prime": {"5": 511, "7": 819, "11": 1495, "13": 2132, "17": 2686, "19": 3018}
+    },
+    "t05_geometry_q_gt_t2": {
+      "fields_verified": 7,
+      "normalized_sets": 41,
+      "sharpness_gf9_t3": "6_nonpencil + 1_pencil cover exists",
+      "counterexamples": ["CE-A", "CE-B", "MODE-3"]
+    },
+    "t06_hensel_and_inverse_lift": {
+      "exact_covers": 552,
+      "dilation_orbits": 43,
+      "complement_reduced": 22,
+      "strict_failures": 546,
+      "disjunctive_branches_fail": 384,
+      "singleton_cardinality_preserving_sections": 0,
+      "q13_m2_mod169_inverse_lift": "(52,143,91,78) uncovered=0"
+    },
+    "t07_bridges_b1_b5": {
+      "models_verified": ["M1", "M2", "M3", "M4", "M5", "M6", "M7"],
+      "m6_no_double_count_q13_w8": "465312669/38795680",
+      "m7_q13_singleton_vs_inverse": "0/64 vs 13/13",
+      "bridges_status": {"B1": "OPEN", "B2": "OPEN", "B3": "OPEN", "B4": "OPEN", "B5": "OPEN"}
+    },
+    "t08_issue3_provenance": {
+      "primality_pins": "7/7 SHA-256 & CRLF=0 (pin only)",
+      "d1_arithmetic": "250/250 (186 EQ1, 64 GT1, 4590 divisors)",
+      "d1_full_gmp": "250/250 live verified (83.88s, worst 796123552721/1000000000000@L=2433600)",
+      "s18_public_in95_union": "187/187 targets, 1683/1683 deterministic fields",
+      "s18_delta_unreplayed": 678,
+      "s18_ge100_open": 182,
+      "s17_in95": 191,
+      "s17_ge100_open": 183,
+      "s19_w62_missing_in95_gap": 85,
+      "s19_ge100_open": 192
+    },
+    "t09_strict_50m_census": {
+      "parser_reject_tests": "12/12 PASS",
+      "historical_w74_match": "60/66 (780 fields)",
+      "toy_5000_exact_fraction": "66/66 PASS",
+      "live_50m_census": "66/66 PASS (CENSUS 3001132)",
+      "all_d2_drops": {
+        "q5": "33691->33684 (-7, ch2: 2430117871)",
+        "q17": "2259->2236 (-23, ch2: 1241318560)"
+      }
+    },
+    "t10_pins_and_gate": {
+      "transitive_pins": 64,
+      "inherited_w65_w74_pins": 42,
+      "new_w75_council_pins": 22,
+      "neg_tamper_tests": 17,
+      "gate_steps": 11,
+      "skipped_tracks_in_release": 0
+    }
+  }
+}

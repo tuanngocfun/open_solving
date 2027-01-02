@@ -1,0 +1,24 @@
+{
+  "independent_direct_cases": 954,
+  "metadata_float_fields_accepted": true,
+  "metadata_only": {
+    "claimed_report_fields_consistent": true,
+    "mode": "density",
+    "report_computation_independently_verified_by_this_gate": false
+  },
+  "negative_cases": {
+    "blank": "ORDER_GATE_FORMAT",
+    "composite": "ORDER_GATE_INELIGIBLE",
+    "crlf": "ORDER_GATE_FORMAT",
+    "duplicate": "ORDER_GATE_DUPLICATE",
+    "leadingzero": "ORDER_GATE_FORMAT",
+    "missing_header": "ORDER_GATE_FORMAT",
+    "nonminimal": "ORDER_GATE_ORDER",
+    "nonnumeric": "ORDER_GATE_FORMAT",
+    "nul": "ORDER_GATE_FORMAT",
+    "omitted": "ORDER_GATE_INCOMPLETE",
+    "overscope": "ORDER_GATE_SCOPE",
+    "unicode_digit": "ORDER_GATE_FORMAT",
+    "whitespace": "ORDER_GATE_FORMAT"
+  }
+}

@@ -1,0 +1,3 @@
+# Wave 100 council record
+
+21 distinct completed reviews: 14 specialists (finite theory, independent Python fan, independent C++/GMP fan, arithmetic, JTree certificate, binder, provenance, QR, RUP, frontier scope, smaller witnesses, W92 archive replay, CEGAR, general non-fan tree) and seven council (fan, scope, provenance, contracts, QR, threshold, final). All council members support scoped release/ratification of strict finite fan proof receipts and retention of PR #2 HOLD, original Issues #3 and #4 OPEN. The older-period proof was independently replayed to establish the important novelty qualifier. Consensus is a disposition; exhaustive finite calculations and exact proofs are the underlying evidence.

@@ -1,0 +1,61 @@
+{
+  "fixed_hole_e1": {
+    "h=2": {
+      "discriminant": -32,
+      "expected_neg_16h": -32,
+      "matches": true,
+      "poly": "3*m**2 + 2*m + 3"
+    },
+    "h=4": {
+      "discriminant": -64,
+      "expected_neg_16h": -64,
+      "matches": true,
+      "poly": "5*m**2 + 6*m + 5"
+    },
+    "h=6": {
+      "discriminant": -96,
+      "expected_neg_16h": -96,
+      "matches": true,
+      "poly": "7*m**2 + 10*m + 7"
+    }
+  },
+  "q17_collision": {
+    "at_2_3": "17/3",
+    "at_3_2": "51/4",
+    "unique_prime_ge_5": 17
+  },
+  "r1_overdetermined_resultants": {
+    "res(e2,e3)": {
+      "factors": {
+        "2": 10
+      },
+      "value": 1024
+    },
+    "res(e3,e4)": {
+      "factors": {
+        "2": 16,
+        "3": 3,
+        "5": 2
+      },
+      "value": 44236800
+    },
+    "res(e4,e5)": {
+      "factors": {
+        "2": 40,
+        "3": 3,
+        "7": 2
+      },
+      "value": 1454653883547648
+    },
+    "res(e5,e6)": {
+      "factors": {
+        "2": 50,
+        "3": 2,
+        "5": 5,
+        "7": 4
+      },
+      "value": 76029909646757068800000
+    }
+  },
+  "r2_geometric_collapse": "For c=d=(q-2)/2, e_n(m)=0 iff m^(n+1)=1 (m!=1), so gcd(m^(n+1)-1, m^(n+2)-1)=m-1 -> res=1 for all odd primes q."
+}

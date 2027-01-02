@@ -1,0 +1,15 @@
+# W81 six-strata exact specialization candidate census
+
+The seven W4-consistent generic rank-three strata are not an all-prime partition by themselves. Six have now eliminated necessary moment systems through W5/W6 or W7/W8; (8,11,13,4), m=-1 has an explicit integer cover and must be treated by extra arithmetic/global bridge constraints rather than more local moments.
+
+The independent `specialization_trace.py` replays the six characteristic-zero eliminations in the residue field Q[m]/f, intercepting every Poly.invert (including the source RREF). It verifies (p·p_inverse−1) mod f=0 and accumulates D=lcm of all input/inverse coefficient denominators and the absolute leading coefficient of f. Coefficient matrices are integral; the only nonintegral operations are quotient reduction by f (whose leading coefficient is inverted) and these rational inversions. All replay steps therefore make sense over Z[1/D][m]/f; reduce at a legal Fq root when q does not divide D. In particular, zero equations remain zero and every chosen pivot/leading coefficient stays a unit, so recorded row operations and Euclidean constraint gcd=1 still imply inconsistency. Homogeneous dilation t→1 is allowed over an algebraic closure for nonzero v2 scalar t, including finite fields, and ruling out solutions there suffices. The explicit M2 kernel spans whenever rank=3 (b(b+1)=132 is nonzero at proper q>11); lower-rank roots require their own treatment.
+
+Live trace exited 0 and all inverse identities verified; factorization products match exactly. All candidate prime factors fit below 2^64 and are checked by SymPy's deterministic small-prime primality path. The candidate list is conservative (pivots may become zero mod q but other choices may still work).
+
+`specialization_roots.py` independently factors each f modulo each candidate proper prime, enumerates all legal linear roots (excluding m=0,1), and verifies M2 rank by direct convolution/column elimination. **46 factor-prime incidences, 78 legal root incidences, 76 rank-three and 2 non-rank-three**. This is a finite candidate list, not an elimination census of those roots. Use joint W4/W6 systems plus W7/W8 constraints; if a specialized moment coefficient matrix loses rank, parameterize its entire affine solution space and retain free parameters rather than assigning zero. A nonzero v2 normalized model with extra square-class restrictions is not necessary to prove inconsistency over the algebraic closure, but actual Fq realizability requires splitting/cardinality checks. All candidate prime incidences and roots are retained in JSON. No global claim.
+
+Suggested replay:
+`ERDOS_REPO_DIR=<pinned-checkout> python3 -B specialization_trace.py <review>/w56/char0_extend.py <source>/w81_t02_w4_7strata_and_w5w6_attack.py`
+`python3 -B specialization_roots.py`
+
+Next: independent replay of these inverses/denominator ledger, then exact finite exceptions including rank-degeneracy branches. For stronger portable proof export all pivot inverses and univariate gcd Bezout identities instead of requiring live monkeypatch instrumentation.

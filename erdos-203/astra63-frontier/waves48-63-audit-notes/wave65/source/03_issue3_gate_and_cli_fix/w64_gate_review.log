@@ -1,0 +1,4 @@
+
+--- STDERR ---
+usage: w64_gate_review.py [-h] --inputs INPUTS [--ledger LEDGER]
+w64_gate_review.py: error: the following arguments are required: --inputs

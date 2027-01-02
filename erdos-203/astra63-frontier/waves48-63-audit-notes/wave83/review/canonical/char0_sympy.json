@@ -1,0 +1,259 @@
+[
+  {
+    "shape": [
+      3,
+      11,
+      8,
+      4
+    ],
+    "f": "14*m**2 + 16*m + 3",
+    "eliminated_at": 6,
+    "weights": [
+      {
+        "w": 4,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "s"
+      },
+      {
+        "w": 6,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "1"
+      }
+    ]
+  },
+  {
+    "shape": [
+      3,
+      11,
+      7,
+      5
+    ],
+    "f": "21*m**2 + 35*m + 10",
+    "eliminated_at": 7,
+    "weights": [
+      {
+        "w": 4,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "-547084860744294400*m/181469291453037 + s**2 - 198993043048448000/181469291453037"
+      },
+      {
+        "w": 7,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "1"
+      }
+    ]
+  },
+  {
+    "shape": [
+      3,
+      11,
+      6,
+      6
+    ],
+    "f": "5*m**2 + 12*m + 5",
+    "eliminated_at": 8,
+    "weights": [
+      {
+        "w": 4,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 7,
+        "active": 1,
+        "rank": 1,
+        "constraints_gcd": "s"
+      },
+      {
+        "w": 8,
+        "active": 1,
+        "rank": 1,
+        "constraints_gcd": "1"
+      }
+    ]
+  },
+  {
+    "shape": [
+      4,
+      11,
+      9,
+      4
+    ],
+    "f": "42*m**3 + 72*m**2 + 27*m + 2",
+    "eliminated_at": 6,
+    "weights": [
+      {
+        "w": 4,
+        "active": 4,
+        "rank": 4,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "1"
+      }
+    ]
+  },
+  {
+    "shape": [
+      4,
+      11,
+      8,
+      5
+    ],
+    "f": "28*m**3 + 70*m**2 + 40*m + 5",
+    "eliminated_at": 6,
+    "weights": [
+      {
+        "w": 4,
+        "active": 4,
+        "rank": 4,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "1"
+      }
+    ]
+  },
+  {
+    "shape": [
+      4,
+      11,
+      7,
+      6
+    ],
+    "f": "35*m**3 + 126*m**2 + 105*m + 20",
+    "eliminated_at": 6,
+    "weights": [
+      {
+        "w": 4,
+        "active": 4,
+        "rank": 4,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "1"
+      }
+    ]
+  },
+  {
+    "shape": [
+      8,
+      11,
+      13,
+      4
+    ],
+    "f": "m + 1",
+    "weights": [
+      {
+        "w": 4,
+        "active": 4,
+        "rank": 4,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 7,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 8,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 9,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 10,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 11,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      }
+    ]
+  }
+]

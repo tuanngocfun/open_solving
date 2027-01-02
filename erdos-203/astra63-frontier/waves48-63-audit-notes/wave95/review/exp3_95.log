@@ -1,0 +1,24 @@
+EXACT ORACLES {'orders': 1143, '2d': 563, 'diagonal': 563}
+WITNESS 23 22 2D 1/11 diagonal 1/11
+WITNESS 5 4 2D 1/4 diagonal 1
+WITNESS 23 1 2D 0 diagonal 0
+JSON structural rejects 10
+JSON semantic parser accepts {"primes": [true]} {'primes': [True]}
+JSON semantic parser accepts {"primes": [4]} {'primes': [4]}
+JSON semantic parser accepts {"primes": [-3]} {'primes': [-3]}
+JSON semantic parser accepts {"primes": [0]} {'primes': [0]}
+JSON semantic parser accepts {"primes": [5, 5]} {'primes': [5, 5]}
+JSON semantic parser accepts {"primes": [null]} {'primes': [None]}
+JSON semantic parser accepts {"primes": [{}]} {'primes': [{}]}
+JSON semantic parser accepts {"primes": [[5]]} {'primes': [[5]]}
+JSON semantic parser accepts {"primes": ["5"]} {'primes': ['5']}
+API domain 1 ZeroDivisionError Fraction(0, 0)
+API domain 2 1 1
+API domain 3 1/4 0
+API domain 4 1/9 0
+API domain 9 1/64 0
+API domain -5 0 0
+API domain True ZeroDivisionError Fraction(0, 0)
+SELFTEST {"actual_replay_run": true, "all_passed": true, "case_count": 4, "checks": {"counterexample_p23_1_11_gt_1_22": true, "counterexample_p5_diagonal_1_gt_1_4": true, "exact_fraction_sum_ep_gt_pm1": true, "strict_closed_json_rejects_all_bad": true}, "domain_certified": false, "errors": [], "mode": "SELFTEST", "proof_certified": false, "schema_version": "w95.exp3_bbmst_2d_prototype.v1", "status": "PASS"}
+CLI only selftest, input flag rejected 2
+PASS scoped finite research arithmetic; no conditional-domain certificate

@@ -1,0 +1,15 @@
+{
+  "actual_replay_run": true,
+  "all_passed": true,
+  "case_count": 4,
+  "checks": {
+    "live_11_mutations_killed": true,
+    "live_corrupt_join_rejected": true,
+    "live_gate_peer_validator": true,
+    "live_residual_order_peer": true
+  },
+  "errors": [],
+  "mode": "VERIFY_LIVE_BUNDLE",
+  "schema_version": "w95.master_regression.v1",
+  "status": "PASS"
+}

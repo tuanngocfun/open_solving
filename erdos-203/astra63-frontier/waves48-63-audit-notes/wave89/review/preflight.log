@@ -1,0 +1,5 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/zipfile/__init__.py:1650: UserWarning: Duplicate name: 'W89_SYNTHESIS_AND_PROOFS.md'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+ARCHIVE OK: 15/15 entries, AST 0/0/0, LF-only
+NEG TESTS OK: 33/33 archive negative mutations rejected
+PINS OK: 1034/1034 verified at a188d1a86fc3c91c9c942f6216826544ec6f6efc

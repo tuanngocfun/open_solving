@@ -1,0 +1,180 @@
+{
+  "track": "Track 7 (Wave 104 \u2014 Lean 4.19.0 Repaired Base + Per-Center Top-K Residual Formalization)",
+  "base_file": "/tmp/w104_refs/W103FanBoundConcrete_repaired.lean",
+  "base_sha256": "05331689d77e971527b5eabe4788e6d8f0a35a5bb617029e1191c3b5f3599c48",
+  "output_file": "/tmp/w104_subagent7/W104TopKResidual.lean",
+  "output_sha256": "85700d582900702c2b66fb6cbf508f5d77ce42b7132612d586d62663e0c9d5a2",
+  "output_lines": 902,
+  "output_bytes": 38098,
+  "byte_for_byte_prefix_match": true,
+  "prefix_sha256": "05331689d77e971527b5eabe4788e6d8f0a35a5bb617029e1191c3b5f3599c48",
+  "toolchain_status": {
+    "lean_installed": false,
+    "lake_installed": false,
+    "target_version": "leanprover/lean4:v4.19.0",
+    "kernel_compilation_status": "NOT_RUN_LOCALLY (lean binary not installed); requires `lake env lean W104TopKResidual.lean` in Lean v4.19.0"
+  },
+  "static_audit": {
+    "forbidden_tokens_in_code": {
+      "sorry": false,
+      "axiom": false,
+      "native_decide": false,
+      "Mathlib_import": false
+    },
+    "zero_sorry": true,
+    "zero_axiom": true,
+    "zero_native_decide": true,
+    "zero_mathlib": true,
+    "required_declarations_present": {
+      "fan_upper_bound_sound": true,
+      "fan_upper_bound_sound_pool": true,
+      "erdos203_no_covering_m": true,
+      "erdos203_no_covering_L12": true,
+      "erdos203_no_covering_L60": true,
+      "erdos203_no_covering_L60_exact": true,
+      "sumTopK": true,
+      "sum_sublist_le_sumTopK": true,
+      "sum_map_le_sumTopK_of_nodup_subset": true,
+      "topKResidualBound": true,
+      "topk_residual_bound_sound": true,
+      "erdos203_no_covering_topk_residual": true,
+      "erdos203_no_covering_L12_plus_top2": true
+    },
+    "maxRecDepth_10000_preserved": true
+  },
+  "python_semantic_crosscheck": {
+    "status": "PASS",
+    "sublist_property_checks": 500,
+    "nodup_subset_property_checks": 500,
+    "grid4x4_size": 16,
+    "P12": [
+      5,
+      7,
+      13
+    ],
+    "fanMax_P12": {
+      "5": 4,
+      "7": 3,
+      "13": 2
+    },
+    "B_direct_P12": 9,
+    "E_small": [
+      11,
+      31,
+      41,
+      61
+    ],
+    "fanMax_E_small": {
+      "11": 2,
+      "31": 1,
+      "41": 1,
+      "61": 1
+    },
+    "E_small_weights": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "k": 2,
+    "sumTopK_2_E_small": 3,
+    "topKResidualBound_total": 12,
+    "margin": 4,
+    "exhaustive_subsets_checked": 11,
+    "exhaustive_all_strictly_below_16": true,
+    "subset_records": [
+      {
+        "Q": [],
+        "fan_sum_Q": 0,
+        "total_bound": 9,
+        "margin": 7
+      },
+      {
+        "Q": [
+          11
+        ],
+        "fan_sum_Q": 2,
+        "total_bound": 11,
+        "margin": 5
+      },
+      {
+        "Q": [
+          31
+        ],
+        "fan_sum_Q": 1,
+        "total_bound": 10,
+        "margin": 6
+      },
+      {
+        "Q": [
+          41
+        ],
+        "fan_sum_Q": 1,
+        "total_bound": 10,
+        "margin": 6
+      },
+      {
+        "Q": [
+          61
+        ],
+        "fan_sum_Q": 1,
+        "total_bound": 10,
+        "margin": 6
+      },
+      {
+        "Q": [
+          11,
+          31
+        ],
+        "fan_sum_Q": 3,
+        "total_bound": 12,
+        "margin": 4
+      },
+      {
+        "Q": [
+          11,
+          41
+        ],
+        "fan_sum_Q": 3,
+        "total_bound": 12,
+        "margin": 4
+      },
+      {
+        "Q": [
+          11,
+          61
+        ],
+        "fan_sum_Q": 3,
+        "total_bound": 12,
+        "margin": 4
+      },
+      {
+        "Q": [
+          31,
+          41
+        ],
+        "fan_sum_Q": 2,
+        "total_bound": 11,
+        "margin": 5
+      },
+      {
+        "Q": [
+          31,
+          61
+        ],
+        "fan_sum_Q": 2,
+        "total_bound": 11,
+        "margin": 5
+      },
+      {
+        "Q": [
+          41,
+          61
+        ],
+        "fan_sum_Q": 2,
+        "total_bound": 11,
+        "margin": 5
+      }
+    ]
+  }
+}

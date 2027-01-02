@@ -1,0 +1,51 @@
+W104TopKResidual.lean:512:15: error: application type mismatch
+  And.intro hyx
+argument
+  hyx
+has type
+  y ≤ x : Prop
+but is expected to have type
+  True : Prop
+W104TopKResidual.lean:521:15: error: application type mismatch
+  And.intro hyx
+argument
+  hyx
+has type
+  y ≤ x : Prop
+but is expected to have type
+  True : Prop
+W104TopKResidual.lean:527:27: error: application type mismatch
+  And.intro hzx
+argument
+  hzx
+has type
+  z ≤ x : Prop
+but is expected to have type
+  True : Prop
+W104TopKResidual.lean:622:65: error: don't know how to synthesize placeholder
+context:
+ws sub l₁✝ l₂✝ : List Nat
+x : Nat
+a✝ : l₁✝.Sublist l₂✝
+ih : ∀ (k : Nat), l₁✝.length ≤ k → l₁✝.sum ≤ sumTopK k l₂✝
+k' : Nat
+hlen : l₁✝.length + 1 ≤ k' + 1
+h1 : l₁✝.sum ≤ (List.take k' (sortDesc l₂✝)).sum
+⊢ List Nat
+W104TopKResidual.lean:622:11: error: failed to infer 'have' declaration type
+W104TopKResidual.lean:786:23: error: unknown constant 'List.sum_append'
+W104TopKResidual.lean:784:52: error: unsolved goals
+cover : Nat → Nat → Nat × Nat → Bool
+S : List (Nat × Nat)
+C fansBase E Q : List Nat
+k : Nat
+hQnodup : Q.Nodup
+hQsub : ∀ (q : Nat), q ∈ Q → q ∈ E
+hQlen : Q.length ≤ k
+r : Nat → Nat
+⊢ (centerCovered cover S C r).length +
+      (List.map (fanMax cover (uncovered cover S C r)) fansBase ++
+          List.map (fanMax cover (uncovered cover S C r)) Q).sum ≤
+    (centerCovered cover S C r).length + (List.map (fanMax cover (uncovered cover S C r)) fansBase).sum +
+      sumTopK k (List.map (fanMax cover (uncovered cover S C r)) E)
+W104TopKResidual.lean:882:2: error: no goals to be solved

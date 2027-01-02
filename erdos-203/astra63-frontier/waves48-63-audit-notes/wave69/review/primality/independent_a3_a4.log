@@ -1,0 +1,6 @@
+BFS adjacent S4 generators: 431 classes; histogram {1: 362, 2: 63, 3: 1, 4: 5}
+Historical W6_SURV groups [[(4, 13, 2)], [(19, 17, 9), (25, 17, 9)], [(25, 19, 10), (31, 19, 10)], [(33, 19, 2), (33, 19, 10), (40, 19, 10)], [(48, 13, 3), (48, 13, 9)]]
+Direct origin/private witness checks primal and dual: 1225 each
+W69 mixed CRT accepted (9, 12) but strict W67 rejects
+Genuine exact target set: 137 17 23 ECPP links; strict cert checks PASS
+W69 accepts duplicate Pocklington factor for 79453006938284727109 strict W65 rejects

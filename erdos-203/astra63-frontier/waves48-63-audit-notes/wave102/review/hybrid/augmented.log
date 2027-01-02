@@ -1,0 +1,14 @@
+{'L': 55440, 'threshold': '500', 'k': 14, 'computed_B': 1955, 'computed_states': 2880, 'claimed_B': 1955, 'same': True}
+{'L': 55440, 'threshold': '1000', 'k': 20, 'computed_B': 1962, 'computed_states': 2880, 'claimed_B': 1962, 'same': True}
+{'L': 65520, 'threshold': '500', 'k': 24, 'computed_B': 1953, 'computed_states': 2880, 'claimed_B': 1953, 'same': True}
+{'L': 65520, 'threshold': '1000', 'k': 32, 'computed_B': 1960, 'computed_states': 2880, 'claimed_B': 1960, 'same': True}
+{'L': 10002960, 'threshold': '500', 'k': 40, 'computed_B': 1926, 'computed_states': 2880, 'claimed_B': 1926, 'same': True}
+{'L': 10002960, 'threshold': '1000', 'k': 53, 'computed_B': 1938, 'computed_states': 2880, 'claimed_B': 1938, 'same': True}
+{'L': 10004400, 'threshold': '500', 'k': 32, 'computed_B': 1942, 'computed_states': 2880, 'claimed_B': 1942, 'same': True}
+{'L': 10004400, 'threshold': '1000', 'k': 40, 'computed_B': 1946, 'computed_states': 2880, 'claimed_B': 1946, 'same': True}
+{'L': 10080000, 'threshold': '500', 'k': 20, 'computed_B': 1961, 'computed_states': 2880, 'claimed_B': 1961, 'same': True}
+{'L': 10080000, 'threshold': '1000', 'k': 24, 'computed_B': 1957, 'computed_states': 2880, 'claimed_B': 1957, 'same': True}
+{'L': 10208880, 'threshold': '500', 'k': 47, 'computed_B': 1916, 'computed_states': 2880, 'claimed_B': 1916, 'same': True}
+{'L': 10208880, 'threshold': '1000', 'k': 62, 'computed_B': 1934, 'computed_states': 2880, 'claimed_B': 1934, 'same': True}
+{'L': 10462320, 'threshold': '500', 'k': 48, 'computed_B': 1917, 'computed_states': 2880, 'claimed_B': 1917, 'same': True}
+{'L': 10462320, 'threshold': '1000', 'k': 63, 'computed_B': 1934, 'computed_states': 2880, 'claimed_B': 1934, 'same': True}

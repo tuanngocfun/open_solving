@@ -1,0 +1,18 @@
+=== Wave 76 Track 5: q > t^2 Saturation & Local-vs-Global Irredundancy ===
+GF(5) [p=5, n=1]: PASS | normalized_S=1 (t=2:1) | exhaustive_t2=True | t>=3_nonpencil_excluded=0
+GF(7) [p=7, n=1]: PASS | normalized_S=1 (t=2:1) | exhaustive_t2=True | t>=3_nonpencil_excluded=0
+GF(11) [p=11, n=1]: PASS | normalized_S=10 (t=2:1,t=3:9) | exhaustive_t2=True | t>=3_nonpencil_excluded=9
+GF(13) [p=13, n=1]: PASS | normalized_S=12 (t=2:1,t=3:11) | exhaustive_t2=True | t>=3_nonpencil_excluded=11
+GF(8) [p=2, n=3]: PASS | normalized_S=1 (t=2:1) | exhaustive_t2=True | t>=3_nonpencil_excluded=0
+GF(9) [p=3, n=2]: PASS | normalized_S=1 (t=2:1) | exhaustive_t2=True | t>=3_nonpencil_excluded=0
+GF(16) [p=2, n=4]: PASS | normalized_S=15 (t=2:1,t=3:14) | exhaustive_t2=True | t>=3_nonpencil_excluded=14
+TOTAL normalized S verified across 7 fields (4 prime, 3 prime-power): 41
+GF(9) t=3 (q=t^2 boundary): |E|=6, 6_nonpencil+1_pencil_cover=True
+--- Local-vs-Global Irredundancy ---
+CE-A PASS: (Z/5Z)^2 9-line globally irredundant cover -> O_5 8-line cover with 4 locally redundant lines ['y=2 (mod 5)', 'y=3 (mod 5)', 'y=4 (mod 5)', 'y=x+1 (mod 5)'] (unique global witnesses all on axes)
+CE-B PASS: (Z/10Z)^2 6-class globally irredundant cover demonstrates duplicate projection: two distinct mod-10 classes project to the same O_5 line y=x (|classes|=6 > |proj|=5)
+SC-POS PASS: (Z/5Z)^2 5-line slope-1 cover satisfies (SC) (unique torus witness per line, no cross-class projection leakage) => 5/5 projected O_5 lines locally irredundant
+MODE-3 PASS: on (Z/10Z)^2, w=(6,2) lies in y=2x (mod 10) \ y=x+1 (mod 10) and projects to (1,2) in O_5, which IS covered by y=x+1 (mod 10) via the other fiber lift (1,2) — demonstrating fiber masking
+SC-SAT10 PASS: (Z/10Z)^2 pi-saturated 5-line slope-1 cover (all moduli divide q=5, unique global witness in pi^{-1}(O_5)) => 5/5 projected O_5 lines locally irredundant
+AST AUDIT: float_literals=0 div_ops=0 float_calls=0 (PASS)
+ALL CHECKS PASSED

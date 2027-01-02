@@ -1,0 +1,84 @@
+{
+  "head": "48a9e21f498af2189c2ad94ba92b8aa63e110352",
+  "remote_refs": [
+    "b4437020f3761252f5f7538008176fa3496f2009\trefs/heads/erdos-203-binomial-hybrids",
+    "48a9e21f498af2189c2ad94ba92b8aa63e110352\trefs/pull/2/head"
+  ],
+  "prior_count": 160,
+  "new_count": 397,
+  "canonical_count": 557,
+  "prior_new_overlap": [],
+  "union_exact": true,
+  "beyond_count": 32,
+  "canonical_beyond_overlap": [],
+  "coupled_base_in_inherited_canonical": [
+    10004400,
+    10208880,
+    10462320
+  ],
+  "new_canonical_ids_from_deep_followup": [],
+  "historical_748": [
+    "UNKNOWN_UNSUBTRACTED",
+    "UNKNOWN_UNSUBTRACTED"
+  ],
+  "batch1b": [
+    "NOT_EXECUTED",
+    "NOT_EXECUTED"
+  ],
+  "manifest_checks": [
+    {
+      "manifest": "erdos-203/astra63-frontier/waves48-63-audit-notes/wave105/AUDIT_SHA256SUMS.txt",
+      "entries": 178,
+      "sha256": "02e60d8a2c645dbf3e2dc0bfd23e9ae5b3c53cd87f78160006ddb02327300602",
+      "exit": 0
+    },
+    {
+      "manifest": "coupled_order/SHA256SUMS.txt",
+      "entries": 12,
+      "sha256": "37561b8cf7459b03702056bee6cb5a4860670cdaf5adb9ffb8e71ab49fd0e473",
+      "exit": 0
+    },
+    {
+      "manifest": "crt_math/SHA256SUMS.txt",
+      "entries": 16,
+      "sha256": "641a74fccb3193254f68394cd6a2f0ffbc0b66a834fe967eaf35bb194caa1f02",
+      "exit": 0
+    },
+    {
+      "manifest": "h3_classification/SHA256SUMS.txt",
+      "entries": 9,
+      "sha256": "776bf020bde59a1886584f3e079e7dcea866e5b1d8a5a14f82e28d49d6689bff",
+      "exit": 0
+    },
+    {
+      "manifest": "k_order/SHA256SUMS.txt",
+      "entries": 7,
+      "sha256": "2bc34601ed65d47cf438a5b1f0fae391bf523605d1bcb263c55ded2476e7ef70",
+      "exit": 0
+    },
+    {
+      "manifest": "lean/SHA256SUMS.txt",
+      "entries": 10,
+      "sha256": "6f2dc34197f90a33baaacd6210195ee856877de9e5a0c6178d90720ee7fc639d",
+      "exit": 0
+    },
+    {
+      "manifest": "order_extension/SHA256SUMS.txt",
+      "entries": 22,
+      "sha256": "3bc1308fb714e70b577914e08873ffafd1237525d23e81d5accb6a789d3f1f0c",
+      "exit": 0
+    },
+    {
+      "manifest": "order_gate/SHA256SUMS.txt",
+      "entries": 7,
+      "sha256": "4134d6419faa87adbe0b55a3fa5b90b4cf43f5004a7a4ba9dd9e0868ff36c56f",
+      "exit": 0
+    },
+    {
+      "manifest": "proof_receipt/SHA256SUMS.txt",
+      "entries": 8,
+      "sha256": "031aae9df5066ecc0a9eed9e31c542f8c66044395f8d670ae9fd8a7b4bbafa70",
+      "exit": 0
+    }
+  ]
+}

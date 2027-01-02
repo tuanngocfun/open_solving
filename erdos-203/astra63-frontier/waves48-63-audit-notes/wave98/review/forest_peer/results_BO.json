@@ -1,0 +1,45 @@
+{
+  "brute_assignments": 350000,
+  "computed_summary": {
+    "H": 9,
+    "budget": 0,
+    "min_cost": 1,
+    "n": 9,
+    "status": "UNSAT_CERTIFIED",
+    "strict_unsat": true,
+    "union_upper_bound": 8
+  },
+  "domain_sizes": {
+    "5": 5,
+    "7": 7,
+    "13": 10,
+    "19": 10,
+    "37": 10,
+    "73": 10
+  },
+  "dp_table_exact_match": true,
+  "gcd": 23350145,
+  "h": {
+    "5": 3,
+    "7": 2,
+    "13": 1,
+    "19": 1,
+    "37": 1,
+    "73": 1
+  },
+  "max_union": 8,
+  "pair_min": 1,
+  "prime_factors": [
+    5,
+    7,
+    13,
+    19,
+    37,
+    73
+  ],
+  "stock_verifier": [
+    true,
+    ""
+  ],
+  "witness_cost": 1
+}

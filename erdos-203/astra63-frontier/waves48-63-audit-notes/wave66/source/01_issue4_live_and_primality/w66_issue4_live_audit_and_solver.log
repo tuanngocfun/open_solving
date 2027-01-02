@@ -1,0 +1,10 @@
+Loaded 511 tested, 218 live from cache h3_511_cache.json
+BASELINE_CHECK: unfac=0 tested=511 live=218
+LIVE_BREAKDOWN: {'LIVE_LOW_RK1': 172, 'LIVE_LOW_RK3': 2, 'LIVE_LOW_RK4': 22, 'LIVE_Q_ZERO': 2, 'LIVE_W4_FREE': 6, 'LIVE_W6_SURV': 14}
+AUDIT_A: det_unit=339 (ab_unit=325, ab_div_q_flagged=14, prev_elim_flagged=7)
+AUDIT_A_RK1: count=172 q_buckets={'q_11': 22, 'q_13': 4, 'q_5_7': 23, 'q_ge_17': 123} h1zero={'LIVE_LOW_RK2': 45, 'W4_ELIM': 127} h1nz={'AB_DIV_Q': 27, 'ALL_H1NZ_ELIM_W2': 1, 'SURV_H1NZ_W2': 144}
+SOLVER_B: target_count=32
+SOLVER_B_V2_NZ: elim=27/32 breakdown={'CAP_W4': 2, 'CAP_W5': 1, 'ELIM_W10': 8, 'ELIM_W12': 12, 'ELIM_W16': 1, 'ELIM_W18': 1, 'ELIM_W4': 1, 'ELIM_W8': 4, 'SURV_W18': 2}
+SOLVER_B_BY_ORIG: {'LIVE_LOW_RK3:ELIM': 2, 'LIVE_LOW_RK4:ELIM': 19, 'LIVE_LOW_RK4:OPEN': 3, 'LIVE_Q_ZERO:OPEN': 2, 'LIVE_W4_FREE:ELIM': 6}
+SOLVER_B_V2_ZERO: {'CAP': 3, 'MONOMIAL_ONLY': 19, 'SURV_NONZERO': 10}
+DONE in 136s

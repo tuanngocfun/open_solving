@@ -1,0 +1,721 @@
+{
+  "census_sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+  "checks": {
+    "all_3_pilots_certified_net_ge1_honest": true,
+    "all_3_pilots_known_only_2d_crt_below_1": true,
+    "all_3_pilots_known_only_coprime_below_1": true,
+    "all_557_additive_mass_ge1": true,
+    "census_sha256_matches_w81_triage": true,
+    "distinct_joint_orders_10157": true,
+    "input_sha256_matches_w81_triage": true,
+    "no_private_queues_touched": true,
+    "occurrences_49240": true,
+    "public_all_distinct_count_1126": true,
+    "public_ge100_count_557": true,
+    "public_lists_disjoint": true,
+    "three_shard_minima_exact_match": true
+  },
+  "distinct_joint_orders": 10157,
+  "elapsed_ms": 20367,
+  "ge100_shards": {
+    "s17_ge100": {
+      "known_mass_ge1": 183,
+      "known_occurrences": 16047,
+      "max": {
+        "L": 10090080,
+        "charge": "322417/252252",
+        "excess": "70165/252252"
+      },
+      "min": {
+        "L": 10057320,
+        "charge": "47893/47892",
+        "excess": "1/47892"
+      },
+      "total": 183
+    },
+    "s18_ge100": {
+      "known_mass_ge1": 182,
+      "known_occurrences": 16039,
+      "max": {
+        "L": 10533600,
+        "charge": "4420793/3511200",
+        "excess": "909593/3511200"
+      },
+      "min": {
+        "L": 10515600,
+        "charge": "5258677/5257800",
+        "excess": "877/5257800"
+      },
+      "total": 182
+    },
+    "s19_ge100": {
+      "known_mass_ge1": 192,
+      "known_occurrences": 17154,
+      "max": {
+        "L": 10810800,
+        "charge": "14341843/10810800",
+        "excess": "3531043/10810800"
+      },
+      "min": {
+        "L": 10932480,
+        "charge": "2733779/2733120",
+        "excess": "659/2733120"
+      },
+      "total": 192
+    }
+  },
+  "input_sha256": {
+    "s17_ge100.txt": "563981f151b39b70ef0484d30436ac6ff7d1cc083e6ba0a7b5829ec045b481d9",
+    "s17_in95_100.txt": "dc61642ab3826db08bbfe4e763832eff7cc0c999f93846528a3e074862605986",
+    "s18_ge100.txt": "05d7ae8c06f9a3182de200fefe4ff7453d178b955580c5bff7e32e108f4d59eb",
+    "s18_in95_100.txt": "5b0aa81ce0b1e36f4a964a427f271656425f379149255a60b815bb0d587ea2bb",
+    "s19_ge100.txt": "813b616714d23d41a3dd6e7c70009293c528183eef86df233dcde21a38cdccf4",
+    "s19_in95_100.txt": "89a72e2e837fc82d1ff2f928858cea6fe4754475e568479a2c1a9bbb74b9f77d"
+  },
+  "overlap_pilots": {
+    "s17_ge100": {
+      "L": 10057320,
+      "additive_excess_over_1": {
+        "denominator": "47892",
+        "fraction": "1/47892",
+        "numerator": "1"
+      },
+      "additive_sum": {
+        "denominator": "47892",
+        "fraction": "47893/47892",
+        "numerator": "47893"
+      },
+      "certified_omitted_tail": {
+        "certified_all_divisor_tail_bound": {
+          "denominator": "419055",
+          "fraction": "2909596/419055",
+          "numerator": "2909596"
+        },
+        "divisor_count_ge25": 174,
+        "divisor_count_total": 192,
+        "log2_floor_bound": 24,
+        "max_single_divisor_tail_bound": {
+          "denominator": "5028660",
+          "fraction": "209527/5028660",
+          "numerator": "209527"
+        },
+        "proof_note": "Because 2^24 = 16777216 < 22000000, no prime p > 22000000 can have joint order d <= 24. For each d | L with d >= 25, distinct primes p > 22000000 with e_p = d satisfy 2^(24*r_d) < prod p <= gcd(2^d - 1, 3^d - 1) < 2^d, hence r_d <= (d - 1) // 24.",
+        "sieve_limit": 22000000,
+        "zero_tail_max_d": 24
+      },
+      "coprime_order_baseline": {
+        "disjoint_matching_size": 3,
+        "known_only_below_1": true,
+        "known_only_margin_minus_1": {
+          "denominator": "2514330",
+          "fraction": "-20977/2514330",
+          "numerator": "-20977"
+        },
+        "known_only_net_upper_bound": {
+          "denominator": "2514330",
+          "fraction": "2493353/2514330",
+          "numerator": "2493353"
+        },
+        "matched_pairs": [
+          {
+            "e_p": 4,
+            "e_q": 35,
+            "gcd_orders": 1,
+            "overlap": "1/140",
+            "p": 5,
+            "q": 71
+          },
+          {
+            "e_p": 10,
+            "e_q": 117,
+            "gcd_orders": 1,
+            "overlap": "1/1170",
+            "p": 11,
+            "q": 6553
+          },
+          {
+            "e_p": 6,
+            "e_q": 455,
+            "gcd_orders": 1,
+            "overlap": "1/2730",
+            "p": 7,
+            "q": 911
+          }
+        ],
+        "pairwise_overlap_charge": {
+          "denominator": "16380",
+          "fraction": "137/16380",
+          "numerator": "137"
+        },
+        "total_coprime_pairs": 39
+      },
+      "exact_2d_crt_pilot": {
+        "disjoint_matching_size": 8,
+        "known_only_below_1": true,
+        "known_only_margin_minus_1": {
+          "denominator": "1470883050",
+          "fraction": "-77849201/1470883050",
+          "numerator": "-77849201"
+        },
+        "known_only_net_upper_bound": {
+          "denominator": "1470883050",
+          "fraction": "1393033849/1470883050",
+          "numerator": "1393033849"
+        },
+        "matched_pairs": [
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 4,
+            "e_q": 6,
+            "gcd_orders": 2,
+            "overlap": "1/24",
+            "p": 5,
+            "product_orders": 24,
+            "q": 7,
+            "subgroup_size": 24
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 10,
+            "e_q": 18,
+            "gcd_orders": 2,
+            "overlap": "1/180",
+            "p": 11,
+            "product_orders": 180,
+            "q": 19,
+            "subgroup_size": 180
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 12,
+            "e_q": 28,
+            "gcd_orders": 4,
+            "overlap": "1/336",
+            "p": 13,
+            "product_orders": 336,
+            "q": 29,
+            "subgroup_size": 336
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 30,
+            "e_q": 35,
+            "gcd_orders": 5,
+            "overlap": "1/1050",
+            "p": 31,
+            "product_orders": 1050,
+            "q": 71,
+            "subgroup_size": 1050
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 36,
+            "e_q": 36,
+            "gcd_orders": 36,
+            "overlap": "1/1296",
+            "p": 37,
+            "product_orders": 1296,
+            "q": 73,
+            "subgroup_size": 1296
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 40,
+            "e_q": 42,
+            "gcd_orders": 2,
+            "overlap": "1/1680",
+            "p": 41,
+            "product_orders": 1680,
+            "q": 43,
+            "subgroup_size": 1680
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 52,
+            "e_q": 60,
+            "gcd_orders": 4,
+            "overlap": "1/3120",
+            "p": 53,
+            "product_orders": 3120,
+            "q": 61,
+            "subgroup_size": 3120
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 78,
+            "e_q": 117,
+            "gcd_orders": 39,
+            "overlap": "1/9126",
+            "p": 79,
+            "product_orders": 9126,
+            "q": 6553,
+            "subgroup_size": 9126
+          }
+        ],
+        "pairwise_overlap_charge": {
+          "denominator": "9582300",
+          "fraction": "507361/9582300",
+          "numerator": "507361"
+        },
+        "top_k_inspected": 16,
+        "total_full_product_pairs_in_top_k": 85
+      },
+      "known_prime_count": 73,
+      "largest_order": 2514330,
+      "net_corrected_upper_bound_with_certified_tail": {
+        "coprime_margin_minus_1": {
+          "denominator": "2514330",
+          "fraction": "17436599/2514330",
+          "numerator": "17436599"
+        },
+        "coprime_net_upper_bound": {
+          "denominator": "2514330",
+          "fraction": "19950929/2514330",
+          "numerator": "19950929"
+        },
+        "coprime_strictly_below_1": false,
+        "crt_margin_minus_1": {
+          "denominator": "1470883050",
+          "fraction": "10134832759/1470883050",
+          "numerator": "10134832759"
+        },
+        "crt_net_upper_bound": {
+          "denominator": "1470883050",
+          "fraction": "11605715809/1470883050",
+          "numerator": "11605715809"
+        },
+        "crt_strictly_below_1": false
+      },
+      "non_coverability_proved": false,
+      "shard": "S17",
+      "smallest_order": 4,
+      "verdict": "HOLD: known-only (p <= 22M) overlap-corrected upper bound is strictly below 1, but certified omitted-prime tail (> 22M) from public-only records keeps the full certified upper bound >= 1."
+    },
+    "s18_ge100": {
+      "L": 10515600,
+      "additive_excess_over_1": {
+        "denominator": "5257800",
+        "fraction": "877/5257800",
+        "numerator": "877"
+      },
+      "additive_sum": {
+        "denominator": "5257800",
+        "fraction": "5258677/5257800",
+        "numerator": "5258677"
+      },
+      "certified_omitted_tail": {
+        "certified_all_divisor_tail_bound": {
+          "denominator": "438150",
+          "fraction": "2882459/438150",
+          "numerator": "2882459"
+        },
+        "divisor_count_ge25": 164,
+        "divisor_count_total": 180,
+        "log2_floor_bound": 24,
+        "max_single_divisor_tail_bound": {
+          "denominator": "10515600",
+          "fraction": "438149/10515600",
+          "numerator": "438149"
+        },
+        "proof_note": "Because 2^24 = 16777216 < 22000000, no prime p > 22000000 can have joint order d <= 24. For each d | L with d >= 25, distinct primes p > 22000000 with e_p = d satisfy 2^(24*r_d) < prod p <= gcd(2^d - 1, 3^d - 1) < 2^d, hence r_d <= (d - 1) // 24.",
+        "sieve_limit": 22000000,
+        "zero_tail_max_d": 24
+      },
+      "coprime_order_baseline": {
+        "disjoint_matching_size": 3,
+        "known_only_below_1": true,
+        "known_only_margin_minus_1": {
+          "denominator": "10515600",
+          "fraction": "-124357/10515600",
+          "numerator": "-124357"
+        },
+        "known_only_net_upper_bound": {
+          "denominator": "10515600",
+          "fraction": "10391243/10515600",
+          "numerator": "10391243"
+        },
+        "matched_pairs": [
+          {
+            "e_p": 4,
+            "e_q": 23,
+            "gcd_orders": 1,
+            "overlap": "1/92",
+            "p": 5,
+            "q": 47
+          },
+          {
+            "e_p": 16,
+            "e_q": 75,
+            "gcd_orders": 1,
+            "overlap": "1/1200",
+            "p": 17,
+            "q": 601
+          },
+          {
+            "e_p": 6,
+            "e_q": 575,
+            "gcd_orders": 1,
+            "overlap": "1/3450",
+            "p": 7,
+            "q": 1151
+          }
+        ],
+        "pairwise_overlap_charge": {
+          "denominator": "27600",
+          "fraction": "331/27600",
+          "numerator": "331"
+        },
+        "total_coprime_pairs": 57
+      },
+      "exact_2d_crt_pilot": {
+        "disjoint_matching_size": 7,
+        "known_only_below_1": true,
+        "known_only_margin_minus_1": {
+          "denominator": "3785616000",
+          "fraction": "-207222983/3785616000",
+          "numerator": "-207222983"
+        },
+        "known_only_net_upper_bound": {
+          "denominator": "3785616000",
+          "fraction": "3578393017/3785616000",
+          "numerator": "3578393017"
+        },
+        "matched_pairs": [
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 4,
+            "e_q": 6,
+            "gcd_orders": 2,
+            "overlap": "1/24",
+            "p": 5,
+            "product_orders": 24,
+            "q": 7,
+            "subgroup_size": 24
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 10,
+            "e_q": 16,
+            "gcd_orders": 2,
+            "overlap": "1/160",
+            "p": 11,
+            "product_orders": 160,
+            "q": 17,
+            "subgroup_size": 160
+          },
+          {
+            "certification_method": "coprime_orders",
+            "e_p": 12,
+            "e_q": 23,
+            "gcd_orders": 1,
+            "overlap": "1/276",
+            "p": 13,
+            "product_orders": 276,
+            "q": 47,
+            "subgroup_size": 276
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 18,
+            "e_q": 30,
+            "gcd_orders": 6,
+            "overlap": "1/540",
+            "p": 19,
+            "product_orders": 540,
+            "q": 31,
+            "subgroup_size": 540
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 36,
+            "e_q": 36,
+            "gcd_orders": 36,
+            "overlap": "1/1296",
+            "p": 37,
+            "product_orders": 1296,
+            "q": 73,
+            "subgroup_size": 1296
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 40,
+            "e_q": 48,
+            "gcd_orders": 8,
+            "overlap": "1/1920",
+            "p": 41,
+            "product_orders": 1920,
+            "q": 97,
+            "subgroup_size": 1920
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 60,
+            "e_q": 75,
+            "gcd_orders": 15,
+            "overlap": "1/4500",
+            "p": 61,
+            "product_orders": 4500,
+            "q": 601,
+            "subgroup_size": 4500
+          }
+        ],
+        "pairwise_overlap_charge": {
+          "denominator": "29808000",
+          "fraction": "1636649/29808000",
+          "numerator": "1636649"
+        },
+        "top_k_inspected": 16,
+        "total_full_product_pairs_in_top_k": 86
+      },
+      "known_prime_count": 67,
+      "largest_order": 5257800,
+      "net_corrected_upper_bound_with_certified_tail": {
+        "coprime_margin_minus_1": {
+          "denominator": "10515600",
+          "fraction": "69054659/10515600",
+          "numerator": "69054659"
+        },
+        "coprime_net_upper_bound": {
+          "denominator": "10515600",
+          "fraction": "79570259/10515600",
+          "numerator": "79570259"
+        },
+        "coprime_strictly_below_1": false,
+        "crt_margin_minus_1": {
+          "denominator": "3785616000",
+          "fraction": "24697222777/3785616000",
+          "numerator": "24697222777"
+        },
+        "crt_net_upper_bound": {
+          "denominator": "3785616000",
+          "fraction": "28482838777/3785616000",
+          "numerator": "28482838777"
+        },
+        "crt_strictly_below_1": false
+      },
+      "non_coverability_proved": false,
+      "shard": "S18",
+      "smallest_order": 4,
+      "verdict": "HOLD: known-only (p <= 22M) overlap-corrected upper bound is strictly below 1, but certified omitted-prime tail (> 22M) from public-only records keeps the full certified upper bound >= 1."
+    },
+    "s19_ge100": {
+      "L": 10932480,
+      "additive_excess_over_1": {
+        "denominator": "2733120",
+        "fraction": "659/2733120",
+        "numerator": "659"
+      },
+      "additive_sum": {
+        "denominator": "2733120",
+        "fraction": "2733779/2733120",
+        "numerator": "2733779"
+      },
+      "certified_omitted_tail": {
+        "certified_all_divisor_tail_bound": {
+          "denominator": "911040",
+          "fraction": "7319537/911040",
+          "numerator": "7319537"
+        },
+        "divisor_count_ge25": 200,
+        "divisor_count_total": 216,
+        "log2_floor_bound": 24,
+        "max_single_divisor_tail_bound": {
+          "denominator": "10932480",
+          "fraction": "455519/10932480",
+          "numerator": "455519"
+        },
+        "proof_note": "Because 2^24 = 16777216 < 22000000, no prime p > 22000000 can have joint order d <= 24. For each d | L with d >= 25, distinct primes p > 22000000 with e_p = d satisfy 2^(24*r_d) < prod p <= gcd(2^d - 1, 3^d - 1) < 2^d, hence r_d <= (d - 1) // 24.",
+        "sieve_limit": 22000000,
+        "zero_tail_max_d": 24
+      },
+      "coprime_order_baseline": {
+        "disjoint_matching_size": 1,
+        "known_only_below_1": true,
+        "known_only_margin_minus_1": {
+          "denominator": "911040",
+          "fraction": "-1727/911040",
+          "numerator": "-1727"
+        },
+        "known_only_net_upper_bound": {
+          "denominator": "911040",
+          "fraction": "909313/911040",
+          "numerator": "909313"
+        },
+        "matched_pairs": [
+          {
+            "e_p": 4,
+            "e_q": 117,
+            "gcd_orders": 1,
+            "overlap": "1/468",
+            "p": 5,
+            "q": 6553
+          }
+        ],
+        "pairwise_overlap_charge": {
+          "denominator": "468",
+          "fraction": "1/468",
+          "numerator": "1"
+        },
+        "total_coprime_pairs": 11
+      },
+      "exact_2d_crt_pilot": {
+        "disjoint_matching_size": 7,
+        "known_only_below_1": true,
+        "known_only_margin_minus_1": {
+          "denominator": "6149520",
+          "fraction": "-327583/6149520",
+          "numerator": "-327583"
+        },
+        "known_only_net_upper_bound": {
+          "denominator": "6149520",
+          "fraction": "5821937/6149520",
+          "numerator": "5821937"
+        },
+        "matched_pairs": [
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 4,
+            "e_q": 6,
+            "gcd_orders": 2,
+            "overlap": "1/24",
+            "p": 5,
+            "product_orders": 24,
+            "q": 7,
+            "subgroup_size": 24
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 10,
+            "e_q": 16,
+            "gcd_orders": 2,
+            "overlap": "1/160",
+            "p": 11,
+            "product_orders": 160,
+            "q": 17,
+            "subgroup_size": 160
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 12,
+            "e_q": 30,
+            "gcd_orders": 6,
+            "overlap": "1/360",
+            "p": 13,
+            "product_orders": 360,
+            "q": 31,
+            "subgroup_size": 360
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 18,
+            "e_q": 36,
+            "gcd_orders": 18,
+            "overlap": "1/648",
+            "p": 19,
+            "product_orders": 648,
+            "q": 37,
+            "subgroup_size": 648
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 36,
+            "e_q": 48,
+            "gcd_orders": 12,
+            "overlap": "1/1728",
+            "p": 73,
+            "product_orders": 1728,
+            "q": 97,
+            "subgroup_size": 1728
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 40,
+            "e_q": 52,
+            "gcd_orders": 4,
+            "overlap": "1/2080",
+            "p": 41,
+            "product_orders": 2080,
+            "q": 53,
+            "subgroup_size": 2080
+          },
+          {
+            "certification_method": "exact_2d_bfs",
+            "e_p": 60,
+            "e_q": 78,
+            "gcd_orders": 6,
+            "overlap": "1/4680",
+            "p": 61,
+            "product_orders": 4680,
+            "q": 79,
+            "subgroup_size": 4680
+          }
+        ],
+        "pairwise_overlap_charge": {
+          "denominator": "25920",
+          "fraction": "1387/25920",
+          "numerator": "1387"
+        },
+        "top_k_inspected": 16,
+        "total_full_product_pairs_in_top_k": 78
+      },
+      "known_prime_count": 74,
+      "largest_order": 546624,
+      "net_corrected_upper_bound_with_certified_tail": {
+        "coprime_margin_minus_1": {
+          "denominator": "30368",
+          "fraction": "243927/30368",
+          "numerator": "243927"
+        },
+        "coprime_net_upper_bound": {
+          "denominator": "30368",
+          "fraction": "274295/30368",
+          "numerator": "274295"
+        },
+        "coprime_strictly_below_1": false,
+        "crt_margin_minus_1": {
+          "denominator": "24598080",
+          "fraction": "196317167/24598080",
+          "numerator": "196317167"
+        },
+        "crt_net_upper_bound": {
+          "denominator": "24598080",
+          "fraction": "220915247/24598080",
+          "numerator": "220915247"
+        },
+        "crt_strictly_below_1": false
+      },
+      "non_coverability_proved": false,
+      "shard": "S19",
+      "smallest_order": 4,
+      "verdict": "HOLD: known-only (p <= 22M) overlap-corrected upper bound is strictly below 1, but certified omitted-prime tail (> 22M) from public-only records keeps the full certified upper bound >= 1."
+    }
+  },
+  "prime_occurrences": 49240,
+  "public_counts": {
+    "s17_ge100": 183,
+    "s17_in95_100": 191,
+    "s18_ge100": 182,
+    "s18_in95_100": 187,
+    "s19_ge100": 192,
+    "s19_in95_100": 191
+  },
+  "public_data_inventory": {
+    "absent_from_public_shards": [
+      "Full GCD values gcd(2^L - 1, 3^L - 1) and their bit lengths for GE100 periods",
+      "Factorizations or residual prime factors p > 22000000 for GE100 periods",
+      "Prime-power valuations v_p(gcd(2^L - 1, 3^L - 1)) for GE100 periods",
+      "Any fixed-m residue-class cover assignment or distorted-law weight table"
+    ],
+    "present_in_public_shards": [
+      "Six public W64 replay-input period ID lists (s17/s18/s19 ge100 and in95_100)",
+      "REPLAY_INPUTS_SHA256SUMS.txt",
+      "Pinned W79 C++17 census_known_orders.cpp (primes p <= 22000000)",
+      "Pinned W81 ge100_triage.json and ge100_peer.json aggregate references"
+    ],
+    "private_queues_touched": false
+  },
+  "sieve_limit": 22000000,
+  "status": "PASS",
+  "total_distinct_public_ids": 1126,
+  "track": "W82-T03"
+}

@@ -1,0 +1,19 @@
+exact support oracle 76752 positive 31 composite/power 14
+AP/cutoff oracle 4984 positive 1150
+real bin 10701600 258367201 254800 1
+real bin 10299960 62658091 95370 1
+real bin 10225800 192245041 340860 1
+real bin 10225800 47720401 3408600 1
+real bin 10867500 37384201 217350 1
+real bin 10909800 25456201 606100 1
+real bundle {'schema_version': 'w95.residual_order_peer.v1', 'mode': 'VERIFY_BUNDLE', 'status': 'PASS', 'all_passed': True, 'actual_replay_run': True, 'case_count': 8, 'total_residual_bins': 6, 'cutoff_sieve_P': 22000000, 'errors': [], 'checks': {'all_bins_exact_order_support': True, 'cutoff_22m_sieve_passed': True}}
+limit cutoff ('HOLD', 'HOLD_CUTOFF_LIMIT')
+limit d ('HOLD', 'HOLD_D_FACTOR_LIMIT')
+limit H ('HOLD', 'HOLD_H_BITS_LIMIT')
+UNIT_BAD_TAIL rc 0 out {   "actual_replay_run": true,   "all_passed": true,   "case_count": 1,   "checks": {     "all_bins_exact_order_support": true,     "cutoff_22m_sieve_passed": true   },   "cutoff_sieve_P": 22000000,   "errors": [],   "mode": "VERIFY_BUNDLE",   "schema_version": "w95.residual_order_peer.v1",   "status": "PASS",   "total_residual_bins": 0 } err []
+ZERO_RESIDUAL rc 1 out {   "actual_replay_run": true,   "all_passed": false,   "case_count": 1,   "checks": {     "all_bins_exact_order_support": false,     "cutoff_22m_sieve_passed": false   },   "cutoff_sieve_P": 22000000,   "errors": [     "ERR_DOMAIN_TYPE:1"   ],   "mode": "VERIFY_BUNDLE",   "schema_version": "w95.residual_order_peer.v1",   "status": "FAIL",   "total_residual_bins": 0 } err []
+NEGATIVE_DIRECTION_TAIL rc 0 out {   "actual_replay_run": true,   "all_passed": true,   "case_count": 1,   "checks": {     "all_bins_exact_order_support": true,     "cutoff_22m_sieve_passed": true   },   "cutoff_sieve_P": 22000000,   "errors": [],   "mode": "VERIFY_BUNDLE",   "schema_version": "w95.residual_order_peer.v1",   "status": "PASS",   "total_residual_bins": 1 } err []
+fresh API supplied G 1 actual 455 {'passed': True, 'code': 'OK', 'known_mass': '0', 'tail': '0', 'bound': '0'}
+fresh API supplied G 5 actual 455 {'passed': True, 'code': 'OK', 'known_mass': '1/4', 'tail': '0', 'bound': '1/4'}
+fresh API supplied G 455 actual 455 {'passed': True, 'code': 'OK', 'known_mass': '1/2', 'tail': '0', 'bound': '1/2'}
+SCOPED AUDIT COMPLETE; NO GENERAL PROOF GATE PASS

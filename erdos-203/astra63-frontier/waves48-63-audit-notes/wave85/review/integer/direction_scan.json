@@ -1,0 +1,729 @@
+{
+  "status": "PASS",
+  "complete_periods": 35,
+  "certified_obstructions": 35,
+  "q2_obstructions": 35,
+  "smaller_numeric_fiber_upper_bound": 35,
+  "new_exclusions": 0,
+  "rows": [
+    {
+      "L": 10057320,
+      "total_additive_mass": "47893/47892",
+      "best_fiber_average_ub": "580421/670488",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "9099551/10057320",
+      "q2_obstruction": true,
+      "candidate_count": 126,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "1393033849/1470883050"
+    },
+    {
+      "L": 10515600,
+      "total_additive_mass": "10517399/10515600",
+      "best_fiber_average_ub": "8982499/10515600",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "3048179/3505200",
+      "q2_obstruction": true,
+      "candidate_count": 97,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "3578409217/3785616000"
+    },
+    {
+      "L": 10932480,
+      "total_additive_mass": "2733779/2733120",
+      "best_fiber_average_ub": "104675/121472",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "948349/1093248",
+      "q2_obstruction": true,
+      "candidate_count": 99,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "5821937/6149520"
+    },
+    {
+      "L": 10467600,
+      "total_additive_mass": "2620063/2616900",
+      "best_fiber_average_ub": "8759963/10467600",
+      "q": 2,
+      "direction": [
+        1,
+        1
+      ],
+      "k": 1,
+      "selected_primes": [
+        5
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "8759963/10467600",
+      "q2_obstruction": true,
+      "candidate_count": 139,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "592594357/628056000"
+    },
+    {
+      "L": 10608840,
+      "total_additive_mass": "2122831/2121768",
+      "best_fiber_average_ub": "501131/589380",
+      "q": 2,
+      "direction": [
+        1,
+        1
+      ],
+      "k": 1,
+      "selected_primes": [
+        5
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "501131/589380",
+      "q2_obstruction": true,
+      "candidate_count": 162,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "1102163459/1166972400"
+    },
+    {
+      "L": 10701900,
+      "total_additive_mass": "2145553/2140380",
+      "best_fiber_average_ub": "4485593/5350950",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "184291/214038",
+      "q2_obstruction": true,
+      "candidate_count": 151,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "9103157881/9631710000"
+    },
+    {
+      "L": 10443840,
+      "total_additive_mass": "5243987/5221920",
+      "best_fiber_average_ub": "779453/949440",
+      "q": 2,
+      "direction": [
+        1,
+        1
+      ],
+      "k": 1,
+      "selected_primes": [
+        5
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "779453/949440",
+      "q2_obstruction": true,
+      "candidate_count": 137,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "1303623539/1378586880"
+    },
+    {
+      "L": 10632600,
+      "total_additive_mass": "10666231/10632600",
+      "best_fiber_average_ub": "9037781/10632600",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "905981/1063260",
+      "q2_obstruction": true,
+      "candidate_count": 98,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "1329163339/1403503200"
+    },
+    {
+      "L": 10930920,
+      "total_additive_mass": "10963819/10930920",
+      "best_fiber_average_ub": "4647703/5465460",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "195331/223080",
+      "q2_obstruction": true,
+      "candidate_count": 193,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "1242345677/1311710400"
+    },
+    {
+      "L": 10292040,
+      "total_additive_mass": "2068801/2058408",
+      "best_fiber_average_ub": "1753123/2058408",
+      "q": 2,
+      "direction": [
+        1,
+        1
+      ],
+      "k": 1,
+      "selected_primes": [
+        5
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "1753123/2058408",
+      "q2_obstruction": true,
+      "candidate_count": 128,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "19307484667/20378239200"
+    },
+    {
+      "L": 10455984,
+      "total_additive_mass": "749237/746856",
+      "best_fiber_average_ub": "626629/746856",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "5633/6072",
+      "q2_obstruction": true,
+      "candidate_count": 158,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "713297141/752830848"
+    },
+    {
+      "L": 10260000,
+      "total_additive_mass": "10271597/10260000",
+      "best_fiber_average_ub": "1753841/2052000",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "890951/1026000",
+      "q2_obstruction": true,
+      "candidate_count": 75,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "116675009/123120000"
+    },
+    {
+      "L": 10167300,
+      "total_additive_mass": "567067/564850",
+      "best_fiber_average_ub": "2886709/3389100",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "3108/3575",
+      "q2_obstruction": true,
+      "candidate_count": 152,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "1734600793/1830114000"
+    },
+    {
+      "L": 10879920,
+      "total_additive_mass": "3636811/3626640",
+      "best_fiber_average_ub": "18863077/21759840",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "9448069/10879920",
+      "q2_obstruction": true,
+      "candidate_count": 94,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "17936057/18921600"
+    },
+    {
+      "L": 10068480,
+      "total_additive_mass": "10097419/10068480",
+      "best_fiber_average_ub": "2882753/3356160",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "2172467/2517120",
+      "q2_obstruction": true,
+      "candidate_count": 113,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "429488657/453081600"
+    },
+    {
+      "L": 10044000,
+      "total_additive_mass": "838187/837000",
+      "best_fiber_average_ub": "1083157/1255500",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "1457827/1674000",
+      "q2_obstruction": true,
+      "candidate_count": 76,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "19042493/20088000"
+    },
+    {
+      "L": 10728900,
+      "total_additive_mass": "1073753/1072890",
+      "best_fiber_average_ub": "436649/510900",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "652627/715260",
+      "q2_obstruction": true,
+      "candidate_count": 141,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "45774341/48280050"
+    },
+    {
+      "L": 10350000,
+      "total_additive_mass": "10382791/10350000",
+      "best_fiber_average_ub": "8867873/10350000",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "9035731/10350000",
+      "q2_obstruction": true,
+      "candidate_count": 63,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "706644727/745200000"
+    },
+    {
+      "L": 10838880,
+      "total_additive_mass": "10858669/10838880",
+      "best_fiber_average_ub": "97067/112320",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "4698509/5419440",
+      "q2_obstruction": true,
+      "candidate_count": 89,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "61672031/65033280"
+    },
+    {
+      "L": 10174500,
+      "total_additive_mass": "509188/508725",
+      "best_fiber_average_ub": "971753/1130500",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "1032487/1130500",
+      "q2_obstruction": true,
+      "candidate_count": 184,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "86841113/91570500"
+    },
+    {
+      "L": 10532160,
+      "total_additive_mass": "10566371/10532160",
+      "best_fiber_average_ub": "9035627/10532160",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "905191/1053216",
+      "q2_obstruction": true,
+      "candidate_count": 99,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "59942573/63192960"
+    },
+    {
+      "L": 10592400,
+      "total_additive_mass": "2653211/2648100",
+      "best_fiber_average_ub": "1383001/1629600",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "180833/203700",
+      "q2_obstruction": true,
+      "candidate_count": 141,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "120595459/127108800"
+    },
+    {
+      "L": 10627200,
+      "total_additive_mass": "10654943/10627200",
+      "best_fiber_average_ub": "3049099/3542400",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "9261001/10627200",
+      "q2_obstruction": true,
+      "candidate_count": 69,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "37357/39360"
+    },
+    {
+      "L": 10783080,
+      "total_additive_mass": "1629593/1540440",
+      "best_fiber_average_ub": "3281441/3594360",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "369071/385110",
+      "q2_obstruction": true,
+      "candidate_count": 114,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "474374611/474455520"
+    },
+    {
+      "L": 10805760,
+      "total_additive_mass": "11403013/10805760",
+      "best_fiber_average_ub": "3285227/3601920",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "10480061/10805760",
+      "q2_obstruction": true,
+      "candidate_count": 103,
+      "provenance": "pinned_wave84_complete_gcd_and_prime_bins",
+      "prior_pair_upper_bound": "2700221/2701440"
+    },
+    {
+      "L": 10726560,
+      "total_additive_mass": "3586613/3575520",
+      "best_fiber_average_ub": "1428079/1650240",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "357787/412560",
+      "q2_obstruction": true,
+      "candidate_count": 91,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "61115113/64359360"
+    },
+    {
+      "L": 10680120,
+      "total_additive_mass": "10744567/10680120",
+      "best_fiber_average_ub": "2257061/2670030",
+      "q": 2,
+      "direction": [
+        1,
+        1
+      ],
+      "k": 1,
+      "selected_primes": [
+        5
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "2257061/2670030",
+      "q2_obstruction": true,
+      "candidate_count": 152,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "123983363/130534800"
+    },
+    {
+      "L": 10698480,
+      "total_additive_mass": "10735769/10698480",
+      "best_fiber_average_ub": "581998/668655",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "360841/411480",
+      "q2_obstruction": true,
+      "candidate_count": 91,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "121949257/128381760"
+    },
+    {
+      "L": 10433280,
+      "total_additive_mass": "159309/158080",
+      "best_fiber_average_ub": "725423/869440",
+      "q": 2,
+      "direction": [
+        1,
+        1
+      ],
+      "k": 1,
+      "selected_primes": [
+        5
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "725423/869440",
+      "q2_obstruction": true,
+      "candidate_count": 154,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "163565407/172149120"
+    },
+    {
+      "L": 10756800,
+      "total_additive_mass": "719747/717120",
+      "best_fiber_average_ub": "9276887/10756800",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "9421591/10756800",
+      "q2_obstruction": true,
+      "candidate_count": 68,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "20441479/21513600"
+    },
+    {
+      "L": 10999800,
+      "total_additive_mass": "5520181/5499900",
+      "best_fiber_average_ub": "6382189/7333200",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 1,
+      "selected_primes": [
+        7
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "559093/611100",
+      "q2_obstruction": true,
+      "candidate_count": 107,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "8716013/9166500"
+    },
+    {
+      "L": 10522512,
+      "total_additive_mass": "10588001/10522512",
+      "best_fiber_average_ub": "90761/106288",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "4980895/5261256",
+      "q2_obstruction": true,
+      "candidate_count": 166,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "3122933809/3283023744"
+    },
+    {
+      "L": 10846800,
+      "total_additive_mass": "474557/471600",
+      "best_fiber_average_ub": "9299437/10846800",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "1187429/1355850",
+      "q2_obstruction": true,
+      "candidate_count": 79,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "3714930941/3904848000"
+    },
+    {
+      "L": 10555776,
+      "total_additive_mass": "10619533/10555776",
+      "best_fiber_average_ub": "8937191/10555776",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "1656715/1759296",
+      "q2_obstruction": true,
+      "candidate_count": 154,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "15064705/15833664"
+    },
+    {
+      "L": 10832400,
+      "total_additive_mass": "10889321/10832400",
+      "best_fiber_average_ub": "9348611/10832400",
+      "q": 3,
+      "direction": [
+        1,
+        2
+      ],
+      "k": 2,
+      "selected_primes": [
+        7,
+        37
+      ],
+      "obstruction": true,
+      "q2_best_fiber_average_ub": "1190789/1354050",
+      "q2_obstruction": true,
+      "candidate_count": 121,
+      "provenance": "wave85_verified_complete_gcd",
+      "prior_pair_upper_bound": "3093370579/3249720000"
+    }
+  ]
+}

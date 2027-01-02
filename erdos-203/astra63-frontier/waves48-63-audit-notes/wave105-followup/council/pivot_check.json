@@ -1,0 +1,19 @@
+{
+  "cap": 1350,
+  "complete_gcds": 1350,
+  "primes": 312,
+  "peel_steps": 72,
+  "residual": 108,
+  "period": 85707157536000,
+  "pivot": 23,
+  "pivot_order": 11,
+  "pivot_d": 1,
+  "states": 5005,
+  "leaf_counts": {
+    "coprime": 82,
+    "noncoprime": 21
+  },
+  "bound": "1102520570029/1142762100480",
+  "margin": "40241530451/1142762100480",
+  "strict": true
+}

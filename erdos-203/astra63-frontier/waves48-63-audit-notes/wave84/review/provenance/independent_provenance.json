@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "W83_manifest_counts": {
+    "source": 14,
+    "review": 86
+  },
+  "s19": {
+    "ids": 85,
+    "old_ids": 106,
+    "distinct_primes": 2633,
+    "order_values": 2353,
+    "known": 6045,
+    "residual": 36,
+    "occurrences": 6081,
+    "valuation": 6328,
+    "max_val": 6,
+    "worst_mass": "194447/194796",
+    "worst_L": 10713780
+  },
+  "ge100": {
+    "public_ids": 557,
+    "occurrences": 49240,
+    "distinct_prime_order_pairs": 10157,
+    "distinct_order_values_e": 9169,
+    "census_digest": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+    "all_additive_mass_ge1": true,
+    "occurrences_by_shard": {
+      "17": 16047,
+      "18": 16039,
+      "19": 17154
+    }
+  },
+  "pilot_and_batch10_ID_join": {
+    "pilot_ids": [
+      10057320,
+      10515600,
+      10932480
+    ],
+    "batch10_ids": [
+      10167300,
+      10260000,
+      10292040,
+      10443840,
+      10455984,
+      10467600,
+      10608840,
+      10632600,
+      10701900,
+      10930920
+    ],
+    "batch84_ids": [
+      10044000,
+      10068480,
+      10174500,
+      10350000,
+      10532160,
+      10592400,
+      10627200,
+      10728900,
+      10838880,
+      10879920
+    ],
+    "combined": 23,
+    "remaining": 534,
+    "new_membership_and_disjointness_verified": true,
+    "bound_recomputation_in_T01_not_this_script": true
+  }
+}

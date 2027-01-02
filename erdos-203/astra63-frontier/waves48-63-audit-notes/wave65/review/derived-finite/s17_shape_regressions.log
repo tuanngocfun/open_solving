@@ -1,0 +1,15 @@
+test_bad_hex (__main__.ShapeRegression.test_bad_hex) ... ok
+test_duplicate_id (__main__.ShapeRegression.test_duplicate_id) ... ok
+test_duplicate_prior_rows (__main__.ShapeRegression.test_duplicate_prior_rows) ... ok
+test_negative_bitlength_and_caps (__main__.ShapeRegression.test_negative_bitlength_and_caps) ... ok
+test_negative_residual_and_adjusted_total (__main__.ShapeRegression.test_negative_residual_and_adjusted_total) ... ok
+test_noncanonical_id (__main__.ShapeRegression.test_noncanonical_id) ... ok
+test_truncated_prior_row (__main__.ShapeRegression.test_truncated_prior_row) ... ok
+test_valid (__main__.ShapeRegression.test_valid) ... ok
+test_wrong_gcd_bitlength (__main__.ShapeRegression.test_wrong_gcd_bitlength) ... ok
+test_zero_residual_inconsistent_with_positive_cap (__main__.ShapeRegression.test_zero_residual_inconsistent_with_positive_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.109s
+
+OK

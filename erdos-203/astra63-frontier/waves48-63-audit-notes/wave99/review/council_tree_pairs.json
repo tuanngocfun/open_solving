@@ -1,0 +1,104 @@
+{
+  "55440": {
+    "H": 538,
+    "adaptive_triple_max_upper": 438,
+    "binding_example": {
+      "center_residues": [
+        2,
+        1
+      ],
+      "matching_penalty": 6,
+      "pairs": [
+        [
+          11,
+          13
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          19,
+          29
+        ]
+      ],
+      "unpaired_upper": 450
+    },
+    "centers": [
+      5,
+      7
+    ],
+    "combined_gap": 38,
+    "combined_max_upper": 438,
+    "combined_min_cost": 100,
+    "gap": 44,
+    "min_cost": 94,
+    "paired_max_upper": 444,
+    "plain_max_upper": 450,
+    "shortlist": [
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      61,
+      67
+    ]
+  },
+  "65520": {
+    "H": 519,
+    "adaptive_triple_max_upper": 429,
+    "binding_example": {
+      "center_residues": [
+        2,
+        1
+      ],
+      "matching_penalty": 5,
+      "pairs": [
+        [
+          11,
+          13
+        ],
+        [
+          17,
+          31
+        ],
+        [
+          19,
+          29
+        ]
+      ],
+      "unpaired_upper": 441
+    },
+    "centers": [
+      5,
+      7
+    ],
+    "combined_gap": 29,
+    "combined_max_upper": 429,
+    "combined_min_cost": 90,
+    "gap": 36,
+    "min_cost": 83,
+    "paired_max_upper": 436,
+    "plain_max_upper": 441,
+    "shortlist": [
+      11,
+      13,
+      17,
+      19,
+      29,
+      31,
+      37,
+      41,
+      43,
+      53,
+      61,
+      71
+    ]
+  }
+}

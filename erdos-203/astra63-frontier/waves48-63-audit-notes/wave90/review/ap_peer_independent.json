@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "q17_census": {
+    "[9, 11, 15, 3]": {
+      "normalized": 15,
+      "expanded": 120
+    },
+    "[10, 11, 15, 4]": {
+      "normalized": 13,
+      "expanded": 104
+    }
+  },
+  "canonical_unrestricted_samples": 388,
+  "proof_scope": "q>=23,r>=2,m=-1 mod q but not mod q^r; canonical A=B=[-5,5] only"
+}

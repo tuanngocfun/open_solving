@@ -1,0 +1,27 @@
+{
+  "receipt_kind": "EXHAUSTIVE_CONDITIONAL_BOUND",
+  "grid_shape": [
+    1,
+    1
+  ],
+  "centers": [
+    5
+  ],
+  "base_primes": [
+    5,
+    7,
+    11
+  ],
+  "candidate_pool": [
+    13,
+    17,
+    19
+  ],
+  "K": 0,
+  "center_convention": "NONEMPTY_CORE_ONLY",
+  "k_premise": "CONDITIONAL_ON_K",
+  "manifest_sha256": "bac4248a8a088011073cfc288c9b57913e81e66575ed44fab08097fa94348fb8",
+  "base_support_complete": true,
+  "candidate_pool_complete": true,
+  "claimed_max_B": 1
+}

@@ -1,0 +1,7 @@
+Row 4 q=13 m=2 shape=[4, 11, 7, 6] dual_shape=(6, 7, 9, 2) partner=not in census sample_orbit_size=6 dual=((3, 4, 5, 8, 9, 10), (0, 1, 5, 6, 7, 8, 12), (0, 2, 3, 4, 5, 8, 9, 10, 11), (6, 7))
+Row 13 q=17 m=9 shape=[6, 11, 9, 6] dual_shape=(8, 11, 11, 6) partner=24 sample_orbit_size=16 dual=((5, 6, 7, 8, 9, 10, 11, 12), (0, 1, 2, 8, 10, 11, 12, 13, 14, 15, 16), (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13), (2, 3, 10, 11, 12, 13))
+Row 24 q=17 m=9 shape=[8, 11, 11, 6] dual_shape=(6, 11, 9, 6) partner=13 sample_orbit_size=8 dual=((5, 6, 7, 10, 11, 12), (0, 1, 2, 3, 4, 5, 12, 13, 14, 15, 16), (0, 5, 6, 7, 8, 9, 10, 11, 12), (3, 4, 5, 12, 13, 14))
+Row 26 q=19 m=10 shape=[8, 11, 9, 8] dual_shape=(10, 11, 11, 8) partner=39 sample_orbit_size=18 dual=((5, 6, 7, 8, 9, 10, 11, 12, 13, 14), (0, 2, 4, 6, 10, 12, 14, 15, 16, 17, 18), (1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12), (4, 10, 11, 12, 13, 14, 15, 16))
+Row 39 q=19 m=10 shape=[10, 11, 11, 8] dual_shape=(8, 11, 9, 8) partner=26 sample_orbit_size=18 dual=((0, 10, 11, 12, 13, 14, 17, 18), (0, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18), (0, 6, 7, 8, 9, 10, 11, 12, 13), (6, 7, 8, 9, 14, 16, 17, 18))
+5/5 sample covers, complement-duality, zero sums, dilation, and v2 checked.
+Exhaustive q=5 direct sharp-grid duality checks: 300000 PASS

@@ -1,0 +1,46 @@
+{
+  "bit_length_numeric_alias": {
+    "error": null,
+    "status": "PASS"
+  },
+  "cover_coordinate_numeric_alias": {
+    "error": null,
+    "status": "PASS"
+  },
+  "del_witness_float": {
+    "error": "W100_ERR_DEL_WITNESS_OUT_OF_RANGE",
+    "status": "REJECTED"
+  },
+  "del_witness_out_of_range": {
+    "error": "W100_ERR_DEL_WITNESS_OUT_OF_RANGE",
+    "status": "REJECTED"
+  },
+  "extra_top": {
+    "error": "W100_ERR_SCHEMA_EXTRA_KEYS",
+    "status": "REJECTED"
+  },
+  "malformed_namespace": {
+    "error": "IndexError",
+    "status": "EXCEPTION"
+  },
+  "mapping_value_numeric_alias": {
+    "error": null,
+    "status": "PASS"
+  },
+  "num_vars_float": {
+    "error": "W100_ERR_NUM_VARS_MISMATCH",
+    "status": "REJECTED"
+  },
+  "point_float": {
+    "error": "W100_ERR_BINDER_POINTS_INVALID",
+    "status": "REJECTED"
+  },
+  "primary_range_numeric_alias": {
+    "error": null,
+    "status": "PASS"
+  },
+  "prime_record_numeric_alias": {
+    "error": null,
+    "status": "PASS"
+  }
+}

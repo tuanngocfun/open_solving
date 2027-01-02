@@ -1,0 +1,102 @@
+--- /tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean	2027-01-02 04:31:24.000000000 +0700
++++ W106CRTAndH3Extensions_repaired.lean	2027-01-02 11:47:50.646131760 +0700
+@@ -27,49 +27,54 @@
+     hitCount xs (fun x => f x || g x) ≤ hitCount xs f + hitCount xs g := by
+   induction xs with
+   | nil => simp [hitCount]
+-  | cons x rest ih =>
+-    cases hf : f x <;> cases hg : g x <;> simp [hitCount, hf, hg] <;> omega
++  | cons a as ih =>
++    cases hf : f a <;> cases hg : g a <;>
++      simp [hitCount, hf, hg] at ih ⊢ <;> omega
+ 
+ theorem union_bound (xs : List α) (fs : List (α → Bool)) :
+     hitCount xs (anyHit fs) ≤ sumHits xs fs := by
+   induction fs with
+   | nil => simp [hitCount, anyHit, sumHits]
+   | cons f rest ih =>
+-    have h1 := count_or_le xs f (anyHit rest)
+-    have h2 : hitCount xs (fun x => f x || anyHit rest x) = hitCount xs (anyHit (f :: rest)) := by
+-      rfl
+-    rw [h2] at h1
+-    simp [sumHits]
+-    omega
++    calc
++      hitCount xs (anyHit (f :: rest)) = hitCount xs (fun x => f x || anyHit rest x) := by
++        rfl
++      _ ≤ hitCount xs f + hitCount xs (anyHit rest) := count_or_le xs f (anyHit rest)
++      _ ≤ hitCount xs f + sumHits xs rest := Nat.add_le_add_left ih _
++      _ = sumHits xs (f :: rest) := by rfl
+ 
+ theorem hitCount_lt_exists_miss (xs : List α) (f : α → Bool)
+     (h : hitCount xs f < xs.length) : ∃ x ∈ xs, f x = false := by
+   induction xs with
+   | nil => simp [hitCount] at h
+-  | cons x rest ih =>
+-    cases hf : f x with
+-    | false => exact ⟨x, by simp, hf⟩
++  | cons a as ih =>
++    cases hx : f a with
++    | false => exact ⟨a, by simp, hx⟩
+     | true =>
+-      have h' : hitCount rest f < rest.length := by
+-        simp [hitCount, hf] at h
++      have h' : hitCount as f < as.length := by
++        change (List.filter f (a :: as)).length < (a :: as).length at h
++        simp only [List.filter_cons, hx, if_true, List.length_cons] at h
++        change (List.filter f as).length < as.length
+         omega
+-      obtain ⟨y, hy, hfy⟩ := ih h'
+-      exact ⟨y, by simp [hy], hfy⟩
++      obtain ⟨x, hm, hfalse⟩ := ih h'
++      exact ⟨x, by simp [hm], hfalse⟩
+ 
+ theorem strict_sum_avoids (xs : List α) (fs : List (α → Bool))
+     (h : sumHits xs fs < xs.length) : ∃ x ∈ xs, anyHit fs x = false :=
+   hitCount_lt_exists_miss xs (anyHit fs) (Nat.lt_of_le_of_lt (union_bound xs fs) h)
+ 
+ theorem no_hit_of_any_false {α : Type u} {fs : List (α → Bool)} {x : α}
+-    (h : anyHit fs x = false) : ∀ f ∈ fs, f x = false := by
+-  intro f hf
++    (h : anyHit fs x = false) :
++    ∀ f ∈ fs, f x = false := by
+   induction fs with
+-  | nil => cases hf
+-  | cons g rest ih =>
++  | nil => simp
++  | cons f rest ih =>
+     simp [anyHit] at h
+-    cases hf with
+-    | head => exact h.1
+-    | tail _ hmem => exact ih h.2 hmem
++    intro g hg
++    simp at hg
++    rcases hg with rfl | hm
++    · exact h.1
++    · exact h.2 g hm
+ 
+ /-- Tightened single-step peeling requiring strict bound only on unhit residual states. -/
+ theorem primary_peel_step_on_unhit
+@@ -99,7 +104,7 @@
+   have h1 : hitCount xs b.pred * b.den ≤ (b.num * (xs.length / b.den)) * b.den := by
+     calc
+       hitCount xs b.pred * b.den ≤ xs.length * b.num := hbound
+-      _ = (b.den * (xs.length / b.den)) * b.num := by rw [← Nat.mul_div_cancel' hdvd]
++      _ = (b.den * (xs.length / b.den)) * b.num := by exact congrArg (fun t => t * b.num) (Nat.mul_div_cancel' hdvd).symm
+       _ = b.den * ((xs.length / b.den) * b.num) := by rw [Nat.mul_assoc]
+       _ = ((xs.length / b.den) * b.num) * b.den := by rw [Nat.mul_comm]
+       _ = (b.num * (xs.length / b.den)) * b.den := by rw [Nat.mul_comm (xs.length / b.den) b.num]
+@@ -132,4 +137,13 @@
+   intro b hb
+   exact no_hit_of_any_false hmiss b.pred (List.mem_map.mpr ⟨b, hb, rfl⟩)
+ 
++#print axioms count_or_le
++#print axioms union_bound
++#print axioms hitCount_lt_exists_miss
++#print axioms strict_sum_avoids
++#print axioms no_hit_of_any_false
++#print axioms primary_peel_step_on_unhit
++#print axioms hitCount_le_scaled
++#print axioms sumHits_le_scaledSum
++#print axioms strict_density_avoids
+ end W106Extensions

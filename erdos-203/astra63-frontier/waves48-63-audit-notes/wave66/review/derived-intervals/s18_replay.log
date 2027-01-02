@@ -1,0 +1,4 @@
+CNT_E cross-check vs s18_cnt_e.txt: mismatches=0
+STAGE_B prep done in 3.5s | range=[0, 20) N=20
+  [20/20] closed=20 open=0 el=24.0s avg=1.198s/L
+STAGE_B CHUNK COMPLETE: [0, 20) closed=20 open=0 total_t=24.0s

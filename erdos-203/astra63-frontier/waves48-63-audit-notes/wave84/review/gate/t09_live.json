@@ -1,0 +1,27 @@
+{
+  "all_w84_scripts_ast_0_0_0": true,
+  "checks": {
+    "all_11_w84_scripts_ast_0_0_0": true,
+    "expected_pins_766": true,
+    "ge100_557_direct_count_and_23_subset": true,
+    "ge100_prior13_and_w84_10_disjoint": true,
+    "repo_head_is_9bc2631": true,
+    "repo_pycache_zero": true,
+    "wave83_102_files_present": true
+  },
+  "elapsed_ms": 594,
+  "errors": [],
+  "expected_pins": 766,
+  "ge100_cumulative_excluded": 23,
+  "ge100_public_total": 557,
+  "ge100_remaining_open": 534,
+  "repo_head": "9bc26314f58b79f950fc30ef8277b8be8708ad64",
+  "repo_pycache_count": 0,
+  "skipped": [],
+  "status": "PASS",
+  "track": "T09",
+  "w83_review_manifest_sha256": "38539c9513e7e607ab31c9500202d7a2a6fe76ecc3763df338b7578db58e8364",
+  "w83_source_manifest_sha256": "cecdf13ac0acddb0e8a5e697587d0d76f8689587c9e36945a6ec5fdaf8e63409",
+  "w84_scripts_audited": 11,
+  "wave83_files_count": 102
+}

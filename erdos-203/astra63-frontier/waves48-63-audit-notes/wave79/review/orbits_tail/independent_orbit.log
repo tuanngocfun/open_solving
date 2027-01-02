@@ -1,0 +1,12 @@
+q=17 k=15 mvc=1 tests=46376 survivors=0
+q=17 k=16 mvc=1 tests=5984 survivors=0
+q=17 k=17 mvc=10 tests=5610 survivors=0
+q=17 k=18 mvc=22 tests=748 survivors=0
+q=17 k=19 mvc=64 tests=64 survivors=0
+TOTAL 17 98 58782 0
+q=19 k=17 mvc=1 tests=73815 survivors=0
+q=19 k=18 mvc=1 tests=8436 survivors=0
+q=19 k=19 mvc=10 tests=7030 survivors=0
+q=19 k=20 mvc=18 tests=684 survivors=0
+q=19 k=21 mvc=59 tests=59 survivors=0
+TOTAL 19 89 90024 0

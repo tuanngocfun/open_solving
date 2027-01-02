@@ -1,0 +1,106 @@
+{
+  "track": "Wave 105 Track 8 - Lean 4.19.0 Repaired Base + Receipt Witness-vs-Bound Soundness",
+  "lean_toolchain_local": {
+    "lean_path": null,
+    "lake_path": null,
+    "kernel_compiled_locally": false,
+    "required_verification_command": "lake env lean W105ReceiptAndTopK.lean",
+    "target_lean_version": "v4.19.0",
+    "note": "lean is not installed locally; final kernel compilation requires running `lake env lean W105ReceiptAndTopK.lean` in Lean v4.19.0."
+  },
+  "artifacts": {
+    "base_file": "/tmp/w105_refs/lean__W104TopKResidual_repaired.lean",
+    "base_bytes": 38309,
+    "base_sha256": "ebec61f211c9860243c404dc3e248fd47a5656264525a34315fe31c04fd54280",
+    "output_file": "/tmp/w105_subagent8/W105ReceiptAndTopK.lean",
+    "output_bytes": 42450,
+    "output_sha256": "36175d9af7fed8d2046181adbff91a57d1e80ca41179c62b843203cb1b1cc5cc",
+    "byte_for_byte_base_preserved": true
+  },
+  "static_audit": {
+    "imports": [
+      "Std"
+    ],
+    "base_theorem_count": 56,
+    "appendix_namespace": "W105ReceiptSoundness",
+    "appendix_def_names": [
+      "listMax"
+    ],
+    "appendix_theorem_names": [
+      "foldl_max_ge_init",
+      "mem_le_foldl_max",
+      "mem_le_listMax",
+      "witness_gt_refutes_upper_bound",
+      "witness_le_insufficient_for_upper_bound",
+      "pointwise_inferior_prefix_preserves_global_max",
+      "witness_gt_refutes_listMax_le"
+    ],
+    "appendix_theorem_count": 7,
+    "forbidden_hits_full": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "import_Mathlib": 0
+    },
+    "forbidden_hits_appendix": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "import_Mathlib": 0
+    },
+    "w104_repair_patch_regressions": {
+      "line512_exact_hyx_trivial": false,
+      "line521_exact_hyx_h": false,
+      "line527_exact_omega_hzx_htail": false,
+      "line611_unannotated_cons2": false,
+      "line622_sortDesc_underscore": false,
+      "line793_List_sum_append": false,
+      "sum_append_nat_missing": false,
+      "line889_redundant_decide": false
+    },
+    "all_static_checks_passed": true
+  },
+  "semantic_crosscheck": {
+    "exhaustive_cases_checked": 23436,
+    "exhaustive_range": "lengths 0..5, values 0..4, bounds B in 0..5",
+    "witness_gt_refutes_upper_bound": "PASS",
+    "witness_gt_refutes_listMax_le": "PASS",
+    "witness_le_insufficient_for_upper_bound": {
+      "status": "PASS",
+      "xs": [
+        1,
+        2
+      ],
+      "B": 1,
+      "witness_le_exists": true,
+      "universal_bound_holds": false,
+      "matches_gate_center_scope": {
+        "grid_shape": [
+          1,
+          1
+        ],
+        "nonempty_max": 1,
+        "all_residue_max": 2
+      }
+    },
+    "pointwise_inferior_prefix_preserves_global_max": {
+      "status": "PASS",
+      "p": [
+        4,
+        7
+      ],
+      "q": [
+        5,
+        7
+      ],
+      "p0_lt_q0": true,
+      "listMax_p": 7,
+      "listMax_q": 7,
+      "global_max_preserved": true
+    }
+  }
+}

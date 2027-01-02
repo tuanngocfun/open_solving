@@ -1,0 +1,49 @@
+[AUDIT] Balanced 2<=c<=35, p>2c, p<=10000: 34 roots
+[AUDIT] Balanced 2<=c<=41, p>2c, p<=10000: 38 roots
+[AUDIT] Track 3 subset (286 pairs): multi-hole=292, 1-hole=6
+
+[FULL CENSUS] All 1560 unbalanced pairs (2<=c!=d<=41, p<=10000):
+  Total multi-hole roots (p > c+d): 1373
+  Total 1-hole roots (p == c+d):    14
+  New multi-hole roots beyond T3:   1081
+  New 1-hole roots beyond T3:       8
+
+[MOMENT MATRIX CHECK] across all 1373 multi-hole roots:
+  det M_w != 0 for all 1 <= w <= min(c,d):       1373/1373
+  minor -w,-ew != 0 for min(c,d) < w <= max(c,d): 1373/1373
+
+[HOLE DISTRIBUTION] smallest h = p - (c+d-1) among multi-hole roots:
+  h=2: 9 roots
+  h=3: 12 roots
+  h=4: 7 roots
+  h=5: 15 roots
+  h=6: 8 roots
+  h=7: 7 roots
+  h=8: 8 roots
+  h=9: 7 roots
+  h=10: 5 roots
+  h=11: 8 roots
+
+[PRIME STATS] min p=13, max p=9787, unique primes=476
+  |c-d| range: 1..38
+  Roots with identical (d,c,p,e) also a root: 0
+  p <= 1000: 951, 1000 < p <= 10000: 422
+
+[1-HOLE BOUNDARY FAMILY] c + d = p, b = p - 1, e = -8 mod p:
+  U2(c, p-c, -8) mod p = 9*c*(9*c - 7) mod p (algebraic identity)
+  For 2 <= c, d <= 41 with c != d and c + d = p prime (p <= 81):
+  Exact bijection verified: 14/14 match 9c == 7 (mod p)!
+    [T3 ] (c= 3, d= 2, p= 5, e= 2): 9c mod p = 2, 9d mod p = 3, U2 mod p = 0
+    [T3 ] (c= 2, d= 9, p=11, e= 3): 9c mod p = 7, 9d mod p = 4, U2 mod p = 0
+    [T3 ] (c= 8, d= 5, p=13, e= 5): 9c mod p = 7, 9d mod p = 6, U2 mod p = 0
+    [T3 ] (c=14, d= 3, p=17, e= 9): 9c mod p = 7, 9d mod p = 10, U2 mod p = 0
+    [T3 ] (c= 5, d=14, p=19, e=11): 9c mod p = 7, 9d mod p = 12, U2 mod p = 0
+    [T3 ] (c=11, d=12, p=23, e=15): 9c mod p = 7, 9d mod p = 16, U2 mod p = 0
+    [NEW] (c= 4, d=25, p=29, e=21): 9c mod p = 7, 9d mod p = 22, U2 mod p = 0
+    [NEW] (c=18, d=13, p=31, e=23): 9c mod p = 7, 9d mod p = 24, U2 mod p = 0
+    [NEW] (c= 9, d=28, p=37, e=29): 9c mod p = 7, 9d mod p = 30, U2 mod p = 0
+    [NEW] (c=19, d=22, p=41, e=33): 9c mod p = 7, 9d mod p = 34, U2 mod p = 0
+    [NEW] (c=39, d= 4, p=43, e=35): 9c mod p = 7, 9d mod p = 36, U2 mod p = 0
+    [NEW] (c= 6, d=41, p=47, e=39): 9c mod p = 7, 9d mod p = 40, U2 mod p = 0
+    [NEW] (c=27, d=32, p=59, e=51): 9c mod p = 7, 9d mod p = 52, U2 mod p = 0
+    [NEW] (c=38, d=29, p=67, e=59): 9c mod p = 7, 9d mod p = 60, U2 mod p = 0

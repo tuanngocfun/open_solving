@@ -1,0 +1,10 @@
+PASS rejected missing_fp_LC
+PASS rejected empty
+PASS rejected missing_row
+PASS rejected duplicate_row
+PASS rejected noncanonical_modulus
+PASS rejected duplicate_root
+PASS rejected duplicate JSON key
+REPRODUCED old gate accepts altered input integer with consistent factorization
+PASS rejected substituted factor input at exact source arithmetic
+PASS 8/8 new regression checks

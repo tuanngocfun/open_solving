@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "gcds": 1100,
+  "primes": 262,
+  "center_states": 5005,
+  "cardinality": [
+    {
+      "L": 10004400,
+      "qmin": 1000,
+      "K": 46,
+      "last_safe_M": 802,
+      "last_safe_count": 46,
+      "crossing_M": 803,
+      "crossing_count": 47
+    },
+    {
+      "L": 10208880,
+      "qmin": 1000,
+      "K": 74,
+      "last_safe_M": 1030,
+      "last_safe_count": 74,
+      "crossing_M": 1031,
+      "crossing_count": 75
+    },
+    {
+      "L": 10462320,
+      "qmin": 500,
+      "K": 62,
+      "last_safe_M": 647,
+      "last_safe_count": 61,
+      "crossing_M": 648,
+      "crossing_count": 64
+    },
+    {
+      "L": 10462320,
+      "qmin": 1000,
+      "K": 74,
+      "last_safe_M": 1030,
+      "last_safe_count": 74,
+      "crossing_M": 1031,
+      "crossing_count": 75
+    }
+  ],
+  "coupled": [
+    {
+      "L": 10004400,
+      "qmin": 1000,
+      "M": 934,
+      "B": 1998
+    },
+    {
+      "L": 10004400,
+      "qmin": 1000,
+      "M": 935,
+      "B": 2001
+    },
+    {
+      "L": 10208880,
+      "qmin": 1000,
+      "M": 1100,
+      "B": 1990
+    },
+    {
+      "L": 10462320,
+      "qmin": 500,
+      "M": 695,
+      "B": 1998
+    },
+    {
+      "L": 10462320,
+      "qmin": 500,
+      "M": 696,
+      "B": 2002
+    },
+    {
+      "L": 10462320,
+      "qmin": 1000,
+      "M": 1100,
+      "B": 1987
+    }
+  ]
+}

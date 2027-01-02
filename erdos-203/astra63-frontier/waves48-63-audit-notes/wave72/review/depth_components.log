@@ -1,0 +1,13 @@
+q 5 all vertices 48510 components 1152 largest_size 47359 max_component_charge_upper 682735191635804055/1000000000000000000
+q 5 odd vertices 6253 components 1287 largest_size 4967 max_component_charge_upper 83377135980658752/1000000000000000000
+q 7 all vertices 17536 components 465 largest_size 17072 max_component_charge_upper 505895227473156226/1000000000000000000
+q 7 odd vertices 2289 components 513 largest_size 1777 max_component_charge_upper 42196449542856452/1000000000000000000
+q 11 all vertices 4407 components 122 largest_size 4286 max_component_charge_upper 214395934934076544/1000000000000000000
+q 11 odd vertices 535 components 132 largest_size 403 max_component_charge_upper 41674701877110171/1000000000000000000
+q 13 all vertices 2682 components 89 largest_size 2594 max_component_charge_upper 688984302576367664/1000000000000000000
+q 13 odd vertices 386 components 95 largest_size 292 max_component_charge_upper 41288551273988397/1000000000000000000
+q 17 all vertices 1263 components 42 largest_size 1222 max_component_charge_upper 242470999069933723/1000000000000000000
+q 17 odd vertices 162 components 52 largest_size 107 max_component_charge_upper 102157749905117751/1000000000000000000
+q 19 all vertices 851 components 21 largest_size 831 max_component_charge_upper 126021418041097962/1000000000000000000
+q 19 odd vertices 108 components 26 largest_size 83 max_component_charge_upper 10253860545656499/1000000000000000000
+toy strict improvement PASS

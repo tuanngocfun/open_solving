@@ -1,0 +1,12 @@
+test_duplicate (__main__.PrimeProofTests.test_duplicate) ... ok
+test_missing_recursive_node (__main__.PrimeProofTests.test_missing_recursive_node) ... ok
+test_outside64_range (__main__.PrimeProofTests.test_outside64_range) ... ok
+test_small_composite (__main__.PrimeProofTests.test_small_composite) ... ok
+test_threshold (__main__.PrimeProofTests.test_threshold) ... ok
+test_valid (__main__.PrimeProofTests.test_valid) ... ok
+test_witness_not_in_range (__main__.PrimeProofTests.test_witness_not_in_range) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK

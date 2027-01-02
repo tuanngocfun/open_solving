@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "public_count": 557,
+  "checked": 13,
+  "results": [
+    {
+      "L": 10057320,
+      "shard": 17,
+      "num_factors": 73,
+      "matched_pairs": 8,
+      "full_mass": "47893/47892",
+      "overlap": "507361/9582300",
+      "full_upper_bound": "1393033849/1470883050",
+      "residual_factors": []
+    },
+    {
+      "L": 10515600,
+      "shard": 18,
+      "num_factors": 69,
+      "matched_pairs": 7,
+      "full_mass": "10517399/10515600",
+      "overlap": "1636649/29808000",
+      "full_upper_bound": "3578409217/3785616000",
+      "residual_factors": [
+        [
+          24536401,
+          350520,
+          1
+        ],
+        [
+          140208001,
+          701040,
+          1
+        ]
+      ]
+    },
+    {
+      "L": 10932480,
+      "shard": 19,
+      "num_factors": 74,
+      "matched_pairs": 7,
+      "full_mass": "2733779/2733120",
+      "overlap": "1387/25920",
+      "full_upper_bound": "5821937/6149520",
+      "residual_factors": []
+    },
+    {
+      "L": 10467600,
+      "shard": 18,
+      "num_factors": 83,
+      "matched_pairs": 8,
+      "full_mass": "2620063/2616900",
+      "overlap": "593783/10296000",
+      "full_upper_bound": "592594357/628056000",
+      "residual_factors": []
+    },
+    {
+      "L": 10608840,
+      "shard": 18,
+      "num_factors": 96,
+      "matched_pairs": 8,
+      "full_mass": "2122831/2121768",
+      "overlap": "1391353/24829200",
+      "full_upper_bound": "1102163459/1166972400",
+      "residual_factors": []
+    },
+    {
+      "L": 10701900,
+      "shard": 19,
+      "num_factors": 86,
+      "matched_pairs": 7,
+      "full_mass": "2145553/2140380",
+      "overlap": "11741077/204930000",
+      "full_upper_bound": "9103157881/9631710000",
+      "residual_factors": []
+    },
+    {
+      "L": 10443840,
+      "shard": 18,
+      "num_factors": 73,
+      "matched_pairs": 8,
+      "full_mass": "5243987/5221920",
+      "overlap": "80789029/1378586880",
+      "full_upper_bound": "1303623539/1378586880",
+      "residual_factors": []
+    },
+    {
+      "L": 10632600,
+      "shard": 18,
+      "num_factors": 72,
+      "matched_pairs": 8,
+      "full_mass": "10666231/10632600",
+      "overlap": "440107/7840800",
+      "full_upper_bound": "1329163339/1403503200",
+      "residual_factors": []
+    },
+    {
+      "L": 10930920,
+      "shard": 19,
+      "num_factors": 105,
+      "matched_pairs": 8,
+      "full_mass": "10963819/10930920",
+      "overlap": "805633/14414400",
+      "full_upper_bound": "1242345677/1311710400",
+      "residual_factors": [
+        [
+          32544331,
+          248430,
+          1
+        ]
+      ]
+    },
+    {
+      "L": 10292040,
+      "shard": 17,
+      "num_factors": 70,
+      "matched_pairs": 7,
+      "full_mass": "2068801/2058408",
+      "overlap": "10386241/180338400",
+      "full_upper_bound": "19307484667/20378239200",
+      "residual_factors": []
+    },
+    {
+      "L": 10455984,
+      "shard": 18,
+      "num_factors": 85,
+      "matched_pairs": 8,
+      "full_mass": "749237/746856",
+      "overlap": "41933755/752830848",
+      "full_upper_bound": "713297141/752830848",
+      "residual_factors": []
+    },
+    {
+      "L": 10260000,
+      "shard": 17,
+      "num_factors": 92,
+      "matched_pairs": 8,
+      "full_mass": "10271597/10260000",
+      "overlap": "1316831/24624000",
+      "full_upper_bound": "116675009/123120000",
+      "residual_factors": [
+        [
+          22515001,
+          142500,
+          1
+        ]
+      ]
+    },
+    {
+      "L": 10167300,
+      "shard": 17,
+      "num_factors": 86,
+      "matched_pairs": 8,
+      "full_mass": "567067/564850",
+      "overlap": "1299953/23166000",
+      "full_upper_bound": "1734600793/1830114000",
+      "residual_factors": []
+    }
+  ]
+}

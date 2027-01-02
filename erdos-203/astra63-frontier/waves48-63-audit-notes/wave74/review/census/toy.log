@@ -1,0 +1,2 @@
+PASS 667 direct joint-order values, all 54 output rows count and bounds against exact Fraction floors at cutoff 5000
+PASS six escape counterexamples: q−1 distinct lines through origin, t1=1, cover (F_q*)², violating n<(q−1)+t1

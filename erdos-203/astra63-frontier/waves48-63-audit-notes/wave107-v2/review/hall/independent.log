@@ -1,0 +1,22 @@
+q=229 m=-1 roots=2 orbits=4370 deficient=0
+q=233 m=-1 roots=2 orbits=4524 deficient=0
+q=241 m=-1 roots=2 orbits=4840 deficient=0
+q=257 m=-1 roots=2 orbits=5504 deficient=0
+q=269 m=-1 roots=2 orbits=6030 deficient=0
+q=277 m=-1 roots=2 orbits=6394 deficient=0
+q=281 m=-1 roots=2 orbits=6580 deficient=0
+q=293 m=-1 roots=2 orbits=7154 deficient=0
+q=313 m=-1 roots=2 orbits=8164 deficient=0
+q=317 m=-1 roots=2 orbits=8374 deficient=0
+q=337 m=-1 roots=2 orbits=9464 deficient=0
+q=349 m=-1 roots=2 orbits=10150 deficient=0
+q=353 m=-1 roots=2 orbits=10384 deficient=0
+M_MINUS_ONE graphs=91932 hits=0
+SMALL q=7 cumulative_graphs=20 candidate=0 minimal4=0
+SMALL q=11 cumulative_graphs=110 candidate=0 minimal4=0
+SMALL q=13 cumulative_graphs=264 candidate=0 minimal4=0
+SMALL q=17 cumulative_graphs=624 candidate=0 minimal4=0
+SMALL q=19 cumulative_graphs=1134 candidate=0 minimal4=0
+SMALL q=23 cumulative_graphs=2058 candidate=0 minimal4=0
+SMALL q=29 cumulative_graphs=3948 candidate=0 minimal4=0
+SMALL q=31 cumulative_graphs=6268 candidate=0 minimal4=0

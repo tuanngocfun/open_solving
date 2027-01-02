@@ -1,0 +1,125 @@
+{
+  "wave": 77,
+  "title": "Wave 77 Super-Swarm: 8/8 Open M2 Keys Classified as 437 Live Local Covers, 4 Generic m=-1 M2 Rank Drops, 41/45 H3 Residuals Factored, Repaired M6 Cofactors (7,11,47), Width-512 Gp:prime Tail Bounds, Mod-q^2 Extra-Lift Landscape, Projection-Relaxed q=13 Min>=4 Theorem, D1 250/250 Zero-Saving Audit, Issue #3 3/3 Direct Public Samples, and True Fail-Closed Structured-JSON Gate",
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": {
+    "name": "erdos-203-binomial-hybrids",
+    "head_sha": "b4437020f3761252f5f7538008176fa3496f2009",
+    "status": "UNTOUCHED"
+  },
+  "pr2": {
+    "number": 2,
+    "branch": "review/waves48-63-audit-notes-20261227",
+    "head_sha": "ef8dc04d0bee3723553c899443fb08095dca5121",
+    "prior_wave76_base_sha": "6f0d55236d40769fbd259e2c689ec99a5e0363c3",
+    "status": "HOLD"
+  },
+  "issue_3_status": "OPEN",
+  "issue_4_status": "OPEN",
+  "erdos_203_status": "OPEN",
+  "no_private_queue_published": true,
+  "agents_dispatched": 10,
+  "agents_completed": 10,
+  "key_results": {
+    "t01_m2_8open_and_m_neg1": {
+      "ledger_total_keys": 75,
+      "local10_verified": 10,
+      "local10_covers": 245,
+      "open8_checked": 8,
+      "open8_eliminated": 0,
+      "open8_live_local_cover": 8,
+      "open8_total_covers": 437,
+      "known4_covers": 546,
+      "m_neg1_generic_k0_zero": 6,
+      "m_neg1_generic_m2_rank_drop": 4,
+      "m_neg1_nongen_k0_proper": 4,
+      "m_neg1_nongen_m2_rank_drop_proper": 0
+    },
+    "t02_v2zero_w8_and_residuals": {
+      "v2zero_branches_total": 20,
+      "v2zero_branches_eliminated_le_w8": 20,
+      "w6_surv_closed": 5,
+      "residuals_gt1_after_strip_19": 45,
+      "residuals_factored_complete": 41,
+      "residuals_factored_partial_squares": 4,
+      "distinct_residual_primes": 82,
+      "max_residual_bits": 371,
+      "partial_rows": [
+        {"row": 37, "shape": [10, 11, 13, 6], "u_bits": 101},
+        {"row": 40, "shape": [10, 11, 10, 9], "u_bits": 164},
+        {"row": 45, "shape": [11, 11, 13, 7], "u_bits": 109},
+        {"row": 47, "shape": [11, 11, 11, 9], "u_bits": 106}
+      ]
+    },
+    "t03_m6_fixed_and_w512_tail": {
+      "low_orders_verified": 192,
+      "factor_incidences_verified": 462,
+      "m6_old_relaxed_mass": "465312669/38795680",
+      "m6_naive_double_mass": "82350643493/6866835360",
+      "m6_keep_all_merged_mass": "457060349/38795680",
+      "m6_keep_all_merged_margin": "8487811/38795680",
+      "m6_global_opt_allow_drop_mass": "899209/75040",
+      "m6_global_opt_allow_drop_margin": "1271/75040",
+      "m6_margin_tightened_vs_old": true,
+      "w256_gp_prime_bounds": {"5": 930, "7": 1499, "11": 2720, "13": 3572, "17": 4684, "19": 5283},
+      "w512_gp_prime_bounds": {"5": 1740, "7": 2828, "11": 5145, "13": 6428, "17": 8658, "19": 9789}
+    },
+    "t04_mod_q2_min_extra_lift": {
+      "q13_m2_exact_min_extra": 4,
+      "q13_m2_multisets_exhausted": 560,
+      "q17_q19_546_covers_orbits": 42,
+      "q17_q19_strict_relax_lb_ge": 3,
+      "new_245_reps_min_extra_examples": {
+        "q17_m5": 1,
+        "q23_m2": 1,
+        "q13_m7": 2,
+        "q13_m3": 2
+      }
+    },
+    "t05_bridges_and_projection_relaxed": {
+      "q13_m2_relaxed_multisets_tested": 3654,
+      "q13_m2_relaxed_dfs_nodes": 154749,
+      "q13_m2_relaxed_feasible_le_3": 0,
+      "q13_m2_relaxed_min_extra": 4,
+      "bridges_status": {"B1": "OPEN", "B2": "OPEN", "B3": "OPEN", "B4": "OPEN", "B5": "OPEN"}
+    },
+    "t06_d1_250_nosaving": {
+      "total_periods": 250,
+      "saving_zero_closed": 248,
+      "worst_saving_zero": "259783/270200@L=2431800",
+      "boundary_periods_closed_by_1_24_overlap": 2,
+      "worst_overall_bound": "109019/110520@L=2431440",
+      "prose_discrepancy_flagged": "issue3/REVIEW.md line 31 cites 2393351/2433600@L=2433600, which is strictly smaller than 109019/110520@L=2431440 by 736561/249038400"
+    },
+    "t07_issue3_provenance": {
+      "artifact_pins_verified": 22,
+      "direct_public_samples_replayed": 3,
+      "distinct_divisor_bins": 420,
+      "s18_historical_delta_unreplayed": 678,
+      "s18_ge100_unreplayed": 182,
+      "s17_ge100_unreplayed": 183,
+      "s19_in95_gap": 85,
+      "s19_ge100_unreplayed": 192
+    },
+    "t08_census_strict_json": {
+      "cpp_sha256": "a5f6614cb7e4f0a7b1018d266c5b4ef5026174bf06628fa1eea9ece327f544fc",
+      "parser_rejects": "12/12",
+      "historical_w74_match": "60/66 (780 ints)",
+      "toy_5000_match": "66/66",
+      "w76_pinned_50m_raw_verified": "66/66 (858 ints)"
+    },
+    "t09_json_gate_selftest": {
+      "zero_substring_pass_checks": true,
+      "stdout_only_json_parsing": true,
+      "negative_cases_rejected": "20/20",
+      "positive_controls_accepted": "9/9"
+    },
+    "t10_pins_at_ef8dc04": {
+      "transitive_pins": 140,
+      "prior_pins": 64,
+      "wave76_review_pins": 76,
+      "crlf_count": 0,
+      "bare_cr_count": 0
+    }
+  }
+}

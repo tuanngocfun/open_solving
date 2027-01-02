@@ -1,0 +1,16 @@
+Fixture L=4: full gcd=5, joint order=4
+Original stage-B validator accepted: {'L': 4, 'bits': 1, 'nz': 0, 'tcap': 0, 'qTot': Fraction(0, 1), 'G_int': 1}
+Original stage-B validator accepted: {'L': 4, 'bits': 3, 'nz': 0, 'tcap': 0, 'qTot': Fraction(0, 1), 'G_int': 5}
+Original 14-column validator accepts bound 1/5 rather than 1/4: {'L': 4, 'gfree': 5, 'full_bound': Fraction(1, 5), 'n_stripped': 0}
+Original CLI no track: STRATIFIED_REPLAY_SUMMARY: 0/0 PASS across 0 tracks (0s) AST=0/0/0
+Original H3 empty cache: Loaded 0 tested, 0 live from cache empty.json
+BASELINE_CHECK: unfac=0 tested=0 live=0
+LIVE_BREAKDOWN: {}
+AUDIT_A: det_unit=0 (ab_unit=0, ab_div_q_flagged=0, prev_elim_flagged=0)
+AUDIT_A_RK1: count=0 q_buckets={} h1zero={} h1nz={}
+SOLVER_B: target_count=0
+SOLVER_B_V2_NZ: elim=0/0 breakdown={}
+SOLVER_B_BY_ORIG: {}
+SOLVER_B_V2_ZERO: {}
+DONE in 2s
+All synthetic checker contract regressions reproduced. No real mathematical counterexample claimed.

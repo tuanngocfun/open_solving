@@ -1,0 +1,6 @@
+PRIMARY_VERIFY: PASS: 23 ECPP steps verified; base prime = 2270707041304381 (< 2^64) (258 ms)
+MUTATION M1_corrupt_curve_a: PASS_REJECTED (Step 1: q*(s*P) != O)
+MUTATION M2_corrupt_point_x: PASS_REJECTED (Step 1: q*(s*P) != O)
+MUTATION M3_corrupt_trace_t: PASS_REJECTED (Step 1: s does not divide m = N + 1 - t)
+MUTATION M4_corrupt_terminal_s: PASS_REJECTED (Step 23: s does not divide m = N + 1 - t)
+MUTATION_SUMMARY: 4/4 rejected

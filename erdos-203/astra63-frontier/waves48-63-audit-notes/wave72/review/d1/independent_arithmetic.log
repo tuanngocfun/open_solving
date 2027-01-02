@@ -1,0 +1,2 @@
+PASS independent divisor enumeration: 250 rows, 186 EQ1, 64 GT1, 76 distinct residual primes, 4590 divisors checked.
+Worst total=796123552721/1000000000000 at L=2433600. Inherited known/savings pinned but not independently derived.

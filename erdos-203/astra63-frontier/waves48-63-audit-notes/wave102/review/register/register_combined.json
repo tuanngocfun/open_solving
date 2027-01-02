@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "verified": 16,
+  "expected": 16,
+  "pending": [],
+  "receipts": [
+    {
+      "L": 6846840,
+      "equal": true,
+      "actual_bits": 1794,
+      "elapsed_s": 2.25175,
+      "exit_code": 0
+    },
+    {
+      "L": 8288280,
+      "equal": true,
+      "actual_bits": 1762,
+      "elapsed_s": 3.99215,
+      "exit_code": 0
+    },
+    {
+      "L": 12252240,
+      "equal": true,
+      "actual_bits": 2432,
+      "elapsed_s": 7.07616,
+      "exit_code": 0
+    },
+    {
+      "L": 24504480,
+      "equal": true,
+      "actual_bits": 2861,
+      "elapsed_s": 10.5112,
+      "exit_code": 0
+    },
+    {
+      "L": 36756720,
+      "equal": true,
+      "actual_bits": 3501,
+      "elapsed_s": 14.9852,
+      "exit_code": 0
+    },
+    {
+      "L": 49008960,
+      "equal": true,
+      "actual_bits": 3266,
+      "elapsed_s": 19.5429,
+      "exit_code": 0
+    },
+    {
+      "L": 61261200,
+      "equal": true,
+      "actual_bits": 3872,
+      "elapsed_s": 27.4593,
+      "exit_code": 0
+    },
+    {
+      "L": 73513440,
+      "equal": true,
+      "actual_bits": 4223,
+      "elapsed_s": 41.589,
+      "exit_code": 0
+    },
+    {
+      "L": 85765680,
+      "equal": true,
+      "actual_bits": 3747,
+      "elapsed_s": 63.935,
+      "exit_code": 0
+    },
+    {
+      "L": 98017920,
+      "equal": true,
+      "actual_bits": 3798,
+      "elapsed_s": 61.7439,
+      "exit_code": 0
+    },
+    {
+      "L": 110270160,
+      "equal": true,
+      "actual_bits": 4453,
+      "elapsed_s": 71.1447,
+      "exit_code": 0
+    },
+    {
+      "L": 116396280,
+      "equal": true,
+      "actual_bits": 3792,
+      "elapsed_s": 77.9934,
+      "exit_code": 0
+    },
+    {
+      "L": 122522400,
+      "equal": true,
+      "actual_bits": 4603,
+      "elapsed_s": 83.4474,
+      "exit_code": 0
+    },
+    {
+      "L": 134774640,
+      "equal": true,
+      "actual_bits": 3832,
+      "elapsed_s": 88.168,
+      "exit_code": 0
+    },
+    {
+      "L": 159279120,
+      "equal": true,
+      "actual_bits": 3661,
+      "elapsed_s": 113.944,
+      "exit_code": 0
+    },
+    {
+      "L": 232792560,
+      "equal": true,
+      "actual_bits": 4697,
+      "elapsed_s": 161.492,
+      "exit_code": 0
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+=== MIXED-BRANCH EXACT POLYNOMIAL-IN-(r=h3^2/h2^3) SCAN ===
+  c= 4 p=  29 m=  16 e=  20: **EXCLUDED_MIXED at w=5** (2 poly constraints, gcd=1)
+      w=5, s=1: deg=0, P(r)=[27]
+      w=5, s=2: deg=0, P(r)=[11]
+  c= 4 p= 607 m= 295 e= 107: **EXCLUDED_MIXED at w=5** (2 poly constraints, gcd=1)
+      w=5, s=1: deg=0, P(r)=[183]
+      w=5, s=2: deg=0, P(r)=[59]
+  c= 5 p= 131 m=  65 e= 129: **EXCLUDED_MIXED at w=6** (2 poly constraints, gcd=1)
+      w=6, s=1: deg=0, P(r)=[2]
+      w=6, s=2: deg=0, P(r)=[53]
+  c= 5 p= 601 m= 300 e= 599: **EXCLUDED_MIXED at w=6** (2 poly constraints, gcd=1)
+      w=6, s=1: deg=0, P(r)=[33]
+      w=6, s=2: deg=0, P(r)=[338]
+  c= 6 p=1973 m= 165 e=1411: **EXCLUDED_MIXED at w=7** (2 poly constraints, gcd=1)
+      w=7, s=1: deg=0, P(r)=[1080]
+      w=7, s=2: deg=0, P(r)=[1639]
+  c= 6 p=8089 m=6452 e=6488: **EXCLUDED_MIXED at w=7** (2 poly constraints, gcd=1)
+      w=7, s=1: deg=0, P(r)=[345]
+      w=7, s=2: deg=0, P(r)=[7103]
+  c= 7 p=  17 m=   3 e=   6: **EXCLUDED_MIXED at w=8** (2 poly constraints, gcd=1)
+      w=8, s=1: deg=1, P(r)=[8, 16]
+      w=8, s=2: deg=1, P(r)=[6, 9]
+  c= 7 p= 103 m=  23 e=   9: **EXCLUDED_MIXED at w=8** (2 poly constraints, gcd=1)
+      w=8, s=1: deg=1, P(r)=[35, 4]
+      w=8, s=2: deg=1, P(r)=[97, 30]
+  c= 8 p= 163 m= 157 e=  27: **EXCLUDED_MIXED at w=9** (2 poly constraints, gcd=1)
+      w=9, s=1: deg=1, P(r)=[84, 52]
+      w=9, s=2: deg=1, P(r)=[118, 138]
+  c= 8 p= 677 m= 391 e= 187: **EXCLUDED_MIXED at w=9** (2 poly constraints, gcd=1)
+      w=9, s=1: deg=1, P(r)=[157, 676]
+      w=9, s=2: deg=1, P(r)=[253, 390]
+  c= 9 p=  19 m=   2 e=  10: **EXCLUDED_MIXED at w=10** (2 poly constraints, gcd=1)
+      w=10, s=1: deg=1, P(r)=[13, 9]
+      w=10, s=2: deg=1, P(r)=[13, 12]
+  c= 9 p=  67 m=  45 e=   3: **EXCLUDED_MIXED at w=10** (2 poly constraints, gcd=1)
+      w=10, s=1: deg=1, P(r)=[42, 58]
+      w=10, s=2: deg=1, P(r)=[3, 48]
+  c= 9 p= 769 m= 754 e= 205: **EXCLUDED_MIXED at w=10** (2 poly constraints, gcd=1)
+      w=10, s=1: deg=1, P(r)=[490, 683]
+      w=10, s=2: deg=1, P(r)=[69, 443]
+  c=12 p= 173 m= 126 e=  92: **EXCLUDED_MIXED at w=13** (2 poly constraints, gcd=1)
+      w=13, s=1: deg=1, P(r)=[64, 105]
+      w=13, s=2: deg=1, P(r)=[84, 112]
+  c=13 p=  31 m=  20 e=  14: **EXCLUDED_MIXED at w=14** (2 poly constraints, gcd=1)
+      w=14, s=1: deg=1, P(r)=[9, 8]
+      w=14, s=2: deg=1, P(r)=[20, 18]
+  c=13 p=  47 m=  15 e=  22: **EXCLUDED_MIXED at w=14** (2 poly constraints, gcd=1)
+      w=14, s=1: deg=1, P(r)=[17, 3]
+      w=14, s=2: deg=1, P(r)=[13, 3]
+  c=13 p=  89 m=  29 e=  43: **EXCLUDED_MIXED at w=14** (2 poly constraints, gcd=1)
+      w=14, s=1: deg=1, P(r)=[72, 82]
+      w=14, s=2: deg=1, P(r)=[50, 53]
+  c=13 p= 281 m=  93 e= 139: **EXCLUDED_MIXED at w=14** (2 poly constraints, gcd=1)
+      w=14, s=1: deg=1, P(r)=[164, 112]
+      w=14, s=2: deg=1, P(r)=[64, 242]
+  c=13 p=1459 m= 972 e= 728: **EXCLUDED_MIXED at w=14** (2 poly constraints, gcd=1)
+      w=14, s=1: deg=1, P(r)=[603, 354]
+      w=14, s=2: deg=1, P(r)=[465, 1054]

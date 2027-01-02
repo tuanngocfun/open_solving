@@ -1,0 +1,18 @@
+'W106Extensions.count_or_le' depends on axioms: [propext, Quot.sound]
+'W106Extensions.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W106Extensions.hitCount_lt_exists_miss' depends on axioms: [propext, Quot.sound]
+'W106Extensions.strict_sum_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W106Extensions.no_hit_of_any_false' depends on axioms: [propext, Quot.sound]
+'W106Extensions.primary_peel_step_on_unhit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W106Extensions.hitCount_le_scaled' depends on axioms: [propext]
+'W106Extensions.sumHits_le_scaledSum' depends on axioms: [propext]
+'W106Extensions.strict_density_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/w107v2/input/track9_lean4/W107Extensions.lean:254:39: error: unsolved goals
+w e : Int
+⊢ w * w * (w + 1) * e - w * (w * (w + 1) * e) * e = w * w * (w + 1) * e - w * w * (w + 1) * e * e
+'W107Extensions.iterated_peel_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W107Extensions.unbalanced_u2_disc_identity' depends on axioms: [propext, Quot.sound]
+'W107Extensions.unbalanced_det_w1_identity' depends on axioms: [propext, sorryAx]
+'W107Extensions.unbalanced_det_w1_at_one' depends on axioms: [propext, sorryAx]
+'W107Extensions.det_nz_implies_zero_2x2' depends on axioms: [propext, Quot.sound]
+'W107Extensions.hall_deg_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]

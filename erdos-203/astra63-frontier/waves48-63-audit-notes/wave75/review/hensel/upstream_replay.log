@@ -1,0 +1,96 @@
+[RECONCILIATION] 511-root partition: {'FULL_AXIS_CD_EXCL': 9, 'K0_NONZERO_EXCL': 397, 'NEAR_FULL_DIAG_EXCL': 6, 'SIZE_EXCEEDS_Q': 77, 'SURVIVES_GEOM_AND_K0': 10, 'TRIVIAL_FULL_DIAG_SCOPE': 12}
+[RECONCILIATION] Extra 61-shape M3 rank-drop roots: 18 (17 primes), K0!=0: 17, K0=0: 1 (eliminated by W67 remainder)
+[RECONCILIATION] Total reconciled roots: 529
+
+=== GEOMETRIC EQUIVALENCE & SYMMETRY ANALYSIS ===
+
+Case (4, 11, 7, 6) q=13 m=2: 6 centered covers -> 1 dilation orbits
+  Orbit size distribution: {6: 1}
+  Stabilizers in F_q*: {(1, 12): 1}
+  2*m mod q = 4 (self-complementary slope iff 1)
+      -> gauge-fixed full-rank (29/29), forced delta_m=0, doubly-covered failed=6/6 (OBSTRUCTED)
+  Overlap count |{x+y in C & x+my in D}| across orbits: {6: 1}
+  mod-q^2 linear subsystem consistent (delta_m free): 1/1 orbits
+  mod-q^2 linear subsystem consistent (delta_m = 0):  1/1 orbits
+    orb[ 0] |orb|= 6 stab=[1, 12] strictC=20 strictD=18 both=6 eqs=38 rank=26 null=3 lift_free=True
+
+Case (6, 11, 9, 6) q=17 m=9: 120 centered covers -> 10 dilation orbits
+  Orbit size distribution: {8: 5, 16: 5}
+  Stabilizers in F_q*: {(1,): 5, (1, 16): 5}
+  2*m mod q = 1 (self-complementary slope iff 1)
+  Overlap count |{x+y in C & x+my in D}| across orbits: {6: 4, 7: 2, 8: 2, 10: 1, 12: 1}
+  mod-q^2 linear subsystem consistent (delta_m free): 0/10 orbits
+  mod-q^2 linear subsystem consistent (delta_m = 0):  0/10 orbits
+    orb[ 0] |orb|= 8 stab=[1, 16] strictC=30 strictD=24 both=12 eqs=54 rank=30 null=3 lift_free=False
+    orb[ 1] |orb|= 8 stab=[1, 16] strictC=32 strictD=24 both=10 eqs=56 rank=30 null=3 lift_free=False
+    orb[ 2] |orb|= 8 stab=[1, 16] strictC=34 strictD=24 both=8 eqs=58 rank=30 null=3 lift_free=False
+    orb[ 3] |orb|= 8 stab=[1, 16] strictC=38 strictD=22 both=6 eqs=60 rank=30 null=3 lift_free=False
+    orb[ 4] |orb|= 8 stab=[1, 16] strictC=42 strictD=18 both=6 eqs=60 rank=30 null=3 lift_free=False
+    orb[ 5] |orb|=16 stab=[1] strictC=42 strictD=18 both=6 eqs=60 rank=30 null=3 lift_free=False
+    orb[ 6] |orb|=16 stab=[1] strictC=38 strictD=20 both=8 eqs=58 rank=30 null=3 lift_free=False
+    orb[ 7] |orb|=16 stab=[1] strictC=37 strictD=22 both=7 eqs=59 rank=30 null=3 lift_free=False
+    orb[ 8] |orb|=16 stab=[1] strictC=37 strictD=22 both=7 eqs=59 rank=30 null=3 lift_free=False
+    orb[ 9] |orb|=16 stab=[1] strictC=39 strictD=21 both=6 eqs=60 rank=30 null=3 lift_free=False
+
+Case (8, 11, 9, 8) q=19 m=10: 153 centered covers -> 11 dilation orbits
+  Orbit size distribution: {9: 5, 18: 6}
+  Stabilizers in F_q*: {(1,): 6, (1, 18): 5}
+  2*m mod q = 1 (self-complementary slope iff 1)
+  Overlap count |{x+y in C & x+my in D}| across orbits: {11: 1, 12: 4, 13: 2, 14: 1, 15: 1, 16: 1, 18: 1}
+  mod-q^2 linear subsystem consistent (delta_m free): 0/11 orbits
+  mod-q^2 linear subsystem consistent (delta_m = 0):  0/11 orbits
+    orb[ 0] |orb|= 9 stab=[1, 18] strictC=30 strictD=40 both=18 eqs=70 rank=34 null=3 lift_free=False
+    orb[ 1] |orb|= 9 stab=[1, 18] strictC=32 strictD=40 both=16 eqs=72 rank=34 null=3 lift_free=False
+    orb[ 2] |orb|= 9 stab=[1, 18] strictC=42 strictD=34 both=12 eqs=76 rank=34 null=3 lift_free=False
+    orb[ 3] |orb|= 9 stab=[1, 18] strictC=36 strictD=38 both=14 eqs=74 rank=34 null=3 lift_free=False
+    orb[ 4] |orb|= 9 stab=[1, 18] strictC=48 strictD=28 both=12 eqs=76 rank=34 null=3 lift_free=False
+    orb[ 5] |orb|=18 stab=[1] strictC=45 strictD=30 both=13 eqs=75 rank=34 null=3 lift_free=False
+    orb[ 6] |orb|=18 stab=[1] strictC=43 strictD=33 both=12 eqs=76 rank=34 null=3 lift_free=False
+    orb[ 7] |orb|=18 stab=[1] strictC=48 strictD=28 both=12 eqs=76 rank=34 null=3 lift_free=False
+    orb[ 8] |orb|=18 stab=[1] strictC=39 strictD=36 both=13 eqs=75 rank=34 null=3 lift_free=False
+    orb[ 9] |orb|=18 stab=[1] strictC=41 strictD=36 both=11 eqs=77 rank=34 null=3 lift_free=False
+    orb[10] |orb|=18 stab=[1] strictC=39 strictD=34 both=15 eqs=73 rank=34 null=3 lift_free=False
+
+Case (8, 11, 11, 6) q=17 m=9: 120 centered covers -> 10 dilation orbits
+  Orbit size distribution: {8: 5, 16: 5}
+  Stabilizers in F_q*: {(1,): 5, (1, 16): 5}
+  2*m mod q = 1 (self-complementary slope iff 1)
+  Overlap count |{x+y in C & x+my in D}| across orbits: {12: 1, 14: 2, 15: 1, 16: 3, 18: 1, 20: 1, 22: 1}
+  mod-q^2 linear subsystem consistent (delta_m free): 0/10 orbits
+  mod-q^2 linear subsystem consistent (delta_m = 0):  0/10 orbits
+    orb[ 0] |orb|= 8 stab=[1, 16] strictC=42 strictD=24 both=22 eqs=66 rank=34 null=3 lift_free=False
+    orb[ 1] |orb|= 8 stab=[1, 16] strictC=58 strictD=18 both=12 eqs=76 rank=34 null=3 lift_free=False
+    orb[ 2] |orb|= 8 stab=[1, 16] strictC=44 strictD=24 both=20 eqs=68 rank=34 null=3 lift_free=False
+    orb[ 3] |orb|= 8 stab=[1, 16] strictC=48 strictD=24 both=16 eqs=72 rank=34 null=3 lift_free=False
+    orb[ 4] |orb|= 8 stab=[1, 16] strictC=52 strictD=22 both=14 eqs=74 rank=34 null=3 lift_free=False
+    orb[ 5] |orb|=16 stab=[1] strictC=50 strictD=20 both=18 eqs=70 rank=34 null=3 lift_free=False
+    orb[ 6] |orb|=16 stab=[1] strictC=56 strictD=18 both=14 eqs=74 rank=34 null=3 lift_free=False
+    orb[ 7] |orb|=16 stab=[1] strictC=50 strictD=22 both=16 eqs=72 rank=34 null=3 lift_free=False
+    orb[ 8] |orb|=16 stab=[1] strictC=50 strictD=22 both=16 eqs=72 rank=34 null=3 lift_free=False
+    orb[ 9] |orb|=16 stab=[1] strictC=52 strictD=21 both=15 eqs=73 rank=34 null=3 lift_free=False
+
+Case (10, 11, 11, 8) q=19 m=10: 153 centered covers -> 11 dilation orbits
+  Orbit size distribution: {9: 5, 18: 6}
+  Stabilizers in F_q*: {(1,): 6, (1, 18): 5}
+  2*m mod q = 1 (self-complementary slope iff 1)
+  Overlap count |{x+y in C & x+my in D}| across orbits: {20: 1, 21: 1, 22: 3, 24: 3, 26: 2, 28: 1}
+  mod-q^2 linear subsystem consistent (delta_m free): 0/11 orbits
+  mod-q^2 linear subsystem consistent (delta_m = 0):  0/11 orbits
+    orb[ 0] |orb|= 9 stab=[1, 18] strictC=42 strictD=40 both=28 eqs=82 rank=38 null=3 lift_free=False
+    orb[ 1] |orb|= 9 stab=[1, 18] strictC=62 strictD=28 both=20 eqs=90 rank=38 null=3 lift_free=False
+    orb[ 2] |orb|= 9 stab=[1, 18] strictC=44 strictD=40 both=26 eqs=84 rank=38 null=3 lift_free=False
+    orb[ 3] |orb|= 9 stab=[1, 18] strictC=48 strictD=38 both=24 eqs=86 rank=38 null=3 lift_free=False
+    orb[ 4] |orb|= 9 stab=[1, 18] strictC=54 strictD=34 both=22 eqs=88 rank=38 null=3 lift_free=False
+    orb[ 5] |orb|=18 stab=[1] strictC=60 strictD=28 both=22 eqs=88 rank=38 null=3 lift_free=False
+    orb[ 6] |orb|=18 stab=[1] strictC=50 strictD=34 both=26 eqs=84 rank=38 null=3 lift_free=False
+    orb[ 7] |orb|=18 stab=[1] strictC=56 strictD=30 both=24 eqs=86 rank=38 null=3 lift_free=False
+    orb[ 8] |orb|=18 stab=[1] strictC=50 strictD=36 both=24 eqs=86 rank=38 null=3 lift_free=False
+    orb[ 9] |orb|=18 stab=[1] strictC=52 strictD=36 both=22 eqs=88 rank=38 null=3 lift_free=False
+    orb[10] |orb|=18 stab=[1] strictC=56 strictD=33 both=21 eqs=89 rank=38 null=3 lift_free=False
+
+=== CROSS-CASE COMPLEMENT SYMMETRY: (A, B, C, D) -> (F_q \ C, -B, F_q \ A, D) ===
+  ((6, 11, 9, 6), 17, 9) <-> ((8, 11, 11, 6), 17, 9): 120/120 covers mapped bijectively!
+  ((8, 11, 9, 8), 19, 10) <-> ((10, 11, 11, 8), 19, 10): 153/153 covers mapped bijectively!
+
+Total dilation/affine orbits across 5 cases: 43
+Total inequivalent families modulo affine + complement involution: 22

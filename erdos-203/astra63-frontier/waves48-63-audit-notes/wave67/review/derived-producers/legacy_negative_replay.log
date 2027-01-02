@@ -1,0 +1,17 @@
+PASS s18 missing_input 2 False
+PASS s18 empty_input 2 False
+PASS s18 missing_ref 2 False
+PASS s18 start_oob 2 False
+PASS s18 count_zero 2 False
+PASS s18 bad_token 2 False
+PASS s20 missing_input 2 False
+PASS s20 empty_input 2 False
+PASS s20 missing_ref 2 False
+PASS s20 start_oob 2 False
+PASS s20 count_zero 2 False
+PASS s20 bad_token 2 False
+PASS gl missing 2 False
+PASS gl empty 2 False
+PASS gl header_only 2 False
+PASS gl malformed 2 False
+LEGACY_NEGATIVE_REPLAY 16 /16

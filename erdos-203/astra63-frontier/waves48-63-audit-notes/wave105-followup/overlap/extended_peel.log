@@ -1,0 +1,10 @@
+1100 262 98 2134602474707/1558311955200
+{'n': 2000, 'cols': 50, 'M': 1100, 'population': 98, 'base_centers': (5, 7, 11, 13), 'base_B': 2230, 'base_states': 5005, 'strict': False}
+1000 238 93 2127210986603/1558311955200
+{'n': 2000, 'cols': 50, 'M': 1000, 'population': 93, 'base_centers': (5, 7, 11, 13), 'base_B': 2215, 'base_states': 5005, 'strict': False}
+800 195 84 301663019309/222615993600
+{'n': 2000, 'cols': 50, 'M': 800, 'population': 84, 'base_centers': (5, 7, 11, 13), 'base_B': 2180, 'base_states': 5005, 'strict': False}
+600 144 47 60815743/54432000
+{'n': 2000, 'cols': 50, 'M': 600, 'population': 47, 'base_centers': (5, 7, 11, 13), 'base_B': 1786, 'base_states': 5005, 'strict': True}
+400 105 39 139807027/127008000
+{'n': 2000, 'cols': 50, 'M': 400, 'population': 39, 'base_centers': (5, 7, 11, 13), 'base_B': 1747, 'base_states': 5005, 'strict': True}

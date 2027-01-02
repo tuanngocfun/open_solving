@@ -1,0 +1,1 @@
+{"wave":"W89","track":"T08","status":"PASS","repo_head":"a188d1a86fc3c91c9c942f6216826544ec6f6efc","counts":{"negative_mocks_total":216,"negative_mocks_rejected":216,"false_accepts":0},"checks":{"all_clean_baselines_accepted":true,"all_negative_mocks_rejected":true,"mock_floor_ge_200":true},"errors":[],"skipped":[]}

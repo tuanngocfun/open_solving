@@ -1,0 +1,62 @@
+3 11 6 6 bits 7 factors {11: 2} common roots none
+3 11 7 5 bits 15 factors {2: 1, 3: 1, 5: 1, 7: 1, 11: 2} common roots none
+3 11 8 4 bits 13 factors {2: 1, 3: 1, 7: 1, 11: 2} common roots none
+3 11 9 3 bits 11 factors {2: 2, 3: 1, 11: 2} common roots none
+3 11 10 2 bits 13 factors {3: 2, 5: 1, 11: 2} common roots none
+4 11 7 6 bits 32 factors {2: 5, 3: 3, 5: 1, 7: 2, 11: 4} common roots none
+4 11 8 5 bits 31 factors {2: 4, 5: 2, 7: 3, 11: 4} common roots none
+4 11 9 4 bits 30 factors {2: 5, 3: 5, 7: 1, 11: 4} common roots none
+4 11 10 3 bits 34 factors {2: 6, 3: 6, 5: 2, 11: 4} common roots none
+4 11 11 2 bits 8 factors {2: 4, 3: 1, 5: 1} common roots none
+5 11 7 7 bits 43 factors {3: 6, 5: 2, 11: 6, 13: 2} common roots none
+5 11 8 6 bits 59 factors {2: 7, 3: 3, 5: 2, 7: 5, 11: 6, 13: 2} common roots none
+5 11 9 5 bits 63 factors {2: 9, 3: 6, 5: 3, 7: 3, 11: 6, 13: 2} common roots none
+5 11 10 4 bits 63 factors {2: 7, 3: 11, 5: 3, 7: 1, 11: 6, 13: 2} common roots none
+5 11 11 3 bits 23 factors {2: 1, 3: 6, 5: 2, 13: 2} common roots none
+5 11 12 2 bits 13 factors {2: 1, 3: 1, 5: 1, 13: 2} common roots none
+6 11 8 7 bits 66 factors {2: 12, 3: 7, 11: 8, 13: 4} common roots none
+6 11 9 6 bits 88 factors {2: 19, 3: 4, 7: 7, 11: 8, 13: 4} common roots none
+6 11 10 5 bits 96 factors {2: 17, 3: 14, 7: 5, 11: 8, 13: 4} common roots none
+6 11 11 4 bits 52 factors {2: 11, 3: 11, 7: 3, 13: 4} common roots none
+6 11 12 3 bits 30 factors {2: 4, 3: 3, 7: 2, 13: 4} common roots none
+6 11 13 2 bits 12 factors {2: 3, 3: 2, 7: 2} common roots none
+7 11 8 8 bits 57 factors {11: 10, 13: 6} common roots none
+7 11 9 7 bits 93 factors {2: 18, 3: 11, 11: 10, 13: 6} common roots none
+7 11 10 6 bits 133 factors {2: 15, 3: 15, 5: 5, 7: 9, 11: 10, 13: 6} common roots none
+7 11 11 5 bits 78 factors {2: 13, 3: 7, 5: 5, 7: 7, 13: 6} common roots none
+7 11 12 4 bits 52 factors {2: 3, 3: 8, 7: 5, 13: 6} common roots none
+7 11 13 3 bits 24 factors {2: 3, 3: 6, 7: 4} common roots none
+7 11 14 2 bits 2 factors {3: 1} common roots none
+8 11 9 8 bits 118 factors {2: 8, 3: 12, 7: 7, 11: 12, 13: 8} common roots none
+8 11 10 7 bits 172 factors {2: 30, 3: 23, 5: 6, 7: 7, 11: 12, 13: 8} common roots none
+8 11 11 6 bits 92 factors {2: 27, 3: 15, 5: 5, 13: 8} common roots none
+8 11 12 5 bits 71 factors {2: 13, 3: 10, 5: 5, 13: 8} common roots none
+8 11 13 4 bits 29 factors {2: 11, 3: 11} common roots none
+8 11 14 3 bits 26 factors {2: 10, 3: 6, 7: 2} common roots none
+8 11 15 2 bits 15 factors {2: 8, 3: 1, 5: 1, 7: 1} common roots none
+9 11 9 9 bits 153 factors {2: 20, 7: 14, 11: 14, 13: 10, 17: 2} common roots none
+9 11 10 8 bits 211 factors {2: 20, 3: 26, 5: 7, 7: 14, 11: 14, 13: 10, 17: 2} common roots none
+9 11 11 7 bits 120 factors {2: 4, 3: 23, 5: 6, 7: 7, 13: 10, 17: 2} common roots none
+9 11 12 6 bits 81 factors {2: 9, 3: 9, 5: 5, 13: 10, 17: 2} common roots none
+9 11 13 5 bits 50 factors {2: 8, 3: 14, 5: 5, 17: 2} common roots none
+9 11 14 4 bits 40 factors {2: 8, 3: 11, 7: 2, 17: 2} common roots none
+9 11 15 3 bits 30 factors {2: 4, 3: 3, 5: 2, 7: 3, 17: 2} common roots none
+9 11 16 2 bits 19 factors {2: 2, 3: 2, 5: 1, 7: 1, 17: 2} common roots none
+10 11 10 9 bits 249 factors {2: 46, 3: 18, 5: 8, 7: 14, 11: 16, 13: 12, 17: 4} common roots none
+10 11 11 8 bits 147 factors {2: 30, 5: 7, 7: 14, 13: 12, 17: 4} common roots none
+10 11 12 7 bits 121 factors {2: 17, 3: 6, 5: 6, 7: 7, 13: 12, 17: 4} common roots none
+10 11 13 6 bits 59 factors {2: 21, 3: 6, 5: 5, 17: 4} common roots none
+10 11 14 5 bits 55 factors {2: 18, 5: 5, 7: 3, 17: 4} common roots none
+10 11 15 4 bits 54 factors {2: 14, 3: 3, 5: 3, 7: 4, 17: 4} common roots none
+10 11 16 3 bits 33 factors {2: 4, 3: 3, 5: 2, 7: 1, 17: 4} common roots none
+10 11 17 2 bits 7 factors {2: 4, 5: 1} common roots none
+11 11 10 10 bits 284 factors {2: 40, 3: 36, 7: 14, 11: 18, 13: 14, 17: 6, 19: 2} common roots none
+11 11 11 9 bits 193 factors {2: 40, 3: 18, 7: 14, 13: 14, 17: 6, 19: 2} common roots none
+11 11 12 8 bits 150 factors {2: 16, 3: 6, 7: 14, 13: 14, 17: 6, 19: 2} common roots none
+11 11 13 7 bits 90 factors {2: 18, 3: 12, 7: 7, 17: 6, 19: 2} common roots none
+11 11 14 6 bits 70 factors {2: 16, 3: 6, 7: 4, 17: 6, 19: 2} common roots none
+11 11 15 5 bits 71 factors {2: 16, 3: 3, 7: 6, 17: 6, 19: 2} common roots none
+11 11 16 4 bits 51 factors {2: 2, 3: 6, 7: 2, 17: 6, 19: 2} common roots none
+11 11 17 3 bits 18 factors {2: 4, 3: 3, 19: 2} common roots none
+11 11 18 2 bits 9 factors {19: 2} common roots none
+PASS 61 shapes 8 large 284 maxbits q incidences 61 distinct [13, 17, 19] K0 content primes [2, 3, 7, 11, 13, 17] M1 content primes [2, 5, 7, 11, 13, 17] proper common roots 0

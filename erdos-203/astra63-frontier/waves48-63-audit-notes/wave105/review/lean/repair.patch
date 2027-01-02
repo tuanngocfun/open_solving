@@ -1,0 +1,11 @@
+--- ../../src/W105ReceiptAndTopK.lean	2027-01-01 00:00:00.000000000 +0700
++++ W105ReceiptAndTopK_repaired.lean	2027-01-02 00:49:40.688425227 +0700
+@@ -976,7 +976,7 @@
+   constructor
+   · exact ⟨1, List.mem_cons_self, by omega⟩
+   · exact witness_gt_refutes_upper_bound ([1, 2] : List Nat) (fun y => y) 1
+-      ⟨2, List.mem_cons_of_mem 1 List.mem_cons_self, by omega⟩
++      ⟨2, List.mem_cons_of_mem 1 List.mem_cons_self, by change 1 < 2; decide⟩
+ 
+ /-- Constructive prefix-inferiority counterexample: for `p = [4, 7]` and `q = [5, 7]`,
+     center index `0` satisfies `p.getD 0 0 < q.getD 0 0` (`4 < 5`), yet

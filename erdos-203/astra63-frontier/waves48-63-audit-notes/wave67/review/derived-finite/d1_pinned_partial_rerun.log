@@ -1,0 +1,6 @@
+Pinned known/saving and period set: 250/250. Exact residual primality and status preflight: 250/250.
+Inherited known/saving proof not independently derived by this verifier; historical pin only.
+exact replay 25/250
+exact replay 50/250
+
+PARTIAL_SCOPE_ONLY: stopped at requested iteration boundary; 50/250 last completed checkpoint. Full historical exact 250/250 replay previously performed independently in W66, not claimed again here.

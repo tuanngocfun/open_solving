@@ -1,0 +1,21 @@
+{
+  "head": "9e7f61aebfb04cf51a8e518e4de1b9ccf01c3bf8",
+  "archive_hash": "ea99b90b162a345daf77afbced4d11d7b48cdc2876ada99d3f7de462e0477cc1",
+  "manifest_matches": 29,
+  "canonical": 557,
+  "new": 397,
+  "old": 160,
+  "union": true,
+  "disjoint": true,
+  "canonical_join": true,
+  "outside": 32,
+  "outside_disjoint": true,
+  "topk_ids": [
+    10004400,
+    10208880,
+    10462320
+  ],
+  "new_ids": [],
+  "historical_748": "UNKNOWN_UNSUBTRACTED",
+  "batch_1B_protocol": "NOT_EXECUTED"
+}

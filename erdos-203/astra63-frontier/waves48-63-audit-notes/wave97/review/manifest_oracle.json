@@ -1,0 +1,136 @@
+{
+  "fixtures": {
+    "batch.tsv": {
+      "sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "size": 2459
+    },
+    "direction.json": {
+      "sha256": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+      "size": 15984
+    },
+    "fold.tsv": {
+      "sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+      "size": 2459
+    },
+    "join.json": {
+      "sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+      "size": 28859
+    }
+  },
+  "historical": "UNAVAILABLE, UNSUBTRACTED",
+  "largest_prime": {
+    "canonical_json_sha256": "f5982f69315bb1060c74967d3cfa623442ec6b16c35d71882ab9112f9133fc73",
+    "count": 61,
+    "int_list_lf_sha256": "b11d838938d77bcc0d8de1dc0c6992ba167f8f85e128ec0dbf218548e381aebd",
+    "max": 2179,
+    "min": 13
+  },
+  "ordered": {
+    "1A": {
+      "count": 8,
+      "max": 29,
+      "min": 13,
+      "ordered_lf_sha256": "fbc736df4a170ef27360f76aed76df7cb9d43533baecb8180bfc8ba73db4bb13",
+      "sorted_lf_sha256": "5c82c503caf1401918d64d9d7f17dfb43871be85dd209f7bf370abee8ffdd518"
+    },
+    "1B": {
+      "count": 12,
+      "max": 59,
+      "min": 31,
+      "ordered_lf_sha256": "45f07ff6b6b6c81b6716ac5c41a3f2ba825368e56cee5671deee67bbffd53a0d",
+      "sorted_lf_sha256": "13b44ec754882cb90dd83b89c47015785948b7f6598a129003b48399603ff66a"
+    },
+    "1C": {
+      "count": 4,
+      "max": 79,
+      "min": 61,
+      "ordered_lf_sha256": "516fa4cd0c4ec683b68906f46a5a70eaff0f6098085724005d65271801d5b944",
+      "sorted_lf_sha256": "eb3b437ab153e45ce30d2ce293c13d1db6d23003b188a8b27561bd2bc6e710de"
+    },
+    "tail": {
+      "count": 37,
+      "max": 2179,
+      "min": 79,
+      "ordered_lf_sha256": "6708c17266349d18f23203ad8658564fc3ea12104fff25921ae4a23dd38f8908",
+      "sorted_lf_sha256": "dbd9aa4ba40965f87d894165922d7da63216edc2326f0ae1c5ca927532ecd090"
+    }
+  },
+  "roles": {
+    "BATCH_1B_12": {
+      "count": 12,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "13b44ec754882cb90dd83b89c47015785948b7f6598a129003b48399603ff66a"
+    },
+    "BATCH_1C_4": {
+      "count": 4,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "eb3b437ab153e45ce30d2ce293c13d1db6d23003b188a8b27561bd2bc6e710de"
+    },
+    "CANONICAL_GE100_557": {
+      "count": 557,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "ab5efe07de0c5c94faf83109d2998ba7d6e56977902cc40cf1f4d8c833043596"
+    },
+    "CERTIFIED_160": {
+      "count": 160,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97"
+    },
+    "INHERITED_152": {
+      "count": 152,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "2b70887c21f9209b5a82e5c21c67f90da2591a29f300cc417ab4d6030f4a6c9b"
+    },
+    "MODERN_CENSUS_GE100_22M": {
+      "count": 49240,
+      "format": "TSV_L_P_E",
+      "sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d"
+    },
+    "OPEN_397": {
+      "count": 397,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "550f50e5c5870e7016868b06d9e3410a96814288edd293dbe6cf6efae07d56d1"
+    },
+    "OTHER_OPEN_344": {
+      "count": 344,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b"
+    },
+    "TAIL_37": {
+      "count": 37,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "dbd9aa4ba40965f87d894165922d7da63216edc2326f0ae1c5ca927532ecd090"
+    },
+    "W89_CERTIFIED_85": {
+      "count": 85,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "f11f0238f3037dbd4c2db26c80f1d5064852ad692b2f7e05553813f4930aa192"
+    },
+    "W89_UNVERIFIED_53": {
+      "count": 53,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e"
+    },
+    "W90_CERTIFIED_45": {
+      "count": 45,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "d82d4a02d4eb962a5dd76f766542d5ef021761a5aee468b42babc0a9f26be928"
+    },
+    "W91_CERTIFIED_22": {
+      "count": 22,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "12fd7e00de6c6c0f99d1f03174cd127ce2242f66ddcb4f135f30008761a6d58a"
+    },
+    "W92_BATCH1A_GCD_8": {
+      "count": 8,
+      "format": "TSV_L_HEX_GCD",
+      "sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9"
+    },
+    "W92_BATCH1A_IDS_8": {
+      "count": 8,
+      "format": "ID_LIST_SORTED_LF",
+      "sha256": "5c82c503caf1401918d64d9d7f17dfb43871be85dd209f7bf370abee8ffdd518"
+    }
+  },
+  "status": "PASS"
+}

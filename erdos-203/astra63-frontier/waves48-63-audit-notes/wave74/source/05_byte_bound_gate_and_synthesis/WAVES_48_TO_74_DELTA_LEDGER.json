@@ -1,0 +1,82 @@
+{
+  "wave": 74,
+  "generated_utc": "2026-12-28T13:15:00Z",
+  "repo_url": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": {
+    "name": "erdos-203-binomial-hybrids",
+    "head_sha": "b4437020f3761252f5f7538008176fa3496f2009",
+    "untouched": true
+  },
+  "pr2": {
+    "branch": "review/waves48-63-audit-notes-20261227",
+    "head_sha": "be0d85bf9246c50c3a071b29ce710a47349868df",
+    "commit_count": 154,
+    "status": "HOLD"
+  },
+  "issue_3_status": "OPEN",
+  "issue_4_status": "OPEN",
+  "erdos_203_status": "OPEN",
+  "no_private_queue_published": true,
+  "swarm_accounting": {
+    "dispatched_subagents": 10,
+    "completed_subagents": 9,
+    "blocked_subagents": 1,
+    "blocked_coverage_note": "Blocked worker 50M C++ census mandate was independently completed and surpassed by W74-06, W74-07, and Self live integration."
+  },
+  "tracks": {
+    "01_h3_algebraic_completeness": {
+      "verification_mode": "LIVE_REPLAY",
+      "rows": 48,
+      "factor_inputs": 366,
+      "incidences": 523,
+      "roots": 511,
+      "distinct_moduli": 170,
+      "h3_regressions_passed": 8,
+      "sharp_grid_k0_handled": 501,
+      "sharp_grid_k0_survivors": 10,
+      "exact_local_cover_witnesses": 1,
+      "unresolved_local_roots": 9,
+      "char_p_only_new_primes": 0,
+      "per_row_content_omissions_found": 2
+    },
+    "02_incidence_peeling_and_escape": {
+      "verification_mode": "LIVE_RECOMPUTE_CPP_50M",
+      "primes_p_gt_3_up_to_50m": 3001132,
+      "census_rows_verified": 54,
+      "pool_a_w74_t2": {
+        "q5": 7152,
+        "q7": 1749,
+        "q11": 142,
+        "q13": 0,
+        "q17": 0,
+        "q19": 0
+      },
+      "corrected_mixed_depth_floors": 12,
+      "r_eq_q_breaks_full_plane_peeling": true
+    },
+    "03_cutoff_free_192_and_crt": {
+      "verification_mode": "LIVE_REPLAY",
+      "exact_gcd_orders": 192,
+      "q13_k_min_dual": 680,
+      "q17_k_min_dual_new": 670,
+      "crt_component_gains": {
+        "q11_ANY_D2": "2/33",
+        "q13_G1_G2": "460/987",
+        "q17_ANY_D2": "559/1386",
+        "q17_G1_G2": "115/132",
+        "q19_ANY_D2": "98813/117990"
+      }
+    },
+    "04_global_lifting_and_upstream": {
+      "lifting_models_mode": "LIVE_RECOMPUTE",
+      "lifting_failure_models_verified": 4,
+      "upstream_pins_mode": "PIN_ONLY"
+    },
+    "05_byte_bound_gate_and_synthesis": {
+      "bind_first_step0": true,
+      "negative_tamper_tests": 13,
+      "ast_policy": "0_floats_0_asserts_0_ast_div",
+      "strict_dev_vs_release_labels": true
+    }
+  }
+}

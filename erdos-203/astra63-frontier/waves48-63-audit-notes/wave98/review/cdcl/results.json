@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "counts": {
+    "exhaustive": 522,
+    "SAT": 3219,
+    "UNSAT": 3847,
+    "root_units": 24,
+    "empty_position": 120,
+    "seeded": 6000,
+    "full_cube": 400
+  },
+  "proof_steps": 9429,
+  "max_steps": 64,
+  "errors": []
+}

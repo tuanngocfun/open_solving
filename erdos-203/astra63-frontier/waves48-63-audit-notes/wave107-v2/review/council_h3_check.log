@@ -1,0 +1,12 @@
+ledger 48 511 218 {'explicit negative': 11, 'explicit positive': 5, 'full diagonal': 12, 'oversize': 59, 'unclassified': 131}
+positive 13 17 9 all points 66 uncovered 0
+positive 39 19 10 all points 110 uncovered 0
+negative 12 11 3 D>= 6 > 5
+negative 18 11 4 D>= 7 > 6
+negative 18 11 6 D>= 7 > 6
+negative 23 13 3 D>= 6 > 5
+negative 23 13 11 D>= 6 > 5
+negative 30 13 11 D>= 7 > 6
+negative 34 17 9 D>= 4 > 3
+negative 42 17 4 D>= 5 > 4
+negative 42 17 13 D>= 5 > 4

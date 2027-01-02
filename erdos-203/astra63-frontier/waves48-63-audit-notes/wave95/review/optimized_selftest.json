@@ -1,0 +1,32 @@
+{
+  "actual_replay_run": true,
+  "all_passed": true,
+  "case_count": 16,
+  "checks": {
+    "all_11_child_selftests_pass": true,
+    "ast_0_0_0_and_zero_forbidden_tokens": true,
+    "inventory_15_files_utf8_lf": true,
+    "isolated_missing_gmpy2_passes": true,
+    "zero_syntax_warnings": true
+  },
+  "child_results": {
+    "test_w95_negative_controls.py": "PASS",
+    "w95_exp1_bernstein_cyclotomic_gcd.py": "PASS",
+    "w95_exp2_lp_farkas_dual_verifier.py": "PASS",
+    "w95_exp3_bbmst_2d_prototype.py": "PASS",
+    "w95_exp4_perfect_power_55440_65520.py": "PASS",
+    "w95_fresh_verifier.py": "PASS",
+    "w95_gate_peer_validator.py": "PASS",
+    "w95_issue3_provenance_verifier.py": "PASS",
+    "w95_issue4_falsification_suite.py": "PASS",
+    "w95_real_cert_verifier.py": "PASS",
+    "w95_residual_order_peer.py": "PASS"
+  },
+  "child_selftest_count": 11,
+  "errors": [],
+  "file_count": 15,
+  "mode": "SELFTEST",
+  "python_file_count": 12,
+  "schema_version": "w95.master_regression.v1",
+  "status": "PASS"
+}

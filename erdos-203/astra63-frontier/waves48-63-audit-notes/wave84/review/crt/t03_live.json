@@ -1,0 +1,430 @@
+{
+  "track": "T03",
+  "status": "PASS",
+  "repo": "CHECKOUT",
+  "elapsed_ms": 3882,
+  "checks": {
+    "ref_w83_t02_present": true,
+    "q17_counts_60_14_14_eq74_rect16": true,
+    "q17_omissions_0_of_833": true,
+    "q19_23_29_counts_60_16_12_eq76_rect22": true,
+    "unimodular_29_unit_pivots_no_residual": true,
+    "direct_29x29_minor_det_pm1": true,
+    "affine_det_minus_1": true,
+    "sharpness_90_of_90": true,
+    "mult22_necessary_corollary_verified": true,
+    "two_moduli_all_4_pairs_scanned": true,
+    "crt_offset_compatibility_verified_on_smallest_primes": true
+  },
+  "errors": [],
+  "skipped": [],
+  "part_a_local_lifting_regression": {
+    "modular_classification": {
+      "17": {
+        "c_only": 60,
+        "d_only": 14,
+        "both": 14,
+        "mandatory_equations": 74,
+        "forcing_rectangles": 16,
+        "rectangle_b_diffs_are_units": true,
+        "coeff_rank": 33,
+        "augmented_rank": 34,
+        "consistent_nonzero_tilt": false,
+        "hitting_sets_size_1_to_3_count": 0,
+        "unique_min_hitting_set_size_4": [
+          [
+            [
+              "D",
+              -3
+            ],
+            [
+              "D",
+              -1
+            ],
+            [
+              "D",
+              1
+            ],
+            [
+              "D",
+              3
+            ]
+          ]
+        ]
+      },
+      "19": {
+        "c_only": 60,
+        "d_only": 16,
+        "both": 12,
+        "mandatory_equations": 76,
+        "forcing_rectangles": 22,
+        "rectangle_b_diffs_are_units": true,
+        "coeff_rank": 33,
+        "augmented_rank": 34,
+        "consistent_nonzero_tilt": false,
+        "hitting_sets_size_1_to_3_count": 0,
+        "unique_min_hitting_set_size_4": [
+          [
+            [
+              "D",
+              -3
+            ],
+            [
+              "D",
+              -1
+            ],
+            [
+              "D",
+              1
+            ],
+            [
+              "D",
+              3
+            ]
+          ]
+        ]
+      },
+      "23": {
+        "c_only": 60,
+        "d_only": 16,
+        "both": 12,
+        "mandatory_equations": 76,
+        "forcing_rectangles": 22,
+        "rectangle_b_diffs_are_units": true,
+        "coeff_rank": 33,
+        "augmented_rank": 34,
+        "consistent_nonzero_tilt": false,
+        "hitting_sets_size_1_to_3_count": 0,
+        "unique_min_hitting_set_size_4": [
+          [
+            [
+              "D",
+              -3
+            ],
+            [
+              "D",
+              -1
+            ],
+            [
+              "D",
+              1
+            ],
+            [
+              "D",
+              3
+            ]
+          ]
+        ]
+      },
+      "29": {
+        "c_only": 60,
+        "d_only": 16,
+        "both": 12,
+        "mandatory_equations": 76,
+        "forcing_rectangles": 22,
+        "rectangle_b_diffs_are_units": true,
+        "coeff_rank": 33,
+        "augmented_rank": 34,
+        "consistent_nonzero_tilt": false,
+        "hitting_sets_size_1_to_3_count": 0,
+        "unique_min_hitting_set_size_4": [
+          [
+            [
+              "D",
+              -3
+            ],
+            [
+              "D",
+              -1
+            ],
+            [
+              "D",
+              1
+            ],
+            [
+              "D",
+              3
+            ]
+          ]
+        ]
+      }
+    },
+    "q17_wrap_pairs": [
+      [
+        -4,
+        -5,
+        8,
+        1
+      ],
+      [
+        4,
+        5,
+        -8,
+        -1
+      ]
+    ],
+    "q17_omission_tests_74eq": {
+      "1": {
+        "tested": 17,
+        "consistent": 0
+      },
+      "2": {
+        "tested": 136,
+        "consistent": 0
+      },
+      "3": {
+        "tested": 680,
+        "consistent": 0
+      },
+      "total": {
+        "tested": 833,
+        "consistent": 0
+      }
+    },
+    "unimodular_proof": {
+      "num_unit_pivots": 29,
+      "free_labels": [
+        [
+          "B",
+          5
+        ],
+        [
+          "C",
+          3
+        ],
+        [
+          "C",
+          4
+        ]
+      ],
+      "affine_det": -1,
+      "direct_29x29_minor_rows_count": 29,
+      "direct_29x29_minor_det": 1
+    },
+    "sharpness_90": {
+      "instances_verified": 90,
+      "instances_failed": 0
+    },
+    "multiplicity_22_corollary": {
+      "original_output_labels": 17,
+      "max_extra_slots_if_le_21": 4,
+      "min_hitting_set_size_for_forcing_rects": 4,
+      "unique_size_4_hitting_set": [
+        [
+          "D",
+          -3
+        ],
+        [
+          "D",
+          -1
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "D",
+          3
+        ]
+      ],
+      "necessary_minimum_output_slots": 22,
+      "attainment_claimed": false,
+      "scope": "Fixed projections and singleton A/B, allowing C/D multiplicities; necessary bound only, not claimed attainable."
+    }
+  },
+  "part_b_two_moduli_crt_census": {
+    "census_scope": "Pinned finite-prime census (p <= 200,000), NOT an all-primes obstruction.",
+    "template_directions": [
+      "0",
+      "inf",
+      "1",
+      "-1"
+    ],
+    "pairs": {
+      "13,17": {
+        "q1": 13,
+        "q2": 17,
+        "p_limit": 200000,
+        "primes_with_q1q2_div_ep": 88,
+        "in_template_count": 3,
+        "diagonal_template_count": 0,
+        "offdiagonal_template_count": 3,
+        "diagonal_template_primes_sample": [],
+        "offdiagonal_template_primes_sample": [
+          {
+            "p": 20333,
+            "e_p": 20332,
+            "m1": "1",
+            "m2": "inf"
+          },
+          {
+            "p": 110059,
+            "e_p": 36686,
+            "m1": "0",
+            "m2": "inf"
+          },
+          {
+            "p": 134369,
+            "e_p": 134368,
+            "m1": "inf",
+            "m2": "-1"
+          }
+        ],
+        "mass_all_sum_1_over_ep": "898482462071111506508075907312193564250634121577877960857911/156375515097243788270528799355347264031159225280352783058368000",
+        "mass_all_sum_q1q2_over_ep": "898482462071111506508075907312193564250634121577877960857911/707581516277121213893795472196141466204340385883949244608000",
+        "mass_in_template_sum_1_over_ep": "21517/256508512",
+        "mass_in_template_sum_q1q2_over_ep": "21517/1160672",
+        "mass_diagonal_sum_1_over_ep": "0",
+        "mass_diagonal_sum_q1q2_over_ep": "0",
+        "mass_offdiagonal_sum_1_over_ep": "21517/256508512",
+        "mass_offdiagonal_sum_q1q2_over_ep": "21517/1160672",
+        "distinct_slope_pairs_seen": 73,
+        "crt_offset_check_smallest_prime": {
+          "prime": 443,
+          "e_p": 442,
+          "m1": "6",
+          "m2": "12",
+          "all_realized": true,
+          "realized_count": 221,
+          "expected": 221,
+          "distinct_coset_witnesses": 221
+        }
+      },
+      "17,19": {
+        "q1": 17,
+        "q2": 19,
+        "p_limit": 200000,
+        "primes_with_q1q2_div_ep": 57,
+        "in_template_count": 2,
+        "diagonal_template_count": 1,
+        "offdiagonal_template_count": 1,
+        "diagonal_template_primes_sample": [
+          {
+            "p": 87211,
+            "e_p": 17442,
+            "m1": "inf",
+            "m2": "inf"
+          }
+        ],
+        "offdiagonal_template_primes_sample": [
+          {
+            "p": 143413,
+            "e_p": 143412,
+            "m1": "-1",
+            "m2": "1"
+          }
+        ],
+        "mass_all_sum_1_over_ep": "428179778942591571539545803483474803423078194789/85782157584249696921256181307658625616250329496800",
+        "mass_all_sum_q1q2_over_ep": "428179778942591571539545803483474803423078194789/265579435245355098827418517980367261969815261600",
+        "mass_in_template_sum_1_over_ep": "83/1290708",
+        "mass_in_template_sum_q1q2_over_ep": "83/3996",
+        "mass_diagonal_sum_1_over_ep": "1/17442",
+        "mass_diagonal_sum_q1q2_over_ep": "1/54",
+        "mass_offdiagonal_sum_1_over_ep": "1/143412",
+        "mass_offdiagonal_sum_q1q2_over_ep": "1/444",
+        "distinct_slope_pairs_seen": 53,
+        "crt_offset_check_smallest_prime": {
+          "prime": 647,
+          "e_p": 323,
+          "m1": "12",
+          "m2": "4",
+          "all_realized": true,
+          "realized_count": 323,
+          "expected": 323,
+          "distinct_coset_witnesses": 323
+        }
+      },
+      "17,23": {
+        "q1": 17,
+        "q2": 23,
+        "p_limit": 200000,
+        "primes_with_q1q2_div_ep": 44,
+        "in_template_count": 3,
+        "diagonal_template_count": 0,
+        "offdiagonal_template_count": 3,
+        "diagonal_template_primes_sample": [],
+        "offdiagonal_template_primes_sample": [
+          {
+            "p": 17987,
+            "e_p": 17986,
+            "m1": "inf",
+            "m2": "0"
+          },
+          {
+            "p": 158747,
+            "e_p": 158746,
+            "m1": "0",
+            "m2": "inf"
+          },
+          {
+            "p": 161093,
+            "e_p": 161092,
+            "m1": "-1",
+            "m2": "inf"
+          }
+        ],
+        "mass_all_sum_1_over_ep": "2937921902382698976837428977/1309930122936149576831126495520",
+        "mass_all_sum_q1q2_over_ep": "2937921902382698976837428977/3350204917995267459926154720",
+        "mass_in_template_sum_1_over_ep": "51225/752138548",
+        "mass_in_template_sum_q1q2_over_ep": "51225/1923628",
+        "mass_diagonal_sum_1_over_ep": "0",
+        "mass_diagonal_sum_q1q2_over_ep": "0",
+        "mass_offdiagonal_sum_1_over_ep": "51225/752138548",
+        "mass_offdiagonal_sum_q1q2_over_ep": "51225/1923628",
+        "distinct_slope_pairs_seen": 42,
+        "crt_offset_check_smallest_prime": {
+          "prime": 2347,
+          "e_p": 2346,
+          "m1": "4",
+          "m2": "20",
+          "all_realized": true,
+          "realized_count": 391,
+          "expected": 391,
+          "distinct_coset_witnesses": 391
+        }
+      },
+      "19,23": {
+        "q1": 19,
+        "q2": 23,
+        "p_limit": 200000,
+        "primes_with_q1q2_div_ep": 44,
+        "in_template_count": 1,
+        "diagonal_template_count": 0,
+        "offdiagonal_template_count": 1,
+        "diagonal_template_primes_sample": [],
+        "offdiagonal_template_primes_sample": [
+          {
+            "p": 133723,
+            "e_p": 133722,
+            "m1": "1",
+            "m2": "0"
+          }
+        ],
+        "mass_all_sum_1_over_ep": "878719470620521174889498143650151/725512920973131527027432440622222400",
+        "mass_all_sum_q1q2_over_ep": "878719470620521174889498143650151/1660212633805792968026161191355200",
+        "mass_in_template_sum_1_over_ep": "1/133722",
+        "mass_in_template_sum_q1q2_over_ep": "1/306",
+        "mass_diagonal_sum_1_over_ep": "0",
+        "mass_diagonal_sum_q1q2_over_ep": "0",
+        "mass_offdiagonal_sum_1_over_ep": "1/133722",
+        "mass_offdiagonal_sum_q1q2_over_ep": "1/306",
+        "distinct_slope_pairs_seen": 41,
+        "crt_offset_check_smallest_prime": {
+          "prime": 7867,
+          "e_p": 7866,
+          "m1": "17",
+          "m2": "17",
+          "all_realized": true,
+          "realized_count": 437,
+          "expected": 437,
+          "distinct_coset_witnesses": 437
+        }
+      }
+    }
+  },
+  "scope_boundaries": [
+    "Part A proves local fixed-projection lifting obstructions (29 slots for singleton A/B/C; >= 22 necessary allowing C/D multiplicities with singleton A/B, attainment not claimed).",
+    "Part B is a pinned finite-prime census (p <= 200,000) of primes with q1*q2 | e_p and exact CRT offset surjectivity verification on the smallest prime per pair; NOT an all-primes obstruction.",
+    "NOT a global proof or counterexample for Erdos #203; Issue #4 remains OPEN."
+  ]
+}

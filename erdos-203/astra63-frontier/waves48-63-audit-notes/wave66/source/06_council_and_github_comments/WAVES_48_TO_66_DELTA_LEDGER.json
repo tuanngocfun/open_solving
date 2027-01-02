@@ -1,0 +1,99 @@
+{
+  "project": "Erdos Problem #203",
+  "wave": 66,
+  "timestamp_utc": "2026-12-28T00:45:00Z",
+  "problem_status": "OPEN",
+  "council_verdict": "HOLD",
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr2_baseline_head": "38c36fe83bc414636f77de9612183aafaccb2662",
+  "issues_status": {
+    "issue_3": "OPEN",
+    "issue_4": "OPEN"
+  },
+  "issue_4_advances": {
+    "max_primes_ge_2p64_certified": "18/18",
+    "p173_row23_ecpp_steps": 23,
+    "p173_base_prime": "2270707041304381",
+    "p173_mutation_tests": "4/4",
+    "h3_baseline_unfac": 0,
+    "h3_baseline_tested": 511,
+    "h3_baseline_live": 218,
+    "non_rk1_target_count": 32,
+    "non_rk1_v2_nonzero_eliminated": 27,
+    "non_rk1_v2_nonzero_breakdown": {
+      "ELIM_W4": 1,
+      "ELIM_W8": 4,
+      "ELIM_W10": 8,
+      "ELIM_W12": 12,
+      "ELIM_W16": 1,
+      "ELIM_W18": 1,
+      "CAP_W4": 2,
+      "CAP_W5": 1,
+      "SURV_W18": 2
+    },
+    "non_rk1_v2_zero_to_w12": {
+      "MONOMIAL_ONLY": 19,
+      "SURV_NONZERO": 10,
+      "CAP": 3
+    },
+    "det_m1_unit_total": 339,
+    "det_m1_unit_and_ab_unit": 325,
+    "newly_flagged_ab_div_q_boundary": 14,
+    "newly_flagged_prev_elim_boundary": 7,
+    "live_low_rk1_total": 172,
+    "live_low_rk1_h1_zero_w4_elim": 127,
+    "live_low_rk1_h1_nonzero_w2_elim": 1
+  },
+  "issue_3_advances": {
+    "unified_replay_adversarial_tests": "20/20",
+    "unified_replay_stratified_naive_gmp": "18/18",
+    "s18_partition_total": 333333,
+    "s18_partition_breakdown": {
+      "stage_a": 329601,
+      "stage_b_cum_w63": 3363,
+      "in95_100": 187,
+      "ge100": 182
+    },
+    "s18_missing_11_shards_union_rows": 875,
+    "s18_portable_unit_tests": "590/590",
+    "s18_regen_slice_rows": 20,
+    "s18_regen_slice_math_mismatches": 0
+  },
+  "direction_1_2m_2p5m": {
+    "prior_archived_closed": 27500,
+    "wave66_new_closed_packaged": 250,
+    "wave66_free_eq_1": 186,
+    "wave66_gt1_factored": 64,
+    "wave66_hold": 0,
+    "wave66_naive_full_gmp_verified": "64/64",
+    "updated_archived_closed": 27750,
+    "total_periods": 32031,
+    "remaining_periods": 4281,
+    "percent_closed": "86.63%"
+  },
+  "direction_2_s20": {
+    "prior_closed": 326882,
+    "wave66_batch_range": "[100, 200)",
+    "wave66_new_closed_packaged": 100,
+    "wave66_open": 0,
+    "wave66_naive_full_gmp_spot_checks": "5/5",
+    "updated_closed": 326982,
+    "total_periods": 333333,
+    "remaining_breakdown": {
+      "ge100": 181,
+      "in95_100": 194,
+      "stage_b_rem": 5976
+    },
+    "remaining_total": 6351,
+    "percent_closed": "98.0947%"
+  },
+  "direction_3_symbolic": {
+    "beta21_certified": "271/271",
+    "beta21_survivors": 0,
+    "cumulative_beta_le_21": "1855/1855",
+    "v2_zero_rank_checks_new": 12236,
+    "v2_zero_rank_checks_cumulative": 43253,
+    "step4_standalone_k2_to_6": "5/5 PASS"
+  }
+}

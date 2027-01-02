@@ -1,0 +1,1 @@
+{"small_periods": 512, "backend_order_pairs": 1536, "nonpositive_wrong_type_reject": 6, "native_off_hold": 3, "cap_hold": 1, "gmpy2_version": "2.3.2", "gmpy2_native_gmp": "GMP 6.3.0"}

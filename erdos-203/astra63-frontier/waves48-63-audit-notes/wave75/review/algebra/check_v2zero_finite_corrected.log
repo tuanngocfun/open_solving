@@ -1,0 +1,11 @@
+1 [4, 11, 10, 3] 73 33 old False corrected False u3 [30, 61, 5, 1] active [1, 2]
+3 [4, 11, 8, 5] 2111 357 old False corrected False u3 [510, 1751, 1615, 1] active [1, 2]
+4 [4, 11, 7, 6] 13 2 old False corrected False u3 [8, 2, 6, 1] active [1, 2, 3]
+4 [4, 11, 7, 6] 71 61 old False corrected False u3 [35, 13, 70, 1] active [1, 2, 3]
+13 [6, 11, 9, 6] 17 9 old True corrected True u3 [3, 9, 0, 1] active [0, 1, 2, 3]
+21 [8, 11, 14, 3] 17 9 old True corrected True u3 [0, 12, 9, 1] active [0, 1, 2]
+21 [8, 11, 14, 3] 17 15 old False corrected False u3 [13, 16, 9, 1] active [0, 1, 2]
+24 [8, 11, 11, 6] 17 9 old True corrected True u3 [0, 8, 3, 1] active [0, 1, 2, 3]
+26 [8, 11, 9, 8] 19 10 old True corrected True u3 [3, 11, 0, 1] active [0, 1, 2, 3]
+39 [10, 11, 11, 8] 19 10 old True corrected True u3 [0, 8, 3, 1] active [0, 1, 2, 3]
+STATUS_COUNTS {(False, False): 5, (True, True): 5}

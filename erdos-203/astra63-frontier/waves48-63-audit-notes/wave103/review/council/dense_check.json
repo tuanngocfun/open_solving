@@ -1,0 +1,24 @@
+{
+  "direct_power_census": 2190,
+  "all_minimal_orders": true,
+  "counts": {
+    "1M": {
+      "n": 2000,
+      "pool": 1424,
+      "H": 4678,
+      "singleton_leaves": 1124
+    },
+    "5M": {
+      "n": 2000,
+      "pool": 2190,
+      "H": 5446,
+      "singleton_leaves": 1888
+    },
+    "order100": {
+      "n": 2000,
+      "pool": 24,
+      "H": 2357,
+      "singleton_leaves": 0
+    }
+  }
+}

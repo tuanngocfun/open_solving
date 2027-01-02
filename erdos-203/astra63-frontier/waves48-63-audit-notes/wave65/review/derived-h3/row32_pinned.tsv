@@ -1,0 +1,2 @@
+idx	tuple	deg	exp	nc4	used_w5	used_w6	r4_digits	cof4_digits	bad_prime_count	max_bad_prime	unfac_count	roots_tested	live_count	live_w6_surv_q_ge_11	factor_support_status
+32	(9, 11, 10, 8)	24	1	4	1	1	751	294	12	1760852006599762566813775639147537	0	10	7	0	FACTOR_COMPLETE_LIVE

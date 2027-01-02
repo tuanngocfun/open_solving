@@ -1,0 +1,14 @@
+# Independent forest receipt council (Wave 98)
+Source unchanged. Run: `python3 -B audit.py /path/to/incoming > results.json`.
+
+## Mathematics
+For the nine pinned L36 points, independent trial division of gcd(2^36−1,3^36−1)=23,350,145 obtains precisely 5,7,13,19,37,73. Direct powers and modular inverse construct the residue domains, using Python sets rather than incoming bitset implementation. Their sizes including EMPTY are 5,7,10,10,10,10. Occupancy maxima are 3,2,1,1,1,1. All 350,000 assignments were enumerated; their maximal union is 8. The only edge {5,7} reduces objective minimization to 35 pairs, with all other singleton components contributing zero. The minimum penalty is 1 and the stock witness attains this cost. An independent reconstruction of every DP cell matches the certificate. Therefore H=9, n=9, budget=0, minimum=1, union bound=8, strict exclusion holds. This is a local complete-pool proof for previously known L36, not frontier advancement.
+
+The forest inequality follows pointwise: for any point covered by k chosen prime sets, the induced subgraph of the forest on those k vertices has at most k−1 edges for positive k. Thus overlap counted by forest edges is at most duplicate multiplicity, and the exact global minimum objective provides a valid upper bound on union.
+
+## Receipt scope
+The verifier at lines 254–281 regenerates arithmetic, points and forest, then compares primes, dp_table, dp_table hash, min_cost, budget and one implication of strict_unsat. It does not enforce exact H, n, union_upper_bound, status, witness, or the other component hashes. The outer digest covers serialization, not mathematical consistency. The genuine generated L36 certificate is correct, but a verifier's PASS must not be interpreted as authenticating all advertised receipt fields. This is a schema completeness finding, not a new arithmetic counterexample.
+
+Recommended contract: strictly typed, positive integral period and canonical sorted distinct integer coordinates in range; sorted undirected distinct integer edges and complete independently regenerated prime records. Reject unknown or missing fields for this schema version. Rebuild all derived fields from those validated inputs, and compare canonical serialized receipt bytes, including n,H,budget,min_cost,union_upper_bound,strict_unsat,status and all component hashes. Either require the deterministic canonical witness or independently verify witness domain membership and exact cost as an explicitly allowed equivalent witness. Return regenerated fields as the authoritative result; do not consume caller summary. A strict exclusion is min_cost > budget, never equality; status must be UNSAT_CERTIFIED if and only if strict exclusion holds. An INCONCLUSIVE forest is not proof of satisfiability.
+
+Verdict: PASS scoped L36 mathematics; HOLD generic receipt integrity. No new exclusion and no closure of PR2 or issues3/4.

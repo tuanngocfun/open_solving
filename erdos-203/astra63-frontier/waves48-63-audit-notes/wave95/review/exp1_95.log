@@ -1,0 +1,21 @@
+oracle prime-membership comparisons 48640 period/base lists 512
+composite {'passed': False, 'code': 'E_COMPOSITE_CANDIDATE:455'}
+duplicate {'passed': False, 'code': 'E_BAD_OR_DUP_CANDIDATE'}
+bool_period {'passed': False, 'code': 'E_BAD_PERIOD'}
+bool_candidate {'passed': False, 'code': 'E_BAD_OR_DUP_CANDIDATE'}
+oversize_base {'passed': False, 'code': 'E_BASE_OUT_OF_RANGE'}
+empty_bases {'passed': False, 'code': 'E_BASES_TOO_FEW'}
+empty_candidates {'passed': False, 'code': 'E_EMPTY_CANDIDATES'}
+JSON_REJECT E_JSON_UNKNOWN_KEYS:x
+JSON_REJECT E_JSON_DUP_KEY:period_L
+JSON_REJECT E_JSON_FLOAT:1e99999
+JSON_REJECT E_JSON_CONSTANT:NaN
+JSON_REJECT E_JSON_NOT_OBJECT
+omitted_true_primes {'passed': True, 'code': 'OK', 'hits': [5], 'joint_gcd_bits': 9}
+no_period_cap_129 {'passed': True, 'code': 'OK', 'hits': [], 'joint_gcd_bits': 9}
+duplicate_bases {'passed': True, 'code': 'OK', 'hits': [5, 7, 13], 'joint_gcd_bits': 12}
+61-bit prime timeout at 2s (no explicit HOLD limit)
+CLI ['--selftest'] rc 0 out {   "actual_replay_run": true,   "all_passed": true,   "case_count": 4,   "checks": {     "composite_455_rejected": true,     "l12_exact_hits_5_7_13": true,     "resource_caps_enforced": true,     "strict_closed_json_enforced": true   },   "errors": [],   "mode": "SELFTEST",   "schema_version": "w95.exp1_bernstein_cyclotomic_gcd.v1",   "status": "PASS" }
+CLI ['--input', 'missing.json'] rc 2 out
+CLI ['--selftest', '--input', 'missing.json'] rc 2 out
+SCOPED AUDIT COMPLETE

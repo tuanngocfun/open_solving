@@ -1,0 +1,9 @@
+{
+  "SAT": 3070,
+  "UNSAT": 4000,
+  "dense_no_units": 1500,
+  "exhaustive": 522,
+  "initial_order": 48,
+  "proof_steps": 4876,
+  "seeded": 5000
+}

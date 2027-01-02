@@ -1,0 +1,14 @@
+{
+  "head": "914d2112fdab9a8c60398037a4931aeabf639b46",
+  "pins": 577,
+  "zip_sha256": "5926a7a8b259653b7f94fee7a75727c3ca6eca477570a404eaabbb4efb7d68fe",
+  "archive_members": 15,
+  "archive_payload_verified": 14,
+  "residuals": 45,
+  "prime_roots": 90,
+  "small": 79,
+  "large": 11,
+  "nodes": 100,
+  "wave81_source_verified": 14,
+  "wave81_review_verified": 111
+}

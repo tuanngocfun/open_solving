@@ -1,0 +1,101 @@
+=== 1. Council Counterexample & Universal Sharpness ===
+q= 3 COUNTEREXAMPLE: n=2 < (q-1)+t1=3, t1=1, t2=1, covers O_q=True
+q= 3 UNIVERSAL SHARPNESS: all t=1..1 attained with n=q-2+t
+q= 3 AXIS-ALIGNED SHARPNESS (non-minimal witness): all t=1..1 attained with n=q-1+t
+q= 5 COUNTEREXAMPLE: n=4 < (q-1)+t1=5, t1=1, t2=1, covers O_q=True
+q= 5 UNIVERSAL SHARPNESS: all t=1..3 attained with n=q-2+t
+q= 5 AXIS-ALIGNED SHARPNESS (non-minimal witness): all t=1..3 attained with n=q-1+t
+q= 7 COUNTEREXAMPLE: n=6 < (q-1)+t1=7, t1=1, t2=1, covers O_q=True
+q= 7 UNIVERSAL SHARPNESS: all t=1..5 attained with n=q-2+t
+q= 7 AXIS-ALIGNED SHARPNESS (non-minimal witness): all t=1..5 attained with n=q-1+t
+q=11 COUNTEREXAMPLE: n=10 < (q-1)+t1=11, t1=1, t2=1, covers O_q=True
+q=11 UNIVERSAL SHARPNESS: all t=1..9 attained with n=q-2+t
+q=11 AXIS-ALIGNED SHARPNESS (non-minimal witness): all t=1..9 attained with n=q-1+t
+
+=== 2. Exhaustive Check on O_3 (all 2^10 - 1 = 1023 subsets) ===
+Total nonempty subsets checked: 1023
+Universal bound (n < q-2+t1, 1<=t1<q-1) violations: 0
+Axis-aligned bound (n < q-1+t1, 1<=t1<q-1) violations: 0
+Covering signatures (n, t1, t2, has_axis_max) for n <= 4:
+  (2, 1, 1, False): 1
+  (2, 2, 0, True): 2
+  (3, 1, 1, True): 16
+  (3, 2, 1, False): 12
+  (3, 2, 1, True): 16
+  (3, 3, 0, False): 2
+  (4, 1, 1, True): 20
+  (4, 2, 1, False): 56
+  (4, 2, 1, True): 42
+  (4, 2, 2, False): 5
+  (4, 2, 2, True): 13
+  (4, 3, 1, False): 14
+
+=== 3. Exhaustive Check on O_5 (symmetry-reduced & exact) ===
+  n=1: checked=     28, coverings=     0
+  n=2: checked=    378, coverings=     0
+  n=3: checked=   3276, coverings=     0
+  n=4: checked=  20475, coverings=     3
+  n=5: checked=  98280, coverings=    84
+  n=6: checked= 376740, coverings=  1392
+  n=7 (fixed vert t1=3): checked=  42504, coverings(t1=3)=  2480 (0.61s)
+q=5 Universal bound violations (n <= 6): 0
+q=5 Axis-aligned bound violations (n <= 6): 0
+
+--- q=5 Boundary & Saturation Signatures (t1 < q-1=4) ---
+  sig=(4, 1, 1, False): count=    1  example=[(1, 0), (2, 0), (3, 0), (4, 0)]
+  sig=(5, 1, 1, True): count=   16  example=[(0, 1), (1, 0), (2, 0), (3, 0), (4, 0)]
+  sig=(5, 2, 1, False): count=   16  example=[(1, 0), (1, 1), (2, 0), (3, 0), (4, 0)]
+  sig=(6, 2, 1, False): count=  256  example=[(0, 1), (1, 0), (1, 1), (2, 0), (3, 0), (4, 0)]
+  sig=(6, 2, 1, True): count=   36  example=[(0, 1), (0, 2), (1, 0), (2, 0), (3, 0), (4, 0)]
+  sig=(6, 2, 2, False): count=   96  example=[(1, 0), (1, 1), (2, 0), (2, 1), (3, 0), (4, 0)]
+  sig=(6, 2, 2, True): count=  156  example=[(0, 1), (0, 2), (1, 0), (1, 1), (2, 0), (5, 1)]
+  sig=(6, 3, 1, False): count=   56  example=[(0, 1), (1, 0), (1, 1), (1, 2), (4, 0), (5, 4)]
+  sig=(6, 3, 2, False): count=   80  example=[(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (3, 1)]
+  sig=(6, 3, 3, False): count=    4  example=[(1, 0), (1, 1), (1, 4), (4, 0), (4, 1), (4, 4)]
+  sig=(7, 3, 1, True): count=  480  example=[(5, 1), (5, 2), (5, 3), (0, 1), (1, 0), (2, 0), (3, 0)]
+  sig=(7, 3, 2, True): count= 1680  example=[(5, 1), (5, 2), (5, 3), (0, 1), (0, 2), (1, 0), (1, 4)]
+  sig=(7, 3, 3, True): count=  320  example=[(5, 1), (5, 2), (5, 3), (0, 1), (0, 2), (0, 3), (1, 0)]
+
+--- q=5 Test: can n = q - 2 + t1 cover O_5 with t2 >= 2? ---
+  t1=1, n=4: coverings with t2>=2 -> []
+  t1=2, n=5: coverings with t2>=2 -> []
+  t1=3, n=6: coverings with t2>=2 -> [((6, 3, 2, False), 80), ((6, 3, 3, False), 4)]
+
+--- q=5 Test: can n = q - 1 + t1 cover O_5 with t2 >= 2? ---
+  t1=1, n=5: coverings with t2>=2 -> []
+  t1=2, n=6: coverings with t2>=2 -> [((6, 2, 2, True), 156), ((6, 2, 2, False), 96)]
+  t1=3, n=7: coverings with t2>=2 -> [((7, 3, 3, True), 320), ((7, 3, 2, True), 1680)]
+
+--- q=5 Test: Minimal axis-aligned coverings at n = q - 1 + t1 ---
+  t1=1, n=5: minimal vert-max coverings = 4, example = [(5, 1), (1, 4), (2, 3), (3, 2), (4, 1)]
+  t1=2, n=6: minimal vert-max coverings = 96, example = [(5, 1), (5, 2), (0, 1), (0, 2), (1, 0), (4, 2)]
+  t1=3, n=7: minimal vert-max coverings = 2224, example = [(5, 1), (5, 2), (5, 3), (0, 1), (0, 2), (0, 3), (1, 0)]
+
+=== 4. Targeted Exact Search on O_7 (saturation at n = q - 2 + t1, t2 >= 2) ===
+  q=7 t1=2, n=7 (WLOG slope=1, b=0 used, b=1 unused): coverings=5, t2_dist={1: 5}, t2>=2=0
+  q=7 t1=3, n=8 (WLOG slope=1, b=0 used, b=1 unused): coverings=10, t2_dist={1: 10}, t2>=2=0
+  q=7 t1=4, n=9 (WLOG slope=1, b=0 used, b=1 unused): coverings=38, t2_dist={1: 10, 2: 18, 3: 8, 4: 2}, t2>=2=28
+    EXAMPLE t2>=2: slope1_b=[0, 2, 3, 4], other=[(0, 2), (0, 3), (0, 4), (2, 4), (6, 4)]
+  q=7 t1=5, n=10 (WLOG slope=1, b=0 used, b=1 unused): coverings=600, t2_dist={1: 71, 2: 396, 3: 114, 4: 18, 5: 1}, t2>=2=529
+    EXAMPLE t2>=2: slope1_b=[0, 2, 3, 4, 5], other=[(0, 2), (0, 3), (0, 4), (0, 5), (4, 0)]
+
+=== 5. Exact Q | (L/r) Top-Digit Fiber Projection Lemma ===
+  q=3, v_3(L)=1, r=q=3 -> FAIL     | Q|(L/r)=False | preserved=False | changed_fibers=1/1 | esc_flip=1/1
+  q=3, v_3(L)=2, r=q=3 -> PASS     | Q|(L/r)=True  | preserved=True  | changed_fibers=0/3 | esc_flip=0/3
+  q=3, v_3(L)=1, r=5!=q -> PASS    | Q|(L/r)=True  | preserved=True  | changed_fibers=0/3 | esc_flip=0/3
+  Q=3^2, v_3(L)=2, r=3 -> FAIL     | Q|(L/r)=False | preserved=False | changed_fibers=3/3 | esc_flip=1/3
+  Q=3^2, v_3(L)=3, r=3 -> PASS     | Q|(L/r)=True  | preserved=True  | changed_fibers=0/9 | esc_flip=0/9
+  q=5, v_5(L)=1, r=q=5 -> FAIL     | Q|(L/r)=False | preserved=False | changed_fibers=1/1 | esc_flip=1/1
+  q=5, v_5(L)=2, r=q=5 -> PASS     | Q|(L/r)=True  | preserved=True  | changed_fibers=0/5 | esc_flip=0/5
+  q=5, v_5(L)=1, r=3!=q -> PASS    | Q|(L/r)=True  | preserved=True  | changed_fibers=0/5 | esc_flip=0/5
+  q=5, v_5(L)=1, r=7!=q -> PASS    | Q|(L/r)=True  | preserved=True  | changed_fibers=0/5 | esc_flip=0/5
+  Q=5^2, v_5(L)=2, r=5 -> FAIL     | Q|(L/r)=False | preserved=False | changed_fibers=5/5 | esc_flip=1/5
+  Q=5^2, v_5(L)=3, r=5 -> PASS     | Q|(L/r)=True  | preserved=True  | changed_fibers=0/25 | esc_flip=0/25
+  q=7, v_7(L)=1, r=q=7 -> FAIL     | Q|(L/r)=False | preserved=False | changed_fibers=1/1 | esc_flip=1/1
+  q=7, v_7(L)=2, r=q=7 -> PASS     | Q|(L/r)=True  | preserved=True  | changed_fibers=0/7 | esc_flip=0/7
+  q=7, v_7(L)=1, r=3!=q -> PASS    | Q|(L/r)=True  | preserved=True  | changed_fibers=0/7 | esc_flip=0/7
+  Q=7^2, v_7(L)=2, r=7 -> FAIL     | Q|(L/r)=False | preserved=False | changed_fibers=7/7 | esc_flip=1/7
+  Q=7^2, v_7(L)=3, r=7 -> PASS     | Q|(L/r)=True  | preserved=True  | changed_fibers=0/49 | esc_flip=0/49
+PASS: Q | (L/r) lemma holds strictly across all tested cases (iff).
+
+ALL CHECKS COMPLETED.

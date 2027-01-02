@@ -1,0 +1,506 @@
+{
+  "projection": {
+    "pairwise": {
+      "including_empty_assignments": 8191,
+      "up_single": 78,
+      "up_pair": 286,
+      "larger_k_checked": [
+        17,
+        33,
+        65
+      ]
+    },
+    "sinz": {
+      "including_empty_assignments": 8191,
+      "up_single": 78,
+      "up_pair": 286,
+      "larger_k_checked": [
+        17,
+        33,
+        65
+      ]
+    },
+    "commander4": {
+      "including_empty_assignments": 8191,
+      "up_single": 78,
+      "up_pair": 286,
+      "larger_k_checked": [
+        17,
+        33,
+        65
+      ]
+    },
+    "commander8": {
+      "including_empty_assignments": 8191,
+      "up_single": 78,
+      "up_pair": 286,
+      "larger_k_checked": [
+        17,
+        33,
+        65
+      ]
+    },
+    "block8": {
+      "including_empty_assignments": 8191,
+      "up_single": 78,
+      "up_pair": 286,
+      "larger_k_checked": [
+        17,
+        33,
+        65
+      ]
+    },
+    "binary": {
+      "including_empty_assignments": 8191,
+      "up_single": 78,
+      "up_pair": 286,
+      "larger_k_checked": [
+        17,
+        33,
+        65
+      ]
+    }
+  },
+  "sizing": {
+    "55440/144": {
+      "pairwise": {
+        "primary": 5147,
+        "aux": 0,
+        "vars": 5147,
+        "clauses": 301339,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 5147,
+        "aux": 5092,
+        "vars": 10239,
+        "clauses": 15365,
+        "fits": true
+      },
+      "commander4": {
+        "primary": 5147,
+        "aux": 1693,
+        "vars": 6840,
+        "clauses": 16912,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 5147,
+        "aux": 751,
+        "vars": 5898,
+        "clauses": 25691,
+        "fits": true
+      },
+      "block8": {
+        "primary": 5147,
+        "aux": 1272,
+        "vars": 6419,
+        "clauses": 24743,
+        "fits": true
+      },
+      "binary": {
+        "primary": 5147,
+        "aux": 371,
+        "vars": 5518,
+        "clauses": 38373,
+        "fits": true
+      }
+    },
+    "55440/400": {
+      "pairwise": {
+        "primary": 11129,
+        "aux": 0,
+        "vars": 11129,
+        "clauses": 1658467,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 11129,
+        "aux": 11074,
+        "vars": 22203,
+        "clauses": 33567,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 11129,
+        "aux": 3708,
+        "vars": 14837,
+        "clauses": 37111,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 11129,
+        "aux": 1588,
+        "vars": 12717,
+        "clauses": 56575,
+        "fits": true
+      },
+      "block8": {
+        "primary": 11129,
+        "aux": 2766,
+        "vars": 13895,
+        "clauses": 54193,
+        "fits": true
+      },
+      "binary": {
+        "primary": 11129,
+        "aux": 409,
+        "vars": 11538,
+        "clauses": 96092,
+        "fits": true
+      }
+    },
+    "55440/500": {
+      "pairwise": {
+        "primary": 13020,
+        "aux": 0,
+        "vars": 13020,
+        "clauses": 2367025,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 13020,
+        "aux": 12965,
+        "vars": 25985,
+        "clauses": 39340,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 13020,
+        "aux": 4339,
+        "vars": 17359,
+        "clauses": 43515,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 13020,
+        "aux": 1853,
+        "vars": 14873,
+        "clauses": 66417,
+        "fits": true
+      },
+      "block8": {
+        "primary": 13020,
+        "aux": 3234,
+        "vars": 16254,
+        "clauses": 63517,
+        "fits": true
+      },
+      "binary": {
+        "primary": 13020,
+        "aux": 412,
+        "vars": 13432,
+        "clauses": 113851,
+        "fits": true
+      }
+    },
+    "55440/600": {
+      "pairwise": {
+        "primary": 14710,
+        "aux": 0,
+        "vars": 14710,
+        "clauses": 3126345,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 14710,
+        "aux": 14655,
+        "vars": 29365,
+        "clauses": 44510,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 14710,
+        "aux": 4897,
+        "vars": 19607,
+        "clauses": 49244,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 14710,
+        "aux": 2104,
+        "vars": 16814,
+        "clauses": 75268,
+        "fits": true
+      },
+      "block8": {
+        "primary": 14710,
+        "aux": 3661,
+        "vars": 18371,
+        "clauses": 71840,
+        "fits": true
+      },
+      "binary": {
+        "primary": 14710,
+        "aux": 422,
+        "vars": 15132,
+        "clauses": 134359,
+        "fits": true
+      }
+    },
+    "55440/800": {
+      "pairwise": {
+        "primary": 17777,
+        "aux": 0,
+        "vars": 17777,
+        "clauses": 4845060,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 17777,
+        "aux": 17722,
+        "vars": 35499,
+        "clauses": 53911,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 17777,
+        "aux": 5913,
+        "vars": 23690,
+        "clauses": 59656,
+        "fits": false
+      },
+      "commander8": {
+        "primary": 17777,
+        "aux": 2556,
+        "vars": 20333,
+        "clauses": 91238,
+        "fits": false
+      },
+      "block8": {
+        "primary": 17777,
+        "aux": 4428,
+        "vars": 22205,
+        "clauses": 87013,
+        "fits": false
+      },
+      "binary": {
+        "primary": 17777,
+        "aux": 431,
+        "vars": 18208,
+        "clauses": 168672,
+        "fits": true
+      }
+    },
+    "65520/145": {
+      "pairwise": {
+        "primary": 5254,
+        "aux": 0,
+        "vars": 5254,
+        "clauses": 303377,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 5254,
+        "aux": 5198,
+        "vars": 10452,
+        "clauses": 15683,
+        "fits": true
+      },
+      "commander4": {
+        "primary": 5254,
+        "aux": 1735,
+        "vars": 6989,
+        "clauses": 17274,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 5254,
+        "aux": 761,
+        "vars": 6015,
+        "clauses": 26272,
+        "fits": true
+      },
+      "block8": {
+        "primary": 5254,
+        "aux": 1288,
+        "vars": 6542,
+        "clauses": 25327,
+        "fits": true
+      },
+      "binary": {
+        "primary": 5254,
+        "aux": 377,
+        "vars": 5631,
+        "clauses": 38662,
+        "fits": true
+      }
+    },
+    "65520/400": {
+      "pairwise": {
+        "primary": 11016,
+        "aux": 0,
+        "vars": 11016,
+        "clauses": 1597910,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 11016,
+        "aux": 10960,
+        "vars": 21976,
+        "clauses": 33224,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 11016,
+        "aux": 3666,
+        "vars": 14682,
+        "clauses": 36729,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 11016,
+        "aux": 1578,
+        "vars": 12594,
+        "clauses": 55977,
+        "fits": true
+      },
+      "block8": {
+        "primary": 11016,
+        "aux": 2738,
+        "vars": 13754,
+        "clauses": 53619,
+        "fits": true
+      },
+      "binary": {
+        "primary": 11016,
+        "aux": 417,
+        "vars": 11433,
+        "clauses": 94711,
+        "fits": true
+      }
+    },
+    "65520/500": {
+      "pairwise": {
+        "primary": 12824,
+        "aux": 0,
+        "vars": 12824,
+        "clauses": 2271194,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 12824,
+        "aux": 12768,
+        "vars": 25592,
+        "clauses": 38748,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 12824,
+        "aux": 4267,
+        "vars": 17091,
+        "clauses": 42861,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 12824,
+        "aux": 1822,
+        "vars": 14646,
+        "clauses": 65405,
+        "fits": true
+      },
+      "block8": {
+        "primary": 12824,
+        "aux": 3183,
+        "vars": 16007,
+        "clauses": 62565,
+        "fits": true
+      },
+      "binary": {
+        "primary": 12824,
+        "aux": 420,
+        "vars": 13244,
+        "clauses": 111579,
+        "fits": true
+      }
+    },
+    "65520/600": {
+      "pairwise": {
+        "primary": 14416,
+        "aux": 0,
+        "vars": 14416,
+        "clauses": 2990608,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 14416,
+        "aux": 14360,
+        "vars": 28776,
+        "clauses": 43624,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 14416,
+        "aux": 4800,
+        "vars": 19216,
+        "clauses": 48257,
+        "fits": true
+      },
+      "commander8": {
+        "primary": 14416,
+        "aux": 2062,
+        "vars": 16478,
+        "clauses": 73731,
+        "fits": true
+      },
+      "block8": {
+        "primary": 14416,
+        "aux": 3585,
+        "vars": 18001,
+        "clauses": 70421,
+        "fits": true
+      },
+      "binary": {
+        "primary": 14416,
+        "aux": 429,
+        "vars": 14845,
+        "clauses": 130623,
+        "fits": true
+      }
+    },
+    "65520/800": {
+      "pairwise": {
+        "primary": 17336,
+        "aux": 0,
+        "vars": 17336,
+        "clauses": 4630726,
+        "fits": false
+      },
+      "sinz": {
+        "primary": 17336,
+        "aux": 17280,
+        "vars": 34616,
+        "clauses": 52584,
+        "fits": false
+      },
+      "commander4": {
+        "primary": 17336,
+        "aux": 5769,
+        "vars": 23105,
+        "clauses": 58179,
+        "fits": false
+      },
+      "commander8": {
+        "primary": 17336,
+        "aux": 2488,
+        "vars": 19824,
+        "clauses": 88935,
+        "fits": true
+      },
+      "block8": {
+        "primary": 17336,
+        "aux": 4313,
+        "vars": 21649,
+        "clauses": 84862,
+        "fits": false
+      },
+      "binary": {
+        "primary": 17336,
+        "aux": 438,
+        "vars": 17774,
+        "clauses": 163443,
+        "fits": true
+      }
+    }
+  }
+}

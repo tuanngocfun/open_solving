@@ -1,0 +1,107 @@
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:31:70: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e - h ≥ 1
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a + b - c ≥ 0
+where
+ a := ↑(hitCount rest f)
+ b := ↑(hitCount rest g)
+ c := ↑(hitCount rest fun x => f x || g x)
+ d := ↑(List.filter (fun x => f x || g x) rest).length
+ e := ↑(List.filter f rest).length
+ h := ↑(List.filter g rest).length
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:31:70: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e - h ≥ 1
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a + b - c ≥ 0
+where
+ a := ↑(hitCount rest f)
+ b := ↑(hitCount rest g)
+ c := ↑(hitCount rest fun x => f x || g x)
+ d := ↑(List.filter (fun x => f x || g x) rest).length
+ e := ↑(List.filter f rest).length
+ h := ↑(List.filter g rest).length
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:31:70: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e - h ≥ 1
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a + b - c ≥ 0
+where
+ a := ↑(hitCount rest f)
+ b := ↑(hitCount rest g)
+ c := ↑(hitCount rest fun x => f x || g x)
+ d := ↑(List.filter (fun x => f x || g x) rest).length
+ e := ↑(List.filter f rest).length
+ h := ↑(List.filter g rest).length
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:31:70: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e - h ≥ 2
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a + b - c ≥ 0
+where
+ a := ↑(hitCount rest f)
+ b := ↑(hitCount rest g)
+ c := ↑(hitCount rest fun x => f x || g x)
+ d := ↑(List.filter (fun x => f x || g x) rest).length
+ e := ↑(List.filter f rest).length
+ h := ↑(List.filter g rest).length
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:43:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d + e ≤ -1
+  b ≥ 0
+  b + c - d ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑(sumHits xs rest)
+ b := ↑(hitCount xs (anyHit rest))
+ c := ↑(hitCount xs f)
+ d := ↑(hitCount xs fun x => f x || anyHit rest x)
+ e := ↑(List.map (hitCount xs) rest).sum
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:55:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑(hitCount rest f)
+ b := ↑rest.length
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:72:30: error: application type mismatch
+  ih h.right
+argument
+  h.right
+has type
+  ∀ (x_1 : α → Bool), x_1 ∈ rest → x_1 x = false : Prop
+but is expected to have type
+  anyHit rest x = false : Prop
+/tmp/w106/input/track8_lean4/W106CRTAndH3Extensions.lean:102:51: error: unsolved goals
+α : Type u_1
+xs : List α
+b : DensityBound α
+hdvd : b.den ∣ xs.length
+hbound : hitCount xs b.pred * b.den ≤ xs.length * b.num
+⊢ b.den * (xs.length / b.den) * b.num = b.den * (b.den * (xs.length / b.den) / b.den) * b.num

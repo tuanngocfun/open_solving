@@ -1,0 +1,214 @@
+{
+  "abstract_width64": {
+    "all_four_witness_tail_orders_zero_capacity": true,
+    "bound_k_min": 1412,
+    "choices": 8192,
+    "debit": "18181/2798250",
+    "deficit_at_1411": "16741/16789500",
+    "is_exact_abstract_optimum": true,
+    "maximizing_low": [
+      2,
+      42,
+      60,
+      72,
+      78,
+      82,
+      100,
+      104
+    ],
+    "model": "abstract_low_capped_unrestricted_tail_w64",
+    "offset": "8855759/16789500",
+    "witness_cofactor_ok": true,
+    "witness_cofactor_rows": [
+      {
+        "count": 2,
+        "p": 2,
+        "power": 8
+      },
+      {
+        "count": 7,
+        "p": 3,
+        "power": 9
+      },
+      {
+        "count": 5,
+        "p": 5,
+        "power": 125
+      },
+      {
+        "count": 7,
+        "p": 7,
+        "power": 7
+      },
+      {
+        "count": 13,
+        "p": 13,
+        "power": 13
+      },
+      {
+        "count": 1383,
+        "p": 41,
+        "power": 41
+      }
+    ],
+    "witness_low_caps_ok": true,
+    "witness_mass": "8063663/671580",
+    "witness_surplus": "4703/671580",
+    "witness_tail_orders_genuine_capacity": {
+      "123": {
+        "cap": 0,
+        "prim_gt1": 0
+      },
+      "125": {
+        "cap": 0,
+        "prim_gt1": 0
+      },
+      "126": {
+        "cap": 0,
+        "prim_gt1": 0
+      },
+      "130": {
+        "cap": 0,
+        "prim_gt1": 0
+      }
+    },
+    "witness_total_slots": 1412
+  },
+  "checks": {
+    "abstract_w64_1412_lb_verified": true,
+    "abstract_w64_1412_witness_verified": true,
+    "ast_0_0_0": true,
+    "capacity_table_6144_ok": true,
+    "eol_0_crlf_0_cr": true,
+    "genuine_capacity_w64_bounds_verified": true,
+    "width128_2135_verified": true,
+    "witness_tail_orders_all_zero_capacity": true
+  },
+  "elapsed_ms": 113081,
+  "errors": [],
+  "genuine_capacity_width64": {
+    "model": "genuine_capacity_q13_w64_progression",
+    "reference_w1024_exact_per_order_caps": {
+      "k_min": 12096,
+      "low_slot_count": 148,
+      "nonzero_cap_sum_123_1082": 135,
+      "tail_floor": 1083,
+      "tail_slots_needed": 11948
+    },
+    "step_a_eliminate_4_witness_tail_orders": {
+      "base_cut": 123,
+      "choices": 8192,
+      "debit": "7196257/783699840",
+      "deficit_at_k_minus_1": "4037393/783699840",
+      "effective_tail_floor": 124,
+      "forbidden_tail_orders": [
+        123,
+        125,
+        126,
+        130
+      ],
+      "gain_over_abstract_1412": 12,
+      "k_min": 1424,
+      "margin_at_k": "-2282767/783699840",
+      "maximizing_low": [
+        2,
+        42,
+        60,
+        72,
+        77,
+        108
+      ],
+      "offset": "406773007/783699840"
+    },
+    "step_b_eliminate_all_zero_cap_123_130": {
+      "base_cut": 123,
+      "choices": 8192,
+      "debit": "260674/30577365",
+      "deficit_at_k_minus_1": "439289/89693604",
+      "effective_tail_floor": 131,
+      "forbidden_tail_orders": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "gain_over_abstract_1412": 91,
+      "k_min": 1503,
+      "margin_at_k": "-245395/89693604",
+      "maximizing_low": [
+        2,
+        42,
+        60,
+        72,
+        77,
+        78,
+        104,
+        108
+      ],
+      "offset": "47488591/89693604"
+    },
+    "strictly_improves_above_1412": true
+  },
+  "lint_counts": {
+    "asserts": 0,
+    "bare_cr": 0,
+    "crlf": 0,
+    "divs": 0,
+    "floats": 0
+  },
+  "repo": "CHECKOUT",
+  "status": "PASS",
+  "track": "W82-T04",
+  "width128": {
+    "cofactor_k_min": 2135,
+    "cut": 187,
+    "deficit_at_2134": "151474633/41029688700",
+    "elapsed_ms": 15776,
+    "gain_over_trivial": 3,
+    "low_caps": [
+      2,
+      42,
+      47,
+      60,
+      72,
+      77,
+      78,
+      82,
+      100,
+      102,
+      104,
+      108,
+      114,
+      131,
+      132,
+      148,
+      155,
+      164
+    ],
+    "margin_at_2135": "-67935467/41029688700",
+    "maximizing_low": [
+      2,
+      42,
+      47,
+      60,
+      72,
+      77,
+      78,
+      100,
+      102,
+      104,
+      108,
+      114,
+      132
+    ],
+    "non_pruned_evaluated": 1025,
+    "offset": "23983636367/41029688700",
+    "total_cases": 262144,
+    "trivial_k_min": 2132,
+    "trivial_tail_slots": 2114
+  }
+}

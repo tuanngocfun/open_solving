@@ -1,0 +1,45 @@
+{
+  "passed": 8,
+  "cases": [
+    {
+      "case": "drop_factor",
+      "status": "REJECTED",
+      "reason": "product mismatch"
+    },
+    {
+      "case": "drop_record",
+      "status": "REJECTED",
+      "reason": "records incomplete"
+    },
+    {
+      "case": "duplicate_factor",
+      "status": "REJECTED",
+      "reason": "duplicate factor"
+    },
+    {
+      "case": "wrong_order",
+      "status": "REJECTED",
+      "reason": "joint-order mismatch"
+    },
+    {
+      "case": "drop_prime",
+      "status": "REJECTED",
+      "reason": "joint-order mismatch"
+    },
+    {
+      "case": "wrong_threshold",
+      "status": "REJECTED",
+      "reason": "threshold mismatch"
+    },
+    {
+      "case": "false_summary",
+      "status": "REJECTED",
+      "reason": "summary external count mismatch"
+    },
+    {
+      "case": "bool_factor",
+      "status": "REJECTED",
+      "reason": "factor encoding"
+    }
+  ]
+}

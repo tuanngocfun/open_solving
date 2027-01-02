@@ -1,0 +1,11 @@
+# Council gate v3 — bounded mathematical PASS; not general release
+
+The specialist's reported count of 680 is exact: (4+4+8+8+16) center-subset choices times 17 grid sizes. Eight-case sampling gives 85 native comparisons. Receipt includes 120 direct integer GCD cases and 496 strict finite toy bounds. CLI receipt has 27 entries; independently counted 2 accepts and 7 rejections per Python, C++, and dual mode (6/21 total), not 27 distinct test shapes. In addition I independently compared 234 new set-based exact fan calculations for n=2..19 and pools {5,11}, {7,17}, {5,7,19}; all matched the Python engine. See gate_independent.py/json.
+
+The new Python engine actually reconstructs residue fibres from primes, centers, n; ignores caller-supplied weight arrays. It includes empty center choices, computes exact max and uses noncenter per-prime maximum remainder, a valid upper bound even if those maxima are not simultaneously achievable. H minus B is merely an arithmetic identity, not independent proof. Exact GCD/primality and metadata validation in full-file entrypoint are essential; a successful standalone fan toy does not certify a complete real prime pool. No uncovered integer is asserted prime.
+
+C++ fast recurrence has unsigned 64-bit multiplication before modular reduction for 2 and 3; unrestricted large machine-word primes need widened multiply/mod or GMP. Existing small and prior Wave 102 pools are far below this range; no evidence that this caveat affects them. Counts/indexing use bounded native integers. G=1 is unsupported by the required nonempty factors contract, hence rejected rather than a false mathematical PASS. Keep such boundaries explicit.
+
+The supplied master positive fixture is only 3 previously ratified Wave 102 rows; compilation and smoke PASS do not themselves attest all 32. The root's separate full-32 replay is an additional independent receipt, not part of the stock master. The gate assumes trusted local executable and reports single-input mathematics, not historical cohort provenance or arbitrary prime extensions. Recommend scoped bounded gate acceptance, HOLD PR2, keep #3/#4 open.
+
+Council reran the existing 680/85/120 tester with -B (byte-identical check_BO result), and the 27 CLI control script (which itself launches -BO) again with byte-identical CLI receipt.

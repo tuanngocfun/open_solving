@@ -1,0 +1,144 @@
+{
+  "wave": 82,
+  "track": "T07",
+  "status": "PASS",
+  "skipped": [],
+  "errors": [],
+  "elapsed_ms": 43235,
+  "hygiene": {
+    "floats": 0,
+    "asserts": 0,
+    "divs": 0,
+    "crlf": 0,
+    "bare_cr": 0
+  },
+  "script_sha256": "baf220d67a401cb718508ca7340e28de41396be66fb76c84a0b7d4ef666152d8",
+  "public_target_list_census": {
+    "in95_100_counts_by_shard": {
+      "S17": 191,
+      "S18": 187,
+      "S19": 191
+    },
+    "ge100_counts_by_shard": {
+      "S17": 183,
+      "S18": 182,
+      "S19": 192
+    },
+    "total_in95_100_ids": 569,
+    "total_ge100_ids": 557,
+    "total_distinct_public_ids": 1126,
+    "pairwise_intersections_checked": 15
+  },
+  "s19_exact_closure": {
+    "periods_closed": 85,
+    "periods_total": 85,
+    "public_gap_range": [
+      10668000,
+      10813680
+    ],
+    "w64_public_count": 191,
+    "w62_public_count": 106,
+    "known_prime_occurrences": 6045,
+    "residual_prime_occurrences": 36,
+    "prime_occurrences": 6081,
+    "distinct_primes": 2633,
+    "sum_of_exponents": 6328,
+    "max_valuation": 6,
+    "worst_period": 10713780,
+    "worst_qtot": "194447/194796",
+    "worst_margin": "349/194796",
+    "council_gmp_exact_match_count": 85,
+    "w81_independent_s19_cross_checked": true
+  },
+  "ge100_census": {
+    "total_targets": 557,
+    "known_mass_ge1": 557,
+    "prime_cutoff": 22000000,
+    "prime_occurrences": 49240,
+    "distinct_joint_orders": 10157,
+    "census_sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+    "shards": {
+      "s17_ge100": {
+        "total": 183,
+        "known_mass_ge1": 183,
+        "known_occurrences": 16047,
+        "min": {
+          "L": 10057320,
+          "charge": "47893/47892"
+        },
+        "max": {
+          "L": 10090080,
+          "charge": "322417/252252"
+        }
+      },
+      "s18_ge100": {
+        "total": 182,
+        "known_mass_ge1": 182,
+        "known_occurrences": 16039,
+        "min": {
+          "L": 10515600,
+          "charge": "5258677/5257800"
+        },
+        "max": {
+          "L": 10533600,
+          "charge": "4420793/3511200"
+        }
+      },
+      "s19_ge100": {
+        "total": 192,
+        "known_mass_ge1": 192,
+        "known_occurrences": 17154,
+        "min": {
+          "L": 10932480,
+          "charge": "2733779/2733120"
+        },
+        "max": {
+          "L": 10810800,
+          "charge": "14341843/10810800"
+        }
+      }
+    }
+  },
+  "governance": {
+    "repo_head": "914d2112fdab9a8c60398037a4931aeabf639b46",
+    "default_branch": "erdos-203-binomial-hybrids",
+    "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+    "default_branch_verification_mode": "pinned_docs_only_shallow_clone",
+    "pr_2_status": "HOLD",
+    "issue_3_status": "OPEN",
+    "issue_4_status": "OPEN",
+    "erdos_203_status": "OPEN",
+    "private_w62_688_accessed": false,
+    "no_private_queue_published": true,
+    "tracked_git_files_scanned": 3560,
+    "private_queue_files_in_git_tree": 0,
+    "private_queue_hits": []
+  },
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr_2_status": "HOLD",
+  "issue_3_status": "OPEN",
+  "issue_4_status": "OPEN",
+  "erdos_203_status": "OPEN",
+  "private_w62_688_accessed": false,
+  "no_private_queue_published": true,
+  "checks": {
+    "ast_0_0_0": true,
+    "line_endings_lf_only": true,
+    "repo_head_verified": true,
+    "default_branch_head_pinned_verified": true,
+    "governance_statuses_verified": true,
+    "zero_private_queue_files_in_git_tree": true,
+    "private_w62_688_not_accessed": true,
+    "no_private_queue_published": true,
+    "public_target_list_census_1126_and_557_verified": true,
+    "pairwise_disjoint_15_pairs_verified": true,
+    "s19_85_of_85_exact_closure_verified": true,
+    "s19_2633_distinct_primes_and_orders_verified": true,
+    "s19_6081_occurrences_6328_exponents_max_val_6": true,
+    "s19_worst_194447_194796_verified": true,
+    "s19_w80_gmp_85_exact_match_cross_checked": true,
+    "ge100_557_of_557_mass_ge1_verified": true,
+    "ge100_49240_occurrences_10157_joint_orders_verified": true,
+    "ge100_census_sha256_matched_w81": true
+  }
+}

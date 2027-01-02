@@ -1,0 +1,22 @@
+{
+  "raw_counts": [
+    191,
+    106
+  ],
+  "unique_counts": [
+    191,
+    106
+  ],
+  "w62_not_w64": [],
+  "gap_count": 85,
+  "gap_min": 10668000,
+  "gap_max": 10813680,
+  "first25_end": 10713600,
+  "additional_sample_periods": [
+    10713780,
+    10714320,
+    10716300,
+    10721700,
+    10722240
+  ]
+}

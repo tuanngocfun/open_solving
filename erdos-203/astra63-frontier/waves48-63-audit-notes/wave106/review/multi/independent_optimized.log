@@ -1,0 +1,6 @@
+complete exact GCD strip verified 326
+{"cap": 1359, "pivots": [23], "pivot_orders": [11], "strict_peel_steps": 73, "residual": 108, "states": 5005, "bound": "1102520570029/1142762100480"}
+{"cap": 1360, "pivots": [23], "pivot_orders": [11], "strict_peel_steps": 72, "residual": 125, "states": 5005, "bound": "19451372481469/19426955708160"}
+{"cap": 1360, "pivots": [23, 239], "pivot_orders": [11, 119], "strict_peel_steps": 72, "residual": 125, "states": 5005, "bound": "48488057004557/48567389270400"}
+{"cap": 1427, "pivots": [23, 239], "pivot_orders": [11, 119], "strict_peel_steps": 73, "residual": 128, "states": 5005, "bound": "424845110725879/424964656116000"}
+{"cap": 1428, "pivots": [23, 239], "pivot_orders": [11, 119], "strict_peel_steps": 73, "residual": 131, "states": 5005, "bound": "425395209274879/424964656116000"}

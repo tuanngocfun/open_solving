@@ -1,0 +1,434 @@
+{
+  "track": "W82-T02",
+  "status": "PASS",
+  "runtime_ms": 12417,
+  "checks": {
+    "repo_wave81_bridge_json_present": true,
+    "cardinalities_8_11_13_4": true,
+    "max_diameter_eq_16": true,
+    "all_sets_centered_sum_zero": true,
+    "cover_88_of_88_exact_counts": true,
+    "v2_sum_squares_A_eq_60": true,
+    "m2_minors_exact_gcd": true,
+    "prime_powers_q_ge_17_r_1_2_3_ok": true,
+    "wave81_four_pair_rectangle_verified": true,
+    "all_22_forcing_rectangles_units_ge_17": true,
+    "q2_singleton_inconsistent_and_c_only_rank_29": true,
+    "c_only_3d_kernel_is_exact_affine_space": true,
+    "unique_min_hitting_set_is_all_4_D_labels": true,
+    "drop_any_1_2_3_output_labels_inconsistent_q17": true,
+    "forced_D_multiplicity_3_5_5_3_total_16": true,
+    "D_strictly_odd_and_all_diff_only_odd_sum": true,
+    "zero_free_shifts_exist_for_all_rep_primes": true,
+    "crt_two_prime_pairs_verified": true
+  },
+  "integer_cover": {
+    "A": [
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "B": [
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "C": [
+      -8,
+      -6,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "D": [
+      -3,
+      -1,
+      1,
+      3
+    ],
+    "cardinalities": [
+      8,
+      11,
+      13,
+      4
+    ],
+    "diameters": [
+      8,
+      10,
+      16,
+      6
+    ],
+    "power_sums_p2": [
+      60,
+      110,
+      260,
+      20
+    ],
+    "power_sums_p4": [
+      708,
+      1958,
+      11492,
+      164
+    ],
+    "pair_counts": {
+      "total": 88,
+      "sum_only": 60,
+      "diff_only": 16,
+      "both": 12,
+      "uncovered": 0
+    },
+    "M2_matrix": [
+      [
+        0,
+        -156,
+        -77,
+        143
+      ],
+      [
+        286,
+        -208,
+        -11,
+        -143
+      ],
+      [
+        286,
+        0,
+        99,
+        -429
+      ]
+    ],
+    "M2_minors": [
+      327184,
+      -4253392,
+      -1799512,
+      981552
+    ],
+    "M2_gcd": 163592,
+    "M2_gcd_factors": {
+      "2": 3,
+      "11": 2,
+      "13": 2
+    },
+    "prime_powers_verified": 60
+  },
+  "forcing_rectangles": {
+    "total_count": 22,
+    "all_D_diag": true,
+    "distinct_b_diffs": [
+      1,
+      5,
+      6,
+      7,
+      8
+    ],
+    "unit_b_diff_1_count": 8,
+    "wave81_canonical_rhs": -1,
+    "unique_min_hitting_set_size": 4,
+    "unique_min_hitting_set": [
+      [
+        "D",
+        -3
+      ],
+      [
+        "D",
+        -1
+      ],
+      [
+        "D",
+        1
+      ],
+      [
+        "D",
+        3
+      ]
+    ]
+  },
+  "q2_nonsingleton_lifting": {
+    "rep_primes": [
+      17,
+      19,
+      23,
+      29
+    ],
+    "by_prime": {
+      "17": {
+        "base_76_rows_rank": 33,
+        "base_76_rows_consistent_t_eq_1": false,
+        "c_only_60_rows_rank": 29,
+        "c_only_60_rows_consistent_t_eq_1": true,
+        "c_only_kernel_dim_abc": 3
+      },
+      "19": {
+        "base_76_rows_rank": 33,
+        "base_76_rows_consistent_t_eq_1": false,
+        "c_only_60_rows_rank": 29,
+        "c_only_60_rows_consistent_t_eq_1": true,
+        "c_only_kernel_dim_abc": 3
+      },
+      "23": {
+        "base_76_rows_rank": 33,
+        "base_76_rows_consistent_t_eq_1": false,
+        "c_only_60_rows_rank": 29,
+        "c_only_60_rows_consistent_t_eq_1": true,
+        "c_only_kernel_dim_abc": 3
+      },
+      "29": {
+        "base_76_rows_rank": 33,
+        "base_76_rows_consistent_t_eq_1": false,
+        "c_only_60_rows_rank": 29,
+        "c_only_60_rows_consistent_t_eq_1": true,
+        "c_only_kernel_dim_abc": 3
+      }
+    },
+    "c_only_3d_affine_kernel_verified": true,
+    "drop_1_2_3_output_labels_consistent_q17": 0,
+    "forced_D_b_sets_under_singleton_ABC": {
+      "-3": [
+        -1,
+        4,
+        5
+      ],
+      "-1": [
+        -3,
+        -2,
+        3,
+        4,
+        5
+      ],
+      "1": [
+        -5,
+        -4,
+        -3,
+        2,
+        3
+      ],
+      "3": [
+        -5,
+        -4,
+        1
+      ]
+    },
+    "forced_D_multiplicities_under_singleton_ABC": {
+      "-3": 3,
+      "-1": 5,
+      "1": 5,
+      "3": 3
+    },
+    "forced_D_total_lifts": 16,
+    "forced_D_extra_slots_min": 12,
+    "total_output_slots_with_singleton_ABC_and_nonzero_t": 29
+  },
+  "arithmetic_crt_constraints": {
+    "mod2_distributions": {
+      "A": [
+        4,
+        4
+      ],
+      "B": [
+        5,
+        6
+      ],
+      "C": [
+        9,
+        4
+      ],
+      "D": [
+        0,
+        4
+      ]
+    },
+    "mod3_distributions": {
+      "A": [
+        2,
+        3,
+        3
+      ],
+      "B": [
+        3,
+        4,
+        4
+      ],
+      "C": [
+        5,
+        4,
+        4
+      ],
+      "D": [
+        2,
+        1,
+        1
+      ]
+    },
+    "sum_only_by_sum_parity": {
+      "even": 44,
+      "odd": 16
+    },
+    "diff_only_by_sum_parity": {
+      "even": 0,
+      "odd": 16
+    },
+    "zero_free_shifts_mod_q": {
+      "17": 6,
+      "19": 16,
+      "23": 48,
+      "29": 144
+    },
+    "crt_two_prime_pairs": [
+      {
+        "q1": 17,
+        "q2": 19,
+        "modulus": 323,
+        "diagonal_cardinalities": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "diagonal_cover_valid": true,
+        "product_cardinalities": [
+          64,
+          121,
+          169,
+          16
+        ],
+        "product_output_slots": 185,
+        "product_pairs": 7744,
+        "slope_m_minus_1_plus_q1_obstructed": true
+      },
+      {
+        "q1": 17,
+        "q2": 23,
+        "modulus": 391,
+        "diagonal_cardinalities": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "diagonal_cover_valid": true,
+        "product_cardinalities": [
+          64,
+          121,
+          169,
+          16
+        ],
+        "product_output_slots": 185,
+        "product_pairs": 7744,
+        "slope_m_minus_1_plus_q1_obstructed": true
+      },
+      {
+        "q1": 17,
+        "q2": 29,
+        "modulus": 493,
+        "diagonal_cardinalities": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "diagonal_cover_valid": true,
+        "product_cardinalities": [
+          64,
+          121,
+          169,
+          16
+        ],
+        "product_output_slots": 185,
+        "product_pairs": 7744,
+        "slope_m_minus_1_plus_q1_obstructed": true
+      },
+      {
+        "q1": 19,
+        "q2": 23,
+        "modulus": 437,
+        "diagonal_cardinalities": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "diagonal_cover_valid": true,
+        "product_cardinalities": [
+          64,
+          121,
+          169,
+          16
+        ],
+        "product_output_slots": 185,
+        "product_pairs": 7744,
+        "slope_m_minus_1_plus_q1_obstructed": true
+      },
+      {
+        "q1": 19,
+        "q2": 29,
+        "modulus": 551,
+        "diagonal_cardinalities": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "diagonal_cover_valid": true,
+        "product_cardinalities": [
+          64,
+          121,
+          169,
+          16
+        ],
+        "product_output_slots": 185,
+        "product_pairs": 7744,
+        "slope_m_minus_1_plus_q1_obstructed": true
+      },
+      {
+        "q1": 23,
+        "q2": 29,
+        "modulus": 667,
+        "diagonal_cardinalities": [
+          8,
+          11,
+          13,
+          4
+        ],
+        "diagonal_cover_valid": true,
+        "product_cardinalities": [
+          64,
+          121,
+          169,
+          16
+        ],
+        "product_output_slots": 185,
+        "product_pairs": 7744,
+        "slope_m_minus_1_plus_q1_obstructed": true
+      }
+    ],
+    "capacity_summary": {
+      "diagonal_disjoint_labels_min": 36,
+      "diagonal_output_slots": 17,
+      "independent_crt_product_output_slots": 185,
+      "independent_crt_product_pairs": 7744
+    }
+  },
+  "scope_statement": "NOT a global Erdos #203 counterexample. Higher local moments alone cannot eliminate the (8,11,13,4), m=-1 integer cover because it is a genuine local set cover with v_2=60!=0 and rank-3 M_2 at every proper prime q>=17.",
+  "script_sha256": "5ae66bcccbda5091b90ee87fe3e509ff2610bd5945349cbfd8a0eb04e3a7dd48"
+}

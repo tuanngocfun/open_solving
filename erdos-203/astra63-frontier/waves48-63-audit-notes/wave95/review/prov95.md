@@ -1,0 +1,22 @@
+# W95 independent Issue #3 provenance audit
+
+**HOLD Issue #3.** The W95 metadata registry materially fixes W94's three semantic digest mismappings, but the verifier no longer verifies the artifact bytes it describes. Do not equate metadata matching with a proven historical record or an authenticated cohort.
+
+## Registry repair: executed
+The 15 typed records correctly associate W90 with the 45 additions (digest d82d4a02...), W91 with 22 additions (12fd7e00...), the modern 49,240-row 22M census with fb4a38d4..., and the unavailable historical 748 with null digest. Independently reconstructed exact roles from checked-in selected S17/S18/S19 shards (183+182+192), W89/W90/W91 source ledgers and W92 directions, verified disjoint joins and sorted-ID hashes, and regenerated the 22M census with the checked-in C++ generator. All 15 W95 metadata entries matched W94's trusted registry and the independently regenerated data where available. Current 160=85+45+22+8, 397=53+344, total 557 unchanged. Legacy record is explicitly unavailable, not independently verified.
+
+Run: PYTHONPATH=GMP_DEPENDENCY python -BO prov95.py WAVES W95_SOURCE. The accompanying log records actual CLI exits and full digest comparisons. The C++ census is constructed independently of the incoming W95 code.
+
+## Critical executable limitation: metadata-only verifier
+The verify_provenance_record function accepts a dictionary with registry key, count, format, hash and status, and compares to literals. It takes no data path or bytes and never calls a hash function. The only CLI action is --selftest (required), whose valid records are created directly from its own constants. The actual output verified_record_count=15 includes the historical record whose artifact is explicitly absent. This is 15 metadata comparisons, not 15 authenticated records. There is no external-input CLI to validate registry manifests or artifacts. Additional actual probes: metadata-only entry returns OK with no artifact; a modern record with contradictory legacy flags subtraction_state=SUBTRACTED and original_w87_w88_artifact_present=True returns OK; historical record with SHA field omitted returns OK (missing and null treated the same); malformed unhashable registry_key throws TypeError rather than structured FAIL. The allowed-key union is not an exact typed schema per record. These are follow-on limitations; none changes the actual public cohort.
+
+## Live join still not authenticated: two actual false ACCEPT results
+w95_real_cert_verifier.verify_join_json verifies seven set cardinalities, uniqueness, disjoint unions, and canary identity relative to supplied direction. It does not compare actual IDs to pinned canonical sets or registry digests, check inherited proof origins, check 1B/1C/tail splits, require unique 1A batch list members, or reject unknown historical metadata.
+
+- Replaced genuine inherited certified L=10022400 with foreign L=1 in canonical, inherited and finite_union; all counts and internal unions conserved, genuine direction/fold/batch files untouched. Actual w95_real_cert_verifier.py --verify-dir returned rc0 PASS, 8 cases and 6 residual bins.
+- Restored authentic join IDs but duplicated a 1A batch entry, replaced 1B by [1], emptied 1C and tail, injected historical_intersection=10163. Actual w95_gate_peer_validator.py --real-dir returned rc0 PASS, rcv_status and peer_status PASS, 8 cases/6 bins. Again the genuine arithmetic proof files are unchanged.
+
+These are public canonical provenance and batch-governance defects, not a refutation of the eight accepted arithmetic certificates. The W95 corrupt_join test catches broken cardinalities only; these preserving countermodels need explicit negative controls.
+
+## Required next repair
+Keep the metadata-only routine explicitly scoped. Add production records with typed file role/path, recomputed byte SHA and exact parsed row count, canonical ID membership and joins against source-authenticated trusted expectations; enforce exact per-kind schema, complete registry coverage and strict historical unknown/no-subtraction. Bind every live proof join to the public canonical membership and exact batches; a digest recalculated from mutated files alone is not a trust anchor. Report legacy 748 unavailable rather than verified. Missing historical raw chunks, CNT_E, shards, and original 65,145/10,163 set intersection remain unresolved; no historical subtraction, no new exclusions, no Batch1B clearance, no Issue #3 closure.

@@ -1,0 +1,63 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+beffd21d57e04864693ba73a39afe6624671c61855baa7b9f93d1835e6cf3eda  W102FanBound.lean
+W102FanBound.lean:69:75: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≤ -1
+where
+ a := ↑(List.filter q₂ xs).length
+ b := ↑(List.filter q₂ (List.filter q₁ xs)).length
+ c := ↑(List.filter (fun a => q₂ a && q₁ a) xs).length
+W102FanBound.lean:69:75: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≤ -2
+where
+ a := ↑(List.filter q₂ xs).length
+ b := ↑(List.filter q₂ (List.filter q₁ xs)).length
+ c := ↑(List.filter (fun a => q₂ a && q₁ a) xs).length
+W102FanBound.lean:69:75: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≤ -1
+where
+ a := ↑(List.filter q₂ xs).length
+ b := ↑(List.filter q₂ (List.filter q₁ xs)).length
+ c := ↑(List.filter (fun a => q₂ a && q₁ a) xs).length
+W102FanBound.lean:69:75: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≤ -1
+where
+ a := ↑(List.filter q₂ xs).length
+ b := ↑(List.filter q₂ (List.filter q₁ xs)).length
+ c := ↑(List.filter (fun a => q₂ a && q₁ a) xs).length
+W102FanBound.lean:221:53: error: unsolved goals
+cover : Nat → Nat → Nat × Nat → Bool
+S : List (Nat × Nat)
+P C : List Nat
+hBound : ∀ (r : Nat → Nat), fanUpperBound cover S C (List.filter (fun p => !C.contains p) P) r < S.length
+r : Nat → Nat
+hr : ∀ (p : Nat), p ∈ P → r p < p
+fans : List Nat := List.filter (fun p => !C.contains p) P
+hrf : ∀ (p : Nat), p ∈ fans → r p < p
+x : Nat × Nat
+hxS : x ∈ S
+hxc : ∀ (p : Nat), p ∈ C ++ fans → cover p (r p) x = false
+p : Nat
+hpP : p ∈ P
+hmem : C.contains p = false
+⊢ ¬p ∈ C
+lean_exit=1

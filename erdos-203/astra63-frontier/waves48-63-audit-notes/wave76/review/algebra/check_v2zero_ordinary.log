@@ -1,0 +1,11 @@
+1 (4, 11, 10, 3) 73 33 W6_ELIM
+3 (4, 11, 8, 5) 2111 357 W6_ELIM
+4 (4, 11, 7, 6) 13 2 W6_ELIM
+4 (4, 11, 7, 6) 71 61 W6_ELIM
+13 (6, 11, 9, 6) 17 9 W6_SURV
+21 (8, 11, 14, 3) 17 9 W6_SURV
+21 (8, 11, 14, 3) 17 15 W6_ELIM
+24 (8, 11, 11, 6) 17 9 W6_SURV
+26 (8, 11, 9, 8) 19 10 W6_SURV
+39 (10, 11, 11, 8) 19 10 W6_SURV
+PASS all 10 proper K0 roots, independent ordinary coefficient oracle {'W6_ELIM': 5, 'W6_SURV': 5}

@@ -1,0 +1,46 @@
+{"row": 4, "square_mult": 1, "factorization": {"887861053867735063957": 1}, "unresolved": {}, "complete_probable": true}
+{"row": 5, "square_mult": 2, "factorization": {"1237": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 6, "square_mult": 2, "factorization": {"8527": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 7, "square_mult": 2, "factorization": {"426583": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 8, "square_mult": 2, "factorization": {"279203101": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 9, "square_mult": 2, "factorization": {"53": 4}, "unresolved": {}, "complete_probable": true}
+{"row": 10, "square_mult": 2, "factorization": {"2953": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 11, "square_mult": 2, "factorization": {"223681": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 12, "square_mult": 2, "factorization": {"234348652931": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 13, "square_mult": 2, "factorization": {"10125166570037": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 14, "square_mult": 2, "factorization": {"181": 2, "634261": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 15, "square_mult": 2, "factorization": {"337": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 16, "square_mult": 2, "factorization": {"15060094018031": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 17, "square_mult": 2, "factorization": {"59": 2, "269": 2, "311996546525812429": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 18, "square_mult": 2, "factorization": {"439": 2, "350093": 2, "1420253": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 19, "square_mult": 2, "factorization": {"47": 2, "143573": 2, "616401887": 2, "52599097": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 20, "square_mult": 2, "factorization": {"1787": 4, "21227": 4}, "unresolved": {}, "complete_probable": true}
+{"row": 21, "square_mult": 2, "factorization": {"281": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 22, "square_mult": 2, "factorization": {"10580216530189": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 23, "square_mult": 2, "factorization": {"645041274398441378503304759": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 24, "square_mult": 2, "factorization": {"233868905307386382546266878021": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 25, "square_mult": 2, "factorization": {"23": 4, "11804910035222236114881595811": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 26, "square_mult": 2, "factorization": {"23": 2, "181": 2, "1578023": 2, "173289932757649511401098018599": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 27, "square_mult": 2, "factorization": {"17761": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 28, "square_mult": 2, "factorization": {"13883": 2, "782366363131": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 29, "square_mult": 2, "factorization": {"41": 2, "61": 2, "10433": 2, "22142290683103907": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 30, "square_mult": 2, "factorization": {"31": 2}, "unresolved": {"19577364397314547239220864261": 2}, "complete_probable": false}
+{"row": 31, "square_mult": 2, "factorization": {"1579": 2, "403649": 2, "4903711970033": 2, "47599": 2, "52069": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 32, "square_mult": 2, "factorization": {}, "unresolved": {"1854920463128234076190359960546690164599": 2}, "complete_probable": false}
+{"row": 33, "square_mult": 2, "factorization": {"29": 4, "97": 4, "1034621914938124854203": 4}, "unresolved": {}, "complete_probable": true}
+{"row": 34, "square_mult": 2, "factorization": {"145133": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 35, "square_mult": 2, "factorization": {"547609": 2, "502816253": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 36, "square_mult": 2, "factorization": {"550267": 2}, "unresolved": {"5766235231318295245262269": 2}, "complete_probable": false}
+{"row": 37, "square_mult": 2, "factorization": {"41": 2, "1433891": 2}, "unresolved": {"1308638657949958865033657903899": 2}, "complete_probable": false}
+{"row": 38, "square_mult": 2, "factorization": {"443854705585777": 2}, "unresolved": {"964566256915892384398501": 2}, "complete_probable": false}
+{"row": 39, "square_mult": 2, "factorization": {"56714806901860849032721454853821009476010372530799": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 40, "square_mult": 2, "factorization": {"269": 2}, "unresolved": {"13518113882075399326589017927088504150567634356371": 2}, "complete_probable": false}
+{"row": 41, "square_mult": 2, "factorization": {"73": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 42, "square_mult": 2, "factorization": {"73": 2, "269": 2, "304517": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 43, "square_mult": 2, "factorization": {"167": 2, "233": 2, "2850848962162264177": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 44, "square_mult": 2, "factorization": {"137": 2, "856942665263030581943548559947": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 45, "square_mult": 2, "factorization": {"3019": 2, "10239829": 2}, "unresolved": {"610368582841324144535198710874611": 2}, "complete_probable": false}
+{"row": 46, "square_mult": 2, "factorization": {"23": 2, "827": 2, "6885001": 2, "1734023": 2, "39162737602934738488721300118816163": 2}, "unresolved": {}, "complete_probable": true}
+{"row": 47, "square_mult": 2, "factorization": {"1814509": 2, "208407553": 2}, "unresolved": {"138551403646051074228511515751684788655729": 2}, "complete_probable": false}
+{"row": 48, "square_mult": 2, "factorization": {"19791467": 4}, "unresolved": {}, "complete_probable": true}
+{"scoped_residual_count": 45, "complete_probable": 37, "partial_rows": [30, 32, 36, 37, 38, 40, 45, 47], "distinct_reported_primes": 73, "above64_pseudoprime_status_only": 9}

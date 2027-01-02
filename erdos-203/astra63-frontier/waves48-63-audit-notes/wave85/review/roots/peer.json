@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "head": "3c8d5de9b4fe4302ebfb6fded8e3049ca567d705",
+  "manifests_verified": {
+    "82/source": 14,
+    "82/review": 71,
+    "83/source": 14,
+    "83/review": 86,
+    "84/source": 14,
+    "84/review": 89
+  },
+  "certificates": {
+    "rows": 45,
+    "small": 79,
+    "large": 11,
+    "primes": 90,
+    "recursive_nodes": 100
+  },
+  "finite_partition_counts": {
+    "specialization_78_partition": [
+      74,
+      4,
+      0
+    ],
+    "exceptions_8_partition": [
+      4,
+      4,
+      0
+    ]
+  },
+  "distinct_keys": 86,
+  "direct_covers": [
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 17,
+      "m": 2,
+      "pairs": 44,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 19,
+      "m": 2,
+      "pairs": 44,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 13,
+      "m": 2,
+      "pairs": 44,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 17,
+      "m": 9,
+      "pairs": 44,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        6,
+        11,
+        11,
+        4
+      ],
+      "q": 19,
+      "m": 2,
+      "pairs": 66,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        6,
+        11,
+        9,
+        6
+      ],
+      "q": 13,
+      "m": 12,
+      "pairs": 66,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        7,
+        11,
+        9,
+        7
+      ],
+      "q": 13,
+      "m": 7,
+      "pairs": 77,
+      "uncovered": 0
+    },
+    {
+      "shape": [
+        10,
+        11,
+        15,
+        4
+      ],
+      "q": 23,
+      "m": 2,
+      "pairs": 110,
+      "uncovered": 0
+    }
+  ],
+  "direct_cover_pairs": 495,
+  "integer_cover_pairs": 88
+}

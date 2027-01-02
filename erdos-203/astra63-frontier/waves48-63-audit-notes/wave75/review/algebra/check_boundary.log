@@ -1,0 +1,2 @@
+{'boundary_pairs': 41, 'variable_incidences': 51, 'CD_nonempty_exclusions': 25, 'trivial_full_diagonal': 16}
+OVERLAP: FULL DIAGONAL with q=a or q=b, CD sumset EMPTY [((4, 11, 11, 2), 11), ((5, 11, 11, 3), 11), ((6, 11, 11, 4), 11), ((7, 11, 11, 5), 11), ((8, 11, 11, 6), 11), ((9, 11, 11, 7), 11), ((10, 11, 11, 8), 11), ((11, 11, 11, 9), 11)]

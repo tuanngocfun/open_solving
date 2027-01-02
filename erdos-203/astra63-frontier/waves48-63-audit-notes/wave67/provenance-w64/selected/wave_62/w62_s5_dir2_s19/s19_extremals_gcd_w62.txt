@@ -1,0 +1,7 @@
+[PASS] L=10972500 bits=1213 exact_match=YES
+[PASS] L=10940760 bits=84 exact_match=YES
+[PASS] L=10953600 bits=774 exact_match=YES
+[PASS] L=10953900 bits=392 exact_match=YES
+[PASS] L=10988460 bits=1592 exact_match=YES
+[PASS] L=10843560 bits=949 exact_match=YES
+INDEPENDENT verify_gcd_indep split: 6/6 PASS

@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "G1_L5_empty_clause_unsat_minimal": true,
+    "L12_all_6_amo_encodings_minimal_unsat": true,
+    "L12_minimal_unsat_commander4_dual_rup": true,
+    "L24_minimal_unsat_commander4_dual_rup": true,
+    "L36_minimal_unsat_commander4_dual_rup": true,
+    "L48_minimal_unsat_commander4_dual_rup": true,
+    "L55440_500pt_commander4_in_caps": true,
+    "L65520_500pt_commander4_in_caps": true,
+    "L6_minimal_unsat_commander4_dual_rup": true,
+    "codex_w98_L24_confirmed_sat_m51": true,
+    "codex_w98_L48_confirmed_sat_m329913": true
+  },
+  "core_receipts": {
+    "12": "2729a33ddf5e6e551c642cfbacff0c3fd690ce21d7f5ab188ace62ad3b50daa7",
+    "24": "3e805650909057c2bc9cb3e6a1e808d2fe3714b59cfd35ce6609b2a046789a66",
+    "36": "22b9c81514966b08ef42d3f297462ca03e1249fc248e2a6c9b8653b1c164e667",
+    "48": "6ffaaef37d4392f3564c799600c9ab7fa8f3e8e1c379a83feef7ba91e961c88d",
+    "6": "ca57f589c961332420c01893c07c3cd7fa1da0efd59f90ddea5c6a18b8464ae5"
+  },
+  "module": "w99_compact_amo_binder.py",
+  "receipt_sha256": "7b64b3b0df3105c99f017afea34f70e8eaf662b8b11644617c98ac054ce27a12",
+  "sizing_500_commander4": {
+    "55440": {
+      "clause_headroom_200k": 151574,
+      "clauses": 48426,
+      "var_headroom_20k": 701,
+      "vars": 19299
+    },
+    "65520": {
+      "clause_headroom_200k": 153307,
+      "clauses": 46693,
+      "var_headroom_20k": 1394,
+      "vars": 18606
+    }
+  },
+  "status": "PASS"
+}

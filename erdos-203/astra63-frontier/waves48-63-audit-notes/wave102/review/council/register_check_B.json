@@ -1,0 +1,27 @@
+{
+  "periods_expected": 16,
+  "exact_receipt_distinct": 16,
+  "raw_receipts": 19,
+  "missing": [],
+  "fan_executed": 0,
+  "divisors_of_n19": [
+    6846840,
+    12252240,
+    116396280,
+    232792560
+  ],
+  "results": {
+    "12252240": {
+      "pool_size": 192,
+      "line_bound": "69743/70720",
+      "r_primary_bound": "93511/165888",
+      "exact_gcd_bits": 2432
+    },
+    "232792560": {
+      "pool_size": 322,
+      "line_bound": "964246123/931170240",
+      "r_primary_bound": "71495179/119439360",
+      "exact_gcd_bits": 4697
+    }
+  }
+}

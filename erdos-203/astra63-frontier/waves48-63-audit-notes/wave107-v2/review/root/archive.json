@@ -1,0 +1,10 @@
+{
+  "zip_sha256": "4df7631ca7aa0845f7337e7768ff70f4ad539d6b1c0ccc7d6f0cadf27e2f1d98",
+  "manifest_json": "1f36c5a8a1861cf5d2b8acb9b9cc1a0cd8232d7c08db0da057c2fb61622afc9c",
+  "manifest_txt": "dedd571ffb32299d5269520cb4d744311951e857b2936a12f4762745e59e16b4",
+  "members": 47,
+  "verified_hashes": 45,
+  "bytecode": 0,
+  "crc": "pass",
+  "manifest_bijection": true
+}

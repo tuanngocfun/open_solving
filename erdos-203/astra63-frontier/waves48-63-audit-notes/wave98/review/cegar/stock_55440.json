@@ -1,0 +1,56 @@
+{
+  "bounded_evidence_only": true,
+  "budget_seconds": 20.0,
+  "final_point_count": 151,
+  "full_grid_excluded_certified": false,
+  "global_sat_claimed": false,
+  "global_unsat_claimed": false,
+  "module": "w98_decoupled_cegar_harness.py",
+  "outcome": "budget_reached",
+  "period": 55440,
+  "prime_count": 55,
+  "rounds_completed": 139,
+  "solver_seconds": 11.85,
+  "status": "PASS",
+  "terminal_encoding_sizes": {
+    "binary": {
+      "amo_clauses": 40528,
+      "aux_vars": 375,
+      "primary_vars": 5380,
+      "total_clauses": 40679,
+      "total_vars": 5755
+    },
+    "block8": {
+      "amo_clauses": 25769,
+      "aux_vars": 1327,
+      "primary_vars": 5380,
+      "total_clauses": 25920,
+      "total_vars": 6707
+    },
+    "commander4": {
+      "amo_clauses": 17539,
+      "aux_vars": 1778,
+      "primary_vars": 5380,
+      "total_clauses": 17690,
+      "total_vars": 7158
+    },
+    "pairwise": {
+      "amo_clauses": 331006,
+      "aux_vars": 0,
+      "primary_vars": 5380,
+      "total_clauses": 331157,
+      "total_vars": 5380
+    },
+    "sinz": {
+      "amo_clauses": 15920,
+      "aux_vars": 5325,
+      "primary_vars": 5380,
+      "total_clauses": 16071,
+      "total_vars": 10705
+    }
+  },
+  "terminal_points_sha256": "bef7caa2903637e5bcef74fde1c6141eeb1adbeba215f675063a0ce6f45a70de",
+  "verified_sat_witnesses": 139,
+  "verified_uncovered_points": 139,
+  "wall_clock_seconds": 19.5331
+}

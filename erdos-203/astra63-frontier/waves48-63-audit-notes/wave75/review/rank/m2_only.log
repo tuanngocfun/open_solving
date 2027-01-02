@@ -1,0 +1,161 @@
+MODE: W65-exact-active | shapes=61 | weights=[2] | old170=170
+==========================================================================================
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning:
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+SUMMARY M_2: roots_outside170=83 | k0_roots=42 | new_primes_outside187=72
+
+==========================================================================================
+IDENTICALLY ZERO MATRICES: 0
+
+NONTRIVIAL POLYNOMIAL COMMON FACTORS (over QQ[m], excl. m, m-1, m+1): 1
+  M_2 (11, 11, 10, 10) dims=(3, 4) gcd=m**16 + 36*m**15 + 666*m**14 + 6720*m**13 + 41496*m**12 + 163800*m**11 + 428610*m**10 + 757276*m**9 + 914706*m**8 + 757276*m**7 + 428610*m**6 + 163800*m**5 + 41496*m**4 + 6720*m**3 + 666*m**2 + 36*m + 1
+
+ALL-m RANK DROPS (content primes outside 170): 0
+
+MINUS-1 (m=-1 mod q) HITS OUTSIDE 170: 3
+  M_2 (11, 11, 15, 5) dims=(3, 4) q=53 non_w65=False
+  M_2 (11, 11, 13, 7) dims=(3, 4) q=263 non_w65=False
+  M_2 (11, 11, 11, 9) dims=(3, 4) q=193891 non_w65=False
+
+ADMISSIBLE ROOTS (m != 0, 1, -1) OUTSIDE 170: 76 (shape,k,q) tuples
+  [NEW>187] M_2 (4, 11, 7, 6) dims=(3, 4) non_w65=False q=659 roots=[656] K0_zero=[]
+  [NEW>187] M_2 (4, 11, 8, 5) dims=(3, 4) non_w65=False q=4231 roots=[102] K0_zero=[]
+  [NEW>187] M_2 (5, 11, 8, 6) dims=(3, 4) non_w65=False q=72551 roots=[33247] K0_zero=[33247]
+  [NEW>187] M_2 (5, 11, 8, 6) dims=(3, 4) non_w65=False q=18464773 roots=[5671878] K0_zero=[]
+  [NEW>187] M_2 (5, 11, 9, 5) dims=(3, 4) non_w65=False q=41263 roots=[4955] K0_zero=[]
+  [NEW>187] M_2 (5, 11, 10, 4) dims=(3, 4) non_w65=False q=70489 roots=[14302] K0_zero=[14302]
+  [NEW>187] M_2 (6, 11, 8, 7) dims=(3, 4) non_w65=False q=127 roots=[35] K0_zero=[]
+  [NEW>187] M_2 (6, 11, 8, 7) dims=(3, 4) non_w65=False q=6666761 roots=[3584703] K0_zero=[]
+  [NEW>187] M_2 (6, 11, 9, 6) dims=(3, 4) non_w65=False q=2269 roots=[1164] K0_zero=[1164]
+  [NEW>187] M_2 (6, 11, 9, 6) dims=(3, 4) non_w65=False q=4493 roots=[2179] K0_zero=[]
+  [NEW>187] M_2 (6, 11, 10, 5) dims=(3, 4) non_w65=False q=76543 roots=[43617] K0_zero=[43617]
+  [NEW>187] M_2 (6, 11, 11, 4) dims=(3, 4) non_w65=False q=9049 roots=[3142] K0_zero=[]
+  [NEW>187] M_2 (6, 11, 12, 3) dims=(3, 4) non_w65=False q=643 roots=[557] K0_zero=[]
+  [NEW>187] M_2 (7, 11, 8, 8) dims=(3, 4) non_w65=False q=16843 roots=[3254, 13639] K0_zero=[3254, 13639]
+  [NEW>187] M_2 (7, 11, 9, 7) dims=(3, 4) non_w65=False q=52553 roots=[30457] K0_zero=[30457]
+  [NEW>187] M_2 (7, 11, 9, 7) dims=(3, 4) non_w65=False q=1237043173 roots=[639307402] K0_zero=[]
+  [NEW>187] M_2 (7, 11, 10, 6) dims=(3, 4) non_w65=False q=11217971449 roots=[6321541116] K0_zero=[6321541116]
+  [NEW>187] M_2 (7, 11, 11, 5) dims=(3, 4) non_w65=False q=263 roots=[195] K0_zero=[195]
+  [NEW>187] M_2 (7, 11, 11, 5) dims=(3, 4) non_w65=False q=541 roots=[534] K0_zero=[]
+  [NEW>187] M_2 (7, 11, 11, 5) dims=(3, 4) non_w65=False q=251063 roots=[160793] K0_zero=[]
+  [NEW>187] M_2 (7, 11, 12, 4) dims=(3, 4) non_w65=False q=222007 roots=[13897] K0_zero=[13897]
+  [NEW>187] M_2 (7, 11, 12, 4) dims=(3, 4) non_w65=False q=1544449 roots=[660085] K0_zero=[]
+  [NEW>187] M_2 (8, 11, 9, 8) dims=(3, 4) non_w65=False q=2213 roots=[575] K0_zero=[575]
+  [NEW>187] M_2 (8, 11, 9, 8) dims=(3, 4) non_w65=False q=252253 roots=[163704] K0_zero=[163704]
+  [NEW>187] M_2 (8, 11, 9, 8) dims=(3, 4) non_w65=False q=47655347 roots=[16546474] K0_zero=[]
+  [NEW>187] M_2 (8, 11, 9, 8) dims=(3, 4) non_w65=False q=55698184859 roots=[13387205085] K0_zero=[]
+  [NEW>187] M_2 (8, 11, 10, 7) dims=(3, 4) non_w65=False q=53 roots=[25] K0_zero=[25]
+  [NEW>187] M_2 (8, 11, 10, 7) dims=(3, 4) non_w65=False q=244729477 roots=[20005864] K0_zero=[20005864]
+  [NEW>187] M_2 (8, 11, 11, 6) dims=(3, 4) non_w65=False q=857 roots=[396] K0_zero=[]
+  [NEW>187] M_2 (8, 11, 11, 6) dims=(3, 4) non_w65=False q=3943 roots=[2030] K0_zero=[2030]
+  [NEW>187] M_2 (8, 11, 11, 6) dims=(3, 4) non_w65=False q=95219 roots=[69177] K0_zero=[69177]
+  [NEW>187] M_2 (8, 11, 11, 6) dims=(3, 4) non_w65=False q=296349623 roots=[281766376] K0_zero=[]
+  [NEW>187] M_2 (8, 11, 12, 5) dims=(3, 4) non_w65=False q=479 roots=[72] K0_zero=[72]
+  [NEW>187] M_2 (8, 11, 12, 5) dims=(3, 4) non_w65=False q=78859621 roots=[65930006] K0_zero=[]
+  [NEW>187] M_2 (8, 11, 13, 4) dims=(3, 4) non_w65=False q=5927 roots=[3098] K0_zero=[3098]
+  [NEW>187] M_2 (8, 11, 13, 4) dims=(3, 4) non_w65=False q=16729 roots=[4341] K0_zero=[]
+  [NEW>187] M_2 (8, 11, 14, 3) dims=(3, 4) non_w65=False q=581809 roots=[313824] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 10, 8) dims=(3, 4) non_w65=False q=25120079551667 roots=[9161356991838] K0_zero=[9161356991838]
+  [NEW>187] M_2 (9, 11, 11, 7) dims=(3, 4) non_w65=False q=53 roots=[34] K0_zero=[34]
+  [W74-17] M_2 (9, 11, 11, 7) dims=(3, 4) non_w65=False q=181 roots=[147] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 11, 7) dims=(3, 4) non_w65=False q=3863 roots=[3449] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 11, 7) dims=(3, 4) non_w65=False q=129169 roots=[121009] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 12, 6) dims=(3, 4) non_w65=False q=443 roots=[388] K0_zero=[388]
+  [NEW>187] M_2 (9, 11, 12, 6) dims=(3, 4) non_w65=False q=3877 roots=[3392] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 12, 6) dims=(3, 4) non_w65=False q=110051 roots=[5683] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 12, 6) dims=(3, 4) non_w65=False q=518153 roots=[416923] K0_zero=[416923]
+  [NEW>187] M_2 (9, 11, 13, 5) dims=(3, 4) non_w65=False q=193 roots=[132] K0_zero=[132]
+  [NEW>187] M_2 (9, 11, 13, 5) dims=(3, 4) non_w65=False q=281 roots=[180] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 13, 5) dims=(3, 4) non_w65=False q=6474077 roots=[3837367] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 14, 4) dims=(3, 4) non_w65=False q=439 roots=[119] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 14, 4) dims=(3, 4) non_w65=False q=1019 roots=[294] K0_zero=[]
+  [NEW>187] M_2 (9, 11, 14, 4) dims=(3, 4) non_w65=False q=1069 roots=[928] K0_zero=[928]
+  [NEW>187] M_2 (10, 11, 10, 9) dims=(3, 4) non_w65=False q=3517 roots=[3182] K0_zero=[3182]
+  [NEW>187] M_2 (10, 11, 10, 9) dims=(3, 4) non_w65=False q=20599 roots=[19471] K0_zero=[19471]
+  [NEW>187] M_2 (10, 11, 10, 9) dims=(3, 4) non_w65=False q=26671999 roots=[26117476] K0_zero=[26117476]
+  [NEW>187] M_2 (10, 11, 11, 8) dims=(3, 4) non_w65=False q=239 roots=[194] K0_zero=[194]
+  [NEW>187] M_2 (10, 11, 11, 8) dims=(3, 4) non_w65=False q=2347 roots=[1741] K0_zero=[1741]
+  [NEW>187] M_2 (10, 11, 11, 8) dims=(3, 4) non_w65=False q=3697 roots=[346] K0_zero=[346]
+  [NEW>187] M_2 (10, 11, 11, 8) dims=(3, 4) non_w65=False q=841960848136013 roots=[89059474381966] K0_zero=[]
+  [NEW>187] M_2 (10, 11, 12, 7) dims=(3, 4) non_w65=False q=1544407 roots=[312701] K0_zero=[312701]
+  [NEW>187] M_2 (10, 11, 12, 7) dims=(3, 4) non_w65=False q=216655595878217 roots=[900349995805] K0_zero=[]
+  [NEW>187] M_2 (10, 11, 13, 6) dims=(3, 4) non_w65=False q=6863 roots=[2150] K0_zero=[]
+  [NEW>187] M_2 (10, 11, 13, 6) dims=(3, 4) non_w65=False q=27127 roots=[8488] K0_zero=[]
+  [NEW>187] M_2 (10, 11, 13, 6) dims=(3, 4) non_w65=False q=843539 roots=[53771] K0_zero=[]
+  [NEW>187] M_2 (10, 11, 13, 6) dims=(3, 4) non_w65=False q=281967187 roots=[248350937] K0_zero=[248350937]
+  [NEW>187] M_2 (10, 11, 14, 5) dims=(3, 4) non_w65=False q=30223 roots=[23514] K0_zero=[23514]
+  [NEW>187] M_2 (10, 11, 14, 5) dims=(3, 4) non_w65=False q=8703841 roots=[1877968] K0_zero=[]
+  [NEW>187] M_2 (10, 11, 15, 4) dims=(3, 4) non_w65=False q=2027 roots=[959] K0_zero=[]
+  [NEW>187] M_2 (10, 11, 15, 4) dims=(3, 4) non_w65=False q=5273 roots=[4492] K0_zero=[4492]
+  [NEW>187] M_2 (10, 11, 16, 3) dims=(3, 4) non_w65=False q=61609 roots=[48971] K0_zero=[]
+  [NEW>187] M_2 (11, 11, 12, 8) dims=(3, 4) non_w65=False q=289309 roots=[62797, 282122] K0_zero=[]
+  [NEW>187] M_2 (11, 11, 12, 8) dims=(3, 4) non_w65=False q=22410893 roots=[12636947, 17244319] K0_zero=[12636947, 17244319]
+  [NEW>187] M_2 (11, 11, 13, 7) dims=(3, 4) non_w65=False q=263 roots=[42, 119] K0_zero=[42, 119]
+  [NEW>187] M_2 (11, 11, 14, 6) dims=(3, 4) non_w65=False q=4957 roots=[2981, 3645] K0_zero=[2981, 3645]
+  [NEW>187] M_2 (11, 11, 15, 5) dims=(3, 4) non_w65=False q=53 roots=[37, 43] K0_zero=[]
+  [NEW>187] M_2 (11, 11, 16, 4) dims=(3, 4) non_w65=False q=577 roots=[411, 504] K0_zero=[411, 504]
+
+DISTINCT W74-17 PRIMES SEEN: 1 -> [181]
+DISTINCT NEW PRIMES OUTSIDE 187: 72 -> [53, 127, 193, 239, 263, 281, 439, 443, 479, 541, 577, 643, 659, 857, 1019, 1069, 2027, 2213, 2269, 2347, 3517, 3697, 3863, 3877, 3943, 4231, 4493, 4957, 5273, 5927, 6863, 9049, 16729, 16843, 20599, 27127, 30223, 41263, 52553, 61609, 70489, 72551, 76543, 95219, 110051, 129169, 222007, 251063, 252253, 289309, 518153, 581809, 843539, 1544407, 1544449, 6474077, 6666761, 8703841, 18464773, 22410893, 26671999, 47655347, 78859621, 244729477, 281967187, 296349623, 1237043173, 11217971449, 55698184859, 25120079551667, 216655595878217, 841960848136013]
+TOTAL K0=0 SURVIVORS (outside 170): 42
+
+==========================================================================================
+W67 ORDINARY-POLYNOMIAL REMAINDER VERIFICATION OF K0=0 SURVIVORS:
+(4, 11, 10, 3) 73 33 nullities 1,1 then 0 failure weights 4 6 4 ELIMINATED
+(4, 11, 8, 5) 2111 357 nullities 1,1 then 0 failure weights 6 6 5 ELIMINATED
+(4, 11, 7, 6) 71 61 nullities 1,1 then 0 failure weights 6 6 5 ELIMINATED
+  CHECKING M_2 (5, 11, 8, 6) q=72551 (prime=True) m=33247 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (5, 11, 10, 4) q=70489 (prime=True) m=14302 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (6, 11, 9, 6) q=2269 (prime=True) m=1164 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (6, 11, 10, 5) q=76543 (prime=True) m=43617 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (7, 11, 8, 8) q=16843 (prime=True) m=3254 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (7, 11, 8, 8) q=16843 (prime=True) m=13639 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (7, 11, 9, 7) q=52553 (prime=True) m=30457 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (7, 11, 10, 6) q=11217971449 (prime=True) m=6321541116 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (7, 11, 11, 5) q=263 (prime=True) m=195 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (7, 11, 12, 4) q=222007 (prime=True) m=13897 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 9, 8) q=2213 (prime=True) m=575 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 9, 8) q=252253 (prime=True) m=163704 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 10, 7) q=53 (prime=True) m=25 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 10, 7) q=244729477 (prime=True) m=20005864 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 11, 6) q=3943 (prime=True) m=2030 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 11, 6) q=95219 (prime=True) m=69177 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 12, 5) q=479 (prime=True) m=72 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (8, 11, 13, 4) q=5927 (prime=True) m=3098 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (9, 11, 10, 8) q=25120079551667 (prime=True) m=9161356991838 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (9, 11, 11, 7) q=53 (prime=True) m=34 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (9, 11, 12, 6) q=443 (prime=True) m=388 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (9, 11, 12, 6) q=518153 (prime=True) m=416923 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (9, 11, 13, 5) q=193 (prime=True) m=132 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (9, 11, 14, 4) q=1069 (prime=True) m=928 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 10, 9) q=3517 (prime=True) m=3182 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 10, 9) q=20599 (prime=True) m=19471 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 10, 9) q=26671999 (prime=True) m=26117476 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 11, 8) q=239 (prime=True) m=194 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 11, 8) q=2347 (prime=True) m=1741 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 11, 8) q=3697 (prime=True) m=346 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 12, 7) q=1544407 (prime=True) m=312701 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 13, 6) q=281967187 (prime=True) m=248350937 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 14, 5) q=30223 (prime=True) m=23514 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (10, 11, 15, 4) q=5273 (prime=True) m=4492 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 12, 8) q=22410893 (prime=True) m=12636947 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 12, 8) q=22410893 (prime=True) m=17244319 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 13, 7) q=263 (prime=True) m=42 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 13, 7) q=263 (prime=True) m=119 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 14, 6) q=4957 (prime=True) m=2981 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 14, 6) q=4957 (prime=True) m=3645 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 16, 4) q=577 (prime=True) m=411 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+  CHECKING M_2 (11, 11, 16, 4) q=577 (prime=True) m=504 non_w65=False in_w74_17=False -> W67_EXCEPTION: ValueError: unexpected nullity
+
+Elapsed: 9.13s

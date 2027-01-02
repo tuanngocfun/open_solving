@@ -1,0 +1,94 @@
+{
+  "default_branch": "erdos-203-binomial-hybrids",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "governance": {
+    "erdos_203": "OPEN",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "no_private_queue_published": true,
+    "pr_2": "HOLD"
+  },
+  "pr2_branch": "review/waves48-63-audit-notes-20261227",
+  "pr2_head": "44bd926ac607c66503de672eedaa36e86324b3a2",
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "schema_version": "w80.delta_ledger.v1",
+  "swarm_accounting": {
+    "gate_tracks": 9,
+    "new_wave79_review_pins": 74,
+    "prior_pins": 301,
+    "subagents_dispatched": 10,
+    "transitive_pins": 375,
+    "wave": 80
+  },
+  "wave80_deltas": {
+    "T01_ode_centering_and_m2_theory": {
+      "broad_shapes_checked": 729,
+      "canonical_shapes_checked": 61,
+      "non_centered_exceptions": 0,
+      "p2_at_neg1": "-3*(a-b)*(d-c)",
+      "unexpected_common_factors_k0_p2": 0,
+      "universal_m2_kernel": [
+        "m*a*(a+1)",
+        "-b*(b+1)",
+        "(m-1)*c*(c-1)",
+        "-m*(m-1)*d*(d-1)"
+      ]
+    },
+    "T02_all61_m2_rank_drop_exhaustive": {
+      "exact_match_w76_ledger": true,
+      "generic_m_neg1_rank_drop_shapes": 4,
+      "proper_prime_rank_drop_keys": 75,
+      "shapes_classified": 61
+    },
+    "T03_all61_v2zero_v3nonzero_closure": {
+      "finite_proper_prime_roots_eliminated": 112,
+      "generic_m3_rank_drops_eliminated": 5,
+      "shapes_audited": 61,
+      "v2zero_v3nonzero_survivors": 0
+    },
+    "T04_ap_rigidity_and_bridge_boundary": {
+      "ap_base_cases_verified": 28,
+      "b1_b5_all_open": true,
+      "drop1_sat_count": 0,
+      "drop2_sat_count": 0,
+      "pure_c_projection_break_delta": 1
+    },
+    "T05_q17_20orbits_bounds_and_replacement": {
+      "mod289_strict_consistent": 0,
+      "q17_covers_verified": 224,
+      "q17_orbits_verified": 20,
+      "unrestricted_strict_drops": 8,
+      "unrestricted_ties": 9,
+      "unrestricted_upper_only": 3
+    },
+    "T06_m6_w32_and_tail_audit": {
+      "capacity_rows_verified": 6144,
+      "m6_w32_primitive_bound": 1046,
+      "m6_w32_unfiltered_bound": 1035,
+      "m6_w64_primitive_bound": 1411,
+      "m6_w64_unfiltered_bound": 1372
+    },
+    "T07_s19_prime_census_and_provenance": {
+      "distinct_primes": 2633,
+      "issue_3": "OPEN",
+      "periods_closed": 85,
+      "prime_occurrences": 6081,
+      "private_w62_688_accessed": false,
+      "worst_period": 10713780,
+      "worst_qtot": "194447/194796"
+    },
+    "T08_gate_selftest": {
+      "neg_tests_rejected": 79,
+      "neg_tests_total": 79,
+      "outer_dispatch_validator_verified": true
+    },
+    "T09_scope_certs_and_provenance": {
+      "pocklington_nodes": 100,
+      "primes_certified": 90,
+      "prior_pins_unchanged": 301,
+      "private_queue_leaks": 0,
+      "schema_tamper_tests_rejected": 24,
+      "w79_review_manifest_verified": 73
+    }
+  }
+}

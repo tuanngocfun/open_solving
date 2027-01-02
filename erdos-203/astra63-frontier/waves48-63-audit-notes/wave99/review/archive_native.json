@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "fixture_hashes": {
+    "batch.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "fold.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "direction.json": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+    "join.json": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582"
+  },
+  "rows": [
+    {
+      "L": 10225800,
+      "bits": 1355,
+      "digest_hex_lf": "e5f4335212671c19c4334eebbef42d7360400f74f0dd41b234b51288b52801ea",
+      "route_match": true
+    },
+    {
+      "L": 10299960,
+      "bits": 1326,
+      "digest_hex_lf": "f72714dd5de6758d4097acdfd5026e5fcc8abe58cd129558e3328252fab3d38e",
+      "route_match": true
+    },
+    {
+      "L": 10322400,
+      "bits": 1065,
+      "digest_hex_lf": "52e40b05f5c72dfb83d9b43a29e1c5dff9651628c45bcd2c8ce274ae780f4a5d",
+      "route_match": true
+    },
+    {
+      "L": 10474200,
+      "bits": 948,
+      "digest_hex_lf": "723729bec80e298aec0e05db850f6726f1a14ccc40e065bf843eb4e3c48cc358",
+      "route_match": true
+    },
+    {
+      "L": 10701600,
+      "bits": 1193,
+      "digest_hex_lf": "49300d03543efd1e2ce1997735b27583c8d4f66cc18e29df744db49bc53ddec3",
+      "route_match": true
+    },
+    {
+      "L": 10867500,
+      "bits": 1172,
+      "digest_hex_lf": "1f8200c51853232d7c6724f3c7237122ee6861d9acc45329ad1dc46933b43076",
+      "route_match": true
+    },
+    {
+      "L": 10909800,
+      "bits": 1268,
+      "digest_hex_lf": "f173e02e79ee3099fe820e836627100b88830925f935ea20d4055752d9317c16",
+      "route_match": true
+    },
+    {
+      "L": 10920000,
+      "bits": 1180,
+      "digest_hex_lf": "a40b6560816372f9cd47f4e44f5b5aa21233642644221652e90eb6395f96681f",
+      "route_match": true
+    }
+  ],
+  "historical": "UNKNOWN_UNSUBTRACTED",
+  "new_exclusions": 0
+}

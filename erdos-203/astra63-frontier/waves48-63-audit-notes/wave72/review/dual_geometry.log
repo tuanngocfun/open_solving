@@ -1,0 +1,7 @@
+5 escape_points 16 line_max 4 k1_gap_floor 951407543 all_gap_conditional_floor 828287445
+7 escape_points 36 line_max 6 k1_gap_floor 963452519 all_gap_conditional_floor 915141383
+11 escape_points 100 line_max 10 k1_gap_floor 991082443 all_gap_conditional_floor 978304701
+13 escape_points 144 line_max 12 k1_gap_floor 953531010 all_gap_conditional_floor 942343792
+17 escape_points 256 line_max 16 k1_gap_floor 988568506 all_gap_conditional_floor 984741244
+19 escape_points 324 line_max 18 k1_gap_floor 996038883 all_gap_conditional_floor 992922164
+PASS 1086 affine lines and 648 representative compatible lift cases

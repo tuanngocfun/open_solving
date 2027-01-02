@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "exact_max_pool_grid_pairs": 320,
+  "full_assignment_count": 96920,
+  "fan_cases": 1620,
+  "strict_cases": 1332,
+  "nonstrict_cases": 288,
+  "positive_shift_cases": 320,
+  "duplicate_center_probes": 1300,
+  "elapsed_s": 0.95
+}

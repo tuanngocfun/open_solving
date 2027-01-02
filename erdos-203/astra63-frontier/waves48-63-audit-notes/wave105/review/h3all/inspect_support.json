@@ -1,0 +1,76 @@
+{
+  "empty_list": {
+    "accepted": true,
+    "global": [],
+    "rows": {}
+  },
+  "empty_object": {
+    "accepted": false,
+    "error": "W104_H3_ERR_PINNED_SUPPORT_INVALID: no verified primes found in /tmp/tmpcst2j118/case.json"
+  },
+  "bad_row_49": {
+    "accepted": true,
+    "global": [
+      5,
+      7
+    ],
+    "rows": {
+      "49": [
+        7
+      ]
+    }
+  },
+  "row_alias": {
+    "accepted": true,
+    "global": [
+      5,
+      7
+    ],
+    "rows": {
+      "1": [
+        7
+      ]
+    }
+  },
+  "false_metadata": {
+    "accepted": true,
+    "global": [
+      5
+    ],
+    "rows": {}
+  },
+  "composite": {
+    "accepted": false,
+    "error": "W104_H3_ERR_PINNED_SUPPORT_INVALID: composite hint 143 in 'primes'"
+  },
+  "wrong_product": {
+    "accepted": false,
+    "error": "W104_H3_ERR_PINNED_SUPPORT_INVALID: row_32_cofactor_certificate product mismatch (35 != 77)"
+  },
+  "malformed_certificate": {
+    "accepted": true,
+    "global": [
+      5
+    ],
+    "rows": {}
+  },
+  "bool": {
+    "accepted": false,
+    "error": "W104_H3_ERR_PINNED_SUPPORT_INVALID: boolean value in primes"
+  },
+  "factor_sec=NaN": {
+    "error_type": "InvalidOperation"
+  },
+  "factor_sec=Infinity": {
+    "error_type": "OverflowError"
+  },
+  "factor_sec=-Infinity": {
+    "error_type": "ValueError"
+  },
+  "factor_sec=0": {
+    "result_ms": 0
+  },
+  "factor_sec=0.123": {
+    "result_ms": 123
+  }
+}

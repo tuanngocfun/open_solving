@@ -1,0 +1,2000 @@
+{
+  "specialization78": [
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 101,
+      "m": 48,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 101,
+      "m": 23,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 127,
+      "m": 74,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        9
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 127,
+      "m": 70,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 401,
+      "m": 317,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 401,
+      "m": 312,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 997,
+      "m": 966,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        8,
+        4
+      ],
+      "q": 997,
+      "m": 742,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        9
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 71,
+      "m": 17,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 71,
+      "m": 5,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 3137,
+      "m": 847,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 3137,
+      "m": 197,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 6469,
+      "m": 6298,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        8
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 6469,
+      "m": 4482,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 6531666539,
+      "m": 1691487835,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        7
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        7,
+        5
+      ],
+      "q": 6531666539,
+      "m": 485734343,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        9
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        6,
+        6
+      ],
+      "q": 83,
+      "m": 76,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        8
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        9
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        6,
+        6
+      ],
+      "q": 83,
+      "m": 71,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        8
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        9
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 17,
+      "m": 2,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "survived",
+        14
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 29,
+      "m": 21,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 29,
+      "m": 20,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 29,
+      "m": 7,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 31,
+      "m": 16,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 73,
+      "m": 57,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        4
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "nonunique",
+        4
+      ],
+      "zero2_zero3_h4zero": [
+        "all_roots_zero",
+        14
+      ],
+      "zero2_zero3_h4nonzero": [
+        "eliminated",
+        8
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 73,
+      "m": 35,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 73,
+      "m": 21,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 107,
+      "m": 64,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 109,
+      "m": 66,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        8
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 257,
+      "m": 134,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        9,
+        4
+      ],
+      "q": 683,
+      "m": 141,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 17,
+      "m": 4,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 19,
+      "m": 17,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 19,
+      "m": 7,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 19,
+      "m": 2,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "rank2",
+        0
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "rank2",
+        0
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 23,
+      "m": 12,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        10
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 31,
+      "m": 22,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 31,
+      "m": 20,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 31,
+      "m": 2,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 53,
+      "m": 47,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 53,
+      "m": 21,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 53,
+      "m": 9,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 199,
+      "m": 136,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 199,
+      "m": 119,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 199,
+      "m": 41,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 659,
+      "m": 506,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 1511,
+      "m": 1446,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 1511,
+      "m": 815,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 1511,
+      "m": 3,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2111,
+      "m": 357,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2137,
+      "m": 2007,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2137,
+      "m": 714,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2137,
+      "m": 482,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2741,
+      "m": 2350,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2741,
+      "m": 2322,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        8,
+        5
+      ],
+      "q": 2741,
+      "m": 2178,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        8
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 13,
+      "m": 9,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 13,
+      "m": 2,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "survived",
+        14
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 17,
+      "m": 15,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 17,
+      "m": 9,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "rank2",
+        0
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "rank2",
+        0
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 17,
+      "m": 3,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 31,
+      "m": 10,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 71,
+      "m": 61,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        6
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 71,
+      "m": 46,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 71,
+      "m": 3,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 131,
+      "m": 94,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 499,
+      "m": 428,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 499,
+      "m": 405,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        8
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 499,
+      "m": 361,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 587,
+      "m": 366,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 587,
+      "m": 96,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 587,
+      "m": 4,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 10733,
+      "m": 6651,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        8
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 78979,
+      "m": 60158,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 78979,
+      "m": 47363,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 78979,
+      "m": 3046,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 4859273,
+      "m": 4178242,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        4
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "nonunique",
+        4
+      ],
+      "zero2_zero3_h4zero": [
+        "all_roots_zero",
+        14
+      ],
+      "zero2_zero3_h4nonzero": [
+        "eliminated",
+        8
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 4859273,
+      "m": 3863288,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        4,
+        11,
+        7,
+        6
+      ],
+      "q": 4859273,
+      "m": 2648867,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        6
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    }
+  ],
+  "exceptions8": [
+    {
+      "shape": [
+        3,
+        11,
+        10,
+        2
+      ],
+      "q": 19,
+      "m": 13,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        12
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        3,
+        11,
+        9,
+        3
+      ],
+      "q": 17,
+      "m": 9,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        12
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        12
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        6,
+        11,
+        11,
+        4
+      ],
+      "q": 19,
+      "m": 2,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "survived",
+        14
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        6,
+        11,
+        9,
+        6
+      ],
+      "q": 13,
+      "m": 12,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "survived",
+        14
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        7,
+        11,
+        9,
+        7
+      ],
+      "q": 13,
+      "m": 7,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "survived",
+        14
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        8,
+        11,
+        14,
+        3
+      ],
+      "q": 17,
+      "m": 9,
+      "M3_nullity": 1,
+      "nonzero2": [
+        "eliminated",
+        12
+      ],
+      "zero2_nonzero3": [
+        "eliminated",
+        12
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        9,
+        11,
+        16,
+        2
+      ],
+      "q": 19,
+      "m": 7,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "eliminated",
+        12
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    },
+    {
+      "shape": [
+        10,
+        11,
+        15,
+        4
+      ],
+      "q": 23,
+      "m": 2,
+      "M3_nullity": 0,
+      "nonzero2": [
+        "survived",
+        14
+      ],
+      "zero2_nonzero3": [
+        "impossible_nonzero3",
+        3
+      ],
+      "zero2_zero3": [
+        "all_roots_zero",
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# T02 independent council peer — corrected scoped PASS
+
+I used a separate dense modular rank and exact rational determinant implementation (not imported from T02 or the first independent verifier).
+
+* q=17: genuine residue counts C-only/D-only/both = 60/14/14, coefficient/augmented ranks 33/34, and 16 checkerboard rectangles. The two wrap pairs are (-4,-5),(4,5). The latter can use projected C modulo 17, so original 76 mandatory rows and 22 rectangles were not correct at 17. q=19,23,29: counts 60/16/12, ranks 33/34, 22 rectangles.
+* Every one of the 833 subsets of 1–3 expanded output labels misses at least one intact checkerboard rectangle, and the only four-label hitting set is all D. This verifies the obstruction combinatorially rather than repeating the previous matrix deletion test. For any prime q>=19 these same integer predicates hold, and at q=17 use the corrected rectangles. Nonzero rectangle differences are units, so the result applies to any nontrivial tilt m+1 modulo q^r.
+* On the 60 truly C-exclusive equations, my own greedy rational basis selects 29 rows of the 29 columns other than B_5,C_3,C_4, with determinant exactly +1 (explicit row list in JSON). Thus over every Z/q^(r-1) the equations uniquely determine all 29 coordinates from the three free coordinates. The three affine parameters have free-coordinate determinant +/-1; hence the affine family exhausts the kernel over these rings (not only rationally or modulo q). For q=17 the wrap alternatives miss by +/-17u where u ≡1 mod 17, so cannot cover for r>=2. With singleton A,B,C and unchanged projections the 16 D-required pairs give counts 3,5,5,3: within each d=a-b, distinct b differences are units, so u(m+1)(b-b') is nonzero modulo q^r whenever m+1 is. Different d are distinguished modulo q. Thus 16 D +13 C =29 outputs are necessary and sufficient (integer A,B,C and the 16 actual tilted differences attain).
+* No claim for expanded A/B or altered projected residues, independently chosen Cartesian products across CRT factors, arithmetic prime labels, or Erdős global cover. Issue #4 stays OPEN.
+
+Replay: python3 -B -O cover_peer.py > cover_peer.json

@@ -1,0 +1,4 @@
+PRIVATE_WITNESSES primal=1225 dual=1225 odd-modulus parameters PASS; multiplicity spot sweeps=91 PASS
+NONPRODUCT_COMPOSITE q=289 t=5 full residue cover; uncovered=0
+NONPRODUCT_COMPOSITE q=323 t=5 full residue cover; uncovered=0
+NONPRODUCT_COMPOSITE q=361 t=5 full residue cover; uncovered=0

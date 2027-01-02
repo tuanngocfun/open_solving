@@ -1,0 +1,54 @@
+{
+  "factor_rows": 382,
+  "g1_count": 89,
+  "independent_direct_modular_matches": 202,
+  "invalid_periods_rejected": 8,
+  "large": {
+    "12": {
+      "g_sha256": "f626051bc94422f26f4b774a2bca105e122df36a2f32f51bd7ee470daa620b0b",
+      "gcd_bit_length": 9,
+      "period": 12,
+      "prime_count": 3,
+      "receipt_sha256": "2c0823bbfee2312ed5b7ae9b04a01173b15c8d1587b2d3c03aa774a1ed461f1b",
+      "schema_version": "w99_m1_arithmetic_receipt_v1",
+      "sum_inv_lcm": "1/2",
+      "sum_inv_pm1": "1/2",
+      "table_sha256": "76212ea443c2a9cc3b49fa636eb6ef048cd0ec4846217248df393d6fcbd546b9"
+    },
+    "5": {
+      "g_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "gcd_bit_length": 1,
+      "period": 5,
+      "prime_count": 0,
+      "receipt_sha256": "89abb1167553f446bb322df6a0d5f3c4c37e1d789787651e2109621dcbd0d73f",
+      "schema_version": "w99_m1_arithmetic_receipt_v1",
+      "sum_inv_lcm": "0",
+      "sum_inv_pm1": "0",
+      "table_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "55440": {
+      "g_sha256": "e358033c71607b7419f6065c76befdd07de5cfc983081ed8db8a18a02b54e7ff",
+      "gcd_bit_length": 489,
+      "period": 55440,
+      "prime_count": 55,
+      "receipt_sha256": "ae28bb458a7fb66e7c99efb7450c7a070953a4cd489cf07ac904ba96f5af3b81",
+      "schema_version": "w99_m1_arithmetic_receipt_v1",
+      "sum_inv_lcm": "21493/18480",
+      "sum_inv_pm1": "281857/266112",
+      "table_sha256": "609ed2b61fcc4a6298cc12381645b13a5c20861666e1960aa0bce2d9606ee1bb"
+    },
+    "65520": {
+      "g_sha256": "6ab68c5d2b7873a494a22911079e1cdc9250f072d5ce1036f876588cdf0ebff0",
+      "gcd_bit_length": 506,
+      "period": 65520,
+      "prime_count": 56,
+      "receipt_sha256": "3e85a284ca0bc9d20e5b2b8a41ae147737487756cb6825dab92e70f4ed1b5b49",
+      "schema_version": "w99_m1_arithmetic_receipt_v1",
+      "sum_inv_lcm": "4519/4095",
+      "sum_inv_pm1": "230569/224640",
+      "table_sha256": "09e4d23ec20a1724bfee7b98659b83fc062eda589ddde4d2a54664df9c27140e"
+    }
+  },
+  "periods": 202,
+  "status": "PASS"
+}

@@ -1,0 +1,5 @@
+covered 44 / 44
+H0..6 [(1, 1, 1, 1), (0, 0, 0, 0), (5, 3, 11, 1), (0, 0, 0, 0), (8, 0, 2, 4), (0, 0, 0, 0), (7, 0, 12, 4)]
+matrix and rhs [([0, 0, 0, 0], 0), ([9, 0, 0, 0], 11), ([2, 0, 0, 0], 1), ([0, 12, 12, 1], 5), ([3, 3, 9, 7], 1), ([12, 3, 3, 8], 9), ([7, 0, 10, 9], 10)]
+all full W6 solutions [(7, 0, 12, 4)]
+PASS: true local cover with unique W6 solution and forced A6=7, contradicts A6=0 truncation

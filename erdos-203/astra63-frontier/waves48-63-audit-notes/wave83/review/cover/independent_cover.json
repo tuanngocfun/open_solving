@@ -1,0 +1,251 @@
+{
+  "status": "PASS",
+  "classification": {
+    "17": {
+      "c_only": 60,
+      "d_only": 14,
+      "both": 14,
+      "rows": 74,
+      "rectangles": 16,
+      "rank": [
+        33,
+        34,
+        false
+      ],
+      "min_hitting_sets": [
+        [
+          [
+            "D",
+            -3
+          ],
+          [
+            "D",
+            -1
+          ],
+          [
+            "D",
+            1
+          ],
+          [
+            "D",
+            3
+          ]
+        ]
+      ],
+      "omission_tests": {
+        "1": [
+          17,
+          0
+        ],
+        "2": [
+          136,
+          0
+        ],
+        "3": [
+          680,
+          0
+        ]
+      }
+    },
+    "19": {
+      "c_only": 60,
+      "d_only": 16,
+      "both": 12,
+      "rows": 76,
+      "rectangles": 22,
+      "rank": [
+        33,
+        34,
+        false
+      ],
+      "min_hitting_sets": [
+        [
+          [
+            "D",
+            -3
+          ],
+          [
+            "D",
+            -1
+          ],
+          [
+            "D",
+            1
+          ],
+          [
+            "D",
+            3
+          ]
+        ]
+      ]
+    },
+    "23": {
+      "c_only": 60,
+      "d_only": 16,
+      "both": 12,
+      "rows": 76,
+      "rectangles": 22,
+      "rank": [
+        33,
+        34,
+        false
+      ],
+      "min_hitting_sets": [
+        [
+          [
+            "D",
+            -3
+          ],
+          [
+            "D",
+            -1
+          ],
+          [
+            "D",
+            1
+          ],
+          [
+            "D",
+            3
+          ]
+        ]
+      ]
+    },
+    "29": {
+      "c_only": 60,
+      "d_only": 16,
+      "both": 12,
+      "rows": 76,
+      "rectangles": 22,
+      "rank": [
+        33,
+        34,
+        false
+      ],
+      "min_hitting_sets": [
+        [
+          [
+            "D",
+            -3
+          ],
+          [
+            "D",
+            -1
+          ],
+          [
+            "D",
+            1
+          ],
+          [
+            "D",
+            3
+          ]
+        ]
+      ]
+    },
+    "31": {
+      "c_only": 60,
+      "d_only": 16,
+      "both": 12,
+      "rows": 76,
+      "rectangles": 22,
+      "rank": [
+        33,
+        34,
+        false
+      ],
+      "min_hitting_sets": [
+        [
+          [
+            "D",
+            -3
+          ],
+          [
+            "D",
+            -1
+          ],
+          [
+            "D",
+            1
+          ],
+          [
+            "D",
+            3
+          ]
+        ]
+      ]
+    }
+  },
+  "independent_unimodular": {
+    "anchors": [
+      [
+        "A",
+        -4
+      ],
+      [
+        "B",
+        -5
+      ],
+      [
+        "B",
+        -4
+      ]
+    ],
+    "free_det": 1,
+    "num_unit_pivots": 29,
+    "minor_det": -1,
+    "selected_rows": [
+      8,
+      16,
+      23,
+      30,
+      37,
+      44,
+      52,
+      9,
+      1,
+      10,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      0,
+      18,
+      19,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      22,
+      29,
+      36,
+      51
+    ],
+    "wrap_pairs": [
+      [
+        -4,
+        -5,
+        8,
+        1
+      ],
+      [
+        4,
+        5,
+        -8,
+        -1
+      ]
+    ],
+    "D_multiplicities": [
+      3,
+      5,
+      5,
+      3
+    ]
+  },
+  "sharpness_cases": 90,
+  "additional_depth2_all_nonzero_tilts": 34
+}

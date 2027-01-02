@@ -1,0 +1,4 @@
+Affine pair operations: accepted 55941 rejected nonuniform 31166
+Scalar operations: accepted 11059 rejected nonuniform 15916
+PASS: every accepted operation reduces exactly to independent prime-field arithmetic
+Minor canonical-text issue: parse_canon_int accepts terminal newline; use fullmatch. No primality implication.

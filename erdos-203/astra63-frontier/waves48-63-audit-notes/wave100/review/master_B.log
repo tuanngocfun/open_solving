@@ -1,0 +1,243 @@
+{
+  "governance_locks": {
+    "batch_1b": "NOT_EXECUTED",
+    "canonical_ge100_frontier": "160/557",
+    "erdos_203": "OPEN",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "pr_2": "DRAFT/HOLD"
+  },
+  "optimize_flag": 0,
+  "passed_suites": 12,
+  "status": "PASS",
+  "suites": {
+    "01_hygiene_ast": {
+      "bare_except": 0,
+      "cpp_files": 2,
+      "eval_exec": 0,
+      "py_files": 10,
+      "status": "PASS",
+      "syntax_warnings": 0
+    },
+    "02_m1_arithmetic_freeze": {
+      "periods_verified": [
+        5,
+        12,
+        55440,
+        65520
+      ],
+      "status": "PASS"
+    },
+    "03_rup_lrat_dual": {
+      "cpp_compiled_werror": true,
+      "status": "PASS"
+    },
+    "04_canonical_receipt_v2": {
+      "passed": 24,
+      "status": "PASS",
+      "total": 24
+    },
+    "05_cpp_jtree_bruteforce": {
+      "brute_force_min_cost": 14,
+      "cpp_H": 73,
+      "status": "PASS"
+    },
+    "06_jtree_cert_v2_widths": {
+      "status": "PASS",
+      "w1_min_cost": 0,
+      "w2_min_cost": 1
+    },
+    "07_dual_verified_candidate_exclusions": {
+      "candidates": {
+        "L55440_n1600_tw2": {
+          "H": 1961,
+          "H_minus_n": 361,
+          "dual_verified_py_cpp": true,
+          "gap": -20,
+          "governance_status": "CANDIDATE_PENDING_CODEX_AUDIT",
+          "min_cost": 381,
+          "strict_unsat": true
+        },
+        "L65520_n1200_tw2": {
+          "H": 1425,
+          "H_minus_n": 225,
+          "dual_verified_py_cpp": true,
+          "gap": -27,
+          "governance_status": "CANDIDATE_PENDING_CODEX_AUDIT",
+          "min_cost": 252,
+          "strict_unsat": true
+        }
+      },
+      "status": "PASS"
+    },
+    "08_cpp_w3_w4_candidates_and_n400": {
+      "cases": [
+        {
+          "H": 519,
+          "H_minus_n": 119,
+          "L": 65520,
+          "fan": [
+            5,
+            7
+          ],
+          "gap": 41,
+          "min_cost": 78,
+          "n": 400,
+          "strict_unsat": false
+        },
+        {
+          "H": 519,
+          "H_minus_n": 119,
+          "L": 65520,
+          "fan": [
+            5,
+            7,
+            11
+          ],
+          "gap": 32,
+          "min_cost": 87,
+          "n": 400,
+          "strict_unsat": false
+        },
+        {
+          "H": 519,
+          "H_minus_n": 119,
+          "L": 65520,
+          "fan": [
+            5,
+            7,
+            17
+          ],
+          "gap": 30,
+          "min_cost": 89,
+          "n": 400,
+          "strict_unsat": false
+        },
+        {
+          "H": 974,
+          "H_minus_n": 174,
+          "L": 65520,
+          "fan": [
+            5,
+            7,
+            11
+          ],
+          "gap": -10,
+          "min_cost": 184,
+          "n": 800,
+          "strict_unsat": true
+        },
+        {
+          "H": 736,
+          "H_minus_n": 136,
+          "L": 65520,
+          "fan": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "gap": -9,
+          "min_cost": 145,
+          "n": 600,
+          "strict_unsat": true
+        },
+        {
+          "H": 538,
+          "H_minus_n": 138,
+          "L": 55440,
+          "fan": [
+            5,
+            7
+          ],
+          "gap": 50,
+          "min_cost": 88,
+          "n": 400,
+          "strict_unsat": false
+        },
+        {
+          "H": 538,
+          "H_minus_n": 138,
+          "L": 55440,
+          "fan": [
+            5,
+            7,
+            11
+          ],
+          "gap": 40,
+          "min_cost": 98,
+          "n": 400,
+          "strict_unsat": false
+        },
+        {
+          "H": 538,
+          "H_minus_n": 138,
+          "L": 55440,
+          "fan": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "gap": 30,
+          "min_cost": 108,
+          "n": 400,
+          "strict_unsat": false
+        },
+        {
+          "H": 1248,
+          "H_minus_n": 248,
+          "L": 55440,
+          "fan": [
+            5,
+            7,
+            11
+          ],
+          "gap": -5,
+          "min_cost": 253,
+          "n": 1000,
+          "strict_unsat": true
+        },
+        {
+          "H": 1009,
+          "H_minus_n": 209,
+          "L": 55440,
+          "fan": [
+            5,
+            7,
+            11,
+            13
+          ],
+          "gap": -16,
+          "min_cost": 225,
+          "n": 800,
+          "strict_unsat": true
+        }
+      ],
+      "status": "PASS"
+    },
+    "09_cegar_harness": {
+      "L12_outcome": "unsat_subset",
+      "cegar_receipt_sha256": "fa1c26c6c5a27d7725d05c1df23003d5afe0463d666acd83555cfe1a99d8ee4b",
+      "status": "PASS"
+    },
+    "10_issue4_qr_minor_theorem": {
+      "issue_4_status": "OPEN",
+      "max_prime_bareiss": 19,
+      "max_prime_exact": 43,
+      "primes_checked": 13,
+      "status": "PASS"
+    },
+    "11_provenance_manifest_v4": {
+      "manifest_sha256": "3e77d474cc3fd57923a8beae5a9edebf194ef8c80532a24582202bcf4a790e06",
+      "status": "PASS"
+    },
+    "12_redteam_42_mutations": {
+      "killed_mutations": 42,
+      "status": "PASS",
+      "unique_error_codes": 42
+    }
+  },
+  "total_suites": 12,
+  "wave": 100
+}

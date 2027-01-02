@@ -1,0 +1,108 @@
+{
+  "weights": {
+    "5": 4,
+    "7": 3,
+    "13": 2,
+    "11": 2,
+    "31": 1,
+    "41": 1,
+    "61": 1
+  },
+  "cases": [
+    {
+      "Q": [],
+      "bound": 9,
+      "actual_max_union": 9,
+      "residue_mask_tuples": 455
+    },
+    {
+      "Q": [
+        11
+      ],
+      "bound": 11,
+      "actual_max_union": 11,
+      "residue_mask_tuples": 5005
+    },
+    {
+      "Q": [
+        31
+      ],
+      "bound": 10,
+      "actual_max_union": 10,
+      "residue_mask_tuples": 7735
+    },
+    {
+      "Q": [
+        41
+      ],
+      "bound": 10,
+      "actual_max_union": 10,
+      "residue_mask_tuples": 7735
+    },
+    {
+      "Q": [
+        61
+      ],
+      "bound": 10,
+      "actual_max_union": 10,
+      "residue_mask_tuples": 7735
+    },
+    {
+      "Q": [
+        11,
+        31
+      ],
+      "bound": 12,
+      "actual_max_union": 12,
+      "residue_mask_tuples": 85085
+    },
+    {
+      "Q": [
+        11,
+        41
+      ],
+      "bound": 12,
+      "actual_max_union": 12,
+      "residue_mask_tuples": 85085
+    },
+    {
+      "Q": [
+        11,
+        61
+      ],
+      "bound": 12,
+      "actual_max_union": 12,
+      "residue_mask_tuples": 85085
+    },
+    {
+      "Q": [
+        31,
+        41
+      ],
+      "bound": 11,
+      "actual_max_union": 11,
+      "residue_mask_tuples": 131495
+    },
+    {
+      "Q": [
+        31,
+        61
+      ],
+      "bound": 11,
+      "actual_max_union": 11,
+      "residue_mask_tuples": 131495
+    },
+    {
+      "Q": [
+        41,
+        61
+      ],
+      "bound": 11,
+      "actual_max_union": 11,
+      "residue_mask_tuples": 131495
+    }
+  ],
+  "total_distinct_mask_assignment_tuples": 678405,
+  "G12": 455,
+  "G60": 47322275
+}

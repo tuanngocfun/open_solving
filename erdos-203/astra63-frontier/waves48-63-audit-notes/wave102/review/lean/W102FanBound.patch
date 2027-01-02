@@ -1,0 +1,23 @@
+--- W102FanBound.lean
++++ W102FanBound_repaired.lean
+@@ -63,10 +63,7 @@
+ 
+ theorem filter_length_mono {α : Type} (xs : List α) (q₁ q₂ : α → Bool) :
+     ((xs.filter q₁).filter q₂).length ≤ (xs.filter q₂).length := by
+-  induction xs with
+-  | nil => exact Nat.le_refl 0
+-  | cons x xs ih =>
+-    cases h₁ : q₁ x <;> cases h₂ : q₂ x <;> simp [List.filter, h₁, h₂] <;> omega
++  exact (List.filter_sublist (p := q₁) (l := xs) |>.filter q₂).length_le
+ 
+ theorem foldl_max_ge_init (f : Nat → Nat) (ls : List Nat) (init : Nat) :
+     init ≤ ls.foldl (fun acc k => Nat.max acc (f k)) init := by
+@@ -218,7 +215,7 @@
+   | true =>
+     exact hxc p (List.mem_append_left fans (List.contains_iff_mem.mp hmem))
+   | false =>
+-    have hpF : p ∈ fans := List.mem_filter.mpr ⟨hpP, by simp [hmem]⟩
++    have hpF : p ∈ fans := List.mem_filter.mpr ⟨hpP, by rw [hmem]; rfl⟩
+     exact hxc p (List.mem_append_right C hpF)
+ 
+ /-! ### Erdős 203 Specialization -/

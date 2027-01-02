@@ -1,0 +1,2 @@
+PASS cutoff 500: 93 direct joint orders; all 66 rows, 660 noncharge integers, 198 exact Fraction floor inclusions; 0 toy-only ambiguous brackets (production rejects)
+PASS cutoff 5000: 667 direct joint orders; all 66 rows, 660 noncharge integers, 198 exact Fraction floor inclusions; 1 toy-only ambiguous brackets (production rejects)

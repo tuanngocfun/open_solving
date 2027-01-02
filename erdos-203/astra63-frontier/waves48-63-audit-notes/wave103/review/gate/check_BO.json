@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "cases": 680,
+  "cpp_sample_count": 85,
+  "strict_cases": 496,
+  "gcd_cases": 120
+}

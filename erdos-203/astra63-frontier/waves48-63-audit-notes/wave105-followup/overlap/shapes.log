@@ -1,0 +1,16 @@
+{'n': 2000, 'cols': 15, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2030, 'base_states': 5005} 2.3146614929999885
+{'n': 2000, 'cols': 20, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2033, 'base_states': 5005} 4.524247489000004
+{'n': 2000, 'cols': 25, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2031, 'base_states': 5005} 6.752062520999999
+{'n': 2000, 'cols': 30, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2014, 'base_states': 5005} 8.974584324000006
+{'n': 2000, 'cols': 35, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2024, 'base_states': 5005} 11.41128032200001
+{'n': 2000, 'cols': 40, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2013, 'base_states': 5005} 13.837519837000002
+{'n': 2000, 'cols': 55, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2011, 'base_states': 5005} 16.40556120400001
+{'n': 2000, 'cols': 60, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2015, 'base_states': 5005} 18.84138841699999
+{'n': 2000, 'cols': 65, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2022, 'base_states': 5005} 21.330302378
+{'n': 2000, 'cols': 70, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2019, 'base_states': 5005} 23.935535574
+{'n': 2000, 'cols': 75, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2024, 'base_states': 5005} 26.426652667000013
+{'n': 2000, 'cols': 80, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2016, 'base_states': 5005} 28.808898907000014
+{'n': 2000, 'cols': 100, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2023, 'base_states': 5005} 31.230525797000013
+{'n': 2000, 'cols': 125, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2039, 'base_states': 5005} 33.61455539100001
+{'n': 2000, 'cols': 150, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2065, 'base_states': 5005} 35.87305043500001
+{'n': 2000, 'cols': 200, 'M': 120, 'population': 37, 'base_centers': (5, 7, 11, 13), 'base_B': 2043, 'base_states': 5005} 37.962460050999994

@@ -1,0 +1,98 @@
+[
+  {
+    "flags": [
+      "-B"
+    ],
+    "rc": 0,
+    "status": "PASS",
+    "pre": "3aa196e262092bb70a48a2b595ab30e3145a1e08db4f90d60c09da6118906a24",
+    "post": "90ca40441ec0e8099053fe4893e6f5544950a2782506294f8194475806d422c4",
+    "cert_changed": true,
+    "report": {
+      "ast_hygiene_files_checked": 1,
+      "cpp_verifiers": {
+        "verify_native.cpp": {
+          "compiled_flags": "-O3 -std=c++17 -Wall -Wextra -Werror",
+          "exact_rational": "13/20",
+          "witness_count": 12
+        }
+      },
+      "dual_mode": true,
+      "exit_code": 0,
+      "gate_optimize_flag": 0,
+      "json_certificates_checked": 1,
+      "lean": {
+        "files": [
+          "W107Sample.lean"
+        ],
+        "static_scan": "PASS",
+        "status": "LEAN_TOOLCHAIN_ABSENT"
+      },
+      "manifest_entry_count": 5,
+      "manifest_json_sha256": "a05f98a07ec5786694a2540c301aa65d1b63c801af73a187598d8e830ba8d486",
+      "manifest_txt_sha256": "37152bc66b8e27b4439133ba151f105b51bb4ce0b4549f89e4a9ab09da472af6",
+      "python_verifiers": {
+        "verify_sample.py": {
+          "byte_identical": true,
+          "exact_rational": "13/20",
+          "modes_checked": [
+            "-B",
+            "-BO"
+          ],
+          "witness_count": 12
+        }
+      },
+      "schema": "w107_failclosed_gate_report_v2",
+      "status": "PASS",
+      "zip_member_count": 7
+    }
+  },
+  {
+    "flags": [
+      "-BO"
+    ],
+    "rc": 0,
+    "status": "PASS",
+    "pre": "3aa196e262092bb70a48a2b595ab30e3145a1e08db4f90d60c09da6118906a24",
+    "post": "90ca40441ec0e8099053fe4893e6f5544950a2782506294f8194475806d422c4",
+    "cert_changed": true,
+    "report": {
+      "ast_hygiene_files_checked": 1,
+      "cpp_verifiers": {
+        "verify_native.cpp": {
+          "compiled_flags": "-O3 -std=c++17 -Wall -Wextra -Werror",
+          "exact_rational": "13/20",
+          "witness_count": 12
+        }
+      },
+      "dual_mode": true,
+      "exit_code": 0,
+      "gate_optimize_flag": 1,
+      "json_certificates_checked": 1,
+      "lean": {
+        "files": [
+          "W107Sample.lean"
+        ],
+        "static_scan": "PASS",
+        "status": "LEAN_TOOLCHAIN_ABSENT"
+      },
+      "manifest_entry_count": 5,
+      "manifest_json_sha256": "a05f98a07ec5786694a2540c301aa65d1b63c801af73a187598d8e830ba8d486",
+      "manifest_txt_sha256": "37152bc66b8e27b4439133ba151f105b51bb4ce0b4549f89e4a9ab09da472af6",
+      "python_verifiers": {
+        "verify_sample.py": {
+          "byte_identical": true,
+          "exact_rational": "13/20",
+          "modes_checked": [
+            "-B",
+            "-BO"
+          ],
+          "witness_count": 12
+        }
+      },
+      "schema": "w107_failclosed_gate_report_v2",
+      "status": "PASS",
+      "zip_member_count": 7
+    }
+  }
+]

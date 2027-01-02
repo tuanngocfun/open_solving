@@ -1,0 +1,85 @@
+{
+  "track": "Wave 104 Track 6 - Issue #4 H3 Fail-Closed All-48 Engine v2",
+  "artifacts": {
+    "engine": "w104_h3_all48_failclosed_v2.py",
+    "engine_sha256": "377adfc3f88941b98cde51e400a2b4d6a4e39968a98da32316cd83cf9fe1b942",
+    "pinned_support": "w104_h3_pinned_support_48.json",
+    "pinned_support_sha256": "bc97fe218d3ef41a6189c3d3937fae1e7f9e955cc1ce80fd7eb35ceac6d9842a",
+    "source_ledger_sha256": "715ca453cb5cd25ffdd8112931835e285fe3918f470a078cf2ae5fd1bebcbcd6"
+  },
+  "ast_audit": {
+    "float_nodes": 0,
+    "assert_nodes": 0,
+    "true_div_nodes": 0,
+    "bare_except_nodes": 0,
+    "hardcoded_tmp_occurrences": 0,
+    "hardcoded_working_dir_occurrences": 0,
+    "clean": true
+  },
+  "positive_tests": {
+    "indices": [
+      1,
+      4,
+      32,
+      48
+    ],
+    "minus_B": {
+      "returncode": 0,
+      "status": "PASS",
+      "error_code": null,
+      "total_unfactored_cofactors": 0,
+      "total_roots_tested": 49,
+      "total_live_branches": 25,
+      "warning_count": 0,
+      "p0_all_passed": true,
+      "w103_field_diffs": [],
+      "passed": true
+    },
+    "minus_BO": {
+      "returncode": 0,
+      "status": "PASS",
+      "error_code": null,
+      "total_unfactored_cofactors": 0,
+      "total_roots_tested": 49,
+      "total_live_branches": 25,
+      "warning_count": 0,
+      "p0_all_passed": true,
+      "w103_field_diffs": [],
+      "passed": true
+    }
+  },
+  "negative_tests": {
+    "neg1a_stripped_r32_pinned_no_ext": {
+      "returncode": 1,
+      "error_code_seen": true,
+      "stderr_line": "W104_H3_ERR_UNFACTORED_COFACTOR: total_unfactored_cofactors=1, nonprime_bad_primes=0",
+      "row32_unfactored": [
+        {
+          "label": "M1",
+          "digits": 48,
+          "cofactor": "316381867157812957904202121124682158428066468633"
+        }
+      ],
+      "passed": true
+    },
+    "neg1b_no_pinned_no_ext": {
+      "returncode": 1,
+      "error_code_seen": true,
+      "stderr_line": "W104_H3_ERR_UNFACTORED_COFACTOR: total_unfactored_cofactors=1, nonprime_bad_primes=0",
+      "passed": true
+    },
+    "neg1c_no_pinned_max_factor_sec_0_01": {
+      "returncode": 1,
+      "error_code_seen": true,
+      "stderr_line": "W104_H3_ERR_UNFACTORED_COFACTOR: total_unfactored_cofactors=1, nonprime_bad_primes=0",
+      "passed": true
+    },
+    "neg2_composite_143_injected": {
+      "returncode": 1,
+      "error_code_seen": true,
+      "stderr_line": "W104_H3_ERR_PINNED_SUPPORT_INVALID: W104_H3_ERR_PINNED_SUPPORT_INVALID: composite hint 143 in 'primes'",
+      "passed": true
+    }
+  },
+  "all_tests_passed": true
+}

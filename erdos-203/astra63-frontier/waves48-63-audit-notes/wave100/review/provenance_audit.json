@@ -1,0 +1,83 @@
+{
+  "actual_w92_pins": {
+    "batch.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "direction.json": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+    "fold.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "join.json": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582"
+  },
+  "canonical_max": 10999800,
+  "canonical_min": 10002960,
+  "canonical_partition_counts": {
+    "canary": 8,
+    "canonical": 557,
+    "finite_union": 160,
+    "inherited": 152,
+    "outside_claims": 344,
+    "remaining": 397,
+    "unverified_claims": 53
+  },
+  "distinct_raw_sha_count": 3,
+  "incoming_fixture_names_present": [],
+  "local_manifest_semantic_scope_checks": {
+    "actual_package_inventory_with_dummy_receipts": [
+      true,
+      ""
+    ],
+    "empty_inventory": [
+      true,
+      ""
+    ],
+    "metadata_only_verified_label_without_reference_bytes": [
+      true,
+      ""
+    ],
+    "redteam_manifest_in_standalone_verifier": [
+      false,
+      "W100_ERR_MANIFEST_UNKNOWN_EXTRA_KEY"
+    ],
+    "standalone_manifest_in_redteam_verifier": [
+      false,
+      "W100_ERR_MANIFEST_UNKNOWN_EXTRA_KEY"
+    ],
+    "unlisted_nested_file": [
+      true,
+      ""
+    ]
+  },
+  "prior_zip_hashes_in_prior_verdicts": {
+    "96": true,
+    "97": true,
+    "98": true,
+    "99": true
+  },
+  "redteam_top_keys": [
+    "arithmetic_freeze",
+    "bindings",
+    "governance_lock",
+    "issue3_provenance",
+    "manifest_sha256",
+    "package_files",
+    "provenance_chain",
+    "reference_fixtures",
+    "schema_version",
+    "wave"
+  ],
+  "repo_head": "98634971af2f17aea98ada06fa72a9f8959e0e5e",
+  "schema_name": "w100.provenance_manifest.v4",
+  "standalone_top_keys": [
+    "arithmetic_freeze",
+    "governance_lock",
+    "issue_3_historical_provenance",
+    "lineage_chain",
+    "manifest_sha256",
+    "package_files",
+    "parent_audit_commit",
+    "receipt_digests",
+    "schema_version",
+    "wave"
+  ],
+  "target_periods_in_GE100": {
+    "55440": false,
+    "65520": false
+  }
+}

@@ -1,0 +1,81 @@
+row 1 tested 8 live 3
+row 2 tested 12 live 2
+row 3 tested 9 live 2
+row 4 tested 7 live 3
+row 5 tested 5 live 3
+row 6 tested 8 live 3
+row 7 tested 11 live 3
+row 8 tested 17 live 2
+row 9 tested 14 live 2
+row 10 tested 5 live 2
+row 11 tested 11 live 4
+row 12 tested 9 live 3
+row 13 tested 9 live 4
+row 14 tested 10 live 2
+row 15 tested 5 live 4
+row 16 tested 13 live 5
+row 17 tested 11 live 4
+row 18 tested 12 live 7
+row 19 tested 5 live 4
+row 20 tested 6 live 2
+row 21 tested 11 live 5
+row 22 tested 9 live 4
+row 23 tested 13 live 6
+row 24 tested 10 live 4
+row 25 tested 11 live 7
+row 26 tested 8 live 4
+row 27 tested 5 live 3
+row 28 tested 10 live 5
+row 29 tested 18 live 8
+row 30 tested 21 live 6
+row 31 tested 22 live 9
+row 32 tested 10 live 7
+row 33 tested 10 live 2
+row 34 tested 7 live 6
+row 35 tested 10 live 6
+row 36 tested 3 live 3
+row 37 tested 14 live 3
+row 38 tested 10 live 5
+row 39 tested 17 live 7
+row 40 tested 9 live 4
+row 41 tested 8 live 6
+row 42 tested 8 live 6
+row 43 tested 8 live 4
+row 44 tested 10 live 2
+row 45 tested 14 live 6
+row 46 tested 14 live 4
+row 47 tested 10 live 10
+row 48 tested 24 live 12
+K0_nonzero 453
+K0_zero_and_not_filtered 10
+additional_K0_filter 397
+boundary 14
+boundary:FULL_AXIS_CD 9
+boundary:SIZE_IMPOSSIBLE 5
+det 339
+geom:DIAGONAL_COMPLEMENT_ONE 6
+geom:FULL_AXIS_CD 9
+geom:FULL_DIAGONAL_TRIVIAL 12
+geom:NOT_FILTERED 407
+geom:SIZE_IMPOSSIBLE 77
+hist:LIVE_LOW_RK1 172
+hist:LIVE_LOW_RK3 2
+hist:LIVE_LOW_RK4 22
+hist:LIVE_Q_ZERO 2
+hist:LIVE_W4_FREE 6
+hist:LIVE_W6_SURV 14
+hist:W4_ELIM 232
+hist:W6_ELIM 59
+hist:W6_ELIM_FQ 2
+live 218
+live_K0_nonzero 164
+live_K0_zero_and_not_filtered 6
+live_additional_K0_filter 132
+live_geom:DIAGONAL_COMPLEMENT_ONE 6
+live_geom:FULL_AXIS_CD 3
+live_geom:FULL_DIAGONAL_TRIVIAL 12
+live_geom:NOT_FILTERED 138
+live_geom:SIZE_IMPOSSIBLE 59
+tested 511
+unfac 0
+PASS: candidate table census, geometry filters and K0 classification

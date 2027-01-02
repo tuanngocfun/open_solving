@@ -1,0 +1,176 @@
+registry comparison: all 15 metadata records match
+{
+  "controls": {
+    "contradictory_historical_flags_on_modern": [
+      true,
+      "OK"
+    ],
+    "legacy_required_sha_absent": [
+      true,
+      "OK"
+    ],
+    "malformed_unhashable_key": "TypeError",
+    "metadata_no_artifact": [
+      true,
+      "OK"
+    ]
+  },
+  "counts": {
+    "canonical": 557,
+    "certified": 160,
+    "open": 397,
+    "other": 344,
+    "pending": 53
+  },
+  "mutations": {
+    "corrupt_batches_and_history": {
+      "cli_rc": 0,
+      "cli_result": {
+        "actual_replay_run": true,
+        "all_passed": true,
+        "case_count": 8,
+        "errors": [],
+        "mode": "REAL_DIR",
+        "peer_status": "PASS",
+        "rcv_status": "PASS",
+        "schema_version": "w95.gate_peer_validator.v1",
+        "status": "PASS",
+        "total_residual_bins": 6
+      },
+      "join_result": [
+        true,
+        "OK"
+      ]
+    },
+    "foreign_inherited_id": {
+      "cli_rc": 0,
+      "cli_result": {
+        "actual_replay_run": true,
+        "all_passed": true,
+        "case_count": 8,
+        "cutoff_p": 22000000,
+        "errors": [],
+        "fold_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+        "mode": "VERIFY_DIR",
+        "schema_version": "w95.real_cert_verifier.v1",
+        "status": "PASS",
+        "total_residual_bins": 6
+      },
+      "join_result": [
+        true,
+        "OK"
+      ],
+      "new": 1,
+      "old": 10022400
+    }
+  },
+  "registry": {
+    "BATCH_1B_12": {
+      "count": 12,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "13b44ec754882cb90dd83b89c47015785948b7f6598a129003b48399603ff66a"
+    },
+    "BATCH_1C_4": {
+      "count": 4,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "eb3b437ab153e45ce30d2ce293c13d1db6d23003b188a8b27561bd2bc6e710de"
+    },
+    "CANONICAL_GE100_557": {
+      "count": 557,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "ab5efe07de0c5c94faf83109d2998ba7d6e56977902cc40cf1f4d8c833043596"
+    },
+    "CERTIFIED_160": {
+      "count": 160,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "d761cdf7a932038b03062e3ee2a53e30d16b08cc5048006d4993ed42ed611c97"
+    },
+    "LEGACY_PROXY_748_READONLY": {
+      "count": 748,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": null
+    },
+    "MODERN_CENSUS_GE100_22M": {
+      "count": 49240,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d"
+    },
+    "OPEN_397": {
+      "count": 397,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "550f50e5c5870e7016868b06d9e3410a96814288edd293dbe6cf6efae07d56d1"
+    },
+    "OTHER_OPEN_344": {
+      "count": 344,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "9dbe8ca89bf908a98c307dc05cf0ad1f60ab7fb4dee0f97b97397a45fc00157b"
+    },
+    "TAIL_37": {
+      "count": 37,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "dbd9aa4ba40965f87d894165922d7da63216edc2326f0ae1c5ca927532ecd090"
+    },
+    "W89_CERTIFIED_85": {
+      "count": 85,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "f11f0238f3037dbd4c2db26c80f1d5064852ad692b2f7e05553813f4930aa192"
+    },
+    "W89_UNVERIFIED_53": {
+      "count": 53,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "c06b17ac448eb7b46715886413495b6308afad17eecd33cf69613cf2aacb008e"
+    },
+    "W90_CERTIFIED_45": {
+      "count": 45,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "d82d4a02d4eb962a5dd76f766542d5ef021761a5aee468b42babc0a9f26be928"
+    },
+    "W91_CERTIFIED_22": {
+      "count": 22,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "12fd7e00de6c6c0f99d1f03174cd127ce2242f66ddcb4f135f30008761a6d58a"
+    },
+    "W92_BATCH1A_GCD_8": {
+      "count": 8,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9"
+    },
+    "W92_BATCH1A_IDS_8": {
+      "count": 8,
+      "matches_W94": true,
+      "matches_W95": true,
+      "sha256": "5c82c503caf1401918d64d9d7f17dfb43871be85dd209f7bf370abee8ffdd518"
+    }
+  },
+  "selftest": {
+    "actual_replay_run": true,
+    "all_passed": true,
+    "case_count": 5,
+    "checks": {
+      "all_15_registry_records_verified": true,
+      "parent_dir_symlink_rejected": true,
+      "registry_conservation_and_distinct_hashes": true,
+      "unknown_key_historical_intersection_rejected": true,
+      "w94_mislabeled_hash_rejected": true
+    },
+    "errors": [],
+    "mode": "SELFTEST",
+    "schema_version": "w95.issue3_provenance_verifier.v1",
+    "status": "PASS",
+    "verified_record_count": 15
+  }
+}

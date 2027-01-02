@@ -1,0 +1,9 @@
+CNT_E cross-check vs /tmp/tmp718h0154/s18_cnt_e.txt: mismatches=0
+STAGE_B prep done in 2.9s | range=[10, 20) N=10
+  [10/10] closed=10 open=0 el=6.3s avg=0.634s/L
+STAGE_B CHUNK COMPLETE: [10, 20) closed=10 open=0 total_t=6.3s
+AST_HYGIENE: 0/0/0 PASS
+W64_RESTORED_PROVENANCE: 33/33 SHA-256 OK (359 external remaining)
+S18_CNT_E_SCRATCH_REGEN: EXACT BYTE-FOR-BYTE MATCH (lines=877656, bytes=8690536, sha256=e3c4728f680416e5a9ec5d8d2f86466c1454c7d14204075ea24778c4e789e893)
+S18_NEW_BATCH_10_20: 10/10 rows, 90/90 non-timing fields EXACT MATCH vs restored s18_in95_100_sb_w63.tsv
+PROVENANCE_AND_S18_SUMMARY: PASS | Erdos_203=OPEN

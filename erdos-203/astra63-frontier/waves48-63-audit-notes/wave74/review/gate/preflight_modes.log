@@ -1,0 +1,7 @@
+AST 0/0/0 + hygiene PASS across 6 Python scripts (0 bytecode, 0 CRLF, 0 forbidden tokens)
+Ledger guardrails PASS (PR#2 HOLD, Issues #3/#4 OPEN, Erdos #203 OPEN, private queue excluded)
+Empty-ledger root-checker negative test PASS (rejected non-zero)
+mode= default_dev rc= 0 last= PASS: W74_UNIFIED_GATE_DEV_7_OF_7_UNBOUND (skipped=1, archive_bound=False)
+mode= release_without_args rc= 1 last= FAIL: --release requires both --zip-path and --expected-zip-sha256
+mode= dev_with_zip rc= 0 last= PASS: W74_UNIFIED_GATE_DEV_7_OF_7_UNBOUND (skipped=1, archive_bound=False)
+mode= release_bound rc= 0 last= PASS: W74_UNIFIED_GATE_RELEASE_8_OF_8 (skipped=0, archive_bound=True)

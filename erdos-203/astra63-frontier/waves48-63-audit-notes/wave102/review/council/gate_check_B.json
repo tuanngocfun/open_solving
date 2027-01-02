@@ -1,0 +1,152 @@
+{
+  "oracle": {
+    "G": 455,
+    "one_point_actual_cover": true
+  },
+  "results": [
+    {
+      "name": "honest_cpp",
+      "expected_pass": true,
+      "actual_pass": true,
+      "returncode": 0,
+      "output": {
+        "status": "PASS",
+        "code": "OK",
+        "rows_verified": 1,
+        "unique_primes_verified": 3,
+        "gcd_exact_verified": 1,
+        "fan_bounds_verified": 1,
+        "fan_mode": "cpp_fan_bin",
+        "summary_verified": {
+          "row_count": 1,
+          "unique_prime_count": 3,
+          "total_valuation_count": 3,
+          "min_prime": 5,
+          "max_prime": 13,
+          "width_2_count": 1,
+          "width_3_count": 0,
+          "min_margin": 9,
+          "max_margin": 9
+        }
+      }
+    },
+    {
+      "name": "one_point_cpp",
+      "expected_pass": false,
+      "actual_pass": false,
+      "returncode": 1,
+      "output": {
+        "status": "REJECT",
+        "code": "W102_GATE_ERR_FAN_BOUND_MISMATCH",
+        "message": "External C++17+GMP fan optimizer rejected input: Fan bound mismatch for L=12 n=1 claimed_B=0 recomputed_w2=1",
+        "details": {
+          "returncode": 1
+        }
+      }
+    },
+    {
+      "name": "one_point_claimed_terms",
+      "expected_pass": false,
+      "actual_pass": true,
+      "returncode": 0,
+      "output": {
+        "status": "PASS",
+        "code": "OK",
+        "rows_verified": 1,
+        "unique_primes_verified": 3,
+        "gcd_exact_verified": 1,
+        "fan_bounds_verified": 1,
+        "fan_mode": "pure_python",
+        "summary_verified": {
+          "row_count": 1,
+          "unique_prime_count": 3,
+          "total_valuation_count": 3,
+          "min_prime": 5,
+          "max_prime": 13,
+          "width_2_count": 1,
+          "width_3_count": 0,
+          "min_margin": 1,
+          "max_margin": 1
+        }
+      }
+    },
+    {
+      "name": "one_point_claimed_assignments",
+      "expected_pass": false,
+      "actual_pass": true,
+      "returncode": 0,
+      "output": {
+        "status": "PASS",
+        "code": "OK",
+        "rows_verified": 1,
+        "unique_primes_verified": 3,
+        "gcd_exact_verified": 1,
+        "fan_bounds_verified": 1,
+        "fan_mode": "pure_python",
+        "summary_verified": {
+          "row_count": 1,
+          "unique_prime_count": 3,
+          "total_valuation_count": 3,
+          "min_prime": 5,
+          "max_prime": 13,
+          "width_2_count": 1,
+          "width_3_count": 0,
+          "min_margin": 1,
+          "max_margin": 1
+        }
+      }
+    },
+    {
+      "name": "cpp_unbound_metadata",
+      "expected_pass": false,
+      "actual_pass": true,
+      "returncode": 0,
+      "output": {
+        "status": "PASS",
+        "code": "OK",
+        "rows_verified": 1,
+        "unique_primes_verified": 3,
+        "gcd_exact_verified": 1,
+        "fan_bounds_verified": 1,
+        "fan_mode": "cpp_fan_bin",
+        "summary_verified": {
+          "row_count": 1,
+          "unique_prime_count": 3,
+          "total_valuation_count": 3,
+          "min_prime": 5,
+          "max_prime": 13,
+          "width_2_count": 0,
+          "width_3_count": 1,
+          "min_margin": 9,
+          "max_margin": 9
+        }
+      }
+    },
+    {
+      "name": "cpp_unbound_margin",
+      "expected_pass": false,
+      "actual_pass": true,
+      "returncode": 0,
+      "output": {
+        "status": "PASS",
+        "code": "OK",
+        "rows_verified": 1,
+        "unique_primes_verified": 3,
+        "gcd_exact_verified": 1,
+        "fan_bounds_verified": 1,
+        "fan_mode": "cpp_fan_bin",
+        "summary_verified": {
+          "row_count": 1,
+          "unique_prime_count": 3,
+          "total_valuation_count": 3,
+          "min_prime": 5,
+          "max_prime": 13,
+          "width_2_count": 1,
+          "width_3_count": 0,
+          "min_margin": 9,
+          "max_margin": 9
+        }
+      }
+    }
+  ]
+}

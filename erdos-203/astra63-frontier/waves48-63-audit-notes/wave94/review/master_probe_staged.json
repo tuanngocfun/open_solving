@@ -1,0 +1,143 @@
+{
+  "corrupt_join": {
+    "body": {
+      "checks": {
+        "live_batch1a_8_cert_replay": true,
+        "updated_hash_mutation_suite": true
+      },
+      "errors": [],
+      "live_replay_summary": {
+        "all_passed": true,
+        "direction_sha256": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+        "gcd_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+        "periods_verified": 8,
+        "pinned_commit_sha": "fe59da3d0836d8d05afc8f00c5b501afa9192b65",
+        "scope": "REPLAYED_REAL_BATCH1A_CERTIFICATES",
+        "status": "PASS",
+        "total_known_incidences": 768,
+        "total_residual_bins": 6,
+        "updated_hash_mutations_rejected": [
+          "residual",
+          "endpoint",
+          "IDs",
+          "status",
+          "normal",
+          "selected_primes",
+          "tail",
+          "known_empty"
+        ],
+        "worst_bound": "209171/234600",
+        "worst_margin": "25429/234600",
+        "worst_period_L": 10322400
+      },
+      "mode": "VERIFY_LIVE_BUNDLE",
+      "mutation_suite_summary": {
+        "all_passed": true,
+        "direction_sha256": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+        "gcd_sha256": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+        "periods_verified": 8,
+        "pinned_commit_sha": "fe59da3d0836d8d05afc8f00c5b501afa9192b65",
+        "scope": "REPLAYED_REAL_BATCH1A_CERTIFICATES",
+        "status": "PASS",
+        "total_known_incidences": 768,
+        "total_residual_bins": 6,
+        "updated_hash_mutations_rejected": [
+          "residual",
+          "endpoint",
+          "IDs",
+          "status",
+          "normal",
+          "selected_primes",
+          "tail",
+          "known_empty"
+        ],
+        "worst_bound": "209171/234600",
+        "worst_margin": "25429/234600",
+        "worst_period_L": 10322400
+      },
+      "schema_version": "w94.master.regression.v1",
+      "status": "PASS"
+    },
+    "rc": 0,
+    "stderr": ""
+  },
+  "fake_live_child": {
+    "body": {
+      "checks": {
+        "live_batch1a_8_cert_replay": true,
+        "updated_hash_mutation_suite": true
+      },
+      "errors": [],
+      "live_replay_summary": {
+        "all_passed": false,
+        "errors": [
+          "arithmetic skipped"
+        ],
+        "periods_verified": 0,
+        "status": "PASS"
+      },
+      "mode": "VERIFY_LIVE_BUNDLE",
+      "mutation_suite_summary": {
+        "all_passed": false,
+        "errors": [
+          "arithmetic skipped"
+        ],
+        "periods_verified": 0,
+        "status": "PASS"
+      },
+      "schema_version": "w94.master.regression.v1",
+      "status": "PASS"
+    },
+    "rc": 0,
+    "stderr": ""
+  },
+  "gate_no_fixture": {
+    "body": {
+      "all_passed": true,
+      "note": "Provide --real-dir with real Batch 1A certs for full replay selftest",
+      "scope": "SELFTEST_NO_REAL_DIR_NEGATIVE_ONLY",
+      "status": "PASS"
+    },
+    "rc": 0,
+    "stderr": ""
+  },
+  "selftest_stub": {
+    "body": {
+      "checks": {
+        "child_selftests_10_of_10": true,
+        "debug_mode_active": true,
+        "inventory_14_and_ast_000": true,
+        "isolated_missing_gmpy2_fail_closed": true,
+        "m93_01_mixed_cli_exit_2": true,
+        "m93_02_strict_json": true,
+        "m93_03_symlink_rejected": true
+      },
+      "child_results": {
+        "test_w94_negative_controls.py": true,
+        "w94_exp1_bernstein_cyclotomic_gcd.py": true,
+        "w94_exp2_lp_farkas_dual_verifier.py": true,
+        "w94_exp3_bbmst_2d_prototype.py": true,
+        "w94_exp4_perfect_power_55440_65520.py": true,
+        "w94_fresh_verifier.py": true,
+        "w94_gate_peer_validator.py": true,
+        "w94_issue3_provenance_verifier.py": true,
+        "w94_issue4_falsification_suite.py": true,
+        "w94_real_cert_verifier.py": true
+      },
+      "errors": [],
+      "m93_01_results": {
+        "M93_01_exp1": true,
+        "M93_01_exp2": true,
+        "M93_01_fresh": true,
+        "M93_01_issue3": true,
+        "M93_01_issue4": true
+      },
+      "mode": "SELFTEST",
+      "schema_version": "w94.master.regression.v1",
+      "status": "PASS"
+    },
+    "rc": 0,
+    "stderr": ""
+  },
+  "strict_json_exponent_overflow_accepted": true
+}

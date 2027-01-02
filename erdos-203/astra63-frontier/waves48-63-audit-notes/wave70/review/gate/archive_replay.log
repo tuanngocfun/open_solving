@@ -1,0 +1,12 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/zipfile/__init__.py:1650: UserWarning: Duplicate name: '01_track_a_general_m_arithmetic_census/run_w70_general_m_census.log'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+BIJECTIVE_ZIP_CHECK: 19/19 members PASS (total_entries=20)
+  [ZIP NEG PASS] extra_unhashed_file: rejected (Extra unhashed file(s) in ZIP: ['unhashed_rogue.txt'])
+  [ZIP NEG PASS] missing_manifest_file: rejected (Manifest file(s) missing from ZIP: ['01_track_a_general_m_arithmetic_census/run_w70_general_m_ce)
+  [ZIP NEG PASS] byte_tamper: rejected (SHA-256 mismatch for 01_track_a_general_m_arithmetic_census/run_w70_general_m_census.log)
+  [ZIP NEG PASS] duplicate_zip_entry: rejected (Duplicate ZIP member entry detected)
+  [ZIP NEG PASS] pyc_bytecode_injection: rejected (Bytecode entry forbidden in archive: __pycache__/x.pyc)
+  [ZIP NEG PASS] duplicate_manifest_line: rejected (Duplicate manifest entry: 01_track_a_general_m_arithmetic_census/run_w70_general_m_census.log)
+  [ZIP NEG PASS] missing_manifest: rejected (Missing SHA256SUMS.txt manifest in archive)
+ZIP_NEGATIVE_TESTS: 7/7 REJECTED PASS
+PASS: ARCHIVE_COMPLETENESS_W70_VERIFIED

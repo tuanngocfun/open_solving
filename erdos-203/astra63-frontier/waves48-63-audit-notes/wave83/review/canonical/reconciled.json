@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "check_count": 13,
+  "quotient_field_weight_elimination_match": true,
+  "independent_direct_rank": {
+    "M2_rank_distribution": {
+      "2": 75
+    },
+    "M3_unique_legal_rank_drop_roots": 112
+  },
+  "certificate_peer": {
+    "residuals": 57,
+    "primes": 92,
+    "cert_nodes": 117,
+    "large_roots": 4,
+    "proper_res_with_f_denominator_count": 0,
+    "proper_denominator_residuals": [],
+    "generic_factor_products": {
+      "3893": {
+        "17": 1,
+        "229": 1
+      },
+      "126619": {
+        "127": 1,
+        "997": 1
+      },
+      "6531666539": {
+        "6531666539": 1
+      }
+    }
+  }
+}

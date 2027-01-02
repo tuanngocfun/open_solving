@@ -1,0 +1,21 @@
+VERIFY_S17_IN95_W64: rows=191 expected=191 closed=191
+  exact_seq_match=True exact_set_match=True
+  bad_cols=0 dups=0 bad_qS=0 bad_sum=0 breaches=0 not_closed=0
+  overlap_reg_sb(3090)=0 overlap_ge100(183)=0 overlap_reg_ge=0
+  G_gt_1_count=191 nz_gt_0_count=150
+  S17_PARTITION: 329869 + 3090 + 191 + 0 + 183 = 333333
+  S17_EXCLUDED:  333150 / 333333 = 99.9451%
+  10M_11M_EXCL:  333150 (S17) + 333151 (S18) + 333142 (S19) = 999443 / 1000000 = 99.9443%
+  max_bits: L=10237500 bits=1298 qTot=99.864694% tcap=1
+  max_qTot: L=10164960 qTot=10162793/10164960 (99.978682%) qS=10162793/10164960 qR=0 bits=878
+  max_tcap: L=10012464 tcap=4 nz=4 bits=1045 qR=0.138368%
+  min_L:    L=10000080 bits=967 qTot=99.942930%
+  max_L:    L=10328400 bits=798 qTot=96.242738%
+  max_qR:   L=10014840 qR=59/17820 (0.331089%) qTot=97.705545%
+  max_qS:   L=10164960 qS=10162793/10164960 (99.978682%) qTot=99.978682%
+  min_qTot: L=10035900 qTot=2383568/2508975 (95.001664%)
+  extremals_picked (7): max_bits:L=10237500(bits=1298), max_qTot:L=10164960(bits=878), max_tcap:L=10012464(bits=1045), min_L:L=10000080(bits=967), max_L:L=10328400(bits=798), max_qR:L=10014840(bits=767), min_qTot:L=10035900(bits=1078)
+  AST verify_s17_in95_w64.py:  0/0/0
+  AST stage_b_s17_gmp.py:      0/0/0
+  AST verify_gcd_indep_gmp.py: 0/0/0
+OVERALL=PASS

@@ -1,0 +1,23 @@
+  32. (9, 11, 10, 8)   deg=24 nc4=4 W5=1,W6=1 | R4= 751d cof4=294d g_u= 1d | bad_p= 9 | unfac=1 tested= 6 live=4 | SURVIVING_BRANCH_OPEN
+W104_H3_ERR_UNFACTORED_COFACTOR: total_unfactored_cofactors=1, nonprime_bad_primes=0
+WROTE JSON LEDGER: ../review/council_h3_row32.json
+{
+  "status": "FAIL_CLOSED",
+  "error_code": "W104_H3_ERR_UNFACTORED_COFACTOR",
+  "rows_evaluated": 1,
+  "closed_by_all_minors": 0,
+  "surviving_branch_open": 1,
+  "total_unfactored_cofactors": 1,
+  "nonprime_bad_primes_count": 0,
+  "total_roots_tested": 6,
+  "total_live_branches": 4,
+  "live_w6_surv_q_ge_11_count": 0,
+  "union_strictly_larger_than_gcd_rows": 0,
+  "pinned_support_used": false,
+  "no_external_factor": true,
+  "p0_all_passed": true,
+  "ast_clean": true,
+  "optimize_flag": 1,
+  "dont_write_bytecode": true,
+  "warning_count": 0
+}

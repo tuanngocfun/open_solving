@@ -1,0 +1,3381 @@
+{
+  "status": "PASS",
+  "cases": 16,
+  "runs": 96,
+  "summary": {
+    "pairwise": {
+      "SAT": {
+        "cases": 9,
+        "steps": 0,
+        "construct_ms": 19.229,
+        "verify_ms": 2.623
+      },
+      "UNSAT": {
+        "cases": 7,
+        "steps": 1287,
+        "construct_ms": 1514.926,
+        "verify_ms": 100.991
+      }
+    },
+    "sinz": {
+      "SAT": {
+        "cases": 9,
+        "steps": 0,
+        "construct_ms": 221.803,
+        "verify_ms": 2.179
+      },
+      "UNSAT": {
+        "cases": 7,
+        "steps": 703,
+        "construct_ms": 1517.009,
+        "verify_ms": 97.298
+      }
+    },
+    "commander4": {
+      "SAT": {
+        "cases": 9,
+        "steps": 0,
+        "construct_ms": 10.608,
+        "verify_ms": 2.093
+      },
+      "UNSAT": {
+        "cases": 7,
+        "steps": 827,
+        "construct_ms": 1249.171,
+        "verify_ms": 82.982
+      }
+    },
+    "commander8": {
+      "SAT": {
+        "cases": 9,
+        "steps": 0,
+        "construct_ms": 15.136,
+        "verify_ms": 2.631
+      },
+      "UNSAT": {
+        "cases": 7,
+        "steps": 1404,
+        "construct_ms": 2125.832,
+        "verify_ms": 89.823
+      }
+    },
+    "block8": {
+      "SAT": {
+        "cases": 9,
+        "steps": 0,
+        "construct_ms": 15.0,
+        "verify_ms": 2.038
+      },
+      "UNSAT": {
+        "cases": 7,
+        "steps": 1337,
+        "construct_ms": 1839.997,
+        "verify_ms": 97.506
+      }
+    },
+    "binary": {
+      "SAT": {
+        "cases": 9,
+        "steps": 0,
+        "construct_ms": 15.84,
+        "verify_ms": 3.879
+      },
+      "UNSAT": {
+        "cases": 7,
+        "steps": 936,
+        "construct_ms": 1928.412,
+        "verify_ms": 102.225
+      }
+    }
+  },
+  "results": [
+    {
+      "case": "6_core",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 2,
+      "clauses": 3,
+      "proof_steps": 1,
+      "construct_ms": 0.464,
+      "verify_ms": 4.74
+    },
+    {
+      "case": "6_core",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 2,
+      "clauses": 3,
+      "proof_steps": 1,
+      "construct_ms": 0.193,
+      "verify_ms": 3.121
+    },
+    {
+      "case": "6_core",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 2,
+      "clauses": 3,
+      "proof_steps": 1,
+      "construct_ms": 0.108,
+      "verify_ms": 3.514
+    },
+    {
+      "case": "6_core",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 2,
+      "clauses": 3,
+      "proof_steps": 1,
+      "construct_ms": 0.399,
+      "verify_ms": 2.855
+    },
+    {
+      "case": "6_core",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 2,
+      "clauses": 3,
+      "proof_steps": 1,
+      "construct_ms": 0.416,
+      "verify_ms": 4.784
+    },
+    {
+      "case": "6_core",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 3,
+      "clauses": 4,
+      "proof_steps": 1,
+      "construct_ms": 0.188,
+      "verify_ms": 5.596
+    },
+    {
+      "case": "6_drop",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 1,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.491,
+      "verify_ms": 0.093
+    },
+    {
+      "case": "6_drop",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 1,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.246,
+      "verify_ms": 0.062
+    },
+    {
+      "case": "6_drop",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 1,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.059,
+      "verify_ms": 0.047
+    },
+    {
+      "case": "6_drop",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 1,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.049,
+      "verify_ms": 0.072
+    },
+    {
+      "case": "6_drop",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 1,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.058,
+      "verify_ms": 0.043
+    },
+    {
+      "case": "6_drop",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 1,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.055,
+      "verify_ms": 0.235
+    },
+    {
+      "case": "12_core",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 15,
+      "clauses": 37,
+      "proof_steps": 6,
+      "construct_ms": 0.632,
+      "verify_ms": 7.154
+    },
+    {
+      "case": "12_core",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 27,
+      "clauses": 39,
+      "proof_steps": 5,
+      "construct_ms": 1.236,
+      "verify_ms": 5.295
+    },
+    {
+      "case": "12_core",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 18,
+      "clauses": 37,
+      "proof_steps": 5,
+      "construct_ms": 1.015,
+      "verify_ms": 3.883
+    },
+    {
+      "case": "12_core",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 15,
+      "clauses": 37,
+      "proof_steps": 6,
+      "construct_ms": 0.774,
+      "verify_ms": 4.884
+    },
+    {
+      "case": "12_core",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 15,
+      "clauses": 37,
+      "proof_steps": 6,
+      "construct_ms": 0.604,
+      "verify_ms": 4.352
+    },
+    {
+      "case": "12_core",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 23,
+      "clauses": 47,
+      "proof_steps": 6,
+      "construct_ms": 2.415,
+      "verify_ms": 6.499
+    },
+    {
+      "case": "12_drop",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 13,
+      "clauses": 27,
+      "proof_steps": 0,
+      "construct_ms": 0.587,
+      "verify_ms": 0.56
+    },
+    {
+      "case": "12_drop",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 23,
+      "clauses": 32,
+      "proof_steps": 0,
+      "construct_ms": 0.721,
+      "verify_ms": 0.189
+    },
+    {
+      "case": "12_drop",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 14,
+      "clauses": 28,
+      "proof_steps": 0,
+      "construct_ms": 0.435,
+      "verify_ms": 0.358
+    },
+    {
+      "case": "12_drop",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 13,
+      "clauses": 27,
+      "proof_steps": 0,
+      "construct_ms": 0.389,
+      "verify_ms": 0.175
+    },
+    {
+      "case": "12_drop",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 13,
+      "clauses": 27,
+      "proof_steps": 0,
+      "construct_ms": 0.337,
+      "verify_ms": 0.161
+    },
+    {
+      "case": "12_drop",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 20,
+      "clauses": 36,
+      "proof_steps": 0,
+      "construct_ms": 0.821,
+      "verify_ms": 0.323
+    },
+    {
+      "case": "24_core",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 11,
+      "clauses": 19,
+      "proof_steps": 0,
+      "construct_ms": 0.379,
+      "verify_ms": 0.157
+    },
+    {
+      "case": "24_core",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 19,
+      "clauses": 25,
+      "proof_steps": 0,
+      "construct_ms": 0.393,
+      "verify_ms": 0.204
+    },
+    {
+      "case": "24_core",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 11,
+      "clauses": 19,
+      "proof_steps": 0,
+      "construct_ms": 0.438,
+      "verify_ms": 0.154
+    },
+    {
+      "case": "24_core",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 11,
+      "clauses": 19,
+      "proof_steps": 0,
+      "construct_ms": 0.352,
+      "verify_ms": 0.283
+    },
+    {
+      "case": "24_core",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 11,
+      "clauses": 19,
+      "proof_steps": 0,
+      "construct_ms": 0.332,
+      "verify_ms": 0.16
+    },
+    {
+      "case": "24_core",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 17,
+      "clauses": 26,
+      "proof_steps": 0,
+      "construct_ms": 0.626,
+      "verify_ms": 0.936
+    },
+    {
+      "case": "24_drop",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 9,
+      "clauses": 12,
+      "proof_steps": 0,
+      "construct_ms": 0.258,
+      "verify_ms": 0.189
+    },
+    {
+      "case": "24_drop",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 15,
+      "clauses": 18,
+      "proof_steps": 0,
+      "construct_ms": 0.524,
+      "verify_ms": 0.183
+    },
+    {
+      "case": "24_drop",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 9,
+      "clauses": 12,
+      "proof_steps": 0,
+      "construct_ms": 0.257,
+      "verify_ms": 0.147
+    },
+    {
+      "case": "24_drop",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 9,
+      "clauses": 12,
+      "proof_steps": 0,
+      "construct_ms": 0.353,
+      "verify_ms": 0.15
+    },
+    {
+      "case": "24_drop",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 9,
+      "clauses": 12,
+      "proof_steps": 0,
+      "construct_ms": 0.349,
+      "verify_ms": 0.156
+    },
+    {
+      "case": "24_drop",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 15,
+      "clauses": 21,
+      "proof_steps": 0,
+      "construct_ms": 0.306,
+      "verify_ms": 0.149
+    },
+    {
+      "case": "36_core",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 46,
+      "clauses": 174,
+      "proof_steps": 660,
+      "construct_ms": 946.738,
+      "verify_ms": 42.311
+    },
+    {
+      "case": "36_core",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 86,
+      "clauses": 123,
+      "proof_steps": 361,
+      "construct_ms": 861.165,
+      "verify_ms": 41.664
+    },
+    {
+      "case": "36_core",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 56,
+      "clauses": 121,
+      "proof_steps": 421,
+      "construct_ms": 686.501,
+      "verify_ms": 29.009
+    },
+    {
+      "case": "36_core",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 50,
+      "clauses": 178,
+      "proof_steps": 698,
+      "construct_ms": 1123.891,
+      "verify_ms": 29.565
+    },
+    {
+      "case": "36_core",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 50,
+      "clauses": 178,
+      "proof_steps": 654,
+      "construct_ms": 861.514,
+      "verify_ms": 39.159
+    },
+    {
+      "case": "36_core",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 67,
+      "clauses": 179,
+      "proof_steps": 497,
+      "construct_ms": 1156.501,
+      "verify_ms": 41.728
+    },
+    {
+      "case": "36_drop",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 42,
+      "clauses": 141,
+      "proof_steps": 0,
+      "construct_ms": 14.3,
+      "verify_ms": 0.746
+    },
+    {
+      "case": "36_drop",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 78,
+      "clauses": 110,
+      "proof_steps": 0,
+      "construct_ms": 203.823,
+      "verify_ms": 0.657
+    },
+    {
+      "case": "36_drop",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 52,
+      "clauses": 112,
+      "proof_steps": 0,
+      "construct_ms": 5.272,
+      "verify_ms": 0.353
+    },
+    {
+      "case": "36_drop",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 42,
+      "clauses": 141,
+      "proof_steps": 0,
+      "construct_ms": 9.93,
+      "verify_ms": 0.992
+    },
+    {
+      "case": "36_drop",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 42,
+      "clauses": 141,
+      "proof_steps": 0,
+      "construct_ms": 9.46,
+      "verify_ms": 0.52
+    },
+    {
+      "case": "36_drop",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 59,
+      "clauses": 130,
+      "proof_steps": 0,
+      "construct_ms": 4.052,
+      "verify_ms": 0.846
+    },
+    {
+      "case": "48_core",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 30,
+      "clauses": 87,
+      "proof_steps": 0,
+      "construct_ms": 1.656,
+      "verify_ms": 0.299
+    },
+    {
+      "case": "48_core",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 55,
+      "clauses": 78,
+      "proof_steps": 0,
+      "construct_ms": 13.505,
+      "verify_ms": 0.357
+    },
+    {
+      "case": "48_core",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 38,
+      "clauses": 77,
+      "proof_steps": 0,
+      "construct_ms": 1.675,
+      "verify_ms": 0.39
+    },
+    {
+      "case": "48_core",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 30,
+      "clauses": 87,
+      "proof_steps": 0,
+      "construct_ms": 2.617,
+      "verify_ms": 0.426
+    },
+    {
+      "case": "48_core",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 30,
+      "clauses": 87,
+      "proof_steps": 0,
+      "construct_ms": 2.748,
+      "verify_ms": 0.443
+    },
+    {
+      "case": "48_core",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 44,
+      "clauses": 94,
+      "proof_steps": 0,
+      "construct_ms": 5.75,
+      "verify_ms": 0.546
+    },
+    {
+      "case": "48_drop",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 28,
+      "clauses": 74,
+      "proof_steps": 0,
+      "construct_ms": 1.224,
+      "verify_ms": 0.368
+    },
+    {
+      "case": "48_drop",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 51,
+      "clauses": 71,
+      "proof_steps": 0,
+      "construct_ms": 2.225,
+      "verify_ms": 0.314
+    },
+    {
+      "case": "48_drop",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 35,
+      "clauses": 69,
+      "proof_steps": 0,
+      "construct_ms": 2.206,
+      "verify_ms": 0.382
+    },
+    {
+      "case": "48_drop",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 28,
+      "clauses": 74,
+      "proof_steps": 0,
+      "construct_ms": 1.187,
+      "verify_ms": 0.339
+    },
+    {
+      "case": "48_drop",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 28,
+      "clauses": 74,
+      "proof_steps": 0,
+      "construct_ms": 1.431,
+      "verify_ms": 0.363
+    },
+    {
+      "case": "48_drop",
+      "period": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 42,
+      "clauses": 87,
+      "proof_steps": 0,
+      "construct_ms": 3.991,
+      "verify_ms": 0.494
+    },
+    {
+      "case": "6_super",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 3,
+      "clauses": 6,
+      "proof_steps": 1,
+      "construct_ms": 0.138,
+      "verify_ms": 6.215
+    },
+    {
+      "case": "6_super",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 5,
+      "clauses": 8,
+      "proof_steps": 1,
+      "construct_ms": 0.612,
+      "verify_ms": 5.506
+    },
+    {
+      "case": "6_super",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 3,
+      "clauses": 6,
+      "proof_steps": 1,
+      "construct_ms": 1.19,
+      "verify_ms": 6.696
+    },
+    {
+      "case": "6_super",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 3,
+      "clauses": 6,
+      "proof_steps": 1,
+      "construct_ms": 0.201,
+      "verify_ms": 4.465
+    },
+    {
+      "case": "6_super",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 3,
+      "clauses": 6,
+      "proof_steps": 1,
+      "construct_ms": 0.175,
+      "verify_ms": 5.647
+    },
+    {
+      "case": "6_super",
+      "period": 6,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 5,
+      "clauses": 9,
+      "proof_steps": 1,
+      "construct_ms": 0.249,
+      "verify_ms": 6.406
+    },
+    {
+      "case": "12_super",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 15,
+      "clauses": 38,
+      "proof_steps": 5,
+      "construct_ms": 0.848,
+      "verify_ms": 9.007
+    },
+    {
+      "case": "12_super",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 27,
+      "clauses": 40,
+      "proof_steps": 6,
+      "construct_ms": 1.479,
+      "verify_ms": 5.107
+    },
+    {
+      "case": "12_super",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 18,
+      "clauses": 38,
+      "proof_steps": 6,
+      "construct_ms": 0.969,
+      "verify_ms": 5.812
+    },
+    {
+      "case": "12_super",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 15,
+      "clauses": 38,
+      "proof_steps": 5,
+      "construct_ms": 1.232,
+      "verify_ms": 6.769
+    },
+    {
+      "case": "12_super",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 15,
+      "clauses": 38,
+      "proof_steps": 5,
+      "construct_ms": 0.905,
+      "verify_ms": 3.372
+    },
+    {
+      "case": "12_super",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 23,
+      "clauses": 48,
+      "proof_steps": 6,
+      "construct_ms": 1.271,
+      "verify_ms": 3.893
+    },
+    {
+      "case": "24_super",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 12,
+      "clauses": 24,
+      "proof_steps": 6,
+      "construct_ms": 0.717,
+      "verify_ms": 3.66
+    },
+    {
+      "case": "24_super",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 21,
+      "clauses": 29,
+      "proof_steps": 5,
+      "construct_ms": 1.033,
+      "verify_ms": 5.604
+    },
+    {
+      "case": "24_super",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 13,
+      "clauses": 25,
+      "proof_steps": 6,
+      "construct_ms": 0.776,
+      "verify_ms": 4.114
+    },
+    {
+      "case": "24_super",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 12,
+      "clauses": 24,
+      "proof_steps": 6,
+      "construct_ms": 0.511,
+      "verify_ms": 3.183
+    },
+    {
+      "case": "24_super",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 12,
+      "clauses": 24,
+      "proof_steps": 6,
+      "construct_ms": 0.42,
+      "verify_ms": 5.727
+    },
+    {
+      "case": "24_super",
+      "period": 24,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 19,
+      "clauses": 34,
+      "proof_steps": 8,
+      "construct_ms": 0.842,
+      "verify_ms": 3.643
+    },
+    {
+      "case": "36_super",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 48,
+      "clauses": 193,
+      "proof_steps": 608,
+      "construct_ms": 565.389,
+      "verify_ms": 27.904
+    },
+    {
+      "case": "36_super",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 90,
+      "clauses": 130,
+      "proof_steps": 324,
+      "construct_ms": 651.291,
+      "verify_ms": 31.001
+    },
+    {
+      "case": "36_super",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 60,
+      "clauses": 128,
+      "proof_steps": 387,
+      "construct_ms": 558.612,
+      "verify_ms": 29.954
+    },
+    {
+      "case": "36_super",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 54,
+      "clauses": 185,
+      "proof_steps": 687,
+      "construct_ms": 998.824,
+      "verify_ms": 38.102
+    },
+    {
+      "case": "36_super",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 54,
+      "clauses": 185,
+      "proof_steps": 664,
+      "construct_ms": 975.963,
+      "verify_ms": 34.465
+    },
+    {
+      "case": "36_super",
+      "period": 36,
+      "points": [
+        [
+          6,
+          12
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          32,
+          27
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "UNSAT",
+      "result": "UNSAT",
+      "vars": 69,
+      "clauses": 188,
+      "proof_steps": 417,
+      "construct_ms": 766.946,
+      "verify_ms": 34.46
+    },
+    {
+      "case": "L12_pair",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 5,
+      "proof_steps": 0,
+      "construct_ms": 0.208,
+      "verify_ms": 0.101
+    },
+    {
+      "case": "L12_pair",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 5,
+      "proof_steps": 0,
+      "construct_ms": 0.169,
+      "verify_ms": 0.089
+    },
+    {
+      "case": "L12_pair",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 5,
+      "proof_steps": 0,
+      "construct_ms": 0.109,
+      "verify_ms": 0.121
+    },
+    {
+      "case": "L12_pair",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 5,
+      "proof_steps": 0,
+      "construct_ms": 0.136,
+      "verify_ms": 0.088
+    },
+    {
+      "case": "L12_pair",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 5,
+      "proof_steps": 0,
+      "construct_ms": 0.103,
+      "verify_ms": 0.077
+    },
+    {
+      "case": "L12_pair",
+      "period": 12,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 9,
+      "clauses": 8,
+      "proof_steps": 0,
+      "construct_ms": 0.121,
+      "verify_ms": 0.083
+    },
+    {
+      "case": "L36_single",
+      "period": 36,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "pairwise",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.126,
+      "verify_ms": 0.11
+    },
+    {
+      "case": "L36_single",
+      "period": 36,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "sinz",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.197,
+      "verify_ms": 0.124
+    },
+    {
+      "case": "L36_single",
+      "period": 36,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "commander4",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.157,
+      "verify_ms": 0.141
+    },
+    {
+      "case": "L36_single",
+      "period": 36,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "commander8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.123,
+      "verify_ms": 0.106
+    },
+    {
+      "case": "L36_single",
+      "period": 36,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "block8",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.182,
+      "verify_ms": 0.115
+    },
+    {
+      "case": "L36_single",
+      "period": 36,
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "encoding": "binary",
+      "expected": "SAT",
+      "result": "SAT",
+      "vars": 6,
+      "clauses": 1,
+      "proof_steps": 0,
+      "construct_ms": 0.118,
+      "verify_ms": 0.267
+    }
+  ]
+}

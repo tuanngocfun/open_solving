@@ -1,0 +1,31 @@
+=== WAVE 69 TRACK A1-A2: MOD-q^2 (4q-4) ARITHMETIC REALIZABILITY ===
+PMAX = 5,000,000, Q_SET = [5, 7, 11, 13, 17, 19]
+
+[1] Origin-Fiber Alignment on (Z/q^2 Z)^2 (G1: x+qby=0, G2: x+y+qby=0):
+  q= 5 (q^2= 25): origin_covered= 9 (2q-1), origin_escaped= 16 ((q-1)^2), (0,0)_mod_q2_covered=True
+  q= 7 (q^2= 49): origin_covered=13 (2q-1), origin_escaped= 36 ((q-1)^2), (0,0)_mod_q2_covered=True
+  q=11 (q^2=121): origin_covered=21 (2q-1), origin_escaped=100 ((q-1)^2), (0,0)_mod_q2_covered=True
+  q=13 (q^2=169): origin_covered=25 (2q-1), origin_escaped=144 ((q-1)^2), (0,0)_mod_q2_covered=True
+  q=17 (q^2=289): origin_covered=33 (2q-1), origin_escaped=256 ((q-1)^2), (0,0)_mod_q2_covered=True
+  q=19 (q^2=361): origin_covered=37 (2q-1), origin_escaped=324 ((q-1)^2), (0,0)_mod_q2_covered=True
+
+[2] Pure q-Power Obstruction (gcd(2^(q^j)-1, 3^(q^j)-1)):
+  q= 5: gcd(j=1)=1, gcd(j=2)=1 -> exact_order_q^2_primes=0
+  q= 7: gcd(j=1)=1, gcd(j=2)=1 -> exact_order_q^2_primes=0
+  q=11: gcd(j=1)=23, gcd(j=2)=23 -> exact_order_q^2_primes=0
+  q=13: gcd(j=1)=1, gcd(j=2)=1 -> exact_order_q^2_primes=0
+  q=17: gcd(j=1)=1, gcd(j=2)=1 -> exact_order_q^2_primes=0
+  q=19: gcd(j=1)=1, gcd(j=2)=1 -> exact_order_q^2_primes=0
+
+[3] Compiling & running live C++ prime/order/slope scanner up to PMAX=5,000,000...
+TOTAL_GT3 348511 TOTAL_NEG1 303416
+Q 5 D1_CNT 58772 D2_CNT 14600 MIN_A_D2 4 MIN_A_P 101 MED_A_D2 75058 MISS_G1 0 MISS_G2 0 MIN_EP_F0 40 MIN_EP_F1 120 MIN_EP_F2 30 MIN_EP_F3 130 SUM_D2 0.018063603
+Q 7 D1_CNT 42518 D2_CNT 7118 MIN_A_D2 4 MIN_A_P 197 MED_A_D2 38490 MISS_G1 0 MISS_G2 0 MIN_EP_F0 532 MIN_EP_F1 336 MIN_EP_F2 42 MIN_EP_F3 112 SUM_D2 0.008927765
+Q 11 D1_CNT 27367 D2_CNT 2755 MIN_A_D2 2 MIN_A_P 727 MED_A_D2 15562 MISS_G1 0 MISS_G2 0 MIN_EP_F0 682 MIN_EP_F1 330 MIN_EP_F2 352 MIN_EP_F3 880 SUM_D2 0.000462737
+Q 13 D1_CNT 23208 D2_CNT 1925 MIN_A_D2 2 MIN_A_P 4057 MED_A_D2 11412 MISS_G1 0 MISS_G2 0 MIN_EP_F0 364 MIN_EP_F1 4420 MIN_EP_F2 1170 MIN_EP_F3 442 SUM_D2 0.000321246
+Q 17 D1_CNT 17767 D2_CNT 1130 MIN_A_D2 10 MIN_A_P 72251 MED_A_D2 6280 MISS_G1 1 MISS_G2 0 MIN_EP_F0 1428 MIN_EP_F1 1428 MIN_EP_F2 3400 MIN_EP_F3 102 SUM_D2 0.000000000
+  MISS_G1_B 4
+Q 19 D1_CNT 15932 D2_CNT 868 MIN_A_D2 30 MIN_A_P 10831 MED_A_D2 5268 MISS_G1 0 MISS_G2 3 MIN_EP_F0 2052 MIN_EP_F1 5206 MIN_EP_F2 2964 MIN_EP_F3 228 SUM_D2 0.000000000
+  MISS_G2_B 1 8 11
+
+PASS: TRACK_A1_A2_MOD_Q2_REALIZABILITY_VERIFIED

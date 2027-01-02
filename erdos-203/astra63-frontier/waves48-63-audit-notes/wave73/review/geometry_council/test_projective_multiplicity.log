@@ -1,0 +1,10 @@
+EXHAUSTIVE 2 ruled-out subsets verified 19
+EXHAUSTIVE 3 ruled-out subsets verified 673
+RANDOM 5 ruled-out subsets verified 2477
+RANDOM 7 ruled-out subsets verified 2217
+RANDOM 11 ruled-out subsets verified 1995
+PENCIL 3 covers with 4 lines, defeats naive diagnostic
+PENCIL 5 covers with 6 lines, defeats naive diagnostic
+PENCIL 7 covers with 8 lines, defeats naive diagnostic
+PENCIL 11 covers with 12 lines, defeats naive diagnostic
+PASS

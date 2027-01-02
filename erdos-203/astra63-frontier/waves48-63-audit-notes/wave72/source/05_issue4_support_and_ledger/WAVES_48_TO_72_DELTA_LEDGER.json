@@ -1,0 +1,23 @@
+{
+  "wave": 72,
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": "erdos-203-binomial-hybrids",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr_number": 2,
+  "pr_branch": "review/waves48-63-audit-notes-20261227",
+  "pr_head": "346920af68101f709d3c3ba33f2cb9",
+  "pr_commits": 125,
+  "pr_status": "HOLD",
+  "issues_open": [3, 4],
+  "erdos_203_status": "OPEN",
+  "no_private_queue_published": true,
+  "s18_public_union_rows": 187,
+  "s18_public_union_fields": 1683,
+  "s18_private_delta_remaining": 678,
+  "d1_rows_verified": 250,
+  "primality_moduli_confirmed": 158,
+  "primality_pins_checked": 7,
+  "issue4_unenumerated_incidences": 251,
+  "census_50m_primes_gt3": 3001132,
+  "census_50m_odd_order": 388513
+}

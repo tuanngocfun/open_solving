@@ -1,0 +1,35 @@
+START primality seven pinned files
+OK PIN wave67/source/02_ecpp_strict_and_cache/verify_ecpp_strict_w67.py sha=b891a90ca71aff31
+OK PIN wave65/review/derived-primality/verify_max_primes.py sha=4ffe600fc7151e1c
+OK PIN wave67/review/derived-ecpp/historical_cache_w66.json sha=b336a3e54c91337d
+OK PIN wave65/review/derived-h3/h3_full_pinned.tsv sha=62cac62ccee61cf2
+OK PIN wave65/review/derived-primality/max_primes.json sha=28d5a54e1b21d052
+OK PIN wave66/source/01_issue4_live_and_primality/p173_ecpp_cert.json sha=d91701512bcea764
+OK PIN wave70/source/02_track_a_consolidated_strict_primality_and_geometry/run_w70_strict_primality_and_geometry.py sha=ad399279a1ee7d72
+PASS: W72_PRIMALITY_7_OF_7_PINS_VERIFIED 7/7
+DONE primality seven pinned files
+START actual W70 proof and geometry runner
+=== WAVE 70 TRACK A3-A4: CONSOLIDATED STRICT PRIMALITY & GEOMETRY WRAPPER ===
+[1] PINS: 4/4 upstream files SHA-256 VERIFIED (cache, h3_summary, max_primes, p173_ecpp)
+[2] A3_COVECTOR_BFS: classes=431 hist={1: 362, 2: 63, 3: 1, 4: 5} historical_W6_SURV_q>=11=10->5 classes PASS
+[3] A3_WITNESSES_AND_Q2_LIFT: primal=1225/1225 dual=1225/1225 cases=64 points=26,756,368 escapes=33,224 PASS
+[4] A4_STRICT_PRIMALITY: 137/137 dual-MR64 + 17/17 strict-W65-Pocklington (nodes=97) + 1x strict-W67-ECPP (links=23, terminal=2270707041304381) = 155/155 PRIME PASS
+[5] A4_SCOPE_LEDGER: h3_bad_prime_count=523 vs cache_row_q=269 (count_diff=254 across 48/48 rows); absent_maxima=[(43, 147939959), (44, 1751621012430827), (46, 584349321811)] (3/3 dual-MR64 PRIME)
+PASS strict 23-link ECPP; terminal=2270707041304381 (< 2^64); min_conservative_hasse_gap=2268992688399492; elapsed_ms=769
+PASS REG_mixed_crt_sign_equal_x_N35: Mixed CRT sign detected at equal x: gcd(y1+y2, N)=7
+PASS REG_mod7_inverse_is_O: None
+PASS REG_reachable_scalar_mul_130_N35: Non-unit denominator mod N: gcd=7
+PASS MUT_step0_corrupt_a: Step 1: q * (s * P) != O
+PASS MUT_step0_corrupt_t: Step 1: s does not divide m = N + 1 - t
+PASS MUT_step0_corrupt_s: Step 1: s does not divide m = N + 1 - t
+PASS MUT_target_prime_35: prime_decimal does not match pinned Row 23 target
+PASS MUT_pop_last_step: step_count mismatch
+PASS MUT_step0_corrupt_P_x: Step 1: q * (s * P) != O
+SUMMARY: 9/9 checks passed (3 CRT/scalar regressions + 6 ff87291 mutations)
+[6] REAL_NEGATIVE_TESTS: W67_ECPP=9/9 W65_Pock_dup=1/1 composites_lt64=6/6 domain_ge64_refusal=1/1 live_pin_schema=2/2 PASS
+PASS: TRACK_A3_A4_CONSOLIDATED_STRICT_VERIFIED
+DONE actual W70 proof and geometry runner
+Scope: 158 distinct prime moduli; support ledger not exhaustive.
+COMPLETED scoped tracks: primality
+NOT RUN: census, d1, s18
+No global Erdős claim; no issue closure or release authorization implied.

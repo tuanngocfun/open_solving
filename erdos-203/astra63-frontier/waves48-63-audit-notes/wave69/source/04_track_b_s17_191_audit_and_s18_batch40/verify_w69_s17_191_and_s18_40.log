@@ -1,0 +1,21 @@
+CNT_E cross-check vs /tmp/tmpppmfkd6m/s18_cnt_e.txt: mismatches=0
+STAGE_B prep done in 4.8s | range=[96, 191) N=95
+CNT_E cross-check vs /tmp/tmpppmfkd6m/s18_cnt_e.txt: mismatches=0
+STAGE_B prep done in 5.2s | range=[20, 60) N=40
+CNT_E cross-check vs /tmp/tmpppmfkd6m/s18_cnt_e.txt: mismatches=0
+STAGE_B prep done in 5.3s | range=[0, 96) N=96
+  [40/40] closed=40 open=0 el=79.6s avg=1.990s/L
+STAGE_B CHUNK COMPLETE: [20, 60) closed=40 open=0 total_t=79.6s
+  [50/96] closed=50 open=0 el=87.1s avg=1.742s/L
+  [50/95] closed=50 open=0 el=88.6s avg=1.772s/L
+  [96/96] closed=96 open=0 el=144.6s avg=1.507s/L
+STAGE_B CHUNK COMPLETE: [0, 96) closed=96 open=0 total_t=144.6s
+  [95/95] closed=95 open=0 el=145.4s avg=1.531s/L
+STAGE_B CHUNK COMPLETE: [96, 191) closed=95 open=0 total_t=145.4s
+=== WAVE 69 TRACK B2: EXHAUSTIVE 191-ROW S17 AUDIT & 40-ROW S18 BATCH [20, 60) ===
+[1] SCRATCH_S18_CNT_E: lines=877656 bytes=8690536 sha256=e3c4728f680416e5a9ec5d8d2f86466c1454c7d14204075ea24778c4e789e893 PASS
+[2] PRODUCER_UNIT_TEST: UNIT_TEST SUMMARY: 590/590 PASS (fail=0)
+[3] S17_191_AUDIT: G_hex/bits/qS/closed=191/191 exact_9=72/191 strictly_conservative=119/191 non_conservative=0 distinct_pos_diffs=22 max_exact_qTot=10162793/10164960 (L=10164960)
+    top_qR_diffs=[('1/1080', 19), ('1/1200', 18), ('1/405', 13), ('19/10800', 12), ('1/1680', 10)]
+[4] S18_BATCH40_REGEN [20,60): rows=40/40 fields=360/360 L_range=[10373220, 10428480] cumulative_S18=70/875 PASS
+PASS: TRACK_B2_S17_191_AND_S18_BATCH40_VERIFIED

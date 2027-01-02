@@ -1,0 +1,9 @@
+{
+  "float_spoofs_rejected": {
+    "M": "W106_ERR_NON_INT_OR_MISMATCH:M",
+    "center_states": "W106_ERR_NON_INT_OR_MISMATCH:center_states",
+    "groups": "W106_ERR_NON_INT_OR_MISMATCH:groups",
+    "worst_U_size": "W106_ERR_NON_INT_OR_MISMATCH:worst_U_size"
+  },
+  "good": "OK"
+}

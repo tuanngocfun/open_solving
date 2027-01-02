@@ -1,0 +1,1 @@
+[{"k": 1, "tests_exact_slope_minus1": 15, "different_slope_same_sets_uncovered": 6}, {"k": 2, "tests_exact_slope_minus1": 15, "different_slope_same_sets_uncovered": 12}, {"k": 3, "tests_exact_slope_minus1": 15, "different_slope_same_sets_uncovered": 20}, {"k": 4, "tests_exact_slope_minus1": 15, "different_slope_same_sets_uncovered": 30}]

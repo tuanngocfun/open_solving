@@ -1,0 +1,25 @@
+# Wave 105 council: acceptance-gate adjudication
+
+**Vote: RELEASE individually verified finite arithmetic; HOLD production certificate claims, PR #2, and Issues #3/#4.** This is an independent source/contract review of Tracks 1, 2, 6, 7 and 10, not a claim to resolve the unrestricted problem.
+
+The specialists' positive results are consistent: exact finite-list envelope arithmetic (144/144 independent comparisons), complete 2,190-row finite census, the genuine joint-order census (82 primes for order at most 300), and independently recomputed exact density fraction `3761064367820154163/3337904208038400000`. The latter exceeds one; the order-cap transition at 120 loses this sufficient exclusion criterion, rather than proving that a cover exists. The cutoff-free K bounds remain conditional on an independent K ceiling. The old certified registers must not be increased on these results.
+
+## Production acceptance criteria, ordered by correctness impact
+
+| Priority | Requirement | Observable release test |
+|---|---|---|
+| P0 | Preserve the distinction between a finite arithmetic recomputation and an authenticated proof. Bind the complete base support to the exact period/GCD; bind external scope, K assumption, grid and center convention explicitly. | A verifier reports separately whether arithmetic is verified, whether support is complete, and whether K is proved. In the absence of authenticated proof artifacts it cannot claim unconditional exclusion. A supplied finite subpool remains a conditional arithmetic result. |
+| P0 | Density projection needs exact minimal orders, not merely order multiples. Require each order divide the relevant period and require authenticated completeness for the declared scope. | Independent factor-stripping/order computation agrees row-by-row, and any invalid or inconsistent reference produces a nonzero exit and no release status. The exact intact-pool density fraction is preserved. |
+| P0 | Reference comparison must be fail-closed. The joint-order wrapper currently records reference mismatch but still exits zero; density's `main` similarly ignores reproduction mismatch. | Missing, malformed, incomplete, or inconsistent supplied reference fails; complete published reference passes exactly. Master inspects the component's structured result as well as its exit code. |
+| P1 | Distinguish observations, refutations of a specified relaxed bound, and exhaustive upper bounds. Cutoff-free stock verifier checks witnesses rather than proving exhaustive completeness itself. | Verify all declared center states and the mathematical objective, independently authenticate the heavy census, and bind an independent K premise; witness-only mode remains observational. A relaxed-envelope crossing cannot be interpreted as a cover. |
+| P1 | Replace static Lean acceptance with actual kernel compilation. | Lean 4.19.0 compiles the exact distributed artifact; preserve theorem statements and audit axioms. The separate repair is valid evidence only for its own hash, not the original release. |
+| P1 | Distinguish native verification and metadata-only mode; do not collapse both into PASS. | Required independent backends complete with agreement and exact arithmetic, or report NOT_VERIFIED. A generic successful exit is not enough. |
+| P2 | Upgrade synthetic mutation suite to component-level regression evidence. | Retain the 10/10 synthetic smoke checks, but require separate end-to-end CLI/kernel acceptance for each claim and report actual scope, including flags and skipped checks. The master must not count a static text-presence check as a kernel proof. |
+
+## Independent source adjudication
+
+`w105_proof_carrying_receipt_gate.py:407–416` makes `conditional=False` from a syntactically valid proof hash, not a verified theorem; its dual mode's optional native check is a separately stated metadata condition. `w105_joint_order_audit.py:137–211` returns success without requiring exact reference agreement. `w105_crt_primary_density_audit.py:105` and `:496–521` accept order metadata insufficient to establish minimal order and return success independently of the recorded comparison. The specialist's verified concrete arithmetic is unaffected on genuine inputs because independent complete recomputation checked those values. `w105_master_regression.py:36` reduces acceptance to expected process return code; its `:234` Lean check explicitly tests static strings, not proof compilation. Thus even a successful master run cannot establish production release. No further speculative gate tests are needed before these precise contract omissions are fixed.
+
+## Council conclusion
+
+Preserve independently verified mathematical claims and actual evidence. Do not mark the stock gate as fail-closed or the stock Lean artifact as compiled. Keep Issues #3/#4 open and leave PR #2 in draft/HOLD. Prioritize trustworthy exact input contracts and proof-scope binding, then independently close the actual mathematical premises rather than accumulating more synthetic test counts.

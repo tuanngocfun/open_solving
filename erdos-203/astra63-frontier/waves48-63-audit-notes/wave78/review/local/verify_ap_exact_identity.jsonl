@@ -1,0 +1,4 @@
+{"k": 1, "terms": [[-4, -5, "D", -1], [-4, 4, "C", 1], [5, -5, "C", -1], [5, 4, "D", 1]], "identity": "(m+1)*(B_4-B_-5)=0", "residue_diff": 9, "q_min_uniform": 19, "prime_power_exponent": "all r>=1"}
+{"k": 2, "terms": [[-5, -5, "D", -1], [-5, -1, "C", 1], [-4, -4, "D", 1], [-4, -1, "C", -1], [-1, -5, "C", -1], [-1, -4, "C", 1]], "identity": "(m+1)*(B_-4-B_-5)=0", "residue_diff": 1, "q_min_uniform": 19, "prime_power_exponent": "all r>=1"}
+{"k": 3, "terms": [[-5, -5, "D", -1], [-5, 0, "C", 1], [-4, -4, "D", 1], [-4, 0, "C", -1], [0, -5, "C", -1], [0, -4, "C", 1]], "identity": "(m+1)*(B_-4-B_-5)=0", "residue_diff": 1, "q_min_uniform": 19, "prime_power_exponent": "all r>=1"}
+{"k": 4, "terms": [[-5, -5, "D", -1], [-5, 1, "C", 1], [-4, -4, "D", 1], [-4, 1, "C", -1], [1, -5, "C", -1], [1, -4, "C", 1]], "identity": "(m+1)*(B_-4-B_-5)=0", "residue_diff": 1, "q_min_uniform": 19, "prime_power_exponent": "all r>=1"}

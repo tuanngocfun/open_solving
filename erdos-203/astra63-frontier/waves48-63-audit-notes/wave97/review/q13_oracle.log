@@ -1,0 +1,42 @@
+{
+  "autocorrelation_count": 1688,
+  "bareiss_det_count": 13,
+  "independent_elimination_rank_count": 30,
+  "jacobi_count": 30,
+  "literal_incidence_checks": 8253,
+  "nonzero_convolution_triples": 1688,
+  "polynomial_rank_count": 30,
+  "prime_count": 30,
+  "reciprocity_count": 29,
+  "row_deletion_q13": {
+    "Q_row_deletion_rank_by_nonsingularity": 12,
+    "actual_stock_deleted_row_index": 0,
+    "all_13_F2_row_deletion_ranks": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "det": 4374
+  },
+  "status": "SCOPED_PASS",
+  "stock_checks": 4,
+  "stock_q_rank_skipped": [
+    23,
+    29,
+    31,
+    37,
+    41,
+    43
+  ],
+  "zero_convolution_triples": 30
+}

@@ -1,0 +1,21 @@
+  [PASS] T01_valid_stage_b_s20_row
+  [PASS] T02_valid_d1_14col_free_eq_1
+  [PASS] T03_valid_d1_14col_gt1_factored
+  [PASS_REJECTED] T04_38c36fe_S17_mut1_negative_nz: REPLAY_REJECTED: nz must be a non-negative integer, got '-1'
+  [PASS_REJECTED] T05_38c36fe_S17_mut2_nonhex_G_hex: REPLAY_REJECTED: S17: G_hex is not strict lowercase hex: '1af89038zzzz'
+  [PASS_REJECTED] T06_38c36fe_S17_mut3_negative_tcap: REPLAY_REJECTED: tcap must be a non-negative integer, got '-5'
+  [PASS_REJECTED] T07_stage_b_bit_length_mismatch: REPLAY_REJECTED: S17: bit_length 225 != bits 224
+  [PASS_REJECTED] T08_stage_b_uppercase_hex_rejected: REPLAY_REJECTED: S17: G_hex is not strict lowercase hex: '1AF89038C2D7BF79FC1A33B339FBAD150A8EDDACF23FDA5EEF75CD3DB'
+  [PASS_REJECTED] T09_stage_b_qS_plus_qR_neq_qTot: REPLAY_REJECTED: S17: qS + qR != qTot (9806831/11015280 + 0 != 68103/76495)
+  [PASS_REJECTED] T10_stage_b_qTot_ge_1: REPLAY_REJECTED: S17: qTot >= 1 (1)
+  [PASS_REJECTED] T11_stage_b_closed_zero: REPLAY_REJECTED: S17: closed != 1 (0)
+  [PASS_REJECTED] T12_stage_b_G_not_dividing_2L_minus_1: REPLAY_REJECTED: S20: G does not divide 2^L - 1 at L=11015280
+  [PASS_REJECTED] T13_stage_b_wrong_column_count: REPLAY_REJECTED: S17: expected 10 columns, got 9
+  [PASS_REJECTED] T14_d1_saving_gt_known_sum_ceil: REPLAY_REJECTED: D1_14col: saving > known_sum_ceil
+  [PASS_REJECTED] T15_d1_ksum_exact_mismatch: REPLAY_REJECTED: D1_14col: ksum_exact mismatch
+  [PASS_REJECTED] T16_d1_gt1_composite_factor_rejected: REPLAY_REJECTED: D1_14col: non-prime factor 16201682
+  [PASS_REJECTED] T17_d1_gt1_product_mismatch: REPLAY_REJECTED: D1_14col: non-prime factor 16201693
+  [PASS_REJECTED] T18_d1_gt1_free_sum_tamper: REPLAY_REJECTED: D1_14col: free_sum_frac mismatch
+  [PASS_REJECTED] T19_d1_gt1_margin_tamper: REPLAY_REJECTED: D1_14col: margin_frac mismatch
+  [PASS_REJECTED] T20_d1_gt1_G_not_dividing_gcd: REPLAY_REJECTED: D1_14col: G_L_free does not divide gcd at L=2430250
+ADVERSARIAL_SUITE_SUMMARY: 20/20 PASS | AST=0/0/0

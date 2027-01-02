@@ -1,0 +1,20 @@
+# W81 T01 all-prime W4 specialization audit
+
+**Scoped PASS**, subject to the canonical balanced local moment model and rank-three M2. Actual source replay at d8b90c1ecadac036fc0fdc9e2e0626ac85fd5b8e using `ERDOS_REPO_DIR=<pinned-repo> python3 -B -O <source>/w81_t01_w4_56strata_exact_resultant_closure.py` exits 0. Live JSON records 56 strata, 116 exact Bezout identities, 56 complete resultant-GCD factorizations, 201 proper exceptional-prime incidences (106 distinct), 118 consistent finite roots (42 <=307, 76 >307), and rank-pair split 37/17/2. The four large certified prime factors are 68, 87, 103 and 85 bits. The SymPy finite-field integer comparison warning is not a failure.
+
+## Soundness argument
+
+A primitive integral factor f of K0 divides each (r+1)-minor of A in Q[m], hence in Z[m] by Gauss's lemma. Therefore any finite-field root of f satisfies rank(A)<=r even when the degree of f or ranks drop. A consistent augmented system necessarily annihilates every (r+1)-minor G of [A|b]. For each G not identically zero mod f, the exact integer resultant and verified Bezout identity imply q divides their integer constants; gcd across them supplies a finite necessary candidate list. No rational denominator is inverted in the specialized polynomial identity. Content primes of K0 are checked <= max(shape), so none can make the whole polynomial vanish at a proper prime. Root enumeration via gcd(f,X^q-X) over Fq handles factor collisions and repeated roots. At each legal root, source directly recalculates M2 and W4, and only counts actual rank-three M2 cases with equal ordinary/augmented rank. Under rank-three, h is a nonzero kernel vector; scalar normalization divides the weight-four unknowns by the square of an arbitrary nonzero scalar, not by an assumed square dually. In the a=3 reciprocal branch the h4=h2^2 missing slot is correctly incorporated. Every other proper legal root of the 56 selected factors with rank-three M2 has inconsistent W4.
+
+Large-prime routine checks complete factor product for n-1, recursively certifies lower primes, and finds a full-order witness via modular power and gcd for each distinct divisor. Thus not just probable-prime flags. For <2^64 the first twelve prime bases are deterministic in this range. Original source does not emit the actual factor and 118 root ledger, limiting convenient handoff and checking; an export-only copy is supplied, with original unchanged.
+
+## Scope / governance
+
+- “All-prime” means exhaustive exceptions for the 56 strata only, conditional on canonical centered rank-three M2 and legal slopes. It does not address the four generic rank-two strata, seven generically consistent strata, or the 118 finite rank-three consistent systems. Being a consistent necessary system does not imply a squarefree set or cover.
+- The 201 count is factor/prime incidence, not a count of roots; a prime may have zero or several roots.
+- Reconciliation against prior q<=307 only compares counts for 50 purely inconsistent shapes; it does not demonstrate equality of root sets on overlapping factor strata. An exported ledger is a better basis for future crosschecks.
+- No claim of global problem closure; keep PR #2 HOLD and Issues #3/#4 OPEN.
+
+## Independent integer reconstruction and ledger crosscheck
+
+`python3 -B check_specialization.py <source>/w81_t01_w4_56strata_exact_resultant_closure.py` exited 0. Independent convolution coefficient extraction and symbolic determinant reconstruction reproduced 116 Bezout identities, the 56/7/4 stratum partition, exact K0 product/content and kernel identity on every legal factor. In these 56 strata generic rank(A) is full column rank, so its upper rank bound is immediate in all specializations (no higher coefficient minors exist). The exported 56-row resultant factor ledger contains all 118 consistent exceptions and independently matches the reconstructed Bezout gcd constants and exact products; see ledger_crosscheck.json. The Bezout gcd max size is 302 bits, versus 785-bit resultant gcd. This is a compact future certificate route, not a change in the original theorem.

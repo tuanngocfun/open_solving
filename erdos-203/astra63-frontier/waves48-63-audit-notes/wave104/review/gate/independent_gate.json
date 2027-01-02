@@ -1,0 +1,107 @@
+{
+  "small_full_rows": 850,
+  "small_full_passed": 850,
+  "wrong_witness_rejection": {
+    "cert": {
+      "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+      "grid_shape": [
+        2,
+        4
+      ],
+      "centers": [
+        5,
+        7
+      ],
+      "base_primes": [
+        5,
+        7,
+        11
+      ],
+      "candidate_pool": [
+        13,
+        17,
+        19,
+        23,
+        29
+      ],
+      "K": 1,
+      "witness_center_residues": [
+        1,
+        2
+      ],
+      "alternative_Q": [
+        17
+      ],
+      "prefix_Q": [
+        13
+      ],
+      "prefix_residual_sum": 1,
+      "alternative_residual_sum": 2,
+      "B_topK": 7
+    },
+    "oracle": {
+      "universal": 7,
+      "ranked_prefix": 7,
+      "witness": {
+        "res": [
+          1,
+          2
+        ],
+        "B_pref": 6,
+        "B_univ": 7,
+        "base": 5,
+        "prefix": [
+          13
+        ],
+        "prefix_rem": 1,
+        "alternative": [
+          17
+        ],
+        "alt_rem": 2
+      }
+    },
+    "gate": {
+      "rc": 1,
+      "result": {
+        "status": "REJECT",
+        "code": "W104_GATE_ERR_PREFIX_SCOPE_INFLATION",
+        "message": "topk[0]: alternative K-subset residual sum 2 > prefix residual sum 1; universal claim refuted.",
+        "details": {
+          "index": 0,
+          "K": 1,
+          "prefix_residual_sum": 1,
+          "alternative_residual_sum": 2,
+          "residual_gap": 1
+        }
+      }
+    },
+    "full_replay": {
+      "rc": 0,
+      "result": {
+        "status": "PASS",
+        "code": "OK",
+        "mode": "topk",
+        "rows_verified": 1,
+        "rows": [
+          {
+            "index": 0,
+            "mode": "full_exact",
+            "scope": "UNIVERSAL_SUBSET_OVER_PINNED_HEAVY_POOL",
+            "n": 8,
+            "K": 1,
+            "center_states": 35,
+            "B_topK": 7,
+            "B_universal": 7,
+            "B_prefix": 7,
+            "prefix_equals_universal": true,
+            "margin": 1,
+            "strict_ok": true,
+            "prefix_Q": [
+              13
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

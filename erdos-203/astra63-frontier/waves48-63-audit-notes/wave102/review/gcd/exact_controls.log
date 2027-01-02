@@ -1,0 +1,8 @@
+{"L":12,"bit_length":9,"full_equality":true,"cpu_seconds":0.000031}
+rc=0
+{"L":12,"bit_length":9,"full_equality":false,"cpu_seconds":0.000078}
+rc=3
+{"L":5,"bit_length":1,"full_equality":true,"cpu_seconds":0.000031}
+rc=0
+{"L":5,"bit_length":1,"full_equality":false,"cpu_seconds":0.000018}
+rc=3

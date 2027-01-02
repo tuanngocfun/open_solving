@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "all_negative_mocks_rejected": true,
+    "neg_tests_floor_ge_160": true,
+    "outer_dispatch_positive_ok": true,
+    "positive_controls_9_of_9": true,
+    "repo_head_matches_expected": true,
+    "repo_pycache_zero": true,
+    "selftest_ast_0_0_0": true,
+    "validator_ast_0_0_0": true
+  },
+  "elapsed_ms": 631,
+  "errors": [],
+  "expected_head": "9bc26314f58b79f950fc30ef8277b8be8708ad64",
+  "expected_pins": 766,
+  "neg_tests_rejected": 162,
+  "neg_tests_total": 162,
+  "outer_dispatch_positive_accepted": true,
+  "positive_controls_accepted": 9,
+  "repo_head_observed": "9bc26314f58b79f950fc30ef8277b8be8708ad64",
+  "repo_pycache_count": 0,
+  "selftest_ast": {
+    "asserts": 0,
+    "bare_cr": 0,
+    "crlf": 0,
+    "divs": 0,
+    "floats": 0
+  },
+  "skipped": [],
+  "status": "PASS",
+  "track": "T08",
+  "validator_ast": {
+    "asserts": 0,
+    "bare_cr": 0,
+    "crlf": 0,
+    "divs": 0,
+    "floats": 0
+  }
+}

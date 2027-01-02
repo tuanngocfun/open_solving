@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "exact_full_gcd_matches": 32,
+  "unique_ids": 32,
+  "cpu_seconds_sum": 153.585376,
+  "min_bit_length": 1863,
+  "max_bit_length": 2374,
+  "largest_L": 24324300
+}

@@ -1,0 +1,5 @@
+Representative ((1, 2, 11, 12), (0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12), (0, 1, 2, 6, 7, 11, 12), (4, 5, 6, 7, 8, 9))
+NO COVER extra_n 1 stats {'nodes': 82, 'classes': 13}
+NO COVER extra_n 2 stats {'nodes': 1911, 'classes': 91}
+NO COVER extra_n 3 stats {'nodes': 34820, 'classes': 455}
+FOUND extra_n 4 dups ((2, 1), (2, 2), (2, 11), (2, 12)) lift (2, [{24, 2, 92, 103}, {66, 100, 133, 167, 10, 43, 77, 145, 21, 122, 156}, {0, 67, 102, 11, 12, 45, 79, 90, 124, 157, 158}, {99, 134, 9, 44, 20, 123}]) stats {'nodes': 102682, 'classes': 565}

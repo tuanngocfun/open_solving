@@ -1,0 +1,413 @@
+{
+  "finite_oracle": {
+    "cases": 144,
+    "status": "PASS"
+  },
+  "packaged_fixtures": {
+    "codex_b7_exhaustive_valid.json": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "receipt_kind": "EXHAUSTIVE_CONDITIONAL_BOUND",
+        "verdict": "EXHAUSTIVE_CONDITIONAL_BOUND_VERIFIED",
+        "certifies_upper_bound": true,
+        "conditional": true,
+        "k_premise": "CONDITIONAL_ON_K",
+        "manifest_sha256": "bac4248a8a088011073cfc288c9b57913e81e66575ed44fab08097fa94348fb8",
+        "center_convention": "ALL_RESIDUES_INCLUDING_EMPTY",
+        "states_checked": 35,
+        "max_score": 7,
+        "attaining_center": [
+          1,
+          2
+        ],
+        "opposite_convention": "NONEMPTY_CORE_ONLY",
+        "opposite_convention_max": 7,
+        "opposite_convention_attaining_center": [
+          1,
+          2
+        ],
+        "ranked_prefix": {
+          "prefix_primes": [
+            13
+          ],
+          "prefix_max_score": 7,
+          "prefix_attaining_center": [
+            3,
+            2
+          ]
+        },
+        "scope": "EXHAUSTIVE_OVER_EXPLICIT_FINITE_LIST_UNDER_DECLARED_CONVENTION",
+        "receipt_sha256": "b08897e9ccc8468d212f6d28e7843d93d6d50c62700b124e162f72dd20f95380"
+      },
+      "stderr": ""
+    },
+    "codex_b7_witness_q17_valid.json": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "receipt_kind": "WITNESS_OBSERVATION",
+        "verdict": "OBSERVED_WITNESS_ONLY",
+        "certifies_upper_bound": false,
+        "conditional": true,
+        "observed_W": 7,
+        "observation": {
+          "center_residues": [
+            1,
+            2
+          ],
+          "grid_size": 8,
+          "core_covered": 4,
+          "residual_size": 4,
+          "base_leaf_sum": 1,
+          "ext_selected_sum": 2,
+          "ext_topk_sum": 2,
+          "ext_topk_primes": [
+            17
+          ],
+          "total_score": 7,
+          "total_topk_score": 7
+        },
+        "local_ranked_prefix": {
+          "prefix_primes": [
+            13
+          ],
+          "prefix_score_at_center": 6,
+          "prefix_ext_sum_at_center": 1,
+          "alt_exceeds_prefix_locally": true
+        },
+        "note": "Single-center score W is a lower-bound observation only; it never certifies or contradicts a global upper bound unless W > B.",
+        "receipt_sha256": "1d50e0bdf6d1c9da83f2dccd578a94b00b25971ed979868d4f1369ecdfd9e05d"
+      },
+      "stderr": ""
+    },
+    "cs_1x1_all_valid.json": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "receipt_kind": "EXHAUSTIVE_CONDITIONAL_BOUND",
+        "verdict": "EXHAUSTIVE_CONDITIONAL_BOUND_VERIFIED",
+        "certifies_upper_bound": true,
+        "conditional": true,
+        "k_premise": "CONDITIONAL_ON_K",
+        "manifest_sha256": "bac4248a8a088011073cfc288c9b57913e81e66575ed44fab08097fa94348fb8",
+        "center_convention": "ALL_RESIDUES_INCLUDING_EMPTY",
+        "states_checked": 5,
+        "max_score": 2,
+        "attaining_center": [
+          0
+        ],
+        "opposite_convention": "NONEMPTY_CORE_ONLY",
+        "opposite_convention_max": 1,
+        "opposite_convention_attaining_center": [
+          1
+        ],
+        "ranked_prefix": null,
+        "scope": "EXHAUSTIVE_OVER_EXPLICIT_FINITE_LIST_UNDER_DECLARED_CONVENTION",
+        "receipt_sha256": "2d1c512e314b291125808c64dcea028987c0f3b81d7fc1951c278acae5e78bdd"
+      },
+      "stderr": ""
+    },
+    "cs_1x1_convention_mismatch.json": {
+      "exit": 1,
+      "result": {
+        "status": "FAIL",
+        "mode": "receipt",
+        "error_code": "W105_RECEIPT_ERR_CENTER_CONVENTION_MISMATCH",
+        "error": "claimed_max_B=2 matches ALL_RESIDUES_INCLUDING_EMPTY but receipt declares NONEMPTY_CORE_ONLY (exact=1)",
+        "detail": {
+          "declared_convention": "NONEMPTY_CORE_ONLY",
+          "declared_max": 1,
+          "opposite_convention": "ALL_RESIDUES_INCLUDING_EMPTY",
+          "opposite_max": 2,
+          "claimed_max_B": 2
+        }
+      },
+      "stderr": ""
+    },
+    "cs_1x1_nonempty_valid.json": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "receipt_kind": "EXHAUSTIVE_CONDITIONAL_BOUND",
+        "verdict": "EXHAUSTIVE_CONDITIONAL_BOUND_VERIFIED",
+        "certifies_upper_bound": true,
+        "conditional": true,
+        "k_premise": "CONDITIONAL_ON_K",
+        "manifest_sha256": "bac4248a8a088011073cfc288c9b57913e81e66575ed44fab08097fa94348fb8",
+        "center_convention": "NONEMPTY_CORE_ONLY",
+        "states_checked": 1,
+        "max_score": 1,
+        "attaining_center": [
+          1
+        ],
+        "opposite_convention": "ALL_RESIDUES_INCLUDING_EMPTY",
+        "opposite_convention_max": 2,
+        "opposite_convention_attaining_center": [
+          0
+        ],
+        "ranked_prefix": null,
+        "scope": "EXHAUSTIVE_OVER_EXPLICIT_FINITE_LIST_UNDER_DECLARED_CONVENTION",
+        "receipt_sha256": "55cb001a3c218ab088b6cd816bcde1ce6e17f80982f37fbb820f16ff04b735b6"
+      },
+      "stderr": ""
+    },
+    "false_witness_cert.json": {
+      "exit": 1,
+      "result": {
+        "status": "FAIL",
+        "mode": "receipt",
+        "error_code": "W105_RECEIPT_ERR_WITNESS_CANNOT_CERTIFY_BOUND",
+        "error": "WITNESS_OBSERVATION can never certify a global upper bound",
+        "detail": {}
+      },
+      "stderr": ""
+    },
+    "invalid_k_premise.json": {
+      "exit": 1,
+      "result": {
+        "status": "FAIL",
+        "mode": "receipt",
+        "error_code": "W105_RECEIPT_ERR_INVALID_K_PREMISE",
+        "error": "INDEPENDENTLY_PROVED k_premise requires valid independent_k_proof_sha256",
+        "detail": {}
+      },
+      "stderr": ""
+    },
+    "missing_center_convention.json": {
+      "exit": 1,
+      "result": {
+        "status": "FAIL",
+        "mode": "receipt",
+        "error_code": "W105_RECEIPT_ERR_MISSING_CENTER_CONVENTION",
+        "error": "center_convention must be one of ['NONEMPTY_CORE_ONLY', 'ALL_RESIDUES_INCLUDING_EMPTY'], got None",
+        "detail": {}
+      },
+      "stderr": ""
+    },
+    "missing_manifest_sha256.json": {
+      "exit": 1,
+      "result": {
+        "status": "FAIL",
+        "mode": "receipt",
+        "error_code": "W105_RECEIPT_ERR_MISSING_MANIFEST_SHA256",
+        "error": "EXHAUSTIVE_CONDITIONAL_BOUND requires valid 64-hex lowercase manifest_sha256",
+        "detail": {}
+      },
+      "stderr": ""
+    },
+    "missing_support.json": {
+      "exit": 1,
+      "result": {
+        "status": "FAIL",
+        "mode": "receipt",
+        "error_code": "W105_RECEIPT_ERR_MISSING_SUPPORT",
+        "error": "base_support_complete must be true",
+        "detail": {}
+      },
+      "stderr": ""
+    },
+    "refutation_not_strict.json": {
+      "exit": 1,
+      "result": {
+        "status": "FAIL",
+        "mode": "receipt",
+        "error_code": "W105_RECEIPT_ERR_REFUTATION_NOT_STRICT",
+        "error": "Refutation requires strict W > claimed_B, got W=7 <= B=7",
+        "detail": {
+          "recomputed_W": 7,
+          "claimed_B": 7
+        }
+      },
+      "stderr": ""
+    },
+    "refutation_strict_valid.json": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "receipt_kind": "BOUND_REFUTATION",
+        "verdict": "REFUTATION_CONFIRMED",
+        "certifies_upper_bound": false,
+        "claimed_B": 6,
+        "recomputed_W": 7,
+        "strict_margin": 1,
+        "observation": {
+          "center_residues": [
+            1,
+            2
+          ],
+          "grid_size": 8,
+          "core_covered": 4,
+          "residual_size": 4,
+          "base_leaf_sum": 1,
+          "ext_selected_sum": 2,
+          "ext_topk_sum": 2,
+          "ext_topk_primes": [
+            17
+          ],
+          "total_score": 7,
+          "total_topk_score": 7
+        },
+        "receipt_sha256": "4c3ef2ca16c6a33a5f19d73513ff2a14f9a77e9d90a63cdbfdcbad8946992b44"
+      },
+      "stderr": ""
+    }
+  },
+  "explicit_subpool_only": {
+    "doc": {
+      "receipt_kind": "EXHAUSTIVE_CONDITIONAL_BOUND",
+      "grid_shape": [
+        2,
+        2
+      ],
+      "centers": [
+        5
+      ],
+      "base_primes": [
+        5
+      ],
+      "candidate_pool": [],
+      "K": 0,
+      "center_convention": "ALL_RESIDUES_INCLUDING_EMPTY",
+      "k_premise": "INDEPENDENTLY_PROVED",
+      "manifest_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base_support_complete": true,
+      "candidate_pool_complete": true,
+      "claimed_max_B": 2,
+      "L": 12,
+      "independent_k_proof_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "gate": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "receipt_kind": "EXHAUSTIVE_CONDITIONAL_BOUND",
+        "verdict": "EXHAUSTIVE_CONDITIONAL_BOUND_VERIFIED",
+        "certifies_upper_bound": true,
+        "conditional": false,
+        "k_premise": "INDEPENDENTLY_PROVED",
+        "manifest_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "center_convention": "ALL_RESIDUES_INCLUDING_EMPTY",
+        "states_checked": 5,
+        "max_score": 2,
+        "attaining_center": [
+          1
+        ],
+        "opposite_convention": "NONEMPTY_CORE_ONLY",
+        "opposite_convention_max": 2,
+        "opposite_convention_attaining_center": [
+          1
+        ],
+        "ranked_prefix": null,
+        "scope": "EXHAUSTIVE_OVER_EXPLICIT_FINITE_LIST_UNDER_DECLARED_CONVENTION",
+        "receipt_sha256": "f713f726973cc1d2001903854e07a7ded505dc89f4860f61dc201b09446fc8d5"
+      },
+      "stderr": ""
+    },
+    "actual_gcd": 455,
+    "full_pool": [
+      5,
+      7,
+      13
+    ],
+    "full_cover_classes": {
+      "5": 1,
+      "7": 2,
+      "13": 3
+    },
+    "full_pool_bound": 4
+  },
+  "refutation_relaxation_not_union": {
+    "doc": {
+      "receipt_kind": "BOUND_REFUTATION",
+      "grid_shape": [
+        1,
+        1
+      ],
+      "centers": [
+        5
+      ],
+      "base_primes": [
+        5,
+        7,
+        11
+      ],
+      "candidate_pool": [],
+      "K": 0,
+      "center_residues": [
+        0
+      ],
+      "claimed_B": 1
+    },
+    "gate": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "receipt_kind": "BOUND_REFUTATION",
+        "verdict": "REFUTATION_CONFIRMED",
+        "certifies_upper_bound": false,
+        "claimed_B": 1,
+        "recomputed_W": 2,
+        "strict_margin": 1,
+        "observation": {
+          "center_residues": [
+            0
+          ],
+          "grid_size": 1,
+          "core_covered": 0,
+          "residual_size": 1,
+          "base_leaf_sum": 2,
+          "ext_selected_sum": 0,
+          "ext_topk_sum": 0,
+          "ext_topk_primes": [],
+          "total_score": 2,
+          "total_topk_score": 2
+        },
+        "receipt_sha256": "bfd2469de1ad89ffc624c33932b3949c236762c080d7cdc442c54f91527c32c4"
+      },
+      "stderr": ""
+    },
+    "true_union_max": 1
+  },
+  "dual_metadata_only": {
+    "doc": [
+      {
+        "L": 1,
+        "n": 2,
+        "width": 1,
+        "centers": [
+          5
+        ],
+        "gcd_bit_length": 3,
+        "prime_count": 1,
+        "B_direct": 1,
+        "min_cost_dp": 0,
+        "B_from_dp": 1,
+        "margin": 1,
+        "strict_ok": true,
+        "factors": [
+          {
+            "p": 5,
+            "v": 1
+          }
+        ]
+      }
+    ],
+    "gate": {
+      "exit": 0,
+      "result": {
+        "status": "PASS",
+        "mode": "dual",
+        "cert_sha256": "8737de74232a9016b0d8b9ddf69f26d689f70afb25ed6ee00e5a0eec5c418039",
+        "rows_verified": 1,
+        "total_primes": 1,
+        "total_valuations": 1,
+        "native_parity_checked": false,
+        "gcd_exit": null,
+        "fan_exit": null
+      },
+      "stderr": ""
+    },
+    "actual_gcd": 1
+  }
+}

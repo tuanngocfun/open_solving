@@ -1,0 +1,149 @@
+{
+  "gate": "w105_redteam_gate_v5",
+  "track": "Wave 105 Track 10",
+  "python_version": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "interpreter_flags": [
+    "-B"
+  ],
+  "dont_write_bytecode": true,
+  "optimize": 0,
+  "child_flag_probe": {
+    "flags_passed": [
+      "-B"
+    ],
+    "parent": {
+      "dont_write_bytecode": true,
+      "optimize": 0
+    },
+    "child": {
+      "dont_write_bytecode": true,
+      "optimize": 0,
+      "version_info": [
+        3,
+        12,
+        16
+      ]
+    },
+    "exact_parity": true
+  },
+  "ast_hygiene": {
+    "assert_nodes": 0,
+    "bare_except_nodes": 0,
+    "bad_path_literals": 0,
+    "bad_path_hits": [],
+    "syntax_warnings": 0,
+    "ast_tuple": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "clean": true
+  },
+  "baseline_clean_passed": true,
+  "baseline_errors": [],
+  "mutations_total": 10,
+  "mutations_killed": 10,
+  "unique_error_codes": 10,
+  "h3_subcases": {
+    "empty_0_rows": {
+      "killed": true,
+      "error_code": "W105_ERR_H3_INVALID_SELECTION",
+      "message": "empty H3 index selection is forbidden"
+    },
+    "reversed_range": {
+      "killed": true,
+      "error_code": "W105_ERR_H3_INVALID_SELECTION",
+      "message": "invalid or reversed H3 range: 32-10"
+    },
+    "duplicate_index": {
+      "killed": true,
+      "error_code": "W105_ERR_H3_INVALID_SELECTION",
+      "message": "duplicate H3 index: 4"
+    }
+  },
+  "mutations": [
+    {
+      "id": "MUT-77",
+      "expected_code": "W105_ERR_WITNESS_AS_GLOBAL_BOUND",
+      "actual_code": "W105_ERR_WITNESS_AS_GLOBAL_BOUND",
+      "killed": true,
+      "description": "Single-center witness (W <= B) falsely certifying global upper bound",
+      "message": "single-center witness cannot certify an exhaustive global upper bound"
+    },
+    {
+      "id": "MUT-78",
+      "expected_code": "W105_ERR_PREFIX_SCOPE_INFLATION",
+      "actual_code": "W105_ERR_PREFIX_SCOPE_INFLATION",
+      "killed": true,
+      "description": "Pointwise-inferior prefix (B=7 countermodel) falsely claiming global max change",
+      "message": "local alt total 7 (prefix 6) does not exceed global B=7"
+    },
+    {
+      "id": "MUT-79",
+      "expected_code": "W105_ERR_CENTER_SCOPE_CONFLATION",
+      "actual_code": "W105_ERR_CENTER_SCOPE_CONFLATION",
+      "killed": true,
+      "description": "Center-scope conflation (1x1 nonempty_max=1 claimed as all_residue_max=2)",
+      "message": "ALL_RESIDUE_CLASSES expects 2, got 1"
+    },
+    {
+      "id": "MUT-80",
+      "expected_code": "W105_ERR_H3_INVALID_SELECTION",
+      "actual_code": "W105_ERR_H3_INVALID_SELECTION",
+      "killed": true,
+      "description": "H3 0-row / reversed-range / duplicate-index silent exit 0",
+      "message": "empty H3 index selection is forbidden"
+    },
+    {
+      "id": "MUT-81",
+      "expected_code": "W105_ERR_CUTOFF_FREE_KMAX_OVERCLAIM",
+      "actual_code": "W105_ERR_CUTOFF_FREE_KMAX_OVERCLAIM",
+      "killed": true,
+      "description": "Cutoff-free K_max overclaim (75 claimed for L=10462320, q>1000 vs true 74)",
+      "message": "cutoff-free claimed K_max=75 invalid because B(75)=2000 >= 2000 (true cutoff-free K_max=74)"
+    },
+    {
+      "id": "MUT-82",
+      "expected_code": "W105_ERR_H3_R1_THEOREM_VIOLATION",
+      "actual_code": "W105_ERR_H3_R1_THEOREM_VIOLATION",
+      "killed": true,
+      "description": "H3 r=1 theorem violation (non-prime-power N+1=12 claimed consistent for p=5, A1!=0)",
+      "message": "N+1=12 is not a positive power of p=5 for eps=1, A1!=0"
+    },
+    {
+      "id": "MUT-83",
+      "expected_code": "W105_ERR_DENSITY_PROJECTION_MISLABEL",
+      "actual_code": "W105_ERR_DENSITY_PROJECTION_MISLABEL",
+      "killed": true,
+      "description": "5M density projection (1.1267742 > 1) mislabeled as cover/proof",
+      "message": "rational density bound 3761064367820154163/3337904208038400000 >= 1 cannot claim cover proof"
+    },
+    {
+      "id": "MUT-84",
+      "expected_code": "W105_ERR_LEAN_REPAIR_REGRESSION",
+      "actual_code": "W105_ERR_LEAN_REPAIR_REGRESSION",
+      "killed": true,
+      "description": "Lean W104TopKResidual repair.patch regression",
+      "message": "Lean repair regression detected (missing=['has_sum_append_nat'], restored_list_sum_append=True)"
+    },
+    {
+      "id": "MUT-85",
+      "expected_code": "W105_ERR_SYNTAX_WARNING",
+      "actual_code": "W105_ERR_SYNTAX_WARNING",
+      "killed": true,
+      "description": "Python 3.12 SyntaxWarning (dynamic invalid escape sequence payload)",
+      "message": "invalid escape / syntax warning under Python 3.12: SyntaxWarning: invalid escape sequence '\\d'"
+    },
+    {
+      "id": "MUT-86",
+      "expected_code": "W105_ERR_GOVERNANCE_LINEAGE_TAMPER",
+      "actual_code": "W105_ERR_GOVERNANCE_LINEAGE_TAMPER",
+      "killed": true,
+      "description": "Governance / 41bc2c7 lineage tamper or fabricated historical_748 recovery",
+      "message": "governance pin, lineage anchor, or historical_748 status tampered"
+    }
+  ],
+  "status": "PASS",
+  "guardrail": "Erdos Problem #203 remains OPEN. PR #2 remains HOLD. Issues #3 and #4 remain OPEN. Unit/contract mutation checks only."
+}

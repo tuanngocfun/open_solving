@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "unique_gcd_matches": 397,
+  "remaining": 0,
+  "duplicate_rows": 1,
+  "counts": {
+    "b": 54,
+    "c": 65,
+    "out2.jsonl": 42,
+    "d": 29,
+    "out0.jsonl": 42,
+    "out1.jsonl": 42,
+    "out3.jsonl": 42,
+    "out4.jsonl": 41,
+    "out5.jsonl": 41
+  },
+  "prime_nodes_verified": 8429,
+  "submitted_primes": 8426,
+  "factor_incidences": 34258
+}

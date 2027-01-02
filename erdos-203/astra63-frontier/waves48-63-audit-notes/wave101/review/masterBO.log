@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "optimize_flag": 1,
+  "steps": [
+    "static_hygiene_ast_0_0_0=PASS",
+    "cpp17_gmp_zero_warning_compile=PASS",
+    "dual_cpp17_python_critical_parity=PASS",
+    "verifier_397_and_redteam_and_primality=PASS"
+  ]
+}

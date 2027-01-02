@@ -1,0 +1,99 @@
+{
+  "center_states": 5005,
+  "n": 2000,
+  "order_cap": 1100,
+  "cases": [
+    {
+      "L": 10004400,
+      "strict_qmin": 1000,
+      "last_strict_M_in_census": 934,
+      "scope": "EXACT_FINITE_FAN_EXCLUSION",
+      "first_crossing_M": 935,
+      "B_last_strict": 1998,
+      "phase_last_strict": [
+        2,
+        4,
+        3,
+        10
+      ],
+      "B_first_crossing": 2001,
+      "B_cap1100": 2093,
+      "B_previous_K_only_cap": 1946,
+      "previous_K_only_cap": 802,
+      "base_count": 76,
+      "external_count_last_strict": 61,
+      "external_count_cap1100": 90,
+      "new_primes_at_crossing": [
+        1871
+      ]
+    },
+    {
+      "L": 10208880,
+      "strict_qmin": 1000,
+      "last_strict_M_in_census": 1100,
+      "scope": "EXACT_FINITE_FAN_EXCLUSION",
+      "first_crossing_M": null,
+      "B_last_strict": 1990,
+      "phase_last_strict": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "B_first_crossing": null,
+      "B_cap1100": 1990,
+      "B_previous_K_only_cap": 1927,
+      "previous_K_only_cap": 1030,
+      "base_count": 41,
+      "external_count_last_strict": 94,
+      "external_count_cap1100": 94,
+      "new_primes_at_crossing": null
+    },
+    {
+      "L": 10462320,
+      "strict_qmin": 500,
+      "last_strict_M_in_census": 695,
+      "scope": "EXACT_FINITE_FAN_EXCLUSION",
+      "first_crossing_M": 696,
+      "B_last_strict": 1998,
+      "phase_last_strict": [
+        1,
+        2,
+        2,
+        6
+      ],
+      "B_first_crossing": 2002,
+      "B_cap1100": 2329,
+      "B_previous_K_only_cap": 1955,
+      "previous_K_only_cap": 647,
+      "base_count": 40,
+      "external_count_last_strict": 72,
+      "external_count_cap1100": 163,
+      "new_primes_at_crossing": [
+        4177
+      ]
+    },
+    {
+      "L": 10462320,
+      "strict_qmin": 1000,
+      "last_strict_M_in_census": 1100,
+      "scope": "EXACT_FINITE_FAN_EXCLUSION",
+      "first_crossing_M": null,
+      "B_last_strict": 1987,
+      "phase_last_strict": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "B_first_crossing": null,
+      "B_cap1100": 1987,
+      "B_previous_K_only_cap": 1924,
+      "previous_K_only_cap": 1030,
+      "base_count": 40,
+      "external_count_last_strict": 94,
+      "external_count_cap1100": 94,
+      "new_primes_at_crossing": null
+    }
+  ]
+}

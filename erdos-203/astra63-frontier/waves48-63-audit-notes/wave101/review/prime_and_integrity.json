@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "manifest": {
+    "WAVE101_EXECUTION_PLAYBOOK.md": true,
+    "ge100_join_reference.json": true,
+    "test_w101_master_regression.py": true,
+    "w101_fast_fan_optimizer.cpp": true,
+    "w101_ge100_gcd_tool.cpp": true,
+    "w101_ge100_open397_certificates.json": true,
+    "w101_ge100_verifier.py": true,
+    "w101_primality_cert.py": true,
+    "w101_provenance_manifest_v5.py": true,
+    "w101_redteam_48_design.py": true
+  },
+  "distinct_primes": 8426,
+  "max_prime": 87433271521,
+  "sieve_limit": 295691,
+  "trial_divisions": 1283894,
+  "factor_incidences": 34258,
+  "valuation_rows": 397,
+  "margin_min": 1,
+  "margin_max": 81,
+  "configs": {
+    "(2, 800)": 206,
+    "(2, 1200)": 126,
+    "(2, 1600)": 36,
+    "(2, 2000)": 21,
+    "(3, 2000)": 5,
+    "(3, 1600)": 3
+  }
+}

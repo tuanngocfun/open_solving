@@ -1,0 +1,87 @@
+W67_PIN_OK sha256=1c8b65f90a4d9e4d245b70511b5634ba49aa803dd0ee01db0a8b6217536be9c7
+PRIME_OK q=53 cutoff=7 tag=M2
+PRIME_OK q=193 cutoff=13 tag=M2
+PRIME_OK q=239 cutoff=15 tag=M2
+PRIME_OK q=263 cutoff=16 tag=M2
+PRIME_OK q=443 cutoff=21 tag=M2
+PRIME_OK q=479 cutoff=21 tag=M2
+PRIME_OK q=577 cutoff=24 tag=M2
+PRIME_OK q=1069 cutoff=32 tag=M2
+PRIME_OK q=2213 cutoff=47 tag=M2
+PRIME_OK q=2269 cutoff=47 tag=M2
+PRIME_OK q=2347 cutoff=48 tag=M2
+PRIME_OK q=3517 cutoff=59 tag=M2
+PRIME_OK q=3697 cutoff=60 tag=M2
+PRIME_OK q=3943 cutoff=62 tag=M2
+PRIME_OK q=4957 cutoff=70 tag=M2
+PRIME_OK q=5273 cutoff=72 tag=M2
+PRIME_OK q=5927 cutoff=76 tag=M2
+PRIME_OK q=16843 cutoff=129 tag=M2
+PRIME_OK q=20599 cutoff=143 tag=M2
+PRIME_OK q=30223 cutoff=173 tag=M2
+PRIME_OK q=35837 cutoff=189 tag=M3
+PRIME_OK q=52553 cutoff=229 tag=M2
+PRIME_OK q=70489 cutoff=265 tag=M2
+PRIME_OK q=72551 cutoff=269 tag=M2
+PRIME_OK q=76543 cutoff=276 tag=M2
+PRIME_OK q=95219 cutoff=308 tag=M2
+PRIME_OK q=222007 cutoff=471 tag=M2
+PRIME_OK q=252253 cutoff=502 tag=M2
+PRIME_OK q=518153 cutoff=719 tag=M2
+PRIME_OK q=1544407 cutoff=1242 tag=M2
+PRIME_OK q=22410893 cutoff=4734 tag=M2
+PRIME_OK q=26671999 cutoff=5164 tag=M2
+PRIME_OK q=244729477 cutoff=15643 tag=M2
+PRIME_OK q=281967187 cutoff=16791 tag=M2
+PRIME_OK q=11217971449 cutoff=105914 tag=M2
+PRIME_OK q=25120079551667 cutoff=5011993 tag=M2
+PRIMALITY_CERTIFIED count=36 (35 M2 + 1 M3) max_q=25120079551667 max_cutoff=5011993 elapsed_ms=241
+(4, 11, 10, 3) 73 33 nullities 1,1 then 0 failure weights 4 6 4 ELIMINATED
+(4, 11, 8, 5) 2111 357 nullities 1,1 then 0 failure weights 6 6 5 ELIMINATED
+(4, 11, 7, 6) 71 61 nullities 1,1 then 0 failure weights 6 6 5 ELIMINATED
+KNOWN_M3 (3, 11, 10, 2) q=35837 m=27245 rk1=2 null2=1 null3=1 higher_null=0 fail_weights=(4,6,4) ELIMINATED
+KNOWN_M3_DONE elapsed_ms=15
+M2_OK (5, 11, 8, 6) q=72551 m=33247 rk1=2 null2=2 constraints=[(44271, 23782, 67084)] projective=[] fail=[] ELIMINATED
+M2_OK (5, 11, 10, 4) q=70489 m=14302 rk1=2 null2=2 constraints=[(64491, 70206, 24570)] projective=[(35969, 1), (22098, 1)] fail=[6, 6] ELIMINATED
+M2_OK (6, 11, 9, 6) q=2269 m=1164 rk1=2 null2=2 constraints=[(1466, 100, 1380)] projective=[(1125, 1), (822, 1)] fail=[6, 6] ELIMINATED
+M2_OK (6, 11, 10, 5) q=76543 m=43617 rk1=2 null2=2 constraints=[(56252, 35916, 36469)] projective=[(28583, 1), (44612, 1)] fail=[6, 6] ELIMINATED
+M2_OK (7, 11, 8, 8) q=16843 m=3254 rk1=2 null2=2 constraints=[(2166, 9173, 6224)] projective=[] fail=[] ELIMINATED
+M2_OK (7, 11, 8, 8) q=16843 m=13639 rk1=2 null2=2 constraints=[(10576, 6581, 6798)] projective=[] fail=[] ELIMINATED
+M2_OK (7, 11, 9, 7) q=52553 m=30457 rk1=2 null2=2 constraints=[(42932, 11740, 9037)] projective=[] fail=[] ELIMINATED
+M2_OK (7, 11, 10, 6) q=11217971449 m=6321541116 rk1=2 null2=2 constraints=[(6601259908, 9217874640, 2082608941)] projective=[(1971569778, 1), (10705286983, 1)] fail=[6, 6] ELIMINATED
+M2_OK (7, 11, 11, 5) q=263 m=195 rk1=2 null2=2 constraints=[(189, 32, 179)] projective=[(109, 1), (126, 1)] fail=[6, 6] ELIMINATED
+M2_OK (7, 11, 12, 4) q=222007 m=13897 rk1=2 null2=2 constraints=[(74491, 79688, 217952)] projective=[(163741, 1), (89299, 1)] fail=[6, 6] ELIMINATED
+M2_OK (8, 11, 9, 8) q=2213 m=575 rk1=2 null2=2 constraints=[(1, 129, 1305)] projective=[] fail=[] ELIMINATED
+M2_OK (8, 11, 9, 8) q=252253 m=163704 rk1=2 null2=2 constraints=[(54777, 87618, 213281)] projective=[] fail=[] ELIMINATED
+M2_OK (8, 11, 10, 7) q=53 m=25 rk1=2 null2=2 constraints=[(21, 28, 15)] projective=[(41, 1), (46, 1)] fail=[6, 6] ELIMINATED
+M2_OK (8, 11, 10, 7) q=244729477 m=20005864 rk1=2 null2=2 constraints=[(126424887, 109222182, 6210017)] projective=[] fail=[] ELIMINATED
+M2_OK (8, 11, 11, 6) q=3943 m=2030 rk1=2 null2=2 constraints=[(2113, 1088, 2759)] projective=[(121, 1), (1181, 1)] fail=[6, 6] ELIMINATED
+M2_OK (8, 11, 11, 6) q=95219 m=69177 rk1=2 null2=2 constraints=[(52259, 12867, 70495)] projective=[(53132, 1), (54249, 1)] fail=[6, 6] ELIMINATED
+M2_OK (8, 11, 12, 5) q=479 m=72 rk1=2 null2=2 constraints=[(127, 415, 345)] projective=[] fail=[] ELIMINATED
+M2_OK (8, 11, 13, 4) q=5927 m=3098 rk1=2 null2=2 constraints=[(2417, 1820, 3996)] projective=[] fail=[] ELIMINATED
+M2_OK (9, 11, 10, 8) q=25120079551667 m=9161356991838 rk1=2 null2=2 constraints=[(16009191061603, 7576036525820, 11077744234450)] projective=[(7165171168283, 1), (4691720127809, 1)] fail=[6, 6] ELIMINATED
+M2_OK (9, 11, 11, 7) q=53 m=34 rk1=2 null2=2 constraints=[(24, 23, 27)] projective=[(5, 1), (36, 1)] fail=[6, 6] ELIMINATED
+M2_OK (9, 11, 12, 6) q=443 m=388 rk1=2 null2=2 constraints=[(417, 89, 260)] projective=[] fail=[] ELIMINATED
+M2_OK (9, 11, 12, 6) q=518153 m=416923 rk1=2 null2=2 constraints=[(391162, 227853, 139102)] projective=[(370443, 1), (186168, 1)] fail=[6, 6] ELIMINATED
+M2_OK (9, 11, 13, 5) q=193 m=132 rk1=2 null2=2 constraints=[(189, 132, 81)] projective=[(99, 1), (127, 1)] fail=[6, 6] ELIMINATED
+M2_OK (9, 11, 14, 4) q=1069 m=928 rk1=2 null2=2 constraints=[(863, 377, 96)] projective=[] fail=[] ELIMINATED
+M2_OK (10, 11, 10, 9) q=3517 m=3182 rk1=2 null2=2 constraints=[(313, 1861, 1353)] projective=[(2987, 1), (569, 1)] fail=[6, 6] ELIMINATED
+M2_OK (10, 11, 10, 9) q=20599 m=19471 rk1=2 null2=2 constraints=[(20466, 19641, 4571)] projective=[(17871, 1), (1172, 1)] fail=[6, 6] ELIMINATED
+M2_OK (10, 11, 10, 9) q=26671999 m=26117476 rk1=2 null2=2 constraints=[(21824394, 18897092, 19851559)] projective=[] fail=[] ELIMINATED
+M2_OK (10, 11, 11, 8) q=239 m=194 rk1=2 null2=2 constraints=[(60, 55, 105)] projective=[] fail=[] ELIMINATED
+M2_OK (10, 11, 11, 8) q=2347 m=1741 rk1=2 null2=2 constraints=[(214, 358, 1191)] projective=[(290, 1), (2165, 1)] fail=[6, 6] ELIMINATED
+M2_OK (10, 11, 11, 8) q=3697 m=346 rk1=2 null2=2 constraints=[(2934, 2493, 2794)] projective=[(1627, 1), (1831, 1)] fail=[6, 6] ELIMINATED
+M2_OK (10, 11, 12, 7) q=1544407 m=312701 rk1=2 null2=2 constraints=[(777280, 510858, 756235)] projective=[] fail=[] ELIMINATED
+M2_OK (10, 11, 13, 6) q=281967187 m=248350937 rk1=2 null2=2 constraints=[(158747837, 209983797, 34125762)] projective=[(269444487, 1), (165719699, 1)] fail=[6, 6] ELIMINATED
+M2_OK (10, 11, 14, 5) q=30223 m=23514 rk1=2 null2=2 constraints=[(17048, 21709, 12747)] projective=[(23795, 1), (16218, 1)] fail=[6, 6] ELIMINATED
+M2_OK (10, 11, 15, 4) q=5273 m=4492 rk1=2 null2=2 constraints=[(3224, 4986, 2039)] projective=[] fail=[] ELIMINATED
+M2_OK (11, 11, 12, 8) q=22410893 m=12636947 rk1=2 null2=2 constraints=[(11129094, 16060678, 3409820)] projective=[] fail=[] ELIMINATED
+M2_OK (11, 11, 12, 8) q=22410893 m=17244319 rk1=2 null2=2 constraints=[(8765349, 7502232, 17487673)] projective=[] fail=[] ELIMINATED
+M2_OK (11, 11, 13, 7) q=263 m=42 rk1=2 null2=2 constraints=[(249, 262, 181)] projective=[(153, 1), (16, 1)] fail=[6, 6] ELIMINATED
+M2_OK (11, 11, 13, 7) q=263 m=119 rk1=2 null2=2 constraints=[(56, 218, 90)] projective=[(83, 1), (54, 1)] fail=[6, 6] ELIMINATED
+M2_OK (11, 11, 14, 6) q=4957 m=2981 rk1=2 null2=2 constraints=[(420, 322, 4234)] projective=[(796, 1), (3995, 1)] fail=[6, 6] ELIMINATED
+M2_OK (11, 11, 14, 6) q=4957 m=3645 rk1=2 null2=2 constraints=[(3189, 2174, 3364)] projective=[(4294, 1), (3496, 1)] fail=[6, 6] ELIMINATED
+M2_OK (11, 11, 16, 4) q=577 m=411 rk1=2 null2=2 constraints=[(373, 222, 292)] projective=[(431, 1), (198, 1)] fail=[6, 6] ELIMINATED
+M2_OK (11, 11, 16, 4) q=577 m=504 rk1=2 null2=2 constraints=[(434, 445, 151)] projective=[(245, 1), (553, 1)] fail=[6, 6] ELIMINATED
+M2_SUMMARY total=42 w4_qnr=17 w6_cases=25 w6_roots=50 elapsed_ms=1526
+PASS_ALL m2=42/42 m2_primes=35/35 known_m3=1/1 total_elapsed_ms=2033

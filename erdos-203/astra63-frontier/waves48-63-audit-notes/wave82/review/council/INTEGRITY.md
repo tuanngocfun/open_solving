@@ -1,0 +1,11 @@
+# Wave 82 integrity and certificate peer review
+
+**Scoped PASS, not a theorem release.** Fresh local execution of T09 (`python -B -O w82_t09_scope_certs_and_w81_manifest.py --repo <pinned-repo> --out <output>`) on commit `914d2112fdab9a8c60398037a4931aeabf639b46` exited 0 with six checks passing; `t09_fresh.json` records 492 ms inside the run.
+
+- 45 residual rows are matched to the 48-row pinned ledger (45 nontrivial residuals); 90 distinct row prime factors, of which 79 lie below 2^64 and 11 have recursive Pocklington certificates. 100 counts recursive certificate nodes including leaves and multiplicities, not 100 additional distinct primes. Exact factor products and deterministic leaf primality + full n−1 factorization/Lucas witness conditions certify these roots. The checker verifies evidence attached to the existing residual ledger, not completeness of that ledger or a global covering obstruction.
+- 24/24 schema fixtures and 14/14 source, 111/111 review manifest payloads pass. The W81 manifest files themselves bring the new pin count to 127. No CRLF/bytecode errors in the checked scope.
+- Outer actual `preflight.json`: 577/577 pins, 14/14 archive payload hashes, 17/17 archive controls, all nine tracks / 103 report checks, elapsed 198.056 seconds, no errors. These are recorded live execution results; negative controls are finite mock/fixture coverage, not proof of arbitrary report correctness.
+- Original package SHA-256: `5926a7a8b259653b7f94fee7a75727c3ca6eca477570a404eaabbb4efb7d68fe`.
+- T09's repository-default/PR/issue checks are pinned text assertions, not an independent live GitHub query. Governance should be decided with the real issue and proof obligations reviewed separately. The finite arithmetic certificates do not by themselves close #3/#4.
+
+Independent replay script: `independent_integrity.py --repo <pinned-repo> --source <unpacked-wave82-source> --zip <original.zip> --out <output.json>`. It reads the pin map by AST literal rather than executing the preflight, checks Git object bytes as well as checked-out bytes, independently verifies archive/manifest coverage and uses SymPy small-prime checks with recursive exact n−1/Lucas conditions for the large primes. No private queues accessed.

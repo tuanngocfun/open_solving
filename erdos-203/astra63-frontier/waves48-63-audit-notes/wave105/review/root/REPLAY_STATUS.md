@@ -1,0 +1,5 @@
+# Root replay status
+
+Both exact stock master commands were launched with unchanged source under Python 3.12.16, each with its own output/log. Both completed native Track 1 (32/32, both native exit0), Track 2 (16 witnesses) and Track 3 (PASS) as shown in retained partial receipts. Full stock master subsequently completed: -B 29/29 exit 0 in 576.345 s; -BO 29/29 exit 0 in 601.547 s. Both flags verified, no reported SyntaxWarning. The council snapshot predates completion; master_B.json and master_BO.json supersede it. Separate specialist replays cover all mathematical tracks; Lean kernel independently FAILs stock input. Standalone provenance and synthetic mutation suites pass both flags. Stock master merely checks subprocess return codes and one static Lean step; a full green result would not establish all semantics.
+
+Input bytes SHA256 verified, 43/43 CRC, 42/42 manifest, 10 Python files compile with SyntaxWarning as error, 0 bare assert and 0 bare except. Source is preserved unmodified.

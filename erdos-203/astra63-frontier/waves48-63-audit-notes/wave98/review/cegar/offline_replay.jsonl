@@ -1,0 +1,2 @@
+{"period": 55440, "sat_witnesses": 138, "covered_point_checks": 11109, "uncovered_checks": 138, "terminal_points": 150, "gcd_bits": 489, "complete_pool": 55, "terminal_digest": "11368e5f96f201b1bd8edfd4eacc2f0a8908b12ee63685d69ed986d022da7d0b", "status": "PASS"}
+{"period": 65520, "sat_witnesses": 146, "covered_point_checks": 12337, "uncovered_checks": 146, "terminal_points": 158, "gcd_bits": 506, "complete_pool": 56, "terminal_digest": "a78455fde027f35d04593b2d5262ffcf21daf01454fb3693d6758826540adf55", "status": "PASS"}

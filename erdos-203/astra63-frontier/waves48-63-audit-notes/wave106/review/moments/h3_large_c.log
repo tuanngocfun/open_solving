@@ -1,0 +1,17 @@
+Testing 15 large-c roots (c in [20, 39]) up to cap = c + 3 (pure branches):
+  c=20 p=  61 m=  53 e=  38 (cap=23): pure_h2=('SURVIVES', 23) | pure_h3=('INCONSISTENT', 21)
+  c=20 p= 271 m= 125 e= 258 (cap=23): pure_h2=('INCONSISTENT', 22) | pure_h3=('INCONSISTENT', 21)
+  c=21 p= 113 m=  35 e=  42 (cap=24): pure_h2=('INCONSISTENT', 22) | pure_h3=('INCONSISTENT', 24)
+  c=26 p=  83 m=  17 e=  44 (cap=29): pure_h2=('INCONSISTENT', 28) | pure_h3=('INCONSISTENT', 27)
+  c=29 p=1201 m=1068 e= 903 (cap=32): pure_h2=('INCONSISTENT', 30) | pure_h3=('INCONSISTENT', 30)
+  c=31 p= 241 m= 231 e=  24 (cap=34): pure_h2=('INCONSISTENT', 32) | pure_h3=('INCONSISTENT', 33)
+  c=32 p= 811 m= 691 e= 615 (cap=35): pure_h2=('INCONSISTENT', 34) | pure_h3=('INCONSISTENT', 33)
+  c=33 p=1249 m= 640 e= 685 (cap=36): pure_h2=('INCONSISTENT', 34) | pure_h3=('INCONSISTENT', 36)
+  c=33 p=6793 m=3711 e= 108 (cap=36): pure_h2=('INCONSISTENT', 34) | pure_h3=('INCONSISTENT', 36)
+  c=34 p=2333 m=1094 e=2156 (cap=37): pure_h2=('INCONSISTENT', 36) | pure_h3=('INCONSISTENT', 36)
+  c=34 p=3511 m= 628 e=1817 (cap=37): pure_h2=('INCONSISTENT', 36) | pure_h3=('INCONSISTENT', 36)
+  c=38 p=  83 m=  69 e=  77 (cap=41): pure_h2=('INCONSISTENT', 40) | pure_h3=('INCONSISTENT', 39)
+  c=39 p= 101 m=  70 e=  13 (cap=42): pure_h2=('INCONSISTENT', 40) | pure_h3=('INCONSISTENT', 42)
+  c=39 p= 131 m= 114 e=  77 (cap=42): pure_h2=('INCONSISTENT', 40) | pure_h3=('INCONSISTENT', 42)
+  c=39 p= 421 m= 403 e= 304 (cap=42): pure_h2=('INCONSISTENT', 40) | pure_h3=('INCONSISTENT', 42)
+Elapsed: 6.79s

@@ -1,0 +1,18 @@
+=== WAVE 70 TRACK B1: CONSOLIDATED STRICT D1 (1/e_p + EXACT STRIPPED GCD) ===
+[1] PINS: 3/3 D1 upstream artifacts SHA-256 VERIFIED (corrected 14-col, archived decimal 7-col, chunk 250)
+[2] LIVE_D1_CORRECTED: 250/250 exact 1/e_p PASS, worst=796123552721/1000000000000 (L=2433600), exact_gmp_stripped=78 (incl. 64/64 FREE_GT_1) PASS
+[3] LIVE_ARCHIVED_LEGACY_7COL: 250/250 decimal G_L_free schema + exact GMP at L=2430234 PASS
+  [NEG PASS] w66_misweighted_1_over_p_table: rejected (EXACT_1_OVER_EP_WEIGHT_MISMATCH at L=2430234: claimed 15391484/55123030142539, exact sum(1/e_p)=5/2430234)
+  [NEG PASS] issue3_p0_forged_G1_at_L2430234: rejected (EXACT_STRIPPED_GCD_MISMATCH at L=2430234: claimed=1, exact=55123030142539)
+  [NEG PASS] forged_partial_divisor_5670547: rejected (EXACT_STRIPPED_GCD_MISMATCH at L=2430234: claimed=5670547, exact=55123030142539)
+  [NEG PASS] forged_n_stripped_11: rejected (EXACT_N_STRIPPED_MISMATCH at L=2430234: claimed=11, exact=12)
+  [NEG PASS] legacy_decimal_forged_G1: rejected (EXACT_STRIPPED_GCD_MISMATCH at L=2430234: claimed=1, exact=55123030142539)
+  [NEG PASS] fabricated_G_hex_legacy_header: rejected (Invalid D1 header schema: ['L', 'known_sum_ceil', 'saving', 'status', 'n_stripped', 'gfree_bits', 'G_hex')
+  [NEG PASS] missing_row_vs_pinned_250_chunk: rejected (Period-set mismatch vs pinned 250-row chunk: 249 vs 250)
+  [NEG PASS] tampered_known_sum_ceil_vs_chunk: rejected (L=2430234 mismatch vs pinned chunk)
+  [NEG PASS] unstripped_factor_le_5M: rejected (Factor 5 <= P_cutoff=5000000 not stripped at L=2430234)
+  [NEG PASS] composite_factor_in_gt1_factors: rejected (Non-prime factor 55123030142539 in gt1_factors at L=2430234)
+  [NEG PASS] duplicate_prime_factor_in_gt1: rejected (gt1_factors count/uniqueness mismatch at L=2430234)
+  [NEG PASS] full_bound_ge_1_claimed_closed: rejected (Not closed (full_bound >= 1) at L=2430234)
+[4] NEGATIVE_REGRESSIONS: 12/12 REJECTED PASS (incl. W66 1/p table + Issue #3 P0 forged G=1)
+PASS: TRACK_B1_CONSOLIDATED_D1_1_OVER_EP_VERIFIED

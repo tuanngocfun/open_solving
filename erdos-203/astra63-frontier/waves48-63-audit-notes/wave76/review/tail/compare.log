@@ -1,0 +1,2 @@
+PASS 5/5 exact CRT uncovered bounds and gains
+PASS all 36/36 bound and strict rational-margin pairs (G:prime/Gp:prime, 32/64/128) match independent replay

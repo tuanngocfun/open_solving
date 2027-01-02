@@ -1,0 +1,4 @@
+PASS actual 54 exact Cartesian keys, each row schema, count/depth and mode-monotonicity constraints
+PASS 25/25 W74 published expectations, explicit tuple comparisons
+PASS 12/12 independent W73 B/C baseline rows, all 72 depth counts and exact charge floors
+Scope: 29 rows absent from W74 hardcoded expectations; actual live census and structural checks are not independent re-derivations of those rows.

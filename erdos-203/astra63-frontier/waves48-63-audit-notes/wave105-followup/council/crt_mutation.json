@@ -1,0 +1,22 @@
+[
+  [
+    "omitted prime",
+    "REJECT",
+    "initial size"
+  ],
+  [
+    "false peel mass",
+    "REJECT",
+    "not strict peel"
+  ],
+  [
+    "incomplete affected set",
+    "REJECT",
+    "affected family mismatch"
+  ],
+  [
+    "omitted residual",
+    "REJECT",
+    "remaining mismatch"
+  ]
+]

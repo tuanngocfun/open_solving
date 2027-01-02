@@ -1,0 +1,7 @@
+# Independent Row23 ECPP check
+
+PASS with corrected affine arithmetic. The shipped right-to-left implementation doubles when x coordinates agree and y coordinates are neither equal nor negatives globally. For N=35, curve y²=x³+x+1, P=(0,1), Q=(0,6) have mixed CRT signs: modulo 7, Q=-P, but modulo 5, Q=P. The original returns a finite point, not a valid uniform reduction. This demonstrates an arithmetic defect, not an observed counterfeit primality certificate.
+
+The independent left-to-right checker rejects mixed signs, requires all denominators units, pins the prior 173-digit Row23 target, validates the chain and uses the stricter integer ceiling fourth-root Hasse bound. For every prime p dividing N, the unit-affine calculations commute with reduction. The image of [s]P is a finite point, not the identity; [q]([s]P)=O. With q prime by induction, q divides the curve group size modulo p. For composite N a prime divisor p<=sqrt(N) would contradict the Hasse bound q>(ceil(N^(1/4))+1)^2. Terminal prime is checked by deterministic 64-bit Miller-Rabin.
+
+Run: python3 -B -O verify_ecpp_strict.py ../source/01_issue4_live_and_primality/p173_ecpp_cert.json (adjust path from this folder). No PARI/GP rerun claimed. Strict checker passed all 23 links and six mutated certificates were rejected; prior Pocklington proof for the other 17 maxima independently rechecked, yielding 18/18 distinct reported maxima, **not** every candidate prime. The raw archive contains one Python bytecode cache file that is not needed or executed.

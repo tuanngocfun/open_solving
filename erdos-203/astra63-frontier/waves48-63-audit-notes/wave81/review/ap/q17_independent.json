@@ -1,0 +1,48 @@
+[
+  {
+    "shape": [
+      9,
+      11,
+      15,
+      3
+    ],
+    "m": 12,
+    "all_cover_rows": 120,
+    "orbit_sizes": [
+      16,
+      16,
+      8,
+      8,
+      16,
+      8,
+      8,
+      8,
+      16,
+      16
+    ],
+    "pure_c_witnesses_verified": 10
+  },
+  {
+    "shape": [
+      10,
+      11,
+      15,
+      4
+    ],
+    "m": 4,
+    "all_cover_rows": 104,
+    "orbit_sizes": [
+      16,
+      16,
+      16,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "pure_c_witnesses_verified": 10
+  }
+]

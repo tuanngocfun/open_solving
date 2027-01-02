@@ -1,0 +1,39 @@
+{
+  "all_hashes_match": true,
+  "batch_counts": {
+    "1A": 8,
+    "1B": 12,
+    "1C": 4,
+    "tail": 37
+  },
+  "counts": {
+    "canary": 8,
+    "canonical": 557,
+    "finite_union": 160,
+    "inherited": 152,
+    "outside_claims": 344,
+    "remaining": 397,
+    "unverified_claims": 53
+  },
+  "hashes": {
+    "batch.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "direction.json": "7695b927bfd27902624763ac657b7b0f4659c44480526a40b497c86c39417f96",
+    "fold.tsv": "631291e7bee16b1e83bbb9297ab4260a3e113746772d7c0976737b32c0ed96f9",
+    "join.json": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582"
+  },
+  "parent_head": "38021833ceb0e06531bf9191089b47d2d1738814",
+  "parent_match": true,
+  "partition_checks": {
+    "all_batch_ids_partition_claims": true,
+    "batch_keys_ordered": true,
+    "batch_rows_match_1a": true,
+    "canonical_partition": true,
+    "counts_match": true,
+    "direction_matches_ordered_1a": true,
+    "inherited_canary_partition": true,
+    "largest_prime_count": true,
+    "no_duplicates": true,
+    "remaining_partition": true
+  },
+  "scope": "Byte-level authenticated parent references and internal ledger partition; not mathematical proof replay or historic cohort recovery."
+}

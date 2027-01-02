@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "prior": 13,
+  "new": 12,
+  "combined": 25,
+  "outside": 532,
+  "fresh_gcd_count": 2,
+  "results": [
+    {
+      "L": 10879920,
+      "shard": 19,
+      "factor_count": 75,
+      "gcd_bits": 876,
+      "matched_pairs": 8,
+      "residual": 1,
+      "exact_bound": "17936057/18921600",
+      "ap_bound": "17936057/18921600",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10068480,
+      "shard": 17,
+      "factor_count": 85,
+      "gcd_bits": 1070,
+      "matched_pairs": 8,
+      "residual": 40273921,
+      "exact_bound": "429488657/453081600",
+      "ap_bound": "429488657/453081600",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10044000,
+      "shard": 17,
+      "factor_count": 98,
+      "gcd_bits": 1206,
+      "matched_pairs": 8,
+      "residual": 1,
+      "exact_bound": "19042493/20088000",
+      "ap_bound": "19042493/20088000",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10728900,
+      "shard": 19,
+      "factor_count": 86,
+      "gcd_bits": 1052,
+      "matched_pairs": 8,
+      "residual": 1,
+      "exact_bound": "45774341/48280050",
+      "ap_bound": "45774341/48280050",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10350000,
+      "shard": 18,
+      "factor_count": 66,
+      "gcd_bits": 800,
+      "matched_pairs": 7,
+      "residual": 1,
+      "exact_bound": "706644727/745200000",
+      "ap_bound": "706644727/745200000",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10838880,
+      "shard": 19,
+      "factor_count": 66,
+      "gcd_bits": 764,
+      "matched_pairs": 7,
+      "residual": 1,
+      "exact_bound": "61672031/65033280",
+      "ap_bound": "61672031/65033280",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10174500,
+      "shard": 17,
+      "factor_count": 120,
+      "gcd_bits": 1546,
+      "matched_pairs": 8,
+      "residual": 40698001,
+      "exact_bound": "86841113/91570500",
+      "ap_bound": "86841113/91570500",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10532160,
+      "shard": 18,
+      "factor_count": 76,
+      "gcd_bits": 898,
+      "matched_pairs": 6,
+      "residual": 60852481,
+      "exact_bound": "59942573/63192960",
+      "ap_bound": "59942573/63192960",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10592400,
+      "shard": 18,
+      "factor_count": 87,
+      "gcd_bits": 1050,
+      "matched_pairs": 8,
+      "residual": 1,
+      "exact_bound": "120595459/127108800",
+      "ap_bound": "120595459/127108800",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10627200,
+      "shard": 18,
+      "factor_count": 92,
+      "gcd_bits": 1133,
+      "matched_pairs": 8,
+      "residual": 201916801,
+      "exact_bound": "37357/39360",
+      "ap_bound": "37357/39360",
+      "optimal_matching_charge": null
+    },
+    {
+      "L": 10805760,
+      "shard": 19,
+      "factor_count": 82,
+      "gcd_bits": 959,
+      "matched_pairs": 8,
+      "residual": 1,
+      "exact_bound": "2700221/2701440",
+      "ap_bound": "2700221/2701440",
+      "optimal_matching_charge": "8987/161280"
+    },
+    {
+      "L": 10783080,
+      "shard": 19,
+      "factor_count": 63,
+      "gcd_bits": 722,
+      "matched_pairs": 8,
+      "residual": 1,
+      "exact_bound": "474374611/474455520",
+      "ap_bound": "474374611/474455520",
+      "optimal_matching_charge": "23599/406560"
+    }
+  ]
+}

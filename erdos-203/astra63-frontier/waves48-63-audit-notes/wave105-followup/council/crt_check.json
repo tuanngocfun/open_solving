@@ -1,0 +1,13 @@
+{
+  "bound": "576621879109/577152576000",
+  "cap": 1100,
+  "complete_gcds": 1100,
+  "gap": "530696891/577152576000",
+  "initial": 262,
+  "period": 7791559776000,
+  "remaining": 98,
+  "states": 5005,
+  "steps": 62,
+  "strict": true,
+  "unmerged_leaf_count": 94
+}

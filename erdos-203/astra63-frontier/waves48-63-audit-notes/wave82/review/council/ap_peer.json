@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "ledger_counts": {
+    "1": [
+      2040,
+      92,
+      0
+    ],
+    "2": [
+      15564,
+      1102,
+      18
+    ]
+  },
+  "direct_witness_instances": 110,
+  "all_18_q19_nontrivial_digits_verified": true
+}

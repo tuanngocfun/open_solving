@@ -1,0 +1,21 @@
+test_duplicate_manifest (__main__.GateTests.test_duplicate_manifest) ... ok
+test_duplicate_period (__main__.GateTests.test_duplicate_period) ... ok
+test_empty_manifest (__main__.GateTests.test_empty_manifest) ... ok
+test_extra_or_missing (__main__.GateTests.test_extra_or_missing) ... ok
+test_malformed (__main__.GateTests.test_malformed) ... ok
+test_noncanonical_and_empty (__main__.GateTests.test_noncanonical_and_empty) ... ok
+test_valid (__main__.GateTests.test_valid) ... ok
+test_valid_ledger (__main__.GateTests.test_valid_ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+18 pinned inputs verified
+gl_2M_2p5M_cum_w64_s6.tsv 27500 unique period IDs
+gl_2p5M_3M_cum_w64_s7.tsv 25000 unique period IDs
+s17_in95_100_sb_w64.tsv 191 unique period IDs
+s17_sb_closed_cumulative_w63.tsv 3090 unique period IDs
+s18_sb_closed_cumulative_w63.tsv 3363 unique period IDs
+s19_sb_closed_cumulative_w62.tsv 3417 unique period IDs
+s20_sb_w64_closed.tsv 200 unique period IDs

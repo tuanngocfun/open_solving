@@ -1,0 +1,202 @@
+{
+  "17": {
+    "exclusive_C": 60,
+    "exclusive_D": 14,
+    "both": 14,
+    "mandatory_rows": 74,
+    "rank": 33,
+    "consistent": false,
+    "forcing_rectangles": 16,
+    "minimum_hitting_set": [
+      [
+        [
+          "D",
+          -3
+        ],
+        [
+          "D",
+          -1
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "D",
+          3
+        ]
+      ]
+    ],
+    "drop_tests": {
+      "1": {
+        "tested": 17,
+        "consistent": 0
+      },
+      "2": {
+        "tested": 136,
+        "consistent": 0
+      },
+      "3": {
+        "tested": 680,
+        "consistent": 0
+      }
+    },
+    "zero_free_translations": 6
+  },
+  "19": {
+    "exclusive_C": 60,
+    "exclusive_D": 16,
+    "both": 12,
+    "mandatory_rows": 76,
+    "rank": 33,
+    "consistent": false,
+    "forcing_rectangles": 22,
+    "minimum_hitting_set": [
+      [
+        [
+          "D",
+          -3
+        ],
+        [
+          "D",
+          -1
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "D",
+          3
+        ]
+      ]
+    ],
+    "drop_tests": {},
+    "zero_free_translations": 16
+  },
+  "23": {
+    "exclusive_C": 60,
+    "exclusive_D": 16,
+    "both": 12,
+    "mandatory_rows": 76,
+    "rank": 33,
+    "consistent": false,
+    "forcing_rectangles": 22,
+    "minimum_hitting_set": [
+      [
+        [
+          "D",
+          -3
+        ],
+        [
+          "D",
+          -1
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "D",
+          3
+        ]
+      ]
+    ],
+    "drop_tests": {},
+    "zero_free_translations": 48
+  },
+  "29": {
+    "exclusive_C": 60,
+    "exclusive_D": 16,
+    "both": 12,
+    "mandatory_rows": 76,
+    "rank": 33,
+    "consistent": false,
+    "forcing_rectangles": 22,
+    "minimum_hitting_set": [
+      [
+        [
+          "D",
+          -3
+        ],
+        [
+          "D",
+          -1
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "D",
+          3
+        ]
+      ]
+    ],
+    "drop_tests": {},
+    "zero_free_translations": 144
+  },
+  "all_depth": {
+    "unit_integer_pivots": [
+      0,
+      9,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      1,
+      8,
+      10,
+      12,
+      22,
+      23,
+      24,
+      25,
+      2,
+      19,
+      20,
+      21,
+      26,
+      3,
+      27,
+      4,
+      30,
+      5,
+      6,
+      31,
+      7
+    ],
+    "free_labels": [
+      [
+        "B",
+        5
+      ],
+      [
+        "C",
+        3
+      ],
+      [
+        "C",
+        4
+      ]
+    ],
+    "affine_free_coordinate_det": -1,
+    "wrapped_sum_choices_q17": [
+      [
+        -4,
+        -5,
+        8,
+        1
+      ],
+      [
+        4,
+        5,
+        -8,
+        -1
+      ]
+    ],
+    "explicit_sharpness_cases": 90
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "order_cap": 300,
+  "global_count": 82,
+  "cases": [
+    {
+      "L": 10004400,
+      "q_min_strict": 1000,
+      "K_threshold": 46,
+      "K_order_capped": 1,
+      "external": [
+        [
+          6553,
+          117
+        ]
+      ],
+      "budget_met": true
+    },
+    {
+      "L": 10208880,
+      "q_min_strict": 1000,
+      "K_threshold": 74,
+      "K_order_capped": 2,
+      "external": [
+        [
+          1201,
+          300
+        ],
+        [
+          6553,
+          117
+        ]
+      ],
+      "budget_met": true
+    },
+    {
+      "L": 10462320,
+      "q_min_strict": 500,
+      "K_threshold": 62,
+      "K_order_capped": 8,
+      "external": [
+        [
+          503,
+          251
+        ],
+        [
+          599,
+          299
+        ],
+        [
+          601,
+          75
+        ],
+        [
+          643,
+          214
+        ],
+        [
+          727,
+          242
+        ],
+        [
+          937,
+          234
+        ],
+        [
+          1201,
+          300
+        ],
+        [
+          6553,
+          117
+        ]
+      ],
+      "budget_met": true
+    },
+    {
+      "L": 10462320,
+      "q_min_strict": 1000,
+      "K_threshold": 74,
+      "K_order_capped": 2,
+      "external": [
+        [
+          1201,
+          300
+        ],
+        [
+          6553,
+          117
+        ]
+      ],
+      "budget_met": true
+    }
+  ]
+}

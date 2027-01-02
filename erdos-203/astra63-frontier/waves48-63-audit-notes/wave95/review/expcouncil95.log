@@ -1,0 +1,6 @@
+L 12 G 455 primes [5, 7, 13] fibers [4, 6, 12]
+uniform fractional mass 1/2 assignments 288 maximum covered 62 / 144
+minimal restricted-point UNSAT [(0, 0), (0, 1), (0, 2), (1, 8)]
+INHERITED complete-factor mass 55440 21493/18480 surplus 3013/18480 uniform fractional model feasible
+INHERITED complete-factor mass 65520 4519/4095 surplus 424/4095 uniform fractional model feasible
+SCOPE: toy model check and inherited arithmetic diagnostic, not general or new-period certificate

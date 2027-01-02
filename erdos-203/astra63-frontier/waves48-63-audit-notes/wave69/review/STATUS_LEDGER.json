@@ -1,0 +1,12 @@
+{
+  "wave": 69,
+  "status": "HOLD",
+  "default_base": "b4437020f3761252f5f7538008176fa3496f2009",
+  "prior_head": "b8a1bcdb8e24370d5dd39d56d56f694cbf9f9b2a",
+  "issues": {"3": "OPEN", "4": "OPEN"},
+  "erdos_203": "OPEN",
+  "scoped_valid": ["431 count/cross-ratio classes", "155 genuine root-bearing target primes via strict prior checkers", "geometric origin-only holes and six pure-q2 GCD checks", "corrected W67 D1 weights for 250 rows", "supplied S17 191 and S18 40 artifact reconciliation"],
+  "release_blockers": ["D1 uses 1/p not 1/e_p", "W69 ECPP mixed CRT defect and Pocklington duplicate factors", "auxiliary minus-one coset not general m model", "Stage B 220 count is structural only", "B2 omitted from combined gate and transitive inputs unpinned", "remaining candidate support and finite replay"],
+  "s18_source_regeneration": {"in95": {"verified": 60, "total": 187, "remaining": 127}, "delta": {"verified": 10, "total": 688, "remaining": 678}, "total": {"verified": 70, "total": 875, "remaining": 805}},
+  "no_private_queue_published": true
+}

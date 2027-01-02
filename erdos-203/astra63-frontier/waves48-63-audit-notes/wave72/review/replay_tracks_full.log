@@ -1,0 +1,105 @@
+START 50M census exact aggregation
+total/odd 3001132 388513
+odd comparison q=5: actual=91828776 stated=91828777 interval=[91828776651899908723203584967,91828776651899908723203591220]/1000000000000000000000000000000
+q=5 d1=581180 d2=145123 odd_d2=18838 hits=48510 odd=6253 k1=686097739/3529857240 Kinf_lower=686850216671034652850876813491/1000000000000000000000000000000 Kinf_upper=686850216671034652850876861996/1000000000000000000000000000000 Kinf_ceil_1e9=686850217 odd_floor_1e9=91828776 gap_K1_floor_1e9=951407543 gap_Kinf_lower_floor_1e9=828287445
+odd comparison q=7: actual=49005845 stated=49005845 interval=[49005845066554649742890578179,49005845066554649742890580468]/1000000000000000000000000000000
+q=7 d1=421130 d2=70249 odd_d2=9063 hits=17536 odd=2289 k1=10724086619336267/48904814521944432 Kinf_lower=509151697902143014713375450803/1000000000000000000000000000000 Kinf_upper=509151697902143014713375468333/1000000000000000000000000000000 Kinf_ceil_1e9=509151698 odd_floor_1e9=49005845 gap_K1_floor_1e9=963452519 gap_Kinf_lower_floor_1e9=915141383
+odd comparison q=11: actual=49101967 stated=49101967 interval=[49101967488832667736894608875,49101967488832667736894609410]/1000000000000000000000000000000
+q=11 d1=270777 d2=27016 odd_d2=3466 hits=4407 odd=535 k1=1874202227995832866660492869235056017/21016993213065962340656446040056188000 Kinf_lower=216952985812482803099827906450/1000000000000000000000000000000 Kinf_upper=216952985812482803099827910852/1000000000000000000000000000000 Kinf_ceil_1e9=216952986 odd_floor_1e9=49101967 gap_K1_floor_1e9=991082443 gap_Kinf_lower_floor_1e9=978304701
+odd comparison q=13: actual=46437743 stated=46437743 interval=[46437743347504583732920321654,46437743347504583732920322040]/1000000000000000000000000000000
+q=13 d1=229613 d2=19141 odd_d2=2484 hits=2682 odd=386 k1=2130957631451169534367932627671070447772615/3821468965443691742618458574781259982328192 Kinf_lower=691874488442951637944915699981/1000000000000000000000000000000 Kinf_upper=691874488442951637944915702661/1000000000000000000000000000000 Kinf_ceil_1e9=691874489 odd_floor_1e9=46437743 gap_K1_floor_1e9=953531010 gap_Kinf_lower_floor_1e9=942343792
+odd comparison q=17: actual=105530972 stated=105530972 interval=[105530972327429144414777438330,105530972327429144414777438492]/1000000000000000000000000000000
+q=17 d1=175825 d2=11034 odd_d2=1437 hits=1263 odd=162 k1=828994326540888931165422814170229145637569791/4532403916227224306330965116395331440599166040 Kinf_lower=244140090496835505926771541178/1000000000000000000000000000000 Kinf_upper=244140090496835505926771542440/1000000000000000000000000000000 Kinf_ceil_1e9=244140091 odd_floor_1e9=105530972 gap_K1_floor_1e9=988568506 gap_Kinf_lower_floor_1e9=984741244
+odd comparison q=19: actual=14401943 stated=14401943 interval=[14401943131603115403561252018,14401943131603115403561252126]/1000000000000000000000000000000
+q=19 d1=157331 d2=8747 odd_d2=1135 hits=851 odd=108 k1=1451592288044390809589050698967975267323737295225052517/20358908867655591165224173981237101945488972256321129600 Kinf_lower=127401031051265595529381127501/1000000000000000000000000000000 Kinf_upper=127401031051265595529381128349/1000000000000000000000000000000 Kinf_ceil_1e9=127401032 odd_floor_1e9=14401943 gap_K1_floor_1e9=996038883 gap_Kinf_lower_floor_1e9=992922164
+PASS 6/6: exact K=1 and outward-rounded all-hit intervals
+Odd floor agrees 5/6; discrepancies=[(5, 91828776, 91828777)]
+DONE 50M census exact aggregation
+Scope: finite restricted G1/G2; source q5 odd floor correction confirmed; not global.
+START primality seven pinned files
+OK PIN wave67/source/02_ecpp_strict_and_cache/verify_ecpp_strict_w67.py sha=b891a90ca71aff31
+OK PIN wave65/review/derived-primality/verify_max_primes.py sha=4ffe600fc7151e1c
+OK PIN wave67/review/derived-ecpp/historical_cache_w66.json sha=b336a3e54c91337d
+OK PIN wave65/review/derived-h3/h3_full_pinned.tsv sha=62cac62ccee61cf2
+OK PIN wave65/review/derived-primality/max_primes.json sha=28d5a54e1b21d052
+OK PIN wave66/source/01_issue4_live_and_primality/p173_ecpp_cert.json sha=d91701512bcea764
+OK PIN wave70/source/02_track_a_consolidated_strict_primality_and_geometry/run_w70_strict_primality_and_geometry.py sha=ad399279a1ee7d72
+PASS: W72_PRIMALITY_7_OF_7_PINS_VERIFIED 7/7
+DONE primality seven pinned files
+START actual W70 proof and geometry runner
+=== WAVE 70 TRACK A3-A4: CONSOLIDATED STRICT PRIMALITY & GEOMETRY WRAPPER ===
+[1] PINS: 4/4 upstream files SHA-256 VERIFIED (cache, h3_summary, max_primes, p173_ecpp)
+[2] A3_COVECTOR_BFS: classes=431 hist={1: 362, 2: 63, 3: 1, 4: 5} historical_W6_SURV_q>=11=10->5 classes PASS
+[3] A3_WITNESSES_AND_Q2_LIFT: primal=1225/1225 dual=1225/1225 cases=64 points=26,756,368 escapes=33,224 PASS
+[4] A4_STRICT_PRIMALITY: 137/137 dual-MR64 + 17/17 strict-W65-Pocklington (nodes=97) + 1x strict-W67-ECPP (links=23, terminal=2270707041304381) = 155/155 PRIME PASS
+[5] A4_SCOPE_LEDGER: h3_bad_prime_count=523 vs cache_row_q=269 (count_diff=254 across 48/48 rows); absent_maxima=[(43, 147939959), (44, 1751621012430827), (46, 584349321811)] (3/3 dual-MR64 PRIME)
+PASS strict 23-link ECPP; terminal=2270707041304381 (< 2^64); min_conservative_hasse_gap=2268992688399492; elapsed_ms=1125
+PASS REG_mixed_crt_sign_equal_x_N35: Mixed CRT sign detected at equal x: gcd(y1+y2, N)=7
+PASS REG_mod7_inverse_is_O: None
+PASS REG_reachable_scalar_mul_130_N35: Non-unit denominator mod N: gcd=7
+PASS MUT_step0_corrupt_a: Step 1: q * (s * P) != O
+PASS MUT_step0_corrupt_t: Step 1: s does not divide m = N + 1 - t
+PASS MUT_step0_corrupt_s: Step 1: s does not divide m = N + 1 - t
+PASS MUT_target_prime_35: prime_decimal does not match pinned Row 23 target
+PASS MUT_pop_last_step: step_count mismatch
+PASS MUT_step0_corrupt_P_x: Step 1: q * (s * P) != O
+SUMMARY: 9/9 checks passed (3 CRT/scalar regressions + 6 ff87291 mutations)
+[6] REAL_NEGATIVE_TESTS: W67_ECPP=9/9 W65_Pock_dup=1/1 composites_lt64=6/6 domain_ge64_refusal=1/1 live_pin_schema=2/2 PASS
+PASS: TRACK_A3_A4_CONSOLIDATED_STRICT_VERIFIED
+DONE actual W70 proof and geometry runner
+Scope: 158 distinct prime moduli; support ledger not exhaustive.
+START D1 five pinned files
+OK PIN wave67/review/derived-finite/d1_strict_corrected_w66_250.tsv sha=af115f8341cbb0c9
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_14col.tsv sha=bea5052c7f2ec7c2
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/gl_2M_2p5M_w66_250_raw.tsv sha=2bf30c797151dde5
+OK PIN wave66/source/03_dir1_2m_2p5m_14col/chunk_2m_w66_250_in.tsv sha=52d6329063129985
+OK PIN wave70/review/d1/independent_d1_full.py sha=9860ea7ba32faa58
+PASS: W72_D1_5_OF_5_PINS_AND_250_ROWS_VERIFIED
+DONE D1 five pinned files
+START D1 independent divisor arithmetic
+PASS independent divisor enumeration: 250 rows, 186 EQ1, 64 GT1, 76 distinct residual primes, 4590 divisors checked.
+Worst total=796123552721/1000000000000 at L=2433600. Inherited known/savings pinned but not independently derived.
+DONE D1 independent divisor arithmetic
+START D1 fresh 250 full-power GMP
+[1] D1_PINS: 5/5 VERIFIED (4 data inputs + independent_d1_full.py); P_cutoff locked at 5000000
+witness [(5670547, 810078), (9720937, 1215117)] sumfree 5/2430234
+independent exact arithmetic 250 fixed 64 unique primes 76 worst (Fraction(796123552721, 1000000000000), 2433600)
+prime census 348511 segments 2723
+direct independent GMP/segmented sieve 10 /250 8 2 elapsed 2.45
+direct independent GMP/segmented sieve 20 /250 14 6 elapsed 3.72
+direct independent GMP/segmented sieve 30 /250 22 8 elapsed 5.2
+direct independent GMP/segmented sieve 40 /250 28 12 elapsed 6.35
+direct independent GMP/segmented sieve 50 /250 35 15 elapsed 7.71
+direct independent GMP/segmented sieve 60 /250 44 16 elapsed 8.89
+direct independent GMP/segmented sieve 70 /250 52 18 elapsed 10.46
+direct independent GMP/segmented sieve 80 /250 59 21 elapsed 12.07
+direct independent GMP/segmented sieve 90 /250 65 25 elapsed 14.87
+direct independent GMP/segmented sieve 100 /250 73 27 elapsed 17.13
+direct independent GMP/segmented sieve 110 /250 82 28 elapsed 18.58
+direct independent GMP/segmented sieve 120 /250 89 31 elapsed 21.29
+direct independent GMP/segmented sieve 130 /250 98 32 elapsed 24.35
+direct independent GMP/segmented sieve 140 /250 103 37 elapsed 25.86
+direct independent GMP/segmented sieve 150 /250 111 39 elapsed 28.78
+direct independent GMP/segmented sieve 160 /250 117 43 elapsed 34.42
+direct independent GMP/segmented sieve 170 /250 124 46 elapsed 35.64
+direct independent GMP/segmented sieve 180 /250 129 51 elapsed 37.15
+direct independent GMP/segmented sieve 190 /250 136 54 elapsed 38.3
+direct independent GMP/segmented sieve 200 /250 144 56 elapsed 39.77
+direct independent GMP/segmented sieve 210 /250 151 59 elapsed 40.99
+direct independent GMP/segmented sieve 220 /250 160 60 elapsed 42.4
+direct independent GMP/segmented sieve 230 /250 169 61 elapsed 43.64
+direct independent GMP/segmented sieve 240 /250 179 61 elapsed 45.07
+direct independent GMP/segmented sieve 250 /250 186 64 elapsed 46.45
+complete 186 64 46.46
+PASS: W71_D1_LOCKED_250_OF_250_FULL_GMP_VERIFIED
+DONE D1 fresh 250 full-power GMP
+Scope: 250 specified rows; inherited known/saving terms not independently derived.
+START S18 public union closure and identity
+PASS: 187/187 public targets, sorted distinct; 1683/1683 non-timing fields; exact closure 187/187; G bit lengths 187/187
+Worst exact qTot=527041/527373, L=10547460
+Scope: supplied certificates, not fresh producer or exhaustive GCD; 688 delta rows outside public in95 family not certified by this run.
+DONE S18 public union closure and identity
+Scope: public supplied certificates only; not fresh S18 producer or exhaustive GCD.
+COMPLETED scoped tracks: census, primality, d1, s18
+NOT RUN: none of these four scoped tracks
+No global Erdős claim; no issue closure or release authorization implied.

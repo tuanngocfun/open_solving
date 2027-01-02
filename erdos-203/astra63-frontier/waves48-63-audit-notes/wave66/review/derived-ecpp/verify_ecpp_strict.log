@@ -1,0 +1,2 @@
+PASS strict independent 23-link ECPP; terminal=2270707041304381; minimum conservative Hasse gap=2268992688399492
+PASS mixed-sign, mod-7 and reachable scalar regressions; 6/6 certificate mutations rejected

@@ -1,0 +1,111 @@
+{
+  "track": "T09",
+  "wave": 82,
+  "status": "PASS",
+  "errors": [],
+  "runtime_ms": 492,
+  "repo_head": "914d2112fdab9a8c60398037a4931aeabf639b46",
+  "repo_head_short": "914d211",
+  "ast_counts": {
+    "floats": 0,
+    "asserts": 0,
+    "divs": 0
+  },
+  "self_eol": {
+    "crlf": 0,
+    "bare_cr": 0
+  },
+  "script_sha256": "859dc072c518a9134ed45a040fcd909a2aeebbf273898d6bcae1dcdd35c9fab2",
+  "cert_sha256": "2f12827c8fdefe9292fe04ee79ab35619e53df2a180ae7388f9b0a157dc40a96",
+  "cert_stats": {
+    "rows": 45,
+    "distinct_primes": 90,
+    "small_primes_mr64": 79,
+    "large_primes_pocklington": 11,
+    "pocklington_tree_nodes": 100,
+    "max_prime_bits": 166,
+    "max_row_bits": 371
+  },
+  "primes_certified": 90,
+  "pocklington_nodes": 100,
+  "negative_schema_tests_rejected": 24,
+  "negative_schema_tests": [
+    "top_extra_field",
+    "top_missing_field",
+    "row_extra_field",
+    "row_missing_field",
+    "shape_float_component",
+    "shape_bool_component",
+    "row_bool_square_mult",
+    "row_bool_residual_bits",
+    "row_extra_shape_len",
+    "node_extra_field_pocklington",
+    "node_extra_field_mr_leaf",
+    "node_bool_bits",
+    "node_bool_witness",
+    "node_bool_exponent",
+    "row_deletion",
+    "duplicate_row",
+    "factor_exponent_tamper",
+    "witness_tamper",
+    "child_n_mismatch",
+    "missing_sub_cert",
+    "alias_leading_zero_key",
+    "cert_root_drop",
+    "json_duplicate_key",
+    "json_nan_constant"
+  ],
+  "wave81_source_manifest": {
+    "payload_entries": 14,
+    "verified": 14,
+    "total_files_incl_manifest": 15,
+    "manifest_sha256": "c2a4b897870c6ada5000797070a578a237c48cfa4b33395e9115c9139e8364fe",
+    "missing": [],
+    "extra": [],
+    "mismatches": 0
+  },
+  "wave81_review_manifest": {
+    "payload_entries": 111,
+    "verified": 111,
+    "total_files_incl_manifest": 112,
+    "manifest_sha256": "ca9be37830350015866d98ca9d5dabcf11d99e92b38dca8a28c717e1fbf9d001",
+    "missing": [],
+    "extra": [],
+    "mismatches": 0
+  },
+  "governance": {
+    "git_head": "914d2112fdab9a8c60398037a4931aeabf639b46",
+    "verdict_pinned_source_checkout": "d8b90c1ecadac036fc0fdc9e2e0626ac85fd5b8e",
+    "verdict_checks": {
+      "has_hold": true,
+      "has_pr2_hold": true,
+      "has_open": true,
+      "has_issues_open": true,
+      "has_erdos203_open": true,
+      "has_pinned_source_checkout": true,
+      "sha_matches_review_manifest": true
+    },
+    "council_checks": {
+      "has_hold": true,
+      "has_pr2_hold": true,
+      "has_open": true,
+      "has_issues_open": true,
+      "has_erdos203_not_closed": true,
+      "sha_matches_review_manifest": true
+    }
+  },
+  "hygiene": {
+    "w81_crlf": 0,
+    "w81_bare_cr": 0,
+    "w81_bytecode": 0,
+    "repo_pycache": 0
+  },
+  "checks": {
+    "ast_0_0_0": true,
+    "strict_cert_schema_verified": true,
+    "wave81_source_manifest_verified": true,
+    "wave81_review_manifest_verified": true,
+    "wave81_governance_verified": true,
+    "wave81_hygiene_verified": true
+  }
+}

@@ -1,0 +1,9 @@
+PASS D1_W66_14col (d1_14): {'L': 2430234, 'stripped': 12, 'gfree_bits': 46, 'correct_bound': '288727916677201357/1215117000000000000'}
+PASS D1_W66_14col (d1_14): {'L': 2434104, 'stripped': 19, 'gfree_bits': 1, 'correct_bound': '535378829351/1000000000000'}
+PASS S18_regen_in95 (stage_b): {'L': 10337580, 'bits': 709, 'nz': 1, 'qR': '1/10337580'}
+PASS S18_regen_in95 (stage_b): {'L': 10356480, 'bits': 1010, 'nz': 0, 'qR': '0'}
+PASS S18_regen_w63delta (stage_b): {'L': 10594260, 'bits': 446, 'nz': 0, 'qR': '0'}
+PASS S18_regen_w63delta (stage_b): {'L': 10594980, 'bits': 311, 'nz': 0, 'qR': '0'}
+PASS S20_W66_100_200 (stage_b): {'L': 11015280, 'bits': 225, 'nz': 0, 'qR': '0'}
+PASS S20_W66_100_200 (stage_b): {'L': 11020284, 'bits': 222, 'nz': 1, 'qR': '1/3673428'}
+REPLAY_ACCEPTED: 8 rows across 4 tracks | Erdos_203=OPEN

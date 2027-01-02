@@ -1,0 +1,9 @@
+ORIGINAL_CLASSES 440 CORRECTED_CLASSES 431
+PARTITIONS_IDENTICAL 415 ORIGINAL_ONLY 25 CORRECTED_ONLY 16
+SHAPE [8, 11, 11, 6] q,m 17 9 old (((6, 6, 9, 11), 2), 24) corrected (((6, 6, 9, 11), 16), 12)
+SHAPE [6, 11, 9, 6] q,m 17 9 old (((6, 6, 9, 11), 2), 24) corrected (((6, 6, 9, 11), 16), 12)
+SHAPE [10, 11, 11, 8] q,m 19 10 old (((8, 8, 9, 11), 2), 24) corrected (((8, 8, 9, 11), 18), 12)
+SHAPE [8, 11, 9, 8] q,m 19 10 old (((8, 8, 9, 11), 2), 24) corrected (((8, 8, 9, 11), 18), 12)
+SHAPE [4, 11, 7, 6] q,m 13 2 old (((2, 6, 7, 9), 12), 24) corrected (((2, 6, 7, 9), 7), 24)
+CORRECTED_GROUP_EXAMPLE ((37, 17, 7), (37, 17, 11), (45, 17, 4), (45, 17, 13))
+PRIVATE_WITNESSES_AND_MIN_MAX 1225/1225 all odd q<=101 PASS

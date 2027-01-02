@@ -1,0 +1,19 @@
+{
+  "actual_source_rows_reconciled": 23,
+  "bridge_direction_results": 32,
+  "crt_prime_occurrences": 233,
+  "first_outer_dispatch": "FAIL_RC1_CAUSE_NOT_RETAINED",
+  "independent_union": 25,
+  "outside_23_pilot": 534,
+  "outside_25_pilot": 532,
+  "source_union": 23,
+  "static_negative_controls": 17,
+  "static_payloads": 14,
+  "static_pins": 766,
+  "status": "PASS",
+  "unified_checks": 81,
+  "unified_elapsed_ms": 285108,
+  "unified_errors": [],
+  "unified_replay_status": "PASS",
+  "unified_tracks": 9
+}

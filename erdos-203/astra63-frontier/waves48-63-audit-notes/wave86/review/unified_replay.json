@@ -1,0 +1,106 @@
+{
+  "gate_label": "W86_UNIFIED_GATE_AUDIT_ALL_TRACKS",
+  "status": "PASS",
+  "repo_head": "a433e534a5a64e7676dff765343410f8248e9124",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "workers": 3,
+  "timeout_seconds": 600,
+  "elapsed_ms": 158521,
+  "tracks_total": 9,
+  "tracks_passed": 9,
+  "failed_tracks": [],
+  "transitive_pins_verified": 970,
+  "tracks": {
+    "T01": {
+      "track": "T01",
+      "script": "w86_t01_ge100_block_promotions_12.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 156626,
+      "validator_errors": []
+    },
+    "T02": {
+      "track": "T02",
+      "script": "w86_t02_noncartesian_triples_and_packing.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 34660,
+      "validator_errors": []
+    },
+    "T03": {
+      "track": "T03",
+      "script": "w86_t03_directional_residual_tail_and_fixes.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 9647,
+      "validator_errors": []
+    },
+    "T04": {
+      "track": "T04",
+      "script": "w86_t04_ap_duplicate_label_and_regressions.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 57492,
+      "validator_errors": []
+    },
+    "T05": {
+      "track": "T05",
+      "script": "w86_t05_roots_74_4_0_and_canonical.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 37776,
+      "validator_errors": []
+    },
+    "T06": {
+      "track": "T06",
+      "script": "w86_t06_provenance_and_w85_manifests.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 9280,
+      "validator_errors": []
+    },
+    "T07": {
+      "track": "T07",
+      "script": "w86_t07_certs_schema_and_governance.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 1658,
+      "validator_errors": []
+    },
+    "T08": {
+      "track": "T08",
+      "script": "w86_t08_gate_selftest.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 1251,
+      "validator_errors": []
+    },
+    "T09": {
+      "track": "T09",
+      "script": "w86_t09_cross_track_reconciler.py",
+      "rc": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "doc_status": "PASS",
+      "elapsed_ms": 615,
+      "validator_errors": []
+    }
+  },
+  "gate_validator_errors": []
+}

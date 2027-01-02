@@ -1,0 +1,4 @@
+PASS 100/100 new stored-row and partition checks; worst L=11010384 qTot=5187515/5505192
+closed inherited Stage A+C0 + old/new Stage B: 326882
+Stage B remaining: 6076
+all S20 unresolved: 6451

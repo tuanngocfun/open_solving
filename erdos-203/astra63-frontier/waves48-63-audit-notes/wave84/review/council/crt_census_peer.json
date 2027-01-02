@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "results": {
+    "13,17": {
+      "primes": 88,
+      "template": 3,
+      "distinct_slopes": 73
+    },
+    "17,19": {
+      "primes": 57,
+      "template": 2,
+      "distinct_slopes": 53
+    },
+    "17,23": {
+      "primes": 44,
+      "template": 3,
+      "distinct_slopes": 42
+    },
+    "19,23": {
+      "primes": 44,
+      "template": 1,
+      "distinct_slopes": 41
+    }
+  }
+}

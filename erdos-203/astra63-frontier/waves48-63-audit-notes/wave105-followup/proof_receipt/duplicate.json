@@ -1,0 +1,91 @@
+{"schema":"bad",
+  "schema": "finite_grid_bounded_external_order_v1",
+  "period": 12,
+  "base_factors": [
+    [
+      5,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      13,
+      1
+    ]
+  ],
+  "order_cap": 10,
+  "order_census": [
+    {
+      "e": 1,
+      "factors": []
+    },
+    {
+      "e": 2,
+      "factors": []
+    },
+    {
+      "e": 3,
+      "factors": []
+    },
+    {
+      "e": 4,
+      "factors": [
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "e": 5,
+      "factors": []
+    },
+    {
+      "e": 6,
+      "factors": [
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "e": 7,
+      "factors": []
+    },
+    {
+      "e": 8,
+      "factors": [
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "e": 9,
+      "factors": []
+    },
+    {
+      "e": 10,
+      "factors": [
+        [
+          11,
+          1
+        ]
+      ]
+    }
+  ],
+  "external_min_exclusive": 7,
+  "grid": [
+    4,
+    4
+  ],
+  "centers": [
+    5
+  ],
+  "K": 1,
+  "claimed_bound": 11
+}

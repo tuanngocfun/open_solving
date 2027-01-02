@@ -1,0 +1,111 @@
+{
+  "default_branch": "erdos-203-binomial-hybrids",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "governance": {
+    "erdos_203": "OPEN",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "no_private_queue_published": true,
+    "pr_2": "HOLD"
+  },
+  "pr2_branch": "review/waves48-63-audit-notes-20261227",
+  "pr2_head": "d8b90c1ecadac036fc0fdc9e2e0626ac85fd5b8e",
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "schema_version": "w81.delta_ledger.v1",
+  "swarm_accounting": {
+    "gate_tracks": 9,
+    "new_wave80_review_pins": 75,
+    "prior_pins": 375,
+    "subagents_dispatched": 10,
+    "transitive_pins": 450,
+    "wave": 81
+  },
+  "wave81_deltas": {
+    "T01_w4_56strata_exact_resultant_closure": {
+      "bezout_identities_verified": 116,
+      "exceptional_proper_primes_total": 201,
+      "exceptional_proper_primes_unique": 106,
+      "inconsistent_strata_total": 56,
+      "max_resultant_gcd_bits": 785,
+      "primes_gt_64_bits_certified": 4,
+      "strata_completely_factored": 56,
+      "strata_resultants_computed": 56,
+      "w4_consistent_exceptions_q_gt_307": 76,
+      "w4_consistent_exceptions_q_le_307": 42,
+      "w4_consistent_exceptions_total": 118
+    },
+    "T02_w4_7strata_and_w5w6_attack": {
+      "q_le_307_eliminated_at_w5_w6": 233,
+      "q_le_307_remaining_after_w6": 176,
+      "q_le_307_w4_consistent_total": 409,
+      "strata_eliminated_at_w5_w6": 4,
+      "strata_remaining_after_w6": 3,
+      "w4_consistent_strata_total": 7
+    },
+    "T03_patched_v2zero_v3nonzero_closure": {
+      "distinct_residual_primes_certified": 92,
+      "finite_proper_prime_roots_eliminated": 112,
+      "generic_m3_rank_drops_eliminated": 5,
+      "reciprocal_weights_6_8_9_enforced": true,
+      "shapes_audited": 61,
+      "v2zero_v3nonzero_survivors": 0
+    },
+    "T04_m2_cubic_77bit_and_kernel_scope": {
+      "canonical_shapes_checked": 61,
+      "distinct_resultant_primes": 56,
+      "exhaustive_proper_prime_rank_drop_keys": 75,
+      "generic_m_neg1_rank_drop_shapes": 4,
+      "kernel_scope_edge_examples_verified": true,
+      "max_cubic_resultant_bits": 77,
+      "missing_vs_w76_keys": 0,
+      "non_centered_exceptions": 0
+    },
+    "T05_ap_2040_and_q17_audit": {
+      "ap_base_cases_verified": 28,
+      "ap_singleton_configs_tested": 2040,
+      "ap_singleton_full_covers": 0,
+      "ap_singleton_necessary_consistent": 92,
+      "b1_b5_all_open": true,
+      "mixed_23slot_pairs_covered": 99,
+      "mod289_strict_consistent": 0,
+      "q17_covers_verified": 224,
+      "q17_orbits_verified": 20,
+      "strict_drop_below_fixed_lb_orbits": 8
+    },
+    "T06_m6_w64_1412_and_audit": {
+      "capacity_rows_verified": 6144,
+      "m6_w32_primitive_bound": 1046,
+      "m6_w32_unfiltered_bound": 1035,
+      "m6_w64_primitive_bound": 1412,
+      "m6_w64_unfiltered_bound": 1372,
+      "w64_1411_deficit": "16741/16789500",
+      "w64_primitive_non_sa_ceiling": 1412
+    },
+    "T07_s19_exact_and_provenance": {
+      "distinct_primes": 2633,
+      "issue_3": "OPEN",
+      "periods_closed": 85,
+      "prime_occurrences": 6081,
+      "private_w62_688_accessed": false,
+      "public_distinct_ids": 1126,
+      "public_ge100_ids": 557,
+      "sum_of_exponents": 6328,
+      "worst_period": 10713780,
+      "worst_qtot": "194447/194796"
+    },
+    "T08_gate_selftest": {
+      "council_consistency_gaps_closed": 9,
+      "neg_tests_rejected": 104,
+      "neg_tests_total": 104,
+      "outer_dispatch_nested_revalidation_verified": true
+    },
+    "T09_scope_certs_and_w80_manifest": {
+      "negative_schema_tests_rejected": 24,
+      "pocklington_nodes": 100,
+      "primes_certified": 90,
+      "prior_pins_unchanged": 375,
+      "private_queue_leaks": 0,
+      "w80_review_manifest_verified": 74
+    }
+  }
+}

@@ -1,0 +1,3 @@
+reference SHA256 f0fcd20667cf9ce3860e7fa59dbbe25c1781e94f5d0f56f3dd5c0150a0b0bdfc
+summary SHA256 ebc6040255376b9ef4de4e3ff92356e899bf74650d53b03c046c6ef3e97f8e32
+PASS 191/191 ordered unique rows; exact arithmetic, conservative deltas, status labels {'EXACT_9': 72, 'STRICTLY_CONSERVATIVE': 119}

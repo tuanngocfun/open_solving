@@ -1,0 +1,3 @@
+PASS: 17 of 18 reported distinct maxima >=2^64 proved; 1 unresolved
+Recursive prime proof nodes checked: 97
+No conclusion about unproved numbers, or bad primes other than the reported maxima.

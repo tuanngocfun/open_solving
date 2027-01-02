@@ -1,0 +1,34 @@
+{
+  "random_cases": 250,
+  "brute_choices": 72527,
+  "L36": {
+    "G": 23350145,
+    "primes": [
+      5,
+      7,
+      13,
+      19,
+      37,
+      73
+    ],
+    "h": {
+      "5": 3,
+      "7": 2,
+      "13": 1,
+      "19": 1,
+      "37": 1,
+      "73": 1
+    },
+    "choices": 350000,
+    "min_cost": 1,
+    "max_union": 8
+  },
+  "summary_fields_not_compared": [
+    "union_upper_bound",
+    "H",
+    "n",
+    "status",
+    "witness",
+    "strict_unsat"
+  ]
+}

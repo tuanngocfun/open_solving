@@ -1,0 +1,418 @@
+{
+  "status": "PASS",
+  "census_sha256": "fb4a38d4c2ec762c3d828cf65b6fc729b60d813012f7e422bbf1f35e8df8aa8d",
+  "census_total_periods": 557,
+  "census_total_incidences": 49240,
+  "verified_periods": 45,
+  "checked_prime_incidences": 5019,
+  "distinct_primes": 1831,
+  "distinct_prime_order_pairs": 1831,
+  "exact_valuations_verified": 5019,
+  "rows": [
+    {
+      "L": 10117800,
+      "status": "PASS",
+      "known_incidences": 106,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 106
+    },
+    {
+      "L": 10133760,
+      "status": "PASS",
+      "known_incidences": 96,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 96
+    },
+    {
+      "L": 10161360,
+      "status": "PASS",
+      "known_incidences": 40,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 40
+    },
+    {
+      "L": 10193040,
+      "status": "PASS",
+      "known_incidences": 123,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 123
+    },
+    {
+      "L": 10221120,
+      "status": "PASS",
+      "known_incidences": 124,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 124
+    },
+    {
+      "L": 10224720,
+      "status": "PASS",
+      "known_incidences": 43,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 43
+    },
+    {
+      "L": 10239600,
+      "status": "PASS",
+      "known_incidences": 91,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 91
+    },
+    {
+      "L": 10261680,
+      "status": "PASS",
+      "known_incidences": 76,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 76
+    },
+    {
+      "L": 10272240,
+      "status": "PASS",
+      "known_incidences": 41,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 41
+    },
+    {
+      "L": 10281600,
+      "status": "PASS",
+      "known_incidences": 155,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 155
+    },
+    {
+      "L": 10293360,
+      "status": "PASS",
+      "known_incidences": 56,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 56
+    },
+    {
+      "L": 10296000,
+      "status": "PASS",
+      "known_incidences": 126,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 126
+    },
+    {
+      "L": 10303920,
+      "status": "PASS",
+      "known_incidences": 37,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 37
+    },
+    {
+      "L": 10311840,
+      "status": "PASS",
+      "known_incidences": 147,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 147
+    },
+    {
+      "L": 10316880,
+      "status": "PASS",
+      "known_incidences": 85,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 85
+    },
+    {
+      "L": 10319760,
+      "status": "PASS",
+      "known_incidences": 45,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 45
+    },
+    {
+      "L": 10335600,
+      "status": "PASS",
+      "known_incidences": 127,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 127
+    },
+    {
+      "L": 10367280,
+      "status": "PASS",
+      "known_incidences": 152,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 152
+    },
+    {
+      "L": 10383120,
+      "status": "PASS",
+      "known_incidences": 122,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 122
+    },
+    {
+      "L": 10398960,
+      "status": "PASS",
+      "known_incidences": 85,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 85
+    },
+    {
+      "L": 10417680,
+      "status": "PASS",
+      "known_incidences": 119,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 119
+    },
+    {
+      "L": 10422720,
+      "status": "PASS",
+      "known_incidences": 130,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 130
+    },
+    {
+      "L": 10432800,
+      "status": "PASS",
+      "known_incidences": 145,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 145
+    },
+    {
+      "L": 10450440,
+      "status": "PASS",
+      "known_incidences": 140,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 140
+    },
+    {
+      "L": 10478160,
+      "status": "PASS",
+      "known_incidences": 151,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 151
+    },
+    {
+      "L": 10483200,
+      "status": "PASS",
+      "known_incidences": 136,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 136
+    },
+    {
+      "L": 10501920,
+      "status": "PASS",
+      "known_incidences": 154,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 154
+    },
+    {
+      "L": 10548720,
+      "status": "PASS",
+      "known_incidences": 138,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 138
+    },
+    {
+      "L": 10589040,
+      "status": "PASS",
+      "known_incidences": 83,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 83
+    },
+    {
+      "L": 10614240,
+      "status": "PASS",
+      "known_incidences": 133,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 133
+    },
+    {
+      "L": 10644480,
+      "status": "PASS",
+      "known_incidences": 122,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 122
+    },
+    {
+      "L": 10699920,
+      "status": "PASS",
+      "known_incidences": 91,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 91
+    },
+    {
+      "L": 10710000,
+      "status": "PASS",
+      "known_incidences": 126,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 126
+    },
+    {
+      "L": 10727640,
+      "status": "PASS",
+      "known_incidences": 123,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 123
+    },
+    {
+      "L": 10745280,
+      "status": "PASS",
+      "known_incidences": 113,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 113
+    },
+    {
+      "L": 10755360,
+      "status": "PASS",
+      "known_incidences": 107,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 107
+    },
+    {
+      "L": 10780560,
+      "status": "PASS",
+      "known_incidences": 123,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 123
+    },
+    {
+      "L": 10795680,
+      "status": "PASS",
+      "known_incidences": 154,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 154
+    },
+    {
+      "L": 10838520,
+      "status": "PASS",
+      "known_incidences": 145,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 145
+    },
+    {
+      "L": 10866240,
+      "status": "PASS",
+      "known_incidences": 124,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 124
+    },
+    {
+      "L": 10876320,
+      "status": "PASS",
+      "known_incidences": 98,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 98
+    },
+    {
+      "L": 10886400,
+      "status": "PASS",
+      "known_incidences": 132,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 132
+    },
+    {
+      "L": 10921680,
+      "status": "PASS",
+      "known_incidences": 87,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 87
+    },
+    {
+      "L": 10929600,
+      "status": "PASS",
+      "known_incidences": 129,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 129
+    },
+    {
+      "L": 10977120,
+      "status": "PASS",
+      "known_incidences": 139,
+      "missing": 0,
+      "extra": 0,
+      "order_mismatches": 0,
+      "exact_valuations_verified": 139
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "L": 6,
+    "window": 4,
+    "prime_count": 1,
+    "union_masks": 7,
+    "all_subsets": 65536,
+    "coverable_subsets": 35,
+    "min_UNSAT_cardinality": 2,
+    "minimum_count": 106,
+    "example": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "L": 12,
+    "window": 4,
+    "prime_count": 3,
+    "union_masks": 347,
+    "all_subsets": 65536,
+    "coverable_subsets": 8660,
+    "min_UNSAT_cardinality": 4,
+    "minimum_count": 64,
+    "example": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  {
+    "L": 24,
+    "window": 4,
+    "prime_count": 3,
+    "union_masks": 347,
+    "all_subsets": 65536,
+    "coverable_subsets": 8660,
+    "min_UNSAT_cardinality": 4,
+    "minimum_count": 64,
+    "example": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  {
+    "L": 36,
+    "window": 4,
+    "prime_count": 6,
+    "union_masks": 23629,
+    "all_subsets": 65536,
+    "coverable_subsets": 60920,
+    "min_UNSAT_cardinality": 9,
+    "minimum_count": 32,
+    "example": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  {
+    "L": 48,
+    "window": 4,
+    "prime_count": 5,
+    "union_masks": 11880,
+    "all_subsets": 65536,
+    "coverable_subsets": 53237,
+    "min_UNSAT_cardinality": 8,
+    "minimum_count": 197,
+    "example": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+]

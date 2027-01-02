@@ -1,0 +1,5 @@
+CNT_E cross-check vs w64/wave_64/w64_s5/s20_cnt_e.txt: mismatches=0
+STAGE_B_S20 prep done in 2804 ms | PMAX=22000000 range=[100, 200) N=100
+  [50/100] closed=50 open=0 el_ms=59241
+  [100/100] closed=100 open=0 el_ms=117229
+STAGE_B_S20 COMPLETE: [100, 200) closed=100 open=0 total_ms=117229

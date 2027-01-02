@@ -1,0 +1,10 @@
+PASS actual pinned row preflight
+PASS exact prime check
+PASS REJECT changed known
+PASS REJECT changed saving
+PASS REJECT unexpected period
+PASS REJECT historical legacy d1_7 row
+PASS REJECT contradictory verdict
+PASS REJECT residual composite
+PASS REJECT residual outside scoped proof
+9/9 PASS, scoped D1 proof preflight

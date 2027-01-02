@@ -1,0 +1,18 @@
+MODE: W65-exact-active | shapes=61 | weights=[1, 2, 3, 4, 5, 6] | old170=170
+==========================================================================================
+SUMMARY M_1: roots_outside170=0 | k0_roots=0 | new_primes_outside187=0
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning:
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+SUMMARY M_2: roots_outside170=83 | k0_roots=42 | new_primes_outside187=72
+SUMMARY M_3: roots_outside170=17 | k0_roots=0 | new_primes_outside187=0

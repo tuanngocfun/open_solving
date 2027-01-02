@@ -1,0 +1,23 @@
+verify_symbolic_Zm_beta20.py — Erdos Problem #203 Wave 64 Phase 1 (W64-S2)
+GUARDRAIL: Erdos Problem #203 remains OPEN; local F_q^2 results do NOT solve global #203.
+Enumerated 243 canonical tuples at beta = 20.
+  beta=20 w=4 Z[m] minors: 236/243 (max deg=187 at (20, 20, 20, 18), LC=35491209600, P(m0) mod p0=617428199)
+  beta=20 higher-weight candidates (w > 4): 7 -> [(3, 20, 17, 4), (3, 20, 16, 5), (3, 20, 15, 6), (3, 20, 14, 7), (3, 20, 13, 8), (3, 20, 12, 9), (3, 20, 11, 10)]
+  [Z[m] w= 6] (3, 20, 17, 4): rk=2 vs aug=3, rows=(4, 5, 6), num_deg=26, LC=16246033272000, den_deg=0, P(m0) mod p0=551708466
+  [Z[m] w= 6] (3, 20, 16, 5): rk=2 vs aug=3, rows=(4, 5, 6), num_deg=29, LC=7643881224000, den_deg=0, P(m0) mod p0=133134972
+  [Z[m] w= 8] (3, 20, 15, 6): rk=2 vs aug=3, rows=(6, 7, 8), num_deg=37, LC=921647475840000, den_deg=0, P(m0) mod p0=311822250
+  [Z[m] w= 8] (3, 20, 14, 7): rk=2 vs aug=3, rows=(6, 7, 8), num_deg=40, LC=3374402393407500, den_deg=0, P(m0) mod p0=178868476
+  [Z[m] w=10] (3, 20, 13, 8): rk=2 vs aug=3, rows=(8, 9, 10), num_deg=48, LC=94023711486017868555, den_deg=0, P(m0) mod p0=745032147
+  [Z[m] w=10] (3, 20, 12, 9): rk=2 vs aug=3, rows=(8, 9, 10), num_deg=51, LC=71943396697046875, den_deg=0, P(m0) mod p0=84158793
+  [Z[m] w=12] (3, 20, 11, 10): rk=1 vs aug=2, rows=(10, 11), num_deg=49, LC=-105095663802353503125, den_deg=0, P(m0) mod p0=355514419
+  [beta=20] total=243, hist={4: 236, 6: 2, 8: 2, 10: 2, 12: 1}, survivors=0
+  [beta=20 tightest] tup=(3, 20, 11, 10), w=12, num_deg=49, LC=-105095663802353503125, den_deg=0, P(m0) mod p0=355514419
+  [CUMULATIVE beta<=20] total=1584 (1341 + 243), survivors=0
+PASS: 100% of beta=20 certified over Z[m]/Q(m)
+
+========================================================================
+AST AUDIT: floats=0 bare_asserts=0 truedivs=0
+SHA-256: 24359b8a7465114fd8de4f1f1955150523eea6b4d4eda5cfa482b53d18b0738c
+ELAPSED_SEC: 4
+ALL BETA=20 CERTIFICATES PASSED.
+========================================================================

@@ -1,0 +1,97 @@
+[
+  {
+    "group": "previous",
+    "track": "T04",
+    "field": "exhaustive_proper_prime_rank_drop_keys",
+    "value": 0,
+    "accepted": false
+  },
+  {
+    "group": "previous",
+    "track": "T04",
+    "field": "missing_vs_w76_keys",
+    "value": 75,
+    "accepted": false
+  },
+  {
+    "group": "previous",
+    "track": "T03",
+    "field": "v2zero_v3nonzero_survivors",
+    "value": 1,
+    "accepted": false
+  },
+  {
+    "group": "previous",
+    "track": "T05",
+    "field": "strict_drop_below_fixed_lb_orbits",
+    "value": 0,
+    "accepted": false
+  },
+  {
+    "group": "previous",
+    "track": "T06",
+    "field": "m6_w64_unfiltered_bound",
+    "value": 0,
+    "accepted": false
+  },
+  {
+    "group": "previous",
+    "track": "T07",
+    "field": "sum_of_exponents",
+    "value": 0,
+    "accepted": false
+  },
+  {
+    "group": "previous",
+    "track": "T08",
+    "field": "neg_tests_total",
+    "value": null,
+    "accepted": false
+  },
+  {
+    "group": "previous",
+    "track": "T09",
+    "field": "negative_schema_tests_rejected",
+    "value": 0,
+    "accepted": false
+  },
+  {
+    "group": "new",
+    "track": "T01",
+    "field": "strata_completely_factored",
+    "value": 0,
+    "accepted": true
+  },
+  {
+    "group": "new",
+    "track": "T01",
+    "field": "bezout_identities_verified",
+    "value": 0,
+    "accepted": true
+  },
+  {
+    "group": "new",
+    "track": "T01",
+    "field": "w4_consistent_exceptions_total",
+    "value": 0,
+    "accepted": true
+  },
+  {
+    "group": "new",
+    "track": "T01",
+    "field": "exceptional_proper_primes_total",
+    "value": 0,
+    "accepted": true
+  },
+  {
+    "group": "new",
+    "track": "T05",
+    "field": "tie_fixed_lb_orbits",
+    "value": 0,
+    "accepted": true
+  },
+  {
+    "group": "previous",
+    "outer_nested_contradiction_accepted": false
+  }
+]

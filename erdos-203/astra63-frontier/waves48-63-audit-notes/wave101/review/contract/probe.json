@@ -1,0 +1,34 @@
+{
+  "result": {
+    "status": "PASS",
+    "join_json_sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582",
+    "periods_verified": 397,
+    "distinct_primes_verified": 8425,
+    "max_prime_global": 87433271521,
+    "fan_bounds_recomputed_python": 20,
+    "elapsed_s": 62.839
+  },
+  "expected_reject": true,
+  "omitted_period": 10004400,
+  "omitted_factor": [
+    20008801,
+    1
+  ],
+  "actual_original_bit_length": 916,
+  "claimed_bit_length": 892,
+  "recomputed_omitted_pool": [
+    950,
+    797,
+    153
+  ],
+  "unselected_false_bound_period": 10006920,
+  "original_unselected_fields": {
+    "H": 1447,
+    "B_direct": 1186,
+    "min_cost_dp": 261,
+    "n": 1200,
+    "margin": 14
+  },
+  "typed_alias_period": 10002960,
+  "selection_count": 20
+}

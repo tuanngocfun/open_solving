@@ -1,0 +1,26 @@
+{
+  "status": "PASS_SCOPED",
+  "joined_ids": 32,
+  "positive_margins": [
+    1,
+    162
+  ],
+  "tight_checks": [
+    {
+      "L": 12383280,
+      "n": 4000,
+      "H": 4888,
+      "B": 3999,
+      "margin": 1,
+      "states": 35
+    },
+    {
+      "L": 14651280,
+      "n": 4000,
+      "H": 4878,
+      "B": 3998,
+      "margin": 2,
+      "states": 35
+    }
+  ]
+}

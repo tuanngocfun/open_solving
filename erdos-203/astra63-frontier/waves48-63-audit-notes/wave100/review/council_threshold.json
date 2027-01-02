@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "H": 1536,
+      "L": 55440,
+      "U": 1252,
+      "assignments": 35,
+      "n": 1253,
+      "point_digest": "c6ff344e5d7e00696ef8d4b84102831a585ec5fafa3f5539eae586957694fdf1",
+      "unpruned_width2_recomputed": true,
+      "width": 2
+    },
+    {
+      "H": 1156,
+      "L": 55440,
+      "U": 921,
+      "assignments": 385,
+      "n": 922,
+      "point_digest": "6a5abda91e9ee1da39490e21baf9ffb0018ba2a6272ffe214734af6263e69bca",
+      "unpruned_width2_recomputed": false,
+      "width": 3
+    },
+    {
+      "H": 872,
+      "L": 55440,
+      "U": 675,
+      "assignments": 5005,
+      "n": 676,
+      "point_digest": "be3a25929dd60c9b0c28d5c661be29ef562ed5020921843367b5d5fc38a612e9",
+      "unpruned_width2_recomputed": false,
+      "width": 4
+    },
+    {
+      "H": 1254,
+      "L": 65520,
+      "U": 1038,
+      "assignments": 35,
+      "n": 1039,
+      "point_digest": "abf54ba2e6ba86f3ef10b587528ee18085a0468ebe674db99f42f22d0b9fcdf8",
+      "unpruned_width2_recomputed": true,
+      "width": 2
+    },
+    {
+      "H": 852,
+      "L": 65520,
+      "U": 692,
+      "assignments": 385,
+      "n": 693,
+      "point_digest": "8e8e3e9c40cd7269259f1d08af5a7a0eba99e50a9b20afcfb1fb5c2cc9fb0f3c",
+      "unpruned_width2_recomputed": false,
+      "width": 3
+    },
+    {
+      "H": 676,
+      "L": 65520,
+      "U": 550,
+      "assignments": 5005,
+      "n": 551,
+      "point_digest": "c010013578b10157b00c0e9559fb32bf97ac98e2cc8ae11c7eaa09a2de5f5bd4",
+      "unpruned_width2_recomputed": false,
+      "width": 4
+    }
+  ],
+  "scope": "explicit witnesses, no global minimum",
+  "trials": 178,
+  "unpruned_assignments": 70
+}

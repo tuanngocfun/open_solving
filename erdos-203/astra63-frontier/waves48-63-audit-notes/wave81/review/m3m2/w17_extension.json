@@ -1,0 +1,115 @@
+[
+  {
+    "shape": [
+      8,
+      11,
+      13,
+      4
+    ],
+    "f": "m + 1",
+    "weights": [
+      {
+        "w": 4,
+        "active": 4,
+        "rank": 4,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 5,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 6,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 7,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 8,
+        "active": 3,
+        "rank": 3,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 9,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 10,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 11,
+        "active": 2,
+        "rank": 2,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 12,
+        "active": 1,
+        "rank": 1,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 13,
+        "active": 1,
+        "rank": 1,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 14,
+        "active": 0,
+        "rank": 0,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 15,
+        "active": 0,
+        "rank": 0,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 16,
+        "active": 0,
+        "rank": 0,
+        "constraints_gcd": "0"
+      },
+      {
+        "w": 17,
+        "active": 0,
+        "rank": 0,
+        "constraints_gcd": "0"
+      }
+    ],
+    "set_polynomials": [
+      {
+        "polynomial": "z**8 - 72*z**6 + 39312*z**4/25 - 283392*z**2/25 + 11943936/625",
+        "derivative_gcd": "1"
+      },
+      {
+        "polynomial": "z**11 - 132*z**9 + 147312*z**7/25 - 2642112*z**5/25 + 437031936*z**3/625 - 143327232*z/125",
+        "derivative_gcd": "1"
+      },
+      {
+        "polynomial": "z**13 - 312*z**11 + 803088*z**9/25 - 33606144*z**7/25 + 14755074048*z**5/625 - 96889208832*z**3/625 + 3962711310336*z/15625",
+        "derivative_gcd": "1"
+      },
+      {
+        "polynomial": "z**4 - 24*z**2 + 1296/25",
+        "derivative_gcd": "1"
+      }
+    ]
+  }
+]

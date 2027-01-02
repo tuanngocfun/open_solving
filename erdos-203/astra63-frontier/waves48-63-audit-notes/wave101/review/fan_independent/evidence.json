@@ -1,0 +1,3583 @@
+{
+  "status": "PASS",
+  "source_sha256": "38ca8e5ded9719caa805e2497f951b0a8a513916cdd9fadff0a9a1d7079bc5f0",
+  "rows": 397,
+  "assignments": 16695,
+  "minimum_margin": 1,
+  "elapsed_seconds": 13.667,
+  "certificates": [
+    {
+      "L": 10002960,
+      "n": 800,
+      "H": 906,
+      "B": 748,
+      "min_cost": 158,
+      "margin": 52,
+      "center_assignments": 35
+    },
+    {
+      "L": 10004400,
+      "n": 800,
+      "H": 951,
+      "B": 798,
+      "min_cost": 153,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10006920,
+      "n": 1200,
+      "H": 1447,
+      "B": 1186,
+      "min_cost": 261,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10009440,
+      "n": 800,
+      "H": 949,
+      "B": 796,
+      "min_cost": 153,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10010880,
+      "n": 800,
+      "H": 933,
+      "B": 772,
+      "min_cost": 161,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10014480,
+      "n": 800,
+      "H": 887,
+      "B": 738,
+      "min_cost": 149,
+      "margin": 62,
+      "center_assignments": 35
+    },
+    {
+      "L": 10015200,
+      "n": 800,
+      "H": 921,
+      "B": 773,
+      "min_cost": 148,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10016160,
+      "n": 800,
+      "H": 910,
+      "B": 749,
+      "min_cost": 161,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10017000,
+      "n": 800,
+      "H": 926,
+      "B": 783,
+      "min_cost": 143,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10018800,
+      "n": 1600,
+      "H": 1972,
+      "B": 1598,
+      "min_cost": 374,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10019520,
+      "n": 1200,
+      "H": 1399,
+      "B": 1162,
+      "min_cost": 237,
+      "margin": 38,
+      "center_assignments": 35
+    },
+    {
+      "L": 10020780,
+      "n": 800,
+      "H": 909,
+      "B": 751,
+      "min_cost": 158,
+      "margin": 49,
+      "center_assignments": 35
+    },
+    {
+      "L": 10026720,
+      "n": 800,
+      "H": 934,
+      "B": 773,
+      "min_cost": 161,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10029600,
+      "n": 1200,
+      "H": 1400,
+      "B": 1158,
+      "min_cost": 242,
+      "margin": 42,
+      "center_assignments": 35
+    },
+    {
+      "L": 10038600,
+      "n": 1200,
+      "H": 1439,
+      "B": 1177,
+      "min_cost": 262,
+      "margin": 23,
+      "center_assignments": 35
+    },
+    {
+      "L": 10039680,
+      "n": 1200,
+      "H": 1441,
+      "B": 1190,
+      "min_cost": 251,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10042560,
+      "n": 800,
+      "H": 901,
+      "B": 741,
+      "min_cost": 160,
+      "margin": 59,
+      "center_assignments": 35
+    },
+    {
+      "L": 10043280,
+      "n": 800,
+      "H": 926,
+      "B": 778,
+      "min_cost": 148,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10044720,
+      "n": 800,
+      "H": 883,
+      "B": 734,
+      "min_cost": 149,
+      "margin": 66,
+      "center_assignments": 35
+    },
+    {
+      "L": 10046400,
+      "n": 1600,
+      "H": 1894,
+      "B": 1557,
+      "min_cost": 337,
+      "margin": 43,
+      "center_assignments": 35
+    },
+    {
+      "L": 10048500,
+      "n": 1200,
+      "H": 1430,
+      "B": 1167,
+      "min_cost": 263,
+      "margin": 33,
+      "center_assignments": 35
+    },
+    {
+      "L": 10049760,
+      "n": 800,
+      "H": 899,
+      "B": 748,
+      "min_cost": 151,
+      "margin": 52,
+      "center_assignments": 35
+    },
+    {
+      "L": 10050480,
+      "n": 1200,
+      "H": 1439,
+      "B": 1182,
+      "min_cost": 257,
+      "margin": 18,
+      "center_assignments": 35
+    },
+    {
+      "L": 10052640,
+      "n": 800,
+      "H": 897,
+      "B": 752,
+      "min_cost": 145,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10053120,
+      "n": 1600,
+      "H": 1920,
+      "B": 1559,
+      "min_cost": 361,
+      "margin": 41,
+      "center_assignments": 35
+    },
+    {
+      "L": 10058400,
+      "n": 800,
+      "H": 960,
+      "B": 796,
+      "min_cost": 164,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10059840,
+      "n": 800,
+      "H": 911,
+      "B": 760,
+      "min_cost": 151,
+      "margin": 40,
+      "center_assignments": 35
+    },
+    {
+      "L": 10062000,
+      "n": 800,
+      "H": 948,
+      "B": 796,
+      "min_cost": 152,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10062360,
+      "n": 1200,
+      "H": 1448,
+      "B": 1184,
+      "min_cost": 264,
+      "margin": 16,
+      "center_assignments": 35
+    },
+    {
+      "L": 10064880,
+      "n": 800,
+      "H": 878,
+      "B": 729,
+      "min_cost": 149,
+      "margin": 71,
+      "center_assignments": 35
+    },
+    {
+      "L": 10066320,
+      "n": 1200,
+      "H": 1407,
+      "B": 1151,
+      "min_cost": 256,
+      "margin": 49,
+      "center_assignments": 35
+    },
+    {
+      "L": 10067400,
+      "n": 1200,
+      "H": 1378,
+      "B": 1153,
+      "min_cost": 225,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10069920,
+      "n": 1600,
+      "H": 1931,
+      "B": 1595,
+      "min_cost": 336,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10073700,
+      "n": 1200,
+      "H": 1374,
+      "B": 1136,
+      "min_cost": 238,
+      "margin": 64,
+      "center_assignments": 35
+    },
+    {
+      "L": 10074240,
+      "n": 1200,
+      "H": 1440,
+      "B": 1175,
+      "min_cost": 265,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10074960,
+      "n": 800,
+      "H": 886,
+      "B": 737,
+      "min_cost": 149,
+      "margin": 63,
+      "center_assignments": 35
+    },
+    {
+      "L": 10080000,
+      "n": 1600,
+      "H": 1910,
+      "B": 1574,
+      "min_cost": 336,
+      "margin": 26,
+      "center_assignments": 35
+    },
+    {
+      "L": 10092600,
+      "n": 800,
+      "H": 935,
+      "B": 795,
+      "min_cost": 140,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10095120,
+      "n": 800,
+      "H": 883,
+      "B": 734,
+      "min_cost": 149,
+      "margin": 66,
+      "center_assignments": 35
+    },
+    {
+      "L": 10100160,
+      "n": 1200,
+      "H": 1395,
+      "B": 1152,
+      "min_cost": 243,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10101600,
+      "n": 800,
+      "H": 901,
+      "B": 752,
+      "min_cost": 149,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10103940,
+      "n": 800,
+      "H": 936,
+      "B": 778,
+      "min_cost": 158,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10105200,
+      "n": 800,
+      "H": 946,
+      "B": 793,
+      "min_cost": 153,
+      "margin": 7,
+      "center_assignments": 35
+    },
+    {
+      "L": 10105920,
+      "n": 1200,
+      "H": 1431,
+      "B": 1169,
+      "min_cost": 262,
+      "margin": 31,
+      "center_assignments": 35
+    },
+    {
+      "L": 10108800,
+      "n": 1200,
+      "H": 1436,
+      "B": 1198,
+      "min_cost": 238,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10109880,
+      "n": 800,
+      "H": 946,
+      "B": 787,
+      "min_cost": 159,
+      "margin": 13,
+      "center_assignments": 35
+    },
+    {
+      "L": 10110240,
+      "n": 1600,
+      "H": 1929,
+      "B": 1589,
+      "min_cost": 340,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10115280,
+      "n": 1200,
+      "H": 1386,
+      "B": 1146,
+      "min_cost": 240,
+      "margin": 54,
+      "center_assignments": 35
+    },
+    {
+      "L": 10118160,
+      "n": 800,
+      "H": 936,
+      "B": 781,
+      "min_cost": 155,
+      "margin": 19,
+      "center_assignments": 35
+    },
+    {
+      "L": 10120320,
+      "n": 800,
+      "H": 926,
+      "B": 774,
+      "min_cost": 152,
+      "margin": 26,
+      "center_assignments": 35
+    },
+    {
+      "L": 10121760,
+      "n": 1200,
+      "H": 1451,
+      "B": 1189,
+      "min_cost": 262,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10122840,
+      "n": 1200,
+      "H": 1383,
+      "B": 1147,
+      "min_cost": 236,
+      "margin": 53,
+      "center_assignments": 35
+    },
+    {
+      "L": 10125360,
+      "n": 800,
+      "H": 944,
+      "B": 792,
+      "min_cost": 152,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10127040,
+      "n": 800,
+      "H": 925,
+      "B": 764,
+      "min_cost": 161,
+      "margin": 36,
+      "center_assignments": 35
+    },
+    {
+      "L": 10129680,
+      "n": 800,
+      "H": 877,
+      "B": 720,
+      "min_cost": 157,
+      "margin": 80,
+      "center_assignments": 35
+    },
+    {
+      "L": 10130400,
+      "n": 1600,
+      "H": 1935,
+      "B": 1595,
+      "min_cost": 340,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10131660,
+      "n": 1200,
+      "H": 1455,
+      "B": 1192,
+      "min_cost": 263,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10134720,
+      "n": 1200,
+      "H": 1414,
+      "B": 1178,
+      "min_cost": 236,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10135440,
+      "n": 800,
+      "H": 887,
+      "B": 738,
+      "min_cost": 149,
+      "margin": 62,
+      "center_assignments": 35
+    },
+    {
+      "L": 10136880,
+      "n": 800,
+      "H": 923,
+      "B": 778,
+      "min_cost": 145,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10140480,
+      "n": 800,
+      "H": 920,
+      "B": 769,
+      "min_cost": 151,
+      "margin": 31,
+      "center_assignments": 35
+    },
+    {
+      "L": 10141560,
+      "n": 800,
+      "H": 894,
+      "B": 738,
+      "min_cost": 156,
+      "margin": 62,
+      "center_assignments": 35
+    },
+    {
+      "L": 10143000,
+      "n": 1200,
+      "H": 1399,
+      "B": 1161,
+      "min_cost": 238,
+      "margin": 39,
+      "center_assignments": 35
+    },
+    {
+      "L": 10150560,
+      "n": 1200,
+      "H": 1436,
+      "B": 1192,
+      "min_cost": 244,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10153080,
+      "n": 1200,
+      "H": 1361,
+      "B": 1137,
+      "min_cost": 224,
+      "margin": 63,
+      "center_assignments": 35
+    },
+    {
+      "L": 10153440,
+      "n": 800,
+      "H": 904,
+      "B": 744,
+      "min_cost": 160,
+      "margin": 56,
+      "center_assignments": 35
+    },
+    {
+      "L": 10157400,
+      "n": 1200,
+      "H": 1407,
+      "B": 1160,
+      "min_cost": 247,
+      "margin": 40,
+      "center_assignments": 35
+    },
+    {
+      "L": 10159200,
+      "n": 800,
+      "H": 899,
+      "B": 757,
+      "min_cost": 142,
+      "margin": 43,
+      "center_assignments": 35
+    },
+    {
+      "L": 10160640,
+      "n": 2000,
+      "H": 2373,
+      "B": 1965,
+      "min_cost": 408,
+      "margin": 35,
+      "center_assignments": 35
+    },
+    {
+      "L": 10164000,
+      "n": 1200,
+      "H": 1454,
+      "B": 1191,
+      "min_cost": 263,
+      "margin": 9,
+      "center_assignments": 35
+    },
+    {
+      "L": 10165680,
+      "n": 800,
+      "H": 885,
+      "B": 736,
+      "min_cost": 149,
+      "margin": 64,
+      "center_assignments": 35
+    },
+    {
+      "L": 10169280,
+      "n": 1200,
+      "H": 1413,
+      "B": 1152,
+      "min_cost": 261,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10170720,
+      "n": 800,
+      "H": 904,
+      "B": 753,
+      "min_cost": 151,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10171980,
+      "n": 1200,
+      "H": 1417,
+      "B": 1167,
+      "min_cost": 250,
+      "margin": 33,
+      "center_assignments": 35
+    },
+    {
+      "L": 10175760,
+      "n": 800,
+      "H": 931,
+      "B": 780,
+      "min_cost": 151,
+      "margin": 20,
+      "center_assignments": 35
+    },
+    {
+      "L": 10178784,
+      "n": 1200,
+      "H": 1374,
+      "B": 1147,
+      "min_cost": 227,
+      "margin": 53,
+      "center_assignments": 35
+    },
+    {
+      "L": 10180800,
+      "n": 1200,
+      "H": 1429,
+      "B": 1187,
+      "min_cost": 242,
+      "margin": 13,
+      "center_assignments": 35
+    },
+    {
+      "L": 10182480,
+      "n": 1200,
+      "H": 1445,
+      "B": 1183,
+      "min_cost": 262,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10183680,
+      "n": 800,
+      "H": 946,
+      "B": 795,
+      "min_cost": 151,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10184400,
+      "n": 800,
+      "H": 933,
+      "B": 784,
+      "min_cost": 149,
+      "margin": 16,
+      "center_assignments": 35
+    },
+    {
+      "L": 10185120,
+      "n": 800,
+      "H": 903,
+      "B": 743,
+      "min_cost": 160,
+      "margin": 57,
+      "center_assignments": 35
+    },
+    {
+      "L": 10185840,
+      "n": 1200,
+      "H": 1419,
+      "B": 1174,
+      "min_cost": 245,
+      "margin": 26,
+      "center_assignments": 35
+    },
+    {
+      "L": 10190880,
+      "n": 800,
+      "H": 949,
+      "B": 796,
+      "min_cost": 153,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10195920,
+      "n": 1600,
+      "H": 1914,
+      "B": 1577,
+      "min_cost": 337,
+      "margin": 23,
+      "center_assignments": 35
+    },
+    {
+      "L": 10202400,
+      "n": 800,
+      "H": 906,
+      "B": 758,
+      "min_cost": 148,
+      "margin": 42,
+      "center_assignments": 35
+    },
+    {
+      "L": 10206000,
+      "n": 2000,
+      "H": 2414,
+      "B": 1998,
+      "min_cost": 416,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10208880,
+      "n": 800,
+      "H": 878,
+      "B": 721,
+      "min_cost": 157,
+      "margin": 79,
+      "center_assignments": 35
+    },
+    {
+      "L": 10210200,
+      "n": 1600,
+      "H": 1949,
+      "B": 1593,
+      "min_cost": 356,
+      "margin": 7,
+      "center_assignments": 35
+    },
+    {
+      "L": 10211040,
+      "n": 800,
+      "H": 903,
+      "B": 752,
+      "min_cost": 151,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10216080,
+      "n": 800,
+      "H": 883,
+      "B": 734,
+      "min_cost": 149,
+      "margin": 66,
+      "center_assignments": 35
+    },
+    {
+      "L": 10216800,
+      "n": 1600,
+      "H": 1966,
+      "B": 1597,
+      "min_cost": 369,
+      "margin": 3,
+      "center_assignments": 35
+    },
+    {
+      "L": 10219440,
+      "n": 800,
+      "H": 930,
+      "B": 772,
+      "min_cost": 158,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10226160,
+      "n": 800,
+      "H": 878,
+      "B": 729,
+      "min_cost": 149,
+      "margin": 71,
+      "center_assignments": 35
+    },
+    {
+      "L": 10228680,
+      "n": 2000,
+      "H": 2420,
+      "B": 1976,
+      "min_cost": 444,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10231200,
+      "n": 2000,
+      "H": 2416,
+      "B": 1992,
+      "min_cost": 424,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10232640,
+      "n": 2000,
+      "H": 2423,
+      "B": 1972,
+      "min_cost": 451,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10236240,
+      "n": 800,
+      "H": 918,
+      "B": 767,
+      "min_cost": 151,
+      "margin": 33,
+      "center_assignments": 35
+    },
+    {
+      "L": 10237920,
+      "n": 800,
+      "H": 908,
+      "B": 747,
+      "min_cost": 161,
+      "margin": 53,
+      "center_assignments": 35
+    },
+    {
+      "L": 10240560,
+      "n": 800,
+      "H": 921,
+      "B": 762,
+      "min_cost": 159,
+      "margin": 38,
+      "center_assignments": 35
+    },
+    {
+      "L": 10241280,
+      "n": 800,
+      "H": 935,
+      "B": 783,
+      "min_cost": 152,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10244520,
+      "n": 800,
+      "H": 895,
+      "B": 739,
+      "min_cost": 156,
+      "margin": 61,
+      "center_assignments": 35
+    },
+    {
+      "L": 10246320,
+      "n": 1200,
+      "H": 1391,
+      "B": 1153,
+      "min_cost": 238,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10246500,
+      "n": 800,
+      "H": 940,
+      "B": 784,
+      "min_cost": 156,
+      "margin": 16,
+      "center_assignments": 35
+    },
+    {
+      "L": 10248480,
+      "n": 800,
+      "H": 901,
+      "B": 741,
+      "min_cost": 160,
+      "margin": 59,
+      "center_assignments": 35
+    },
+    {
+      "L": 10249200,
+      "n": 800,
+      "H": 946,
+      "B": 799,
+      "min_cost": 147,
+      "margin": 1,
+      "center_assignments": 35
+    },
+    {
+      "L": 10251360,
+      "n": 1200,
+      "H": 1424,
+      "B": 1180,
+      "min_cost": 244,
+      "margin": 20,
+      "center_assignments": 35
+    },
+    {
+      "L": 10258920,
+      "n": 800,
+      "H": 934,
+      "B": 786,
+      "min_cost": 148,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10261440,
+      "n": 800,
+      "H": 913,
+      "B": 762,
+      "min_cost": 151,
+      "margin": 38,
+      "center_assignments": 35
+    },
+    {
+      "L": 10264320,
+      "n": 1600,
+      "H": 1910,
+      "B": 1563,
+      "min_cost": 347,
+      "margin": 37,
+      "center_assignments": 35
+    },
+    {
+      "L": 10264800,
+      "n": 1200,
+      "H": 1371,
+      "B": 1141,
+      "min_cost": 230,
+      "margin": 59,
+      "center_assignments": 35
+    },
+    {
+      "L": 10266480,
+      "n": 1200,
+      "H": 1409,
+      "B": 1168,
+      "min_cost": 241,
+      "margin": 32,
+      "center_assignments": 35
+    },
+    {
+      "L": 10267200,
+      "n": 800,
+      "H": 924,
+      "B": 776,
+      "min_cost": 148,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10270260,
+      "n": 2000,
+      "H": 2475,
+      "B": 1965,
+      "min_cost": 510,
+      "margin": 35,
+      "center_assignments": 385
+    },
+    {
+      "L": 10271520,
+      "n": 800,
+      "H": 902,
+      "B": 751,
+      "min_cost": 151,
+      "margin": 49,
+      "center_assignments": 35
+    },
+    {
+      "L": 10274880,
+      "n": 800,
+      "H": 921,
+      "B": 760,
+      "min_cost": 161,
+      "margin": 40,
+      "center_assignments": 35
+    },
+    {
+      "L": 10276560,
+      "n": 800,
+      "H": 884,
+      "B": 735,
+      "min_cost": 149,
+      "margin": 65,
+      "center_assignments": 35
+    },
+    {
+      "L": 10277280,
+      "n": 800,
+      "H": 934,
+      "B": 788,
+      "min_cost": 146,
+      "margin": 12,
+      "center_assignments": 35
+    },
+    {
+      "L": 10280160,
+      "n": 800,
+      "H": 948,
+      "B": 787,
+      "min_cost": 161,
+      "margin": 13,
+      "center_assignments": 35
+    },
+    {
+      "L": 10284120,
+      "n": 1200,
+      "H": 1446,
+      "B": 1186,
+      "min_cost": 260,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10286640,
+      "n": 1600,
+      "H": 1915,
+      "B": 1571,
+      "min_cost": 344,
+      "margin": 29,
+      "center_assignments": 35
+    },
+    {
+      "L": 10288080,
+      "n": 800,
+      "H": 917,
+      "B": 759,
+      "min_cost": 158,
+      "margin": 41,
+      "center_assignments": 35
+    },
+    {
+      "L": 10291680,
+      "n": 800,
+      "H": 903,
+      "B": 752,
+      "min_cost": 151,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10294200,
+      "n": 800,
+      "H": 943,
+      "B": 798,
+      "min_cost": 145,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10296720,
+      "n": 800,
+      "H": 949,
+      "B": 798,
+      "min_cost": 151,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10301760,
+      "n": 1200,
+      "H": 1395,
+      "B": 1159,
+      "min_cost": 236,
+      "margin": 41,
+      "center_assignments": 35
+    },
+    {
+      "L": 10303020,
+      "n": 1200,
+      "H": 1378,
+      "B": 1148,
+      "min_cost": 230,
+      "margin": 52,
+      "center_assignments": 35
+    },
+    {
+      "L": 10306800,
+      "n": 800,
+      "H": 951,
+      "B": 798,
+      "min_cost": 153,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10314720,
+      "n": 1200,
+      "H": 1403,
+      "B": 1167,
+      "min_cost": 236,
+      "margin": 33,
+      "center_assignments": 35
+    },
+    {
+      "L": 10319400,
+      "n": 2000,
+      "H": 2404,
+      "B": 1952,
+      "min_cost": 452,
+      "margin": 48,
+      "center_assignments": 385
+    },
+    {
+      "L": 10321920,
+      "n": 800,
+      "H": 927,
+      "B": 775,
+      "min_cost": 152,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10325700,
+      "n": 800,
+      "H": 932,
+      "B": 773,
+      "min_cost": 159,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10326960,
+      "n": 800,
+      "H": 933,
+      "B": 782,
+      "min_cost": 151,
+      "margin": 18,
+      "center_assignments": 35
+    },
+    {
+      "L": 10327680,
+      "n": 800,
+      "H": 934,
+      "B": 773,
+      "min_cost": 161,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10330320,
+      "n": 1600,
+      "H": 1961,
+      "B": 1590,
+      "min_cost": 371,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10332000,
+      "n": 1600,
+      "H": 1929,
+      "B": 1590,
+      "min_cost": 339,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10333440,
+      "n": 1200,
+      "H": 1436,
+      "B": 1185,
+      "min_cost": 251,
+      "margin": 15,
+      "center_assignments": 35
+    },
+    {
+      "L": 10337040,
+      "n": 800,
+      "H": 917,
+      "B": 768,
+      "min_cost": 149,
+      "margin": 32,
+      "center_assignments": 35
+    },
+    {
+      "L": 10342080,
+      "n": 2000,
+      "H": 2415,
+      "B": 1997,
+      "min_cost": 418,
+      "margin": 3,
+      "center_assignments": 35
+    },
+    {
+      "L": 10342800,
+      "n": 1200,
+      "H": 1420,
+      "B": 1186,
+      "min_cost": 234,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10343520,
+      "n": 800,
+      "H": 901,
+      "B": 741,
+      "min_cost": 160,
+      "margin": 59,
+      "center_assignments": 35
+    },
+    {
+      "L": 10345860,
+      "n": 1200,
+      "H": 1388,
+      "B": 1152,
+      "min_cost": 236,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10347120,
+      "n": 800,
+      "H": 881,
+      "B": 732,
+      "min_cost": 149,
+      "margin": 68,
+      "center_assignments": 35
+    },
+    {
+      "L": 10347480,
+      "n": 800,
+      "H": 955,
+      "B": 798,
+      "min_cost": 157,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10348800,
+      "n": 1600,
+      "H": 1905,
+      "B": 1550,
+      "min_cost": 355,
+      "margin": 50,
+      "center_assignments": 35
+    },
+    {
+      "L": 10351440,
+      "n": 800,
+      "H": 884,
+      "B": 727,
+      "min_cost": 157,
+      "margin": 73,
+      "center_assignments": 35
+    },
+    {
+      "L": 10352160,
+      "n": 2000,
+      "H": 2415,
+      "B": 1989,
+      "min_cost": 426,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10353420,
+      "n": 800,
+      "H": 946,
+      "B": 786,
+      "min_cost": 160,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10357200,
+      "n": 1600,
+      "H": 1907,
+      "B": 1569,
+      "min_cost": 338,
+      "margin": 31,
+      "center_assignments": 35
+    },
+    {
+      "L": 10359360,
+      "n": 800,
+      "H": 958,
+      "B": 797,
+      "min_cost": 161,
+      "margin": 3,
+      "center_assignments": 35
+    },
+    {
+      "L": 10361520,
+      "n": 800,
+      "H": 939,
+      "B": 793,
+      "min_cost": 146,
+      "margin": 7,
+      "center_assignments": 35
+    },
+    {
+      "L": 10362240,
+      "n": 800,
+      "H": 924,
+      "B": 772,
+      "min_cost": 152,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10372320,
+      "n": 1200,
+      "H": 1412,
+      "B": 1169,
+      "min_cost": 243,
+      "margin": 31,
+      "center_assignments": 35
+    },
+    {
+      "L": 10374000,
+      "n": 1200,
+      "H": 1410,
+      "B": 1179,
+      "min_cost": 231,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10375200,
+      "n": 1200,
+      "H": 1432,
+      "B": 1170,
+      "min_cost": 262,
+      "margin": 30,
+      "center_assignments": 35
+    },
+    {
+      "L": 10377360,
+      "n": 1200,
+      "H": 1390,
+      "B": 1148,
+      "min_cost": 242,
+      "margin": 52,
+      "center_assignments": 35
+    },
+    {
+      "L": 10378368,
+      "n": 1200,
+      "H": 1423,
+      "B": 1188,
+      "min_cost": 235,
+      "margin": 12,
+      "center_assignments": 35
+    },
+    {
+      "L": 10382400,
+      "n": 1200,
+      "H": 1435,
+      "B": 1192,
+      "min_cost": 243,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10385760,
+      "n": 800,
+      "H": 914,
+      "B": 753,
+      "min_cost": 161,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10387440,
+      "n": 1200,
+      "H": 1389,
+      "B": 1149,
+      "min_cost": 240,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10389600,
+      "n": 1200,
+      "H": 1427,
+      "B": 1187,
+      "min_cost": 240,
+      "margin": 13,
+      "center_assignments": 35
+    },
+    {
+      "L": 10391040,
+      "n": 800,
+      "H": 964,
+      "B": 799,
+      "min_cost": 165,
+      "margin": 1,
+      "center_assignments": 35
+    },
+    {
+      "L": 10392480,
+      "n": 800,
+      "H": 902,
+      "B": 751,
+      "min_cost": 151,
+      "margin": 49,
+      "center_assignments": 35
+    },
+    {
+      "L": 10395000,
+      "n": 2000,
+      "H": 2452,
+      "B": 1999,
+      "min_cost": 453,
+      "margin": 1,
+      "center_assignments": 35
+    },
+    {
+      "L": 10395840,
+      "n": 1200,
+      "H": 1414,
+      "B": 1184,
+      "min_cost": 230,
+      "margin": 16,
+      "center_assignments": 35
+    },
+    {
+      "L": 10397520,
+      "n": 800,
+      "H": 882,
+      "B": 733,
+      "min_cost": 149,
+      "margin": 67,
+      "center_assignments": 35
+    },
+    {
+      "L": 10402560,
+      "n": 1600,
+      "H": 1931,
+      "B": 1587,
+      "min_cost": 344,
+      "margin": 13,
+      "center_assignments": 35
+    },
+    {
+      "L": 10406880,
+      "n": 1200,
+      "H": 1444,
+      "B": 1183,
+      "min_cost": 261,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10407600,
+      "n": 1600,
+      "H": 1888,
+      "B": 1557,
+      "min_cost": 331,
+      "margin": 43,
+      "center_assignments": 35
+    },
+    {
+      "L": 10410120,
+      "n": 1200,
+      "H": 1373,
+      "B": 1149,
+      "min_cost": 224,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10412640,
+      "n": 800,
+      "H": 899,
+      "B": 748,
+      "min_cost": 151,
+      "margin": 52,
+      "center_assignments": 35
+    },
+    {
+      "L": 10416240,
+      "n": 800,
+      "H": 936,
+      "B": 786,
+      "min_cost": 150,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10424700,
+      "n": 1200,
+      "H": 1386,
+      "B": 1134,
+      "min_cost": 252,
+      "margin": 66,
+      "center_assignments": 35
+    },
+    {
+      "L": 10427760,
+      "n": 800,
+      "H": 883,
+      "B": 734,
+      "min_cost": 149,
+      "margin": 66,
+      "center_assignments": 35
+    },
+    {
+      "L": 10430640,
+      "n": 800,
+      "H": 913,
+      "B": 755,
+      "min_cost": 158,
+      "margin": 45,
+      "center_assignments": 35
+    },
+    {
+      "L": 10434600,
+      "n": 800,
+      "H": 947,
+      "B": 795,
+      "min_cost": 152,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10436400,
+      "n": 800,
+      "H": 887,
+      "B": 741,
+      "min_cost": 146,
+      "margin": 59,
+      "center_assignments": 35
+    },
+    {
+      "L": 10436580,
+      "n": 800,
+      "H": 907,
+      "B": 749,
+      "min_cost": 158,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10437840,
+      "n": 800,
+      "H": 941,
+      "B": 790,
+      "min_cost": 151,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10438560,
+      "n": 800,
+      "H": 901,
+      "B": 741,
+      "min_cost": 160,
+      "margin": 59,
+      "center_assignments": 35
+    },
+    {
+      "L": 10442880,
+      "n": 1600,
+      "H": 1884,
+      "B": 1553,
+      "min_cost": 331,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10445760,
+      "n": 1200,
+      "H": 1390,
+      "B": 1159,
+      "min_cost": 231,
+      "margin": 41,
+      "center_assignments": 35
+    },
+    {
+      "L": 10447920,
+      "n": 800,
+      "H": 927,
+      "B": 775,
+      "min_cost": 152,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10452960,
+      "n": 1600,
+      "H": 1918,
+      "B": 1578,
+      "min_cost": 340,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10454400,
+      "n": 1600,
+      "H": 1945,
+      "B": 1585,
+      "min_cost": 360,
+      "margin": 15,
+      "center_assignments": 35
+    },
+    {
+      "L": 10458000,
+      "n": 1200,
+      "H": 1443,
+      "B": 1196,
+      "min_cost": 247,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10459680,
+      "n": 800,
+      "H": 909,
+      "B": 748,
+      "min_cost": 161,
+      "margin": 52,
+      "center_assignments": 35
+    },
+    {
+      "L": 10462320,
+      "n": 800,
+      "H": 876,
+      "B": 719,
+      "min_cost": 157,
+      "margin": 81,
+      "center_assignments": 35
+    },
+    {
+      "L": 10463040,
+      "n": 1200,
+      "H": 1410,
+      "B": 1166,
+      "min_cost": 244,
+      "margin": 34,
+      "center_assignments": 35
+    },
+    {
+      "L": 10464300,
+      "n": 800,
+      "H": 934,
+      "B": 776,
+      "min_cost": 158,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10464480,
+      "n": 800,
+      "H": 904,
+      "B": 753,
+      "min_cost": 151,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10465200,
+      "n": 1200,
+      "H": 1418,
+      "B": 1191,
+      "min_cost": 227,
+      "margin": 9,
+      "center_assignments": 35
+    },
+    {
+      "L": 10468080,
+      "n": 1200,
+      "H": 1376,
+      "B": 1142,
+      "min_cost": 234,
+      "margin": 58,
+      "center_assignments": 35
+    },
+    {
+      "L": 10470240,
+      "n": 800,
+      "H": 899,
+      "B": 739,
+      "min_cost": 160,
+      "margin": 61,
+      "center_assignments": 35
+    },
+    {
+      "L": 10473120,
+      "n": 800,
+      "H": 897,
+      "B": 746,
+      "min_cost": 151,
+      "margin": 54,
+      "center_assignments": 35
+    },
+    {
+      "L": 10486080,
+      "n": 800,
+      "H": 911,
+      "B": 751,
+      "min_cost": 160,
+      "margin": 49,
+      "center_assignments": 35
+    },
+    {
+      "L": 10488240,
+      "n": 800,
+      "H": 886,
+      "B": 737,
+      "min_cost": 149,
+      "margin": 63,
+      "center_assignments": 35
+    },
+    {
+      "L": 10493280,
+      "n": 800,
+      "H": 943,
+      "B": 790,
+      "min_cost": 153,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10494000,
+      "n": 1200,
+      "H": 1441,
+      "B": 1179,
+      "min_cost": 262,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10495800,
+      "n": 1200,
+      "H": 1389,
+      "B": 1166,
+      "min_cost": 223,
+      "margin": 34,
+      "center_assignments": 35
+    },
+    {
+      "L": 10496640,
+      "n": 800,
+      "H": 944,
+      "B": 781,
+      "min_cost": 163,
+      "margin": 19,
+      "center_assignments": 35
+    },
+    {
+      "L": 10498320,
+      "n": 800,
+      "H": 882,
+      "B": 733,
+      "min_cost": 149,
+      "margin": 67,
+      "center_assignments": 35
+    },
+    {
+      "L": 10503360,
+      "n": 800,
+      "H": 903,
+      "B": 752,
+      "min_cost": 151,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10505880,
+      "n": 800,
+      "H": 936,
+      "B": 775,
+      "min_cost": 161,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10508400,
+      "n": 1200,
+      "H": 1443,
+      "B": 1196,
+      "min_cost": 247,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10509840,
+      "n": 800,
+      "H": 884,
+      "B": 727,
+      "min_cost": 157,
+      "margin": 73,
+      "center_assignments": 35
+    },
+    {
+      "L": 10513440,
+      "n": 800,
+      "H": 945,
+      "B": 793,
+      "min_cost": 152,
+      "margin": 7,
+      "center_assignments": 35
+    },
+    {
+      "L": 10513800,
+      "n": 800,
+      "H": 917,
+      "B": 769,
+      "min_cost": 148,
+      "margin": 31,
+      "center_assignments": 35
+    },
+    {
+      "L": 10515960,
+      "n": 1200,
+      "H": 1382,
+      "B": 1146,
+      "min_cost": 236,
+      "margin": 54,
+      "center_assignments": 35
+    },
+    {
+      "L": 10517760,
+      "n": 800,
+      "H": 953,
+      "B": 789,
+      "min_cost": 164,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10518480,
+      "n": 800,
+      "H": 885,
+      "B": 736,
+      "min_cost": 149,
+      "margin": 64,
+      "center_assignments": 35
+    },
+    {
+      "L": 10519740,
+      "n": 1200,
+      "H": 1463,
+      "B": 1187,
+      "min_cost": 276,
+      "margin": 13,
+      "center_assignments": 35
+    },
+    {
+      "L": 10523520,
+      "n": 2000,
+      "H": 2413,
+      "B": 1991,
+      "min_cost": 422,
+      "margin": 9,
+      "center_assignments": 35
+    },
+    {
+      "L": 10525680,
+      "n": 800,
+      "H": 917,
+      "B": 759,
+      "min_cost": 158,
+      "margin": 41,
+      "center_assignments": 35
+    },
+    {
+      "L": 10526400,
+      "n": 800,
+      "H": 925,
+      "B": 779,
+      "min_cost": 146,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10528560,
+      "n": 800,
+      "H": 882,
+      "B": 733,
+      "min_cost": 149,
+      "margin": 67,
+      "center_assignments": 35
+    },
+    {
+      "L": 10530000,
+      "n": 1200,
+      "H": 1409,
+      "B": 1174,
+      "min_cost": 235,
+      "margin": 26,
+      "center_assignments": 35
+    },
+    {
+      "L": 10538640,
+      "n": 2000,
+      "H": 2440,
+      "B": 1959,
+      "min_cost": 481,
+      "margin": 41,
+      "center_assignments": 385
+    },
+    {
+      "L": 10543680,
+      "n": 800,
+      "H": 911,
+      "B": 760,
+      "min_cost": 151,
+      "margin": 40,
+      "center_assignments": 35
+    },
+    {
+      "L": 10546200,
+      "n": 1200,
+      "H": 1377,
+      "B": 1153,
+      "min_cost": 224,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10553760,
+      "n": 800,
+      "H": 939,
+      "B": 786,
+      "min_cost": 153,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10557360,
+      "n": 1200,
+      "H": 1425,
+      "B": 1162,
+      "min_cost": 263,
+      "margin": 38,
+      "center_assignments": 35
+    },
+    {
+      "L": 10558800,
+      "n": 800,
+      "H": 947,
+      "B": 794,
+      "min_cost": 153,
+      "margin": 6,
+      "center_assignments": 35
+    },
+    {
+      "L": 10561320,
+      "n": 1200,
+      "H": 1447,
+      "B": 1184,
+      "min_cost": 263,
+      "margin": 16,
+      "center_assignments": 35
+    },
+    {
+      "L": 10563840,
+      "n": 800,
+      "H": 948,
+      "B": 795,
+      "min_cost": 153,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10565100,
+      "n": 1200,
+      "H": 1407,
+      "B": 1163,
+      "min_cost": 244,
+      "margin": 37,
+      "center_assignments": 35
+    },
+    {
+      "L": 10565280,
+      "n": 1600,
+      "H": 1973,
+      "B": 1597,
+      "min_cost": 376,
+      "margin": 3,
+      "center_assignments": 35
+    },
+    {
+      "L": 10573200,
+      "n": 1200,
+      "H": 1448,
+      "B": 1183,
+      "min_cost": 265,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10573920,
+      "n": 800,
+      "H": 900,
+      "B": 749,
+      "min_cost": 151,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10576800,
+      "n": 800,
+      "H": 913,
+      "B": 764,
+      "min_cost": 149,
+      "margin": 36,
+      "center_assignments": 35
+    },
+    {
+      "L": 10578960,
+      "n": 800,
+      "H": 885,
+      "B": 736,
+      "min_cost": 149,
+      "margin": 64,
+      "center_assignments": 35
+    },
+    {
+      "L": 10581120,
+      "n": 800,
+      "H": 919,
+      "B": 758,
+      "min_cost": 161,
+      "margin": 42,
+      "center_assignments": 35
+    },
+    {
+      "L": 10581480,
+      "n": 2000,
+      "H": 2400,
+      "B": 1986,
+      "min_cost": 414,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10584000,
+      "n": 2000,
+      "H": 2447,
+      "B": 1969,
+      "min_cost": 478,
+      "margin": 31,
+      "center_assignments": 385
+    },
+    {
+      "L": 10594080,
+      "n": 800,
+      "H": 896,
+      "B": 745,
+      "min_cost": 151,
+      "margin": 55,
+      "center_assignments": 35
+    },
+    {
+      "L": 10596960,
+      "n": 800,
+      "H": 936,
+      "B": 775,
+      "min_cost": 161,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10599120,
+      "n": 800,
+      "H": 930,
+      "B": 779,
+      "min_cost": 151,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10602900,
+      "n": 2000,
+      "H": 2456,
+      "B": 1958,
+      "min_cost": 498,
+      "margin": 42,
+      "center_assignments": 385
+    },
+    {
+      "L": 10604160,
+      "n": 800,
+      "H": 923,
+      "B": 771,
+      "min_cost": 152,
+      "margin": 29,
+      "center_assignments": 35
+    },
+    {
+      "L": 10607520,
+      "n": 1200,
+      "H": 1410,
+      "B": 1154,
+      "min_cost": 256,
+      "margin": 46,
+      "center_assignments": 35
+    },
+    {
+      "L": 10609200,
+      "n": 800,
+      "H": 945,
+      "B": 792,
+      "min_cost": 153,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10612800,
+      "n": 1200,
+      "H": 1439,
+      "B": 1179,
+      "min_cost": 260,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10616760,
+      "n": 800,
+      "H": 938,
+      "B": 777,
+      "min_cost": 161,
+      "margin": 23,
+      "center_assignments": 35
+    },
+    {
+      "L": 10619280,
+      "n": 1200,
+      "H": 1400,
+      "B": 1157,
+      "min_cost": 243,
+      "margin": 43,
+      "center_assignments": 35
+    },
+    {
+      "L": 10620720,
+      "n": 800,
+      "H": 956,
+      "B": 797,
+      "min_cost": 159,
+      "margin": 3,
+      "center_assignments": 35
+    },
+    {
+      "L": 10624320,
+      "n": 2000,
+      "H": 2405,
+      "B": 1984,
+      "min_cost": 421,
+      "margin": 16,
+      "center_assignments": 35
+    },
+    {
+      "L": 10626000,
+      "n": 2000,
+      "H": 2440,
+      "B": 1972,
+      "min_cost": 468,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10628640,
+      "n": 800,
+      "H": 943,
+      "B": 781,
+      "min_cost": 162,
+      "margin": 19,
+      "center_assignments": 35
+    },
+    {
+      "L": 10629360,
+      "n": 2000,
+      "H": 2390,
+      "B": 1971,
+      "min_cost": 419,
+      "margin": 29,
+      "center_assignments": 35
+    },
+    {
+      "L": 10630620,
+      "n": 1200,
+      "H": 1452,
+      "B": 1186,
+      "min_cost": 266,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10634400,
+      "n": 1200,
+      "H": 1401,
+      "B": 1159,
+      "min_cost": 242,
+      "margin": 41,
+      "center_assignments": 35
+    },
+    {
+      "L": 10636560,
+      "n": 1200,
+      "H": 1423,
+      "B": 1168,
+      "min_cost": 255,
+      "margin": 32,
+      "center_assignments": 35
+    },
+    {
+      "L": 10639200,
+      "n": 800,
+      "H": 935,
+      "B": 778,
+      "min_cost": 157,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10639440,
+      "n": 800,
+      "H": 882,
+      "B": 733,
+      "min_cost": 149,
+      "margin": 67,
+      "center_assignments": 35
+    },
+    {
+      "L": 10647000,
+      "n": 1200,
+      "H": 1426,
+      "B": 1190,
+      "min_cost": 236,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10648800,
+      "n": 1200,
+      "H": 1405,
+      "B": 1174,
+      "min_cost": 231,
+      "margin": 26,
+      "center_assignments": 35
+    },
+    {
+      "L": 10649520,
+      "n": 800,
+      "H": 888,
+      "B": 739,
+      "min_cost": 149,
+      "margin": 61,
+      "center_assignments": 35
+    },
+    {
+      "L": 10652400,
+      "n": 800,
+      "H": 935,
+      "B": 774,
+      "min_cost": 161,
+      "margin": 26,
+      "center_assignments": 35
+    },
+    {
+      "L": 10654560,
+      "n": 800,
+      "H": 938,
+      "B": 787,
+      "min_cost": 151,
+      "margin": 13,
+      "center_assignments": 35
+    },
+    {
+      "L": 10659600,
+      "n": 1600,
+      "H": 1976,
+      "B": 1592,
+      "min_cost": 384,
+      "margin": 8,
+      "center_assignments": 385
+    },
+    {
+      "L": 10661040,
+      "n": 800,
+      "H": 933,
+      "B": 785,
+      "min_cost": 148,
+      "margin": 15,
+      "center_assignments": 35
+    },
+    {
+      "L": 10664640,
+      "n": 1200,
+      "H": 1445,
+      "B": 1189,
+      "min_cost": 256,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10666656,
+      "n": 800,
+      "H": 941,
+      "B": 795,
+      "min_cost": 146,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10667160,
+      "n": 1200,
+      "H": 1375,
+      "B": 1145,
+      "min_cost": 230,
+      "margin": 55,
+      "center_assignments": 35
+    },
+    {
+      "L": 10668240,
+      "n": 800,
+      "H": 915,
+      "B": 757,
+      "min_cost": 158,
+      "margin": 43,
+      "center_assignments": 35
+    },
+    {
+      "L": 10669680,
+      "n": 1200,
+      "H": 1390,
+      "B": 1149,
+      "min_cost": 241,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10670400,
+      "n": 1600,
+      "H": 1897,
+      "B": 1572,
+      "min_cost": 325,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10674720,
+      "n": 800,
+      "H": 942,
+      "B": 789,
+      "min_cost": 153,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10679760,
+      "n": 1600,
+      "H": 1930,
+      "B": 1585,
+      "min_cost": 345,
+      "margin": 15,
+      "center_assignments": 35
+    },
+    {
+      "L": 10681200,
+      "n": 800,
+      "H": 942,
+      "B": 789,
+      "min_cost": 153,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10681440,
+      "n": 1200,
+      "H": 1454,
+      "B": 1192,
+      "min_cost": 262,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10682100,
+      "n": 800,
+      "H": 917,
+      "B": 761,
+      "min_cost": 156,
+      "margin": 39,
+      "center_assignments": 35
+    },
+    {
+      "L": 10684800,
+      "n": 1600,
+      "H": 1922,
+      "B": 1583,
+      "min_cost": 339,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10689840,
+      "n": 1200,
+      "H": 1406,
+      "B": 1166,
+      "min_cost": 240,
+      "margin": 34,
+      "center_assignments": 35
+    },
+    {
+      "L": 10692000,
+      "n": 2000,
+      "H": 2425,
+      "B": 1977,
+      "min_cost": 448,
+      "margin": 23,
+      "center_assignments": 35
+    },
+    {
+      "L": 10694880,
+      "n": 800,
+      "H": 901,
+      "B": 750,
+      "min_cost": 151,
+      "margin": 50,
+      "center_assignments": 35
+    },
+    {
+      "L": 10697760,
+      "n": 1200,
+      "H": 1402,
+      "B": 1166,
+      "min_cost": 236,
+      "margin": 34,
+      "center_assignments": 35
+    },
+    {
+      "L": 10703880,
+      "n": 800,
+      "H": 939,
+      "B": 786,
+      "min_cost": 153,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10704960,
+      "n": 1600,
+      "H": 1899,
+      "B": 1568,
+      "min_cost": 331,
+      "margin": 32,
+      "center_assignments": 35
+    },
+    {
+      "L": 10707840,
+      "n": 1600,
+      "H": 1949,
+      "B": 1585,
+      "min_cost": 364,
+      "margin": 15,
+      "center_assignments": 35
+    },
+    {
+      "L": 10711008,
+      "n": 800,
+      "H": 942,
+      "B": 795,
+      "min_cost": 147,
+      "margin": 5,
+      "center_assignments": 35
+    },
+    {
+      "L": 10712520,
+      "n": 1200,
+      "H": 1371,
+      "B": 1136,
+      "min_cost": 235,
+      "margin": 64,
+      "center_assignments": 35
+    },
+    {
+      "L": 10715040,
+      "n": 800,
+      "H": 907,
+      "B": 756,
+      "min_cost": 151,
+      "margin": 44,
+      "center_assignments": 35
+    },
+    {
+      "L": 10715760,
+      "n": 1200,
+      "H": 1415,
+      "B": 1154,
+      "min_cost": 261,
+      "margin": 46,
+      "center_assignments": 35
+    },
+    {
+      "L": 10720080,
+      "n": 800,
+      "H": 922,
+      "B": 771,
+      "min_cost": 151,
+      "margin": 29,
+      "center_assignments": 35
+    },
+    {
+      "L": 10722600,
+      "n": 1200,
+      "H": 1403,
+      "B": 1163,
+      "min_cost": 240,
+      "margin": 37,
+      "center_assignments": 35
+    },
+    {
+      "L": 10725120,
+      "n": 1600,
+      "H": 1911,
+      "B": 1575,
+      "min_cost": 336,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10730160,
+      "n": 800,
+      "H": 881,
+      "B": 732,
+      "min_cost": 149,
+      "margin": 68,
+      "center_assignments": 35
+    },
+    {
+      "L": 10731600,
+      "n": 800,
+      "H": 941,
+      "B": 780,
+      "min_cost": 161,
+      "margin": 20,
+      "center_assignments": 35
+    },
+    {
+      "L": 10735200,
+      "n": 2000,
+      "H": 2396,
+      "B": 1973,
+      "min_cost": 423,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10736880,
+      "n": 800,
+      "H": 937,
+      "B": 777,
+      "min_cost": 160,
+      "margin": 23,
+      "center_assignments": 35
+    },
+    {
+      "L": 10739520,
+      "n": 800,
+      "H": 958,
+      "B": 796,
+      "min_cost": 162,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10740240,
+      "n": 800,
+      "H": 882,
+      "B": 733,
+      "min_cost": 149,
+      "margin": 67,
+      "center_assignments": 35
+    },
+    {
+      "L": 10744272,
+      "n": 1200,
+      "H": 1377,
+      "B": 1150,
+      "min_cost": 227,
+      "margin": 50,
+      "center_assignments": 35
+    },
+    {
+      "L": 10747440,
+      "n": 1200,
+      "H": 1448,
+      "B": 1178,
+      "min_cost": 270,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10750320,
+      "n": 1200,
+      "H": 1416,
+      "B": 1176,
+      "min_cost": 240,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10759320,
+      "n": 1200,
+      "H": 1407,
+      "B": 1153,
+      "min_cost": 254,
+      "margin": 47,
+      "center_assignments": 35
+    },
+    {
+      "L": 10760400,
+      "n": 1200,
+      "H": 1434,
+      "B": 1194,
+      "min_cost": 240,
+      "margin": 6,
+      "center_assignments": 35
+    },
+    {
+      "L": 10763280,
+      "n": 800,
+      "H": 957,
+      "B": 799,
+      "min_cost": 158,
+      "margin": 1,
+      "center_assignments": 35
+    },
+    {
+      "L": 10765440,
+      "n": 1200,
+      "H": 1418,
+      "B": 1172,
+      "min_cost": 246,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10767120,
+      "n": 1200,
+      "H": 1418,
+      "B": 1182,
+      "min_cost": 236,
+      "margin": 18,
+      "center_assignments": 35
+    },
+    {
+      "L": 10769220,
+      "n": 1200,
+      "H": 1406,
+      "B": 1150,
+      "min_cost": 256,
+      "margin": 50,
+      "center_assignments": 35
+    },
+    {
+      "L": 10770480,
+      "n": 800,
+      "H": 879,
+      "B": 730,
+      "min_cost": 149,
+      "margin": 70,
+      "center_assignments": 35
+    },
+    {
+      "L": 10771200,
+      "n": 1600,
+      "H": 1995,
+      "B": 1586,
+      "min_cost": 409,
+      "margin": 14,
+      "center_assignments": 385
+    },
+    {
+      "L": 10773000,
+      "n": 1200,
+      "H": 1417,
+      "B": 1189,
+      "min_cost": 228,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10773840,
+      "n": 800,
+      "H": 942,
+      "B": 779,
+      "min_cost": 163,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10775520,
+      "n": 800,
+      "H": 901,
+      "B": 750,
+      "min_cost": 151,
+      "margin": 50,
+      "center_assignments": 35
+    },
+    {
+      "L": 10778040,
+      "n": 1200,
+      "H": 1384,
+      "B": 1155,
+      "min_cost": 229,
+      "margin": 45,
+      "center_assignments": 35
+    },
+    {
+      "L": 10779120,
+      "n": 800,
+      "H": 883,
+      "B": 726,
+      "min_cost": 157,
+      "margin": 74,
+      "center_assignments": 35
+    },
+    {
+      "L": 10782720,
+      "n": 800,
+      "H": 936,
+      "B": 790,
+      "min_cost": 146,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10785600,
+      "n": 1200,
+      "H": 1432,
+      "B": 1189,
+      "min_cost": 243,
+      "margin": 11,
+      "center_assignments": 35
+    },
+    {
+      "L": 10787040,
+      "n": 800,
+      "H": 940,
+      "B": 779,
+      "min_cost": 161,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10790640,
+      "n": 800,
+      "H": 887,
+      "B": 738,
+      "min_cost": 149,
+      "margin": 62,
+      "center_assignments": 35
+    },
+    {
+      "L": 10792320,
+      "n": 800,
+      "H": 945,
+      "B": 783,
+      "min_cost": 162,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10794960,
+      "n": 1200,
+      "H": 1413,
+      "B": 1155,
+      "min_cost": 258,
+      "margin": 45,
+      "center_assignments": 35
+    },
+    {
+      "L": 10796940,
+      "n": 800,
+      "H": 951,
+      "B": 792,
+      "min_cost": 159,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10800720,
+      "n": 800,
+      "H": 882,
+      "B": 733,
+      "min_cost": 149,
+      "margin": 67,
+      "center_assignments": 35
+    },
+    {
+      "L": 10802880,
+      "n": 1200,
+      "H": 1413,
+      "B": 1156,
+      "min_cost": 257,
+      "margin": 44,
+      "center_assignments": 35
+    },
+    {
+      "L": 10815840,
+      "n": 1600,
+      "H": 1908,
+      "B": 1568,
+      "min_cost": 340,
+      "margin": 32,
+      "center_assignments": 35
+    },
+    {
+      "L": 10818720,
+      "n": 800,
+      "H": 901,
+      "B": 741,
+      "min_cost": 160,
+      "margin": 59,
+      "center_assignments": 35
+    },
+    {
+      "L": 10819200,
+      "n": 800,
+      "H": 930,
+      "B": 779,
+      "min_cost": 151,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10820160,
+      "n": 800,
+      "H": 935,
+      "B": 785,
+      "min_cost": 150,
+      "margin": 15,
+      "center_assignments": 35
+    },
+    {
+      "L": 10820880,
+      "n": 1200,
+      "H": 1387,
+      "B": 1149,
+      "min_cost": 238,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10825920,
+      "n": 1200,
+      "H": 1405,
+      "B": 1160,
+      "min_cost": 245,
+      "margin": 40,
+      "center_assignments": 35
+    },
+    {
+      "L": 10829280,
+      "n": 800,
+      "H": 907,
+      "B": 746,
+      "min_cost": 161,
+      "margin": 54,
+      "center_assignments": 35
+    },
+    {
+      "L": 10830960,
+      "n": 800,
+      "H": 919,
+      "B": 770,
+      "min_cost": 149,
+      "margin": 30,
+      "center_assignments": 35
+    },
+    {
+      "L": 10834560,
+      "n": 2000,
+      "H": 2410,
+      "B": 1967,
+      "min_cost": 443,
+      "margin": 33,
+      "center_assignments": 35
+    },
+    {
+      "L": 10836000,
+      "n": 2000,
+      "H": 2397,
+      "B": 1970,
+      "min_cost": 427,
+      "margin": 30,
+      "center_assignments": 35
+    },
+    {
+      "L": 10841040,
+      "n": 1200,
+      "H": 1399,
+      "B": 1158,
+      "min_cost": 241,
+      "margin": 42,
+      "center_assignments": 35
+    },
+    {
+      "L": 10842480,
+      "n": 800,
+      "H": 933,
+      "B": 774,
+      "min_cost": 159,
+      "margin": 26,
+      "center_assignments": 35
+    },
+    {
+      "L": 10846080,
+      "n": 800,
+      "H": 928,
+      "B": 776,
+      "min_cost": 152,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10848600,
+      "n": 800,
+      "H": 936,
+      "B": 794,
+      "min_cost": 142,
+      "margin": 6,
+      "center_assignments": 35
+    },
+    {
+      "L": 10850400,
+      "n": 1200,
+      "H": 1419,
+      "B": 1159,
+      "min_cost": 260,
+      "margin": 41,
+      "center_assignments": 35
+    },
+    {
+      "L": 10851120,
+      "n": 800,
+      "H": 891,
+      "B": 742,
+      "min_cost": 149,
+      "margin": 58,
+      "center_assignments": 35
+    },
+    {
+      "L": 10852800,
+      "n": 1200,
+      "H": 1405,
+      "B": 1176,
+      "min_cost": 229,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10856160,
+      "n": 800,
+      "H": 942,
+      "B": 788,
+      "min_cost": 154,
+      "margin": 12,
+      "center_assignments": 35
+    },
+    {
+      "L": 10857600,
+      "n": 1200,
+      "H": 1421,
+      "B": 1181,
+      "min_cost": 240,
+      "margin": 19,
+      "center_assignments": 35
+    },
+    {
+      "L": 10858320,
+      "n": 800,
+      "H": 908,
+      "B": 750,
+      "min_cost": 158,
+      "margin": 50,
+      "center_assignments": 35
+    },
+    {
+      "L": 10859940,
+      "n": 1200,
+      "H": 1402,
+      "B": 1167,
+      "min_cost": 235,
+      "margin": 33,
+      "center_assignments": 35
+    },
+    {
+      "L": 10861200,
+      "n": 800,
+      "H": 948,
+      "B": 794,
+      "min_cost": 154,
+      "margin": 6,
+      "center_assignments": 35
+    },
+    {
+      "L": 10862280,
+      "n": 800,
+      "H": 901,
+      "B": 745,
+      "min_cost": 156,
+      "margin": 55,
+      "center_assignments": 35
+    },
+    {
+      "L": 10866960,
+      "n": 1200,
+      "H": 1384,
+      "B": 1147,
+      "min_cost": 237,
+      "margin": 53,
+      "center_assignments": 35
+    },
+    {
+      "L": 10870200,
+      "n": 800,
+      "H": 922,
+      "B": 773,
+      "min_cost": 149,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10871280,
+      "n": 800,
+      "H": 926,
+      "B": 775,
+      "min_cost": 151,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10880100,
+      "n": 800,
+      "H": 926,
+      "B": 768,
+      "min_cost": 158,
+      "margin": 32,
+      "center_assignments": 35
+    },
+    {
+      "L": 10881360,
+      "n": 1200,
+      "H": 1434,
+      "B": 1192,
+      "min_cost": 242,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10882080,
+      "n": 800,
+      "H": 941,
+      "B": 780,
+      "min_cost": 161,
+      "margin": 20,
+      "center_assignments": 35
+    },
+    {
+      "L": 10890000,
+      "n": 1200,
+      "H": 1419,
+      "B": 1160,
+      "min_cost": 259,
+      "margin": 40,
+      "center_assignments": 35
+    },
+    {
+      "L": 10891440,
+      "n": 800,
+      "H": 887,
+      "B": 738,
+      "min_cost": 149,
+      "margin": 62,
+      "center_assignments": 35
+    },
+    {
+      "L": 10892700,
+      "n": 1200,
+      "H": 1415,
+      "B": 1183,
+      "min_cost": 232,
+      "margin": 17,
+      "center_assignments": 35
+    },
+    {
+      "L": 10893960,
+      "n": 1200,
+      "H": 1455,
+      "B": 1190,
+      "min_cost": 265,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10895040,
+      "n": 800,
+      "H": 902,
+      "B": 756,
+      "min_cost": 146,
+      "margin": 44,
+      "center_assignments": 35
+    },
+    {
+      "L": 10896480,
+      "n": 1600,
+      "H": 1939,
+      "B": 1590,
+      "min_cost": 349,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10897920,
+      "n": 1200,
+      "H": 1427,
+      "B": 1162,
+      "min_cost": 265,
+      "margin": 38,
+      "center_assignments": 35
+    },
+    {
+      "L": 10903200,
+      "n": 1200,
+      "H": 1437,
+      "B": 1175,
+      "min_cost": 262,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10904400,
+      "n": 800,
+      "H": 897,
+      "B": 751,
+      "min_cost": 146,
+      "margin": 49,
+      "center_assignments": 35
+    },
+    {
+      "L": 10905840,
+      "n": 2000,
+      "H": 2409,
+      "B": 1970,
+      "min_cost": 439,
+      "margin": 30,
+      "center_assignments": 35
+    },
+    {
+      "L": 10906560,
+      "n": 800,
+      "H": 915,
+      "B": 764,
+      "min_cost": 151,
+      "margin": 36,
+      "center_assignments": 35
+    },
+    {
+      "L": 10909080,
+      "n": 1600,
+      "H": 1902,
+      "B": 1579,
+      "min_cost": 323,
+      "margin": 21,
+      "center_assignments": 35
+    },
+    {
+      "L": 10911600,
+      "n": 800,
+      "H": 946,
+      "B": 793,
+      "min_cost": 153,
+      "margin": 7,
+      "center_assignments": 35
+    },
+    {
+      "L": 10913760,
+      "n": 1600,
+      "H": 1964,
+      "B": 1596,
+      "min_cost": 368,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10916640,
+      "n": 1600,
+      "H": 1908,
+      "B": 1567,
+      "min_cost": 341,
+      "margin": 33,
+      "center_assignments": 35
+    },
+    {
+      "L": 10924200,
+      "n": 1200,
+      "H": 1411,
+      "B": 1180,
+      "min_cost": 231,
+      "margin": 20,
+      "center_assignments": 35
+    },
+    {
+      "L": 10925460,
+      "n": 1200,
+      "H": 1396,
+      "B": 1144,
+      "min_cost": 252,
+      "margin": 56,
+      "center_assignments": 35
+    },
+    {
+      "L": 10926720,
+      "n": 800,
+      "H": 924,
+      "B": 772,
+      "min_cost": 152,
+      "margin": 28,
+      "center_assignments": 35
+    },
+    {
+      "L": 10931760,
+      "n": 1200,
+      "H": 1399,
+      "B": 1158,
+      "min_cost": 241,
+      "margin": 42,
+      "center_assignments": 35
+    },
+    {
+      "L": 10932768,
+      "n": 800,
+      "H": 935,
+      "B": 792,
+      "min_cost": 143,
+      "margin": 8,
+      "center_assignments": 35
+    },
+    {
+      "L": 10936800,
+      "n": 2000,
+      "H": 2390,
+      "B": 1976,
+      "min_cost": 414,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10939500,
+      "n": 1200,
+      "H": 1414,
+      "B": 1164,
+      "min_cost": 250,
+      "margin": 36,
+      "center_assignments": 35
+    },
+    {
+      "L": 10941840,
+      "n": 1600,
+      "H": 1908,
+      "B": 1565,
+      "min_cost": 343,
+      "margin": 35,
+      "center_assignments": 35
+    },
+    {
+      "L": 10945440,
+      "n": 800,
+      "H": 904,
+      "B": 743,
+      "min_cost": 161,
+      "margin": 57,
+      "center_assignments": 35
+    },
+    {
+      "L": 10946880,
+      "n": 1200,
+      "H": 1399,
+      "B": 1156,
+      "min_cost": 243,
+      "margin": 44,
+      "center_assignments": 35
+    },
+    {
+      "L": 10949400,
+      "n": 1600,
+      "H": 1932,
+      "B": 1573,
+      "min_cost": 359,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10951200,
+      "n": 1200,
+      "H": 1416,
+      "B": 1178,
+      "min_cost": 238,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10951920,
+      "n": 800,
+      "H": 954,
+      "B": 798,
+      "min_cost": 156,
+      "margin": 2,
+      "center_assignments": 35
+    },
+    {
+      "L": 10953360,
+      "n": 800,
+      "H": 916,
+      "B": 758,
+      "min_cost": 158,
+      "margin": 42,
+      "center_assignments": 35
+    },
+    {
+      "L": 10954440,
+      "n": 1200,
+      "H": 1412,
+      "B": 1176,
+      "min_cost": 236,
+      "margin": 24,
+      "center_assignments": 35
+    },
+    {
+      "L": 10954944,
+      "n": 1200,
+      "H": 1395,
+      "B": 1165,
+      "min_cost": 230,
+      "margin": 35,
+      "center_assignments": 35
+    },
+    {
+      "L": 10956960,
+      "n": 800,
+      "H": 903,
+      "B": 752,
+      "min_cost": 151,
+      "margin": 48,
+      "center_assignments": 35
+    },
+    {
+      "L": 10961280,
+      "n": 800,
+      "H": 935,
+      "B": 773,
+      "min_cost": 162,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10962000,
+      "n": 1600,
+      "H": 1988,
+      "B": 1594,
+      "min_cost": 394,
+      "margin": 6,
+      "center_assignments": 385
+    },
+    {
+      "L": 10965240,
+      "n": 1200,
+      "H": 1402,
+      "B": 1146,
+      "min_cost": 256,
+      "margin": 54,
+      "center_assignments": 35
+    },
+    {
+      "L": 10966032,
+      "n": 800,
+      "H": 910,
+      "B": 762,
+      "min_cost": 148,
+      "margin": 38,
+      "center_assignments": 35
+    },
+    {
+      "L": 10967040,
+      "n": 1600,
+      "H": 1931,
+      "B": 1590,
+      "min_cost": 341,
+      "margin": 10,
+      "center_assignments": 35
+    },
+    {
+      "L": 10969200,
+      "n": 800,
+      "H": 936,
+      "B": 775,
+      "min_cost": 161,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10972080,
+      "n": 800,
+      "H": 920,
+      "B": 771,
+      "min_cost": 149,
+      "margin": 29,
+      "center_assignments": 35
+    },
+    {
+      "L": 10974600,
+      "n": 1200,
+      "H": 1412,
+      "B": 1178,
+      "min_cost": 234,
+      "margin": 22,
+      "center_assignments": 35
+    },
+    {
+      "L": 10979280,
+      "n": 2000,
+      "H": 2399,
+      "B": 1973,
+      "min_cost": 426,
+      "margin": 27,
+      "center_assignments": 35
+    },
+    {
+      "L": 10982160,
+      "n": 800,
+      "H": 886,
+      "B": 737,
+      "min_cost": 149,
+      "margin": 63,
+      "center_assignments": 35
+    },
+    {
+      "L": 10985040,
+      "n": 800,
+      "H": 955,
+      "B": 796,
+      "min_cost": 159,
+      "margin": 4,
+      "center_assignments": 35
+    },
+    {
+      "L": 10987200,
+      "n": 1200,
+      "H": 1422,
+      "B": 1180,
+      "min_cost": 242,
+      "margin": 20,
+      "center_assignments": 35
+    },
+    {
+      "L": 10989000,
+      "n": 800,
+      "H": 925,
+      "B": 775,
+      "min_cost": 150,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10990980,
+      "n": 1200,
+      "H": 1446,
+      "B": 1180,
+      "min_cost": 266,
+      "margin": 20,
+      "center_assignments": 35
+    },
+    {
+      "L": 10992240,
+      "n": 800,
+      "H": 926,
+      "B": 775,
+      "min_cost": 151,
+      "margin": 25,
+      "center_assignments": 35
+    },
+    {
+      "L": 10992960,
+      "n": 800,
+      "H": 909,
+      "B": 749,
+      "min_cost": 160,
+      "margin": 51,
+      "center_assignments": 35
+    },
+    {
+      "L": 10995600,
+      "n": 2000,
+      "H": 2435,
+      "B": 1986,
+      "min_cost": 449,
+      "margin": 14,
+      "center_assignments": 35
+    },
+    {
+      "L": 10997280,
+      "n": 800,
+      "H": 901,
+      "B": 750,
+      "min_cost": 151,
+      "margin": 50,
+      "center_assignments": 35
+    },
+    {
+      "L": 10998000,
+      "n": 800,
+      "H": 937,
+      "B": 791,
+      "min_cost": 146,
+      "margin": 9,
+      "center_assignments": 35
+    }
+  ]
+}

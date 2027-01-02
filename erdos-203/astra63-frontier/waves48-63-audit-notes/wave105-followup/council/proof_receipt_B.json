@@ -1,0 +1,21 @@
+{
+  "cli_rejections": {
+    "NaN_K": "K_TYPE",
+    "claimed_positive_proof": "SCHEMA_KEYS",
+    "duplicate_centers": "CENTER_SUPPORT",
+    "false_order_valuation": "FACTOR_NOT_DIVISOR",
+    "fractional_bound": "BOUND_TYPE",
+    "negative_K": "K_TYPE",
+    "nested_duplicate": "DUPLICATE_JSON_KEY",
+    "oversize": "INPUT_LIMIT",
+    "unsupported_order": "ORDER_CAP",
+    "untrusted_prime_bound": "PRIME_LIMIT",
+    "wrong_order_count": "CENSUS_LENGTH",
+    "wrong_period": "FACTOR_NOT_DIVISOR",
+    "zero_grid": "GRID_DIMENSION"
+  },
+  "inconclusive": 49,
+  "max_gap": 3,
+  "random_oracle": 589,
+  "strict": 540
+}

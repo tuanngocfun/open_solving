@@ -1,0 +1,77 @@
+(3, 11, 10, 2) resultant bits 11 q>max roots []
+(3, 11, 9, 3) resultant bits 12 q>max roots []
+(3, 11, 8, 4) resultant bits 13 q>max roots []
+(3, 11, 7, 5) resultant bits 13 q>max roots []
+(3, 11, 6, 6) resultant bits 13 q>max roots []
+<site-packages>/sympy/polys/polytools.py:6282: SymPyDeprecationWarning:
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+(4, 11, 11, 2) resultant bits 32 q>max roots [(13, 7)]
+(4, 11, 10, 3) resultant bits 34 q>max roots []
+(4, 11, 9, 4) resultant bits 35 q>max roots []
+(4, 11, 8, 5) resultant bits 38 q>max roots [(19, 2)]
+(4, 11, 7, 6) resultant bits 37 q>max roots [(17, 9)]
+(5, 11, 12, 2) resultant bits 46 q>max roots []
+(5, 11, 11, 3) resultant bits 62 q>max roots [(13, 3)]
+(5, 11, 10, 4) resultant bits 71 q>max roots [(70489, 14302)]
+(5, 11, 9, 5) resultant bits 72 q>max roots [(109, 77)]
+(5, 11, 8, 6) resultant bits 75 q>max roots [(72551, 33247)]
+(5, 11, 7, 7) resultant bits 81 q>max roots []
+(6, 11, 13, 2) resultant bits 58 q>max roots []
+(6, 11, 12, 3) resultant bits 88 q>max roots [(23, 2)]
+(6, 11, 11, 4) resultant bits 106 q>max roots [(13, 9)]
+(6, 11, 10, 5) resultant bits 115 q>max roots [(76543, 43617)]
+(6, 11, 9, 6) resultant bits 122 q>max roots [(17, 9), (2269, 1164)]
+(6, 11, 8, 7) resultant bits 122 q>max roots [(19, 2), (109, 37)]
+(7, 11, 14, 2) resultant bits 53 q>max roots []
+(7, 11, 13, 3) resultant bits 107 q>max roots []
+(7, 11, 12, 4) resultant bits 138 q>max roots [(222007, 13897)]
+(7, 11, 11, 5) resultant bits 154 q>max roots [(13, 4), (263, 195)]
+(7, 11, 10, 6) resultant bits 156 q>max roots [(11217971449, 6321541116)]
+(7, 11, 9, 7) resultant bits 171 q>max roots [(197, 112), (52553, 30457)]
+(7, 11, 8, 8) resultant bits 175 q>max roots [(16843, 3254), (16843, 13639)]
+(8, 11, 15, 2) resultant bits 83 q>max roots [(17, 5)]
+(8, 11, 14, 3) resultant bits 124 q>max roots []
+(8, 11, 13, 4) resultant bits 152 q>max roots [(151, 51), (5927, 3098)]
+(8, 11, 12, 5) resultant bits 189 q>max roots [(23, 2), (479, 72)]
+(8, 11, 11, 6) resultant bits 200 q>max roots [(13, 10), (17, 9), (3943, 2030), (95219, 69177)]
+(8, 11, 10, 7) resultant bits 219 q>max roots [(53, 25), (244729477, 20005864)]
+(8, 11, 9, 8) resultant bits 220 q>max roots [(19, 10), (2213, 575), (252253, 163704)]
+(9, 11, 16, 2) resultant bits 98 q>max roots []
+(9, 11, 15, 3) resultant bits 134 q>max roots [(17, 12)]
+(9, 11, 14, 4) resultant bits 186 q>max roots [(1069, 928)]
+(9, 11, 13, 5) resultant bits 209 q>max roots [(193, 132)]
+(9, 11, 12, 6) resultant bits 243 q>max roots [(443, 388), (518153, 416923)]
+(9, 11, 11, 7) resultant bits 246 q>max roots [(13, 6), (53, 34), (59, 56), (953, 67)]
+(9, 11, 10, 8) resultant bits 260 q>max roots [(25120079551667, 9161356991838)]
+(9, 11, 9, 9) resultant bits 265 q>max roots []
+(10, 11, 17, 2) resultant bits 105 q>max roots [(19, 16)]
+(10, 11, 16, 3) resultant bits 154 q>max roots []
+(10, 11, 15, 4) resultant bits 206 q>max roots [(17, 4), (5273, 4492)]
+(10, 11, 14, 5) resultant bits 237 q>max roots [(30223, 23514)]
+(10, 11, 13, 6) resultant bits 268 q>max roots [(17, 9), (281967187, 248350937)]
+(10, 11, 12, 7) resultant bits 293 q>max roots [(23, 2), (1544407, 312701)]
+(10, 11, 11, 8) resultant bits 305 q>max roots [(13, 8), (19, 10), (37, 33), (239, 194), (2347, 1741), (3697, 346)]
+(10, 11, 10, 9) resultant bits 304 q>max roots [(3517, 3182), (20599, 19471), (26671999, 26117476)]
+(11, 11, 18, 2) resultant bits 119 q>max roots []
+(11, 11, 17, 3) resultant bits 137 q>max roots []
+(11, 11, 16, 4) resultant bits 230 q>max roots [(577, 411), (577, 504)]
+(11, 11, 15, 5) resultant bits 238 q>max roots [(157, 67), (157, 75)]
+(11, 11, 14, 6) resultant bits 301 q>max roots [(4957, 2981), (4957, 3645)]
+(11, 11, 13, 7) resultant bits 310 q>max roots [(263, 42), (263, 119)]
+(11, 11, 12, 8) resultant bits 355 q>max roots [(22410893, 12636947), (22410893, 17244319)]
+(11, 11, 11, 9) resultant bits 328 q>max roots []
+(11, 11, 10, 10) resultant bits 368 q>max roots [(7639, 97), (7639, 7324)]
+PASS FINITE SUPPORT 61 shapes 56 primes 140 proper incidences 75 proper rank-drop keys
+OLD 42 covered 42 missing [] additional 33
+ALL_EXTRA [((4, 11, 7, 6), 17, 9), ((4, 11, 8, 5), 19, 2), ((4, 11, 11, 2), 13, 7), ((5, 11, 9, 5), 109, 77), ((5, 11, 11, 3), 13, 3), ((6, 11, 8, 7), 19, 2), ((6, 11, 8, 7), 109, 37), ((6, 11, 9, 6), 17, 9), ((6, 11, 11, 4), 13, 9), ((6, 11, 12, 3), 23, 2), ((7, 11, 9, 7), 197, 112), ((7, 11, 11, 5), 13, 4), ((8, 11, 9, 8), 19, 10), ((8, 11, 11, 6), 13, 10), ((8, 11, 11, 6), 17, 9), ((8, 11, 12, 5), 23, 2), ((8, 11, 13, 4), 151, 51), ((8, 11, 15, 2), 17, 5), ((9, 11, 11, 7), 13, 6), ((9, 11, 11, 7), 59, 56), ((9, 11, 11, 7), 953, 67), ((9, 11, 15, 3), 17, 12), ((10, 11, 11, 8), 13, 8), ((10, 11, 11, 8), 19, 10), ((10, 11, 11, 8), 37, 33), ((10, 11, 12, 7), 23, 2), ((10, 11, 13, 6), 17, 9), ((10, 11, 15, 4), 17, 4), ((10, 11, 17, 2), 19, 16), ((11, 11, 10, 10), 7639, 97), ((11, 11, 10, 10), 7639, 7324), ((11, 11, 15, 5), 157, 67), ((11, 11, 15, 5), 157, 75)]

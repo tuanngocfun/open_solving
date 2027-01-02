@@ -1,0 +1,15 @@
+nongeneric (3, 11, 10, 2) 13 centering mod q 4 M2 gcd mod q 2
+nongeneric (5, 11, 10, 4) 13 centering mod q 7 M2 gcd mod q 2
+nongeneric (5, 11, 9, 5) 19 centering mod q 5 M2 gcd mod q 2
+nongeneric (6, 11, 9, 6) 13 centering mod q 4 M2 gcd mod q 12
+generic (7, 11, 14, 2) centering -286286 M2 minors gcd 3435432
+generic (8, 11, 13, 4) centering -50336 M2 minors gcd 163592
+generic (11, 11, 17, 3) centering -8343192 M2 minors gcd 0
+generic (11, 11, 15, 5) centering -490776 M2 minors gcd 0
+generic (11, 11, 13, 7) centering -88088 M2 minors gcd 0
+generic (11, 11, 11, 9) centering -38808 M2 minors gcd 0
+PASS all 61 shapes, 6 generic K0 roots, 4 generic M2 rank drops, 4 proper nongeneric roots no rank drops
+INFINITE FAMILY (11, 11, 17, 3) integer 121/121 covered, modular direct checks 39 proper primes <=200
+INFINITE FAMILY (11, 11, 15, 5) integer 121/121 covered, modular direct checks 40 proper primes <=200
+INFINITE FAMILY (11, 11, 13, 7) integer 121/121 covered, modular direct checks 40 proper primes <=200
+INFINITE FAMILY (11, 11, 11, 9) integer 121/121 covered, modular direct checks 41 proper primes <=200

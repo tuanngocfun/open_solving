@@ -1,0 +1,7 @@
+target_sha 5b0aa81ce0b1e36f4a964a427f271656425f379149255a60b815bb0d587ea2bb ref_sha 3413714d49bfa8d55967c305f835a6d6f9437b00c7b9c796b1f06acf2b1da610
+target_n 187 reference_n 187
+66 slice 0 10 sha256 55934b36fd007fb7e6e756fd7b4af648f0129e5d1e443a053db36f0535bd1ad0 ordered True fields 90 closures 10 rows 10
+68 slice 10 20 sha256 363af894ef14fdd795e4ccddd9fdf53d3ce8323a905a78b8089945f8e7d66b2c ordered True fields 90 closures 10 rows 10
+69 slice 20 60 sha256 424cacf5f03f196bf58ff13768c3461eb2d0c4eeb003f8e963c6e479aeb279e5 ordered True fields 360 closures 40 rows 40
+70 slice 60 187 sha256 b61b47f243229543f64f67edb1cba6eae6c14b012c5eebe5250ac2b583a9c9d6 ordered True fields 1143 closures 127 rows 127
+exact union True unique 187 artifact fields 1683 scope: artifact reconciliation, not direct GMP of every row

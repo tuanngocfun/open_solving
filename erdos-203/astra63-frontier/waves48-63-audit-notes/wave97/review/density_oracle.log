@@ -1,0 +1,40 @@
+period 55440 pool 55 density 21493/18480 margin 3013/18480
+{"commander_vars": 1851, "commander_clauses": 4356, "n": 30, "sum_hp": 130, "ceil_lb": 75, "vars": 1399, "pair_clauses": 18367, "seq_vars": 2743, "seq_clauses": 4007, "hybrid_vars": 2740, "hybrid_clauses": 4005}
+{"commander_vars": 4260, "commander_clauses": 10413, "n": 80, "sum_hp": 255, "ceil_lb": 130, "vars": 3210, "pair_clauses": 108098, "seq_vars": 6365, "seq_clauses": 9490, "hybrid_vars": 6362, "hybrid_clauses": 9488}
+{"commander_vars": 5088, "commander_clauses": 12466, "n": 100, "sum_hp": 292, "ceil_lb": 153, "vars": 3820, "pair_clauses": 157960, "seq_vars": 7585, "seq_clauses": 11340, "hybrid_vars": 7582, "hybrid_clauses": 11338}
+{"commander_vars": 5513, "commander_clauses": 13529, "n": 110, "sum_hp": 309, "ceil_lb": 164, "vars": 4138, "pair_clauses": 187585, "seq_vars": 8221, "seq_clauses": 12304, "hybrid_vars": 8218, "hybrid_clauses": 12302}
+{"commander_vars": 5715, "commander_clauses": 14051, "n": 115, "sum_hp": 317, "ceil_lb": 171, "vars": 4292, "pair_clauses": 202940, "seq_vars": 8529, "seq_clauses": 12771, "hybrid_vars": 8526, "hybrid_clauses": 12769}
+{"commander_vars": 5912, "commander_clauses": 14548, "n": 120, "sum_hp": 329, "ceil_lb": 172, "vars": 4439, "pair_clauses": 218354, "seq_vars": 8823, "seq_clauses": 13217, "hybrid_vars": 8820, "hybrid_clauses": 13215}
+{"commander_vars": 6097, "commander_clauses": 15031, "n": 125, "sum_hp": 336, "ceil_lb": 182, "vars": 4581, "pair_clauses": 233866, "seq_vars": 9107, "seq_clauses": 13648, "hybrid_vars": 9104, "hybrid_clauses": 13646}
+{"commander_vars": 6289, "commander_clauses": 15531, "n": 130, "sum_hp": 344, "ceil_lb": 188, "vars": 4729, "pair_clauses": 250602, "seq_vars": 9403, "seq_clauses": 14097, "hybrid_vars": 9400, "hybrid_clauses": 14095}
+{"commander_vars": 6683, "commander_clauses": 16504, "n": 140, "sum_hp": 357, "ceil_lb": 196, "vars": 5025, "pair_clauses": 285826, "seq_vars": 9995, "seq_clauses": 14995, "hybrid_vars": 9992, "hybrid_clauses": 14993}
+{"commander_vars": 7446, "commander_clauses": 18384, "n": 160, "sum_hp": 385, "ceil_lb": 219, "vars": 5588, "pair_clauses": 360499, "seq_vars": 11121, "seq_clauses": 16704, "hybrid_vars": 11118, "hybrid_clauses": 16702}
+{"commander_vars": 8800, "commander_clauses": 21844, "n": 200, "sum_hp": 463, "ceil_lb": 268, "vars": 6615, "pair_clauses": 522857, "seq_vars": 13175, "seq_clauses": 19825, "hybrid_vars": 13172, "hybrid_clauses": 19823}
+{"commander_vars": 11999, "commander_clauses": 29943, "n": 300, "sum_hp": 616, "ceil_lb": 379, "vars": 9011, "pair_clauses": 1036268, "seq_vars": 17967, "seq_clauses": 27113, "hybrid_vars": 17964, "hybrid_clauses": 27111}
+{"commander_vars": 13725, "commander_clauses": 34292, "n": 358, "sum_hp": 706, "ceil_lb": 445, "vars": 10295, "pair_clauses": 1391082, "seq_vars": 20535, "seq_clauses": 31023, "hybrid_vars": 20532, "hybrid_clauses": 31021}
+{"commander_vars": 14885, "commander_clauses": 37232, "n": 400, "sum_hp": 774, "ceil_lb": 498, "vars": 11165, "pair_clauses": 1667868, "seq_vars": 22275, "seq_clauses": 33675, "hybrid_vars": 22272, "hybrid_clauses": 33673}
+{"commander_vars": 16209, "commander_clauses": 40582, "n": 450, "sum_hp": 853, "ceil_lb": 554, "vars": 12155, "pair_clauses": 2016673, "seq_vars": 24255, "seq_clauses": 36695, "hybrid_vars": 24252, "hybrid_clauses": 36693}
+{"commander_vars": 17449, "commander_clauses": 43751, "n": 500, "sum_hp": 917, "ceil_lb": 609, "vars": 13089, "pair_clauses": 2384843, "seq_vars": 26123, "seq_clauses": 39547, "hybrid_vars": 26120, "hybrid_clauses": 39545}
+first_pair_clause_cap_crossing 115 199874 202940
+period 65520 pool 56 density 4519/4095 margin 424/4095
+{"commander_vars": 1888, "commander_clauses": 4438, "n": 30, "sum_hp": 130, "ceil_lb": 74, "vars": 1426, "pair_clauses": 18657, "seq_vars": 2796, "seq_clauses": 4084, "hybrid_vars": 2793, "hybrid_clauses": 4082}
+{"commander_vars": 4356, "commander_clauses": 10668, "n": 80, "sum_hp": 226, "ceil_lb": 125, "vars": 3287, "pair_clauses": 109418, "seq_vars": 6518, "seq_clauses": 9717, "hybrid_vars": 6515, "hybrid_clauses": 9715}
+{"commander_vars": 5249, "commander_clauses": 12858, "n": 100, "sum_hp": 266, "ceil_lb": 145, "vars": 3940, "pair_clauses": 161996, "seq_vars": 7824, "seq_clauses": 11696, "hybrid_vars": 7821, "hybrid_clauses": 11694}
+{"commander_vars": 5662, "commander_clauses": 13882, "n": 110, "sum_hp": 284, "ceil_lb": 157, "vars": 4246, "pair_clauses": 190754, "seq_vars": 8436, "seq_clauses": 12624, "hybrid_vars": 8433, "hybrid_clauses": 12622}
+{"commander_vars": 5841, "commander_clauses": 14359, "n": 115, "sum_hp": 295, "ceil_lb": 163, "vars": 4386, "pair_clauses": 204567, "seq_vars": 8716, "seq_clauses": 13049, "hybrid_vars": 8713, "hybrid_clauses": 13047}
+{"commander_vars": 6054, "commander_clauses": 14893, "n": 120, "sum_hp": 302, "ceil_lb": 165, "vars": 4543, "pair_clauses": 220715, "seq_vars": 9030, "seq_clauses": 13525, "hybrid_vars": 9027, "hybrid_clauses": 13523}
+{"commander_vars": 6251, "commander_clauses": 15400, "n": 125, "sum_hp": 315, "ceil_lb": 174, "vars": 4694, "pair_clauses": 236911, "seq_vars": 9332, "seq_clauses": 13983, "hybrid_vars": 9329, "hybrid_clauses": 13981}
+{"commander_vars": 6445, "commander_clauses": 15894, "n": 130, "sum_hp": 321, "ceil_lb": 180, "vars": 4842, "pair_clauses": 253503, "seq_vars": 9628, "seq_clauses": 14432, "hybrid_vars": 9625, "hybrid_clauses": 14430}
+{"commander_vars": 6812, "commander_clauses": 16810, "n": 140, "sum_hp": 335, "ceil_lb": 187, "vars": 5119, "pair_clauses": 286837, "seq_vars": 10182, "seq_clauses": 15273, "hybrid_vars": 10179, "hybrid_clauses": 15271}
+{"commander_vars": 7567, "commander_clauses": 18691, "n": 160, "sum_hp": 375, "ceil_lb": 212, "vars": 5681, "pair_clauses": 359851, "seq_vars": 11306, "seq_clauses": 16979, "hybrid_vars": 11303, "hybrid_clauses": 16977}
+{"commander_vars": 8926, "commander_clauses": 22161, "n": 200, "sum_hp": 435, "ceil_lb": 254, "vars": 6711, "pair_clauses": 520080, "seq_vars": 13366, "seq_clauses": 20109, "hybrid_vars": 13363, "hybrid_clauses": 20107}
+{"commander_vars": 12019, "commander_clauses": 29974, "n": 300, "sum_hp": 588, "ceil_lb": 360, "vars": 9023, "pair_clauses": 1013773, "seq_vars": 17990, "seq_clauses": 27145, "hybrid_vars": 17987, "hybrid_clauses": 27143}
+{"commander_vars": 13636, "commander_clauses": 34074, "n": 358, "sum_hp": 683, "ceil_lb": 423, "vars": 10232, "pair_clauses": 1349818, "seq_vars": 20408, "seq_clauses": 30830, "hybrid_vars": 20405, "hybrid_clauses": 30828}
+{"commander_vars": 14754, "commander_clauses": 36900, "n": 400, "sum_hp": 742, "ceil_lb": 473, "vars": 11068, "pair_clauses": 1613737, "seq_vars": 22080, "seq_clauses": 33380, "hybrid_vars": 22077, "hybrid_clauses": 33378}
+{"commander_vars": 15950, "commander_clauses": 39937, "n": 450, "sum_hp": 818, "ceil_lb": 525, "vars": 11965, "pair_clauses": 1933730, "seq_vars": 23874, "seq_clauses": 36121, "hybrid_vars": 23871, "hybrid_clauses": 36119}
+{"commander_vars": 17127, "commander_clauses": 42941, "n": 500, "sum_hp": 881, "ceil_lb": 580, "vars": 12850, "pair_clauses": 2277204, "seq_vars": 25644, "seq_clauses": 38826, "hybrid_vars": 25641, "hybrid_clauses": 38824}
+first_pair_clause_cap_crossing 114 198979 202057
+L36 {'caps': [3, 2, 1, 1, 1, 1], 'primes': [5, 7, 13, 19, 37, 73], 'max_covered': 8, 'reachable': 511}
+L36 all 9 single-point deletions feasible
+AMO projection exact 508
+commander projection exact 8190

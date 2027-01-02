@@ -1,0 +1,5 @@
+../../src/W105ReceiptAndTopK.lean:979:56: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a ≤ 1
+where
+ a := ↑((fun y => y) 2)

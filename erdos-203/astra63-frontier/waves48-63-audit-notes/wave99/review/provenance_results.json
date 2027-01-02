@@ -1,0 +1,60 @@
+{
+  "actual_input_names": [
+    "WAVE99_EXECUTION_PLAYBOOK.md",
+    "test_w99_master_regression.py",
+    "w99_cdcl_rup_solver.py",
+    "w99_compact_amo_binder.py",
+    "w99_decoupled_cegar_harness.py",
+    "w99_issue4_qr_circulant_theorem.py",
+    "w99_jtree_overlap_dp.py",
+    "w99_m1_arithmetic_freeze.py",
+    "w99_redteam_and_manifest.py",
+    "w99_rup_lrat_checker.cpp",
+    "w99_rup_lrat_checker.py"
+  ],
+  "actual_reference_bytes_present": {
+    "batch.tsv": false,
+    "direction.json": false,
+    "fold.tsv": false,
+    "join.json": false
+  },
+  "clean_empty_receipts": {
+    "ok": true,
+    "reason": ""
+  },
+  "empty_package": {
+    "ok": true,
+    "reason": ""
+  },
+  "float_role_count": {
+    "ok": true,
+    "reason": ""
+  },
+  "malformed_governance": {
+    "exception": "AttributeError"
+  },
+  "missing_receipt_digests": {
+    "ok": true,
+    "reason": ""
+  },
+  "nested_extra_field": {
+    "ok": true,
+    "reason": ""
+  },
+  "nested_file_not_inventory": {
+    "ok": true,
+    "reason": ""
+  },
+  "non_digest_receipt_label": {
+    "ok": true,
+    "reason": ""
+  },
+  "top_level_added_file": {
+    "ok": false,
+    "reason": "W99_ERR_MANIFEST_FILE_SET_MISMATCH"
+  },
+  "unverified_label": {
+    "ok": true,
+    "reason": ""
+  }
+}

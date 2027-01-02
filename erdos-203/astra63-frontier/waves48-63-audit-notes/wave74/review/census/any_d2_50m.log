@@ -1,0 +1,13 @@
+CENSUS 3001132
+D2 q=5 all=145123 g12=48510
+RES q=5 pool=A mode=W73_STRONGER init=145123 ng=145123 rounds=2 grp_c1=24270 grp_c2=4 grp_c3=0 surv=33691 d0=0 d1=0 d2=33691 ch0=0 ch1=0 ch2=2430154859
+D2 q=7 all=70249 g12=17536
+RES q=7 pool=A mode=W73_STRONGER init=70249 ng=70249 rounds=3 grp_c1=12551 grp_c2=4 grp_c3=0 surv=15878 d0=0 d1=0 d2=15878 ch0=0 ch1=0 ch2=1665384830
+D2 q=11 all=27016 g12=4407
+RES q=11 pool=A mode=W73_STRONGER init=27016 ng=27016 rounds=3 grp_c1=5448 grp_c2=1 grp_c3=0 surv=5960 d0=0 d1=0 d2=5960 ch0=0 ch1=0 ch2=1919461943
+D2 q=13 all=19141 g12=2682
+RES q=13 pool=A mode=W73_STRONGER init=19141 ng=19141 rounds=2 grp_c1=3946 grp_c2=4 grp_c3=0 surv=4164 d0=0 d1=0 d2=4164 ch0=0 ch1=0 ch2=1803531181
+D2 q=17 all=11034 g12=1263
+RES q=17 pool=A mode=W73_STRONGER init=11034 ng=11034 rounds=3 grp_c1=2421 grp_c2=1 grp_c3=0 surv=2259 d0=0 d1=0 d2=2259 ch0=0 ch1=0 ch2=1242827024
+D2 q=19 all=8747 g12=851
+RES q=19 pool=A mode=W73_STRONGER init=8747 ng=8747 rounds=3 grp_c1=1939 grp_c2=1 grp_c3=0 surv=1805 d0=0 d1=0 d2=1805 ch0=0 ch1=0 ch2=771706727

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "counts": {
+    "T01": 10,
+    "T02": 18,
+    "T03": 13,
+    "T04": 8,
+    "T05": 10,
+    "T06": 11,
+    "T07": 18,
+    "T08": 9,
+    "T09": 6
+  },
+  "sum": 103,
+  "pins": 577,
+  "archive_negatives": 17,
+  "mock_negatives": 134,
+  "schema_negatives": 24
+}

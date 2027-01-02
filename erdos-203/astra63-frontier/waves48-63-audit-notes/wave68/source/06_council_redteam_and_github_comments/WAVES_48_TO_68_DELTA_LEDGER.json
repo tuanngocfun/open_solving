@@ -1,0 +1,78 @@
+{
+  "wave": 68,
+  "date": "2026-12-28",
+  "repo": "https://github.com/tuanngocfun/open_solving",
+  "default_branch": "erdos-203-binomial-hybrids",
+  "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+  "pr2_branch": "review/waves48-63-audit-notes-20261227",
+  "pr2_head_audited": "d31125fd0f82a622b5d90e2cd060e57316f4d841",
+  "pr2_commits": 72,
+  "pr2_decision": "HOLD",
+  "issue_3_status": "OPEN",
+  "issue_4_status": "OPEN",
+  "erdos_203_status": "OPEN",
+  "track_a_theoretical_results": {
+    "half_slope_family_tested_primes": 24,
+    "half_slope_family_pairs_verified": 542,
+    "half_slope_family_incidences_verified": 512798,
+    "ord_q_half_equals_ord_q_2": "24/24",
+    "harmonic_orbit_size_3": "24/24",
+    "depth1_essential_cell_obstruction_origin_mult_2": "542/542",
+    "full_plane_min1_max4_q_le_47": "142/142",
+    "h3_beta11_ordered_matches": 4,
+    "h3_beta11_unordered_row47_matches_q_ge_13": 21,
+    "s4_symmetry_o1_13_outside_half_slope": true,
+    "h3_511_s4_equivalence_classes": 440,
+    "subgroup_stabilized_covers_out_of_552": 0,
+    "crt_product_failure_M323_uncovered": "2956/9680",
+    "mod323_genuine_collapse": "(314,11,11,312) -> proj17=(17,11,11,17), proj19=(19,11,11,19)",
+    "primality_155_distinct_moduli": {
+      "total_distinct_q": 155,
+      "lt_2_64_det_mr7_prime": 137,
+      "lt_2_64_nonmax": 107,
+      "lt_2_64_row_max": 30,
+      "ge_2_64_aprcl_prime": 18,
+      "ge_2_64_nonmax": 0,
+      "ge_2_64_row_max": 18,
+      "ecpp_p173_pin_sha256": "d91701512bcea764d73354a96bf83516817b93f6be6a50cfa0650c1736b7b65e"
+    }
+  },
+  "track_b_provenance_and_replay_results": {
+    "semantic_replay_w68_tests": "19/19 PASS",
+    "unified_5_track_replay_preflight": "476/476",
+    "unified_5_track_replay_exact_gmp": "10/476",
+    "restored_shards_preflight": {
+      "S17": "191/191",
+      "S18": "187/187",
+      "S19": "106/106"
+    },
+    "new_s17_finding": {
+      "file": "s17_in95_100_sb_w64.tsv",
+      "L": 10328400,
+      "exact_qR": "1/3442800",
+      "claimed_qR": "287/344280",
+      "diff": "+1/1200 (conservative unstripped e=1200 over-bound)"
+    },
+    "h3_cache_consumer_w68": {
+      "rows": 48,
+      "pairs": 511,
+      "live": 218,
+      "k0_zero": 61,
+      "k0_zero_hist_live": 47,
+      "negative_fixtures_rejected": "19/19"
+    },
+    "strict_cpp_producers": {
+      "compiled": "3/3 (0 warnings)",
+      "s18_unit_tests": "590/590 PASS",
+      "malformed_negative_tests": "46/46 PASS (rc=2, no output)"
+    },
+    "w64_provenance_and_s18_regen": {
+      "w64_total_members": 392,
+      "w64_restored_verified": "33/33",
+      "w64_external_remaining": 359,
+      "s18_cnt_e_scratch_regen": "EXACT BYTE-FOR-BYTE MATCH (877,656 lines, 8,690,536 B, sha256=e3c4728f680416e5a9ec5d8d2f86466c1454c7d14204075ea24778c4e789e893)",
+      "s18_new_batch_10_20": "10/10 rows, 90/90 non-timing fields EXACT MATCH",
+      "s18_cumulative_regenerated": "30/875 (845 remaining; ~9-12 min on 2 threads once s18_sb_remaining_w62.txt is vendored)"
+    }
+  }
+}

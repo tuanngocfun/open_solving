@@ -1,0 +1,362 @@
+{
+  "manifest": {
+    "artifacts": [
+      {
+        "actual_sha256": "8b1fa4fe4b955c6c9ccecdd2fa0b5ba9706448f5b4c3faf96a3d3a19dd0b5975",
+        "expected_sha256": "8b1fa4fe4b955c6c9ccecdd2fa0b5ba9706448f5b4c3faf96a3d3a19dd0b5975",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "W103FanBoundConcrete.lean",
+        "size_bytes": 19277,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "ea5724cb5bcd8a86d9df00789f3472ec8aa1943ad9ee8d2672c953e546389c1c",
+        "expected_sha256": "ea5724cb5bcd8a86d9df00789f3472ec8aa1943ad9ee8d2672c953e546389c1c",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "WAVE103_EXECUTION_PLAYBOOK.md",
+        "size_bytes": 6036,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "65a0cd78e46450ec98af8ffcfd398ed53eaad5b55d0e126ad988c375db737b37",
+        "expected_sha256": "65a0cd78e46450ec98af8ffcfd398ed53eaad5b55d0e126ad988c375db737b37",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_exact_gcd_verifier.cpp",
+        "size_bytes": 9084,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "26cd66e0e2a89f0b3d02c65784bba59ed444fa2685b4b0a99a77e998b0fff805",
+        "expected_sha256": "26cd66e0e2a89f0b3d02c65784bba59ed444fa2685b4b0a99a77e998b0fff805",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_fast_fan_engine.cpp",
+        "size_bytes": 22564,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "858e003952170e46e36776c2f8e2afe71d3cb714b79354660c26d269ba0056cd",
+        "expected_sha256": "858e003952170e46e36776c2f8e2afe71d3cb714b79354660c26d269ba0056cd",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_finite_diff_tail_bound.py",
+        "size_bytes": 18956,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "be675fa0dde610075be5ad4d9bbd8e36a7796cf531fb70cc68384b455f782fe2",
+        "expected_sha256": "be675fa0dde610075be5ad4d9bbd8e36a7796cf531fb70cc68384b455f782fe2",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_finite_diff_tail_report.json",
+        "size_bytes": 60430,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "cfd5ab469d36300bfee67e282a363a9c9f3375a23bcae63dbec9e5bace29a0e4",
+        "expected_sha256": "cfd5ab469d36300bfee67e282a363a9c9f3375a23bcae63dbec9e5bace29a0e4",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_gate_v3_positive_fixture.json",
+        "size_bytes": 28779,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "2aaf6fdc9cd2812e4549f0a168ac4a2a4876ce33f5c18b0824a3bf322c64edf7",
+        "expected_sha256": "2aaf6fdc9cd2812e4549f0a168ac4a2a4876ce33f5c18b0824a3bf322c64edf7",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_gate_v3_report.json",
+        "size_bytes": 7771,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "b52a4bd207704b9500508a4dd0bd9196a8067dabfc82034561509600d990ef76",
+        "expected_sha256": "b52a4bd207704b9500508a4dd0bd9196a8067dabfc82034561509600d990ef76",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_ge1200_pool_analysis.json",
+        "size_bytes": 48667,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "81d4bdbf68be089bf2e4368885329f085bd80bd2af51b7e8148cf54ec9c3d75d",
+        "expected_sha256": "81d4bdbf68be089bf2e4368885329f085bd80bd2af51b7e8148cf54ec9c3d75d",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_ge1200_sieve_fan.cpp",
+        "size_bytes": 25982,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "55de163c2d80d884f7c7b827bf0474656eea8c6a142a4856b1a8acde99a16899",
+        "expected_sha256": "55de163c2d80d884f7c7b827bf0474656eea8c6a142a4856b1a8acde99a16899",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_h3_actual_prime_transfer.py",
+        "size_bytes": 19106,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "027d4f05894c93a5fd8a1932ed5353b21aa778a834c8b53ac14ee79644c52617",
+        "expected_sha256": "027d4f05894c93a5fd8a1932ed5353b21aa778a834c8b53ac14ee79644c52617",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_h3_actual_prime_transfer_report.json",
+        "size_bytes": 28429,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "715ca453cb5cd25ffdd8112931835e285fe3918f470a078cf2ae5fd1bebcbcd6",
+        "expected_sha256": "715ca453cb5cd25ffdd8112931835e285fe3918f470a078cf2ae5fd1bebcbcd6",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_h3_all48_ledger.json",
+        "size_bytes": 106061,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "7281b961e9484f8cb659cce06a5818136e4e2375c764472d6580d30d18838512",
+        "expected_sha256": "7281b961e9484f8cb659cce06a5818136e4e2375c764472d6580d30d18838512",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_h3_all48_repaired_engine.py",
+        "size_bytes": 58366,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "b732364cb8799a980f5d9ec9565dac62c7585617de042f97aca4da074aba009c",
+        "expected_sha256": "b732364cb8799a980f5d9ec9565dac62c7585617de042f97aca4da074aba009c",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_h3_allk_singular_closure.py",
+        "size_bytes": 31024,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "b6d7ef9c3d8fa4c2bfa613069bc68366a873bfe3376b66ace54771f07366845f",
+        "expected_sha256": "b6d7ef9c3d8fa4c2bfa613069bc68366a873bfe3376b66ace54771f07366845f",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_h3_allk_singular_report.json",
+        "size_bytes": 44691,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "9734a767e3d75f889f8d43cb3542a26469c9b856e3faa0e8fc632d6792fe681f",
+        "expected_sha256": "9734a767e3d75f889f8d43cb3542a26469c9b856e3faa0e8fc632d6792fe681f",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_hardened_verifier_v3.py",
+        "size_bytes": 29855,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "9832b6470e29c2a52468c789fb9d144073c75d5ce5da3e9b7f31b44aba1da148",
+        "expected_sha256": "9832b6470e29c2a52468c789fb9d144073c75d5ce5da3e9b7f31b44aba1da148",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_hybrid_coupled_gmp.cpp",
+        "size_bytes": 6631,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "9263a5a4f383aa1cf7b5842ef2c086baa97df2cb0cf8be8ed0c01979b04fa3fd",
+        "expected_sha256": "9263a5a4f383aa1cf7b5842ef2c086baa97df2cb0cf8be8ed0c01979b04fa3fd",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_hybrid_coupled_report.json",
+        "size_bytes": 44504,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "31b7ffa9f24c492b16824190aeb354631995975909b7418e30f215df7413c0a7",
+        "expected_sha256": "31b7ffa9f24c492b16824190aeb354631995975909b7418e30f215df7413c0a7",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_hybrid_coupled_runner.py",
+        "size_bytes": 19333,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "fb16a437dece20cc32881e3d30647d1efc97a535199a95d23cdd902916bab234",
+        "expected_sha256": "fb16a437dece20cc32881e3d30647d1efc97a535199a95d23cdd902916bab234",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_lean4_concrete_report.json",
+        "size_bytes": 5817,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "59498f6213fa6c04c5d61849a8abefa64f4e3bf9000ba3cecc61ff7481460682",
+        "expected_sha256": "59498f6213fa6c04c5d61849a8abefa64f4e3bf9000ba3cecc61ff7481460682",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_master_regression.py",
+        "size_bytes": 8670,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "36168c1de60e8cf4dca009b5946b8476c981606102f72711165e7740a4507d5b",
+        "expected_sha256": "36168c1de60e8cf4dca009b5946b8476c981606102f72711165e7740a4507d5b",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_provenance_manifest_v7.py",
+        "size_bytes": 20023,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "225aa4d3c8b0b9b415d99c552b6f89ae5fe24bc455eeefb03b0f7ad1ce92cd71",
+        "expected_sha256": "225aa4d3c8b0b9b415d99c552b6f89ae5fe24bc455eeefb03b0f7ad1ce92cd71",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_redteam_gate_v3.py",
+        "size_bytes": 28074,
+        "status": "OK"
+      },
+      {
+        "actual_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+        "expected_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+        "in_manifest": true,
+        "present": true,
+        "relpath": "w103_ultra_hp19_pool_5m.tsv",
+        "size_bytes": 56082,
+        "status": "OK"
+      }
+    ],
+    "governance_state": {
+      "Batch_1B": "NOT_EXECUTED",
+      "Erdos_203": "OPEN",
+      "Issue_3": "OPEN",
+      "Issue_4": "OPEN",
+      "PR_2": "DRAFT/HOLD",
+      "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+      "historical_748": "UNKNOWN_UNSUBTRACTED",
+      "ratified_beyond_ge100_separate_register": 32,
+      "ratified_ge100": 557
+    },
+    "hardcoded_abs_paths": false,
+    "issue_3_boundary_ledger": {
+      "batch_1b_ids_excluded_by_alt_proof": 12,
+      "batch_1b_protocol": "NOT_EXECUTED",
+      "beyond_ge100_separate_register": 32,
+      "boundary_note": "Existing raw historical 748 remain UNKNOWN/UNSUBTRACTED. Original Batch 1B protocol is NOT_EXECUTED. No closure of Issue #3 or Issue #4.",
+      "closure_authorized": false,
+      "erdos_203_status": "OPEN",
+      "ge100_ratified_cohort": 557,
+      "historical_748_count": 748,
+      "historical_748_status": "UNKNOWN_UNSUBTRACTED",
+      "issue_3_status": "OPEN",
+      "issue_4_status": "OPEN",
+      "pr_2_status": "DRAFT/HOLD"
+    },
+    "lineage_chain": [
+      {
+        "checkpoint": "BASE",
+        "commit_ref": "b4437020f3761252f5f7538008176fa3496f2009",
+        "status": "DEFAULT_BRANCH_HEAD_UNCHANGED"
+      },
+      {
+        "checkpoint": "W96",
+        "commit_ref": "W96",
+        "status": "INHERITED_CHECKPOINT"
+      },
+      {
+        "checkpoint": "W97",
+        "commit_ref": "W97",
+        "status": "INHERITED_CHECKPOINT"
+      },
+      {
+        "checkpoint": "W98",
+        "commit_ref": "W98",
+        "status": "INHERITED_CHECKPOINT"
+      },
+      {
+        "checkpoint": "W99",
+        "commit_ref": "W99",
+        "status": "INHERITED_CHECKPOINT"
+      },
+      {
+        "checkpoint": "W100",
+        "commit_ref": "4f705c30287525af7f9e0d200df6646a1fb057f1",
+        "status": "PRIOR_REVIEW_HEAD_VERIFIED"
+      },
+      {
+        "checkpoint": "W101",
+        "commit_ref": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+        "status": "GE100=557/557 RELEASED"
+      },
+      {
+        "checkpoint": "W102",
+        "commit_ref": "a40eaa48269bd25670b9a9439299322da7969bfb",
+        "status": "BEYOND_GE100=32/32_SEPARATE_REGISTER_RELEASED"
+      }
+    ],
+    "lineage_checkpoint_count": 8,
+    "manifest_version": "v7",
+    "package_authentication": {
+      "authenticated_match_count": 25,
+      "disk_file_count_excluding_manifest": 25,
+      "extra_untracked_files": [],
+      "hash_mismatches": [],
+      "manifest_entry_count": 25,
+      "manifest_file_count_declared": 25,
+      "manifest_filename": "MANIFEST_SHA256.json",
+      "manifest_present": true,
+      "manifest_sha256": "5d9a2254dba5668d3c8838cb7cf587d8bff9d09c4327828a30ee3790aef526cd",
+      "missing_files": [],
+      "non_portable_paths": []
+    },
+    "portable_paths_only": true,
+    "schema_id": "erdos203.provenance_manifest.v7",
+    "wave101_codex_pins": {
+      "batch_1b_ids_excluded_by_alt_proof": 12,
+      "cpp_center_assignments": 16695,
+      "exact_valuations": 34258,
+      "general_gate_verdict": "HOLD",
+      "historical_unknown_unsubtracted": 748,
+      "inherited_certificates": 160,
+      "input_zip_bytes": 125039,
+      "input_zip_sha256": "f1ad9d32927c467ff22e984743fdccf578099067f7826f8283a33bc370080b4d",
+      "lucas_nodes": 8429,
+      "lucas_primes": 8426,
+      "manifest_pins_pass": "10/10",
+      "max_strict_margin": 81,
+      "min_strict_margin": 1,
+      "new_certificates": 397,
+      "prior_review_head": "4f705c30287525af7f9e0d200df6646a1fb057f1",
+      "sieve_trial_divisions": 1283894,
+      "union_certificates": 557,
+      "zip_files_crc_pass": 11
+    },
+    "wave102_codex_release_pins": {
+      "beyond_ge100_released_count": 32,
+      "beyond_ge100_total_count": 32,
+      "drive_zip_id": "1rosmZ2KS9IRI7yPLOBX3oj_qPXEGQP99",
+      "factor_register_count": 16,
+      "ge100_cohort_unchanged": 557,
+      "gemini_input_zip_id": "1V4ImrsHE4pmAHVoTwOwfzzqw7dlz_WAE",
+      "input_zip_bytes": 86489,
+      "input_zip_sha256": "fb1a03976fdbd570292b59fbb959dbf3f0e525d102fdbbc98c3414bf6b9cb0fd",
+      "manifest_entries_pass": "14/14",
+      "prior_reviewed_head": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+      "review_commit_head": "a40eaa48269bd25670b9a9439299322da7969bfb",
+      "verdict_scope": "RELEASE_FINITE_CERTIFICATES_HOLD_PR_WIDE",
+      "zip_checks_pass": "15/15"
+    }
+  },
+  "validation": {
+    "authenticated_match_count": 25,
+    "disk_file_count_excluding_manifest": 25,
+    "error_count": 0,
+    "errors": [],
+    "governance_state_verified": true,
+    "lineage_checkpoint_count": 8,
+    "manifest_entry_count": 25,
+    "portable_paths_only": true,
+    "valid": true
+  }
+}

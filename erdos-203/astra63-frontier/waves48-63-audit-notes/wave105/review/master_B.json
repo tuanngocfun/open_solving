@@ -1,0 +1,282 @@
+{
+  "schema_version": "w105_master_regression_v1",
+  "wave105_status": "CANDIDATE_WAVE105_PENDING_CODEX_AUDIT",
+  "python_flags": {
+    "dont_write_bytecode": true,
+    "optimize": 0
+  },
+  "passed": 29,
+  "total": 29,
+  "all_passed": true,
+  "total_elapsed_sec": 576.345,
+  "governance": {
+    "Erdos_203": "OPEN",
+    "PR_2": "DRAFT/HOLD",
+    "Issue_3": "OPEN",
+    "Issue_4": "OPEN",
+    "ratified_ge100": 557,
+    "ratified_beyond_ge100": 32
+  },
+  "steps": [
+    {
+      "name": "compile_w103_gcd",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 3.298,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "compile_w103_fan",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 8.988,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_dual_32_w102",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 197.769,
+      "stdout_tail": "{\n  \"status\": \"PASS\",\n  \"mode\": \"dual\",\n  \"cert_sha256\": \"4f8dbf657b98bb40a7f39f444e224fc0f58fdc7fda0b9435b294c4b4bd326ea4\",\n  \"rows_verified\": 32,\n  \"total_primes\": 4962,\n  \"total_valuations\": 5102,\n  \"native_parity_checked\": true,\n  \"gcd_exit\": 0,\n  \"fan_exit\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_cs_1x1_all_valid.json",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.156,
+      "stdout_tail": " \"states_checked\": 5,\n  \"max_score\": 2,\n  \"attaining_center\": [\n    0\n  ],\n  \"opposite_convention\": \"NONEMPTY_CORE_ONLY\",\n  \"opposite_convention_max\": 1,\n  \"opposite_convention_attaining_center\": [\n    1\n  ],\n  \"ranked_prefix\": null,\n  \"scope\": \"EXHAUSTIVE_OVER_EXPLICIT_FINITE_LIST_UNDER_DECLARED_CONVENTION\",\n  \"receipt_sha256\": \"e7ecffa16c79522a76d04e104b17f83a0043ea9bedf5d78c7bb16ad38bbc7e71\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_cs_1x1_nonempty_valid.json",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.118,
+      "stdout_tail": "hecked\": 1,\n  \"max_score\": 1,\n  \"attaining_center\": [\n    1\n  ],\n  \"opposite_convention\": \"ALL_RESIDUES_INCLUDING_EMPTY\",\n  \"opposite_convention_max\": 2,\n  \"opposite_convention_attaining_center\": [\n    0\n  ],\n  \"ranked_prefix\": null,\n  \"scope\": \"EXHAUSTIVE_OVER_EXPLICIT_FINITE_LIST_UNDER_DECLARED_CONVENTION\",\n  \"receipt_sha256\": \"e0472c1be124acc94bb550985146f4899b93b8e45255f92c823f41b329c7bfaa\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_cs_1x1_convention_mismatch.json",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.1,
+      "stdout_tail": ",\n  \"mode\": \"receipt\",\n  \"error_code\": \"W105_RECEIPT_ERR_CENTER_CONVENTION_MISMATCH\",\n  \"error\": \"claimed_max_B=2 matches ALL_RESIDUES_INCLUDING_EMPTY but receipt declares NONEMPTY_CORE_ONLY (exact=1)\",\n  \"detail\": {\n    \"declared_convention\": \"NONEMPTY_CORE_ONLY\",\n    \"declared_max\": 1,\n    \"opposite_convention\": \"ALL_RESIDUES_INCLUDING_EMPTY\",\n    \"opposite_max\": 2,\n    \"claimed_max_B\": 2\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_codex_b7_exhaustive_valid.json",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.126,
+      "stdout_tail": "ite_convention_max\": 7,\n  \"opposite_convention_attaining_center\": [\n    1,\n    2\n  ],\n  \"ranked_prefix\": {\n    \"prefix_primes\": [\n      13\n    ],\n    \"prefix_max_score\": 7,\n    \"prefix_attaining_center\": [\n      3,\n      2\n    ]\n  },\n  \"scope\": \"EXHAUSTIVE_OVER_EXPLICIT_FINITE_LIST_UNDER_DECLARED_CONVENTION\",\n  \"receipt_sha256\": \"c36e5ff637d7a2ca6853b89571bc0989c55308ca8505cceb2869b8900285a97b\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_codex_b7_witness_q17_valid.json",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.104,
+      "stdout_tail": "al_ranked_prefix\": {\n    \"prefix_primes\": [\n      13\n    ],\n    \"prefix_score_at_center\": 6,\n    \"prefix_ext_sum_at_center\": 1,\n    \"alt_exceeds_prefix_locally\": true\n  },\n  \"note\": \"Single-center score W is a lower-bound observation only; it never certifies or contradicts a global upper bound unless W > B.\",\n  \"receipt_sha256\": \"47823444b09f103531ffe751853f280dd9d075da8d47aeab9b91a5628ac4a52e\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_false_witness_cert.json",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.087,
+      "stdout_tail": "{\n  \"status\": \"FAIL\",\n  \"mode\": \"receipt\",\n  \"error_code\": \"W105_RECEIPT_ERR_WITNESS_CANNOT_CERTIFY_BOUND\",\n  \"error\": \"WITNESS_OBSERVATION can never certify a global upper bound\",\n  \"detail\": {}\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_refutation_not_strict.json",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.085,
+      "stdout_tail": "{\n  \"status\": \"FAIL\",\n  \"mode\": \"receipt\",\n  \"error_code\": \"W105_RECEIPT_ERR_REFUTATION_NOT_STRICT\",\n  \"error\": \"Refutation requires strict W > claimed_B, got W=7 <= B=7\",\n  \"detail\": {\n    \"recomputed_W\": 7,\n    \"claimed_B\": 7\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_refutation_strict_valid.json",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.092,
+      "stdout_tail": "in\": 1,\n  \"observation\": {\n    \"center_residues\": [\n      1,\n      2\n    ],\n    \"grid_size\": 8,\n    \"core_covered\": 4,\n    \"residual_size\": 4,\n    \"base_leaf_sum\": 1,\n    \"ext_selected_sum\": 2,\n    \"ext_topk_sum\": 2,\n    \"ext_topk_primes\": [\n      17\n    ],\n    \"total_score\": 7,\n    \"total_topk_score\": 7\n  },\n  \"receipt_sha256\": \"b18b60267d5e36b369fa02ce5f3c78db037121fe40a8406e994a160160220b4b\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_missing_manifest_sha256.json",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.09,
+      "stdout_tail": "{\n  \"status\": \"FAIL\",\n  \"mode\": \"receipt\",\n  \"error_code\": \"W105_RECEIPT_ERR_MISSING_MANIFEST_SHA256\",\n  \"error\": \"EXHAUSTIVE_CONDITIONAL_BOUND requires valid 64-hex lowercase manifest_sha256\",\n  \"detail\": {}\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_missing_support.json",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.079,
+      "stdout_tail": "{\n  \"status\": \"FAIL\",\n  \"mode\": \"receipt\",\n  \"error_code\": \"W105_RECEIPT_ERR_MISSING_SUPPORT\",\n  \"error\": \"base_support_complete must be true\",\n  \"detail\": {}\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_missing_center_convention.json",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.086,
+      "stdout_tail": "{\n  \"status\": \"FAIL\",\n  \"mode\": \"receipt\",\n  \"error_code\": \"W105_RECEIPT_ERR_MISSING_CENTER_CONVENTION\",\n  \"error\": \"center_convention must be one of ['NONEMPTY_CORE_ONLY', 'ALL_RESIDUES_INCLUDING_EMPTY'], got None\",\n  \"detail\": {}\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track1_receipt_invalid_k_premise.json",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.157,
+      "stdout_tail": "{\n  \"status\": \"FAIL\",\n  \"mode\": \"receipt\",\n  \"error_code\": \"W105_RECEIPT_ERR_INVALID_K_PREMISE\",\n  \"error\": \"INDEPENDENTLY_PROVED k_premise requires valid independent_k_proof_sha256\",\n  \"detail\": {}\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track2_cutoff_free_receipt",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 4.359,
+      "stdout_tail": "PASS: EXHAUSTIVE_CONDITIONAL_BOUND (CONDITIONAL_ON_K) | heavy=5170 triples=962 witnesses=16/16 | drop_delta=+3 (B75: 1997->2000)\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track3_h3_reciprocal_bridge",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 1.824,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track4_h3_r1_survivor",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 206.241,
+      "stdout_tail": "status=PASS r1_pairs=25347/25347 primes=51 survivors=59 det3_ok=25347/25347 a1_zero_trivial=25347/25347 r2_branches=11 trunc_r2_pass=1 recip_r2_pass=0 f11_ab=495 f11_abc=1013265 hits_3955=0 hits_cd_le10=0 min_cd=11\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track5_h3_all48_replay",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 42.128,
+      "stdout_tail": "en\": 48,\n  \"total_unfactored_cofactors\": 0,\n  \"nonprime_bad_primes_count\": 0,\n  \"total_roots_tested\": 511,\n  \"total_live_branches\": 218,\n  \"live_w6_surv_q_ge_11_count\": 10,\n  \"union_strictly_larger_than_gcd_rows\": 1,\n  \"pinned_support_used\": true,\n  \"no_external_factor\": true,\n  \"p0_all_passed\": true,\n  \"ast_clean\": true,\n  \"optimize_flag\": 0,\n  \"dont_write_bytecode\": true,\n  \"warning_count\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track5_h3_neg_empty_indices",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.761,
+      "stdout_tail": "{\n  \"status\": \"FAIL_CLOSED\",\n  \"error_code\": \"W105_H3_ERR_INVALID_SELECTION\",\n  \"message\": \"W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)\"\n}\n",
+      "stderr_tail": "W105_H3_ERR_INVALID_SELECTION: empty --indices selection (0 rows)\n"
+    },
+    {
+      "name": "track5_h3_neg_oor_99",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.919,
+      "stdout_tail": "{\n  \"status\": \"FAIL_CLOSED\",\n  \"error_code\": \"W105_H3_ERR_INVALID_SELECTION\",\n  \"message\": \"W105_H3_ERR_INVALID_SELECTION: index 99 out of range [1, 48]\"\n}\n",
+      "stderr_tail": "W105_H3_ERR_INVALID_SELECTION: index 99 out of range [1, 48]\n"
+    },
+    {
+      "name": "track5_h3_neg_dup_1_1",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.862,
+      "stdout_tail": "{\n  \"status\": \"FAIL_CLOSED\",\n  \"error_code\": \"W105_H3_ERR_INVALID_SELECTION\",\n  \"message\": \"W105_H3_ERR_INVALID_SELECTION: duplicate index 1 in --indices\"\n}\n",
+      "stderr_tail": "W105_H3_ERR_INVALID_SELECTION: duplicate index 1 in --indices\n"
+    },
+    {
+      "name": "track5_h3_neg_rev_range",
+      "ok": true,
+      "rc": 1,
+      "expected_rc": 1,
+      "elapsed_sec": 0.695,
+      "stdout_tail": "{\n  \"status\": \"FAIL_CLOSED\",\n  \"error_code\": \"W105_H3_ERR_INVALID_SELECTION\",\n  \"message\": \"W105_H3_ERR_INVALID_SELECTION: reversed range [10, 5]\"\n}\n",
+      "stderr_tail": "W105_H3_ERR_INVALID_SELECTION: reversed range [10, 5]\n"
+    },
+    {
+      "name": "compile_w105_joint_order",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 6.668,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track6_joint_order_cpp",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 3.939,
+      "stdout_tail": "PASS | total=3.842s | 5m=2.166s | B_1M=3963 B_5M=4731 | M_crit(grid1)=120 M_crit(40x50)=120 | primes(<=300)=82\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track7_crt_density",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 96.323,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track8_lean4_static_check",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.0,
+      "note": "External kernel compile requires Lean v4.19.0 (lake env lean W105ReceiptAndTopK.lean)"
+    },
+    {
+      "name": "track9_provenance_v9",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.153,
+      "stdout_tail": "\"Issue_4\": \"OPEN\",\n    \"default_branch\": \"erdos-203-binomial-hybrids\",\n    \"default_branch_head\": \"b4437020f3761252f5f7538008176fa3496f2009\",\n    \"ratified_ge100\": 557,\n    \"ratified_beyond_ge100_separate_register\": 32,\n    \"new_unconditional_period_ids\": 0,\n    \"wave105_status\": \"CANDIDATE_WAVE105_PENDING_CODEX_AUDIT\"\n  },\n  \"governance_state_verified\": true,\n  \"error_count\": 0,\n  \"errors\": []\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "track10_redteam_v5",
+      "ok": true,
+      "rc": 0,
+      "expected_rc": 0,
+      "elapsed_sec": 0.127,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    }
+  ]
+}

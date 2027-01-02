@@ -1,0 +1,12 @@
+d=5000 count=1006 maxP=11321831 maxRaw=194 at=3240 maxPre=55 at=3036 valuations=10911
+d=10000 count=1859 maxP=11321831 maxRaw=272 at=8400 maxPre=55 at=3036 valuations=23090
+d=15000 count=2671 maxP=13118711 maxRaw=273 at=12600 maxPre=55 at=3036 valuations=35702
+d=20000 count=3469 maxP=13118711 maxRaw=328 at=15120 maxPre=55 at=3036 valuations=48551
+d=25000 count=4241 maxP=38368801 maxRaw=363 at=21420 maxPre=55 at=3036 valuations=61591
+d=30000 count=4979 maxP=40627777 maxRaw=408 at=25200 maxPre=55 at=3036 valuations=74774
+d=35000 count=5713 maxP=40627777 maxRaw=410 at=32760 maxPre=55 at=3036 valuations=88068
+d=40000 count=6443 maxP=49398961 maxRaw=410 at=32760 maxPre=55 at=3036 valuations=101485
+d=45000 count=7171 maxP=49398961 maxRaw=420 at=42840 maxPre=55 at=3036 valuations=114955
+d=50000 count=7871 maxP=49398961 maxRaw=429 at=45360 maxPre=55 at=3036 valuations=128525
+d=55000 count=8586 maxP=49398961 maxRaw=474 at=50400 maxPre=55 at=3036 valuations=142147
+d=60000 count=9299 maxP=76565833 maxRaw=489 at=55440 maxPre=55 at=3036 valuations=155875

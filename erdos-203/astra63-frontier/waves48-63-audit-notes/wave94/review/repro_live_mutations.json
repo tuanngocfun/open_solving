@@ -1,0 +1,29 @@
+{
+  "tampered_join": {
+    "returncode": 0,
+    "status": "PASS",
+    "checks": {
+      "live_batch1a_8_cert_replay": true,
+      "updated_hash_mutation_suite": true
+    }
+  },
+  "forged_gcd_direct": {
+    "returncode": 0,
+    "status": "PASS",
+    "known": 670,
+    "mutations_rejected": [
+      "residual",
+      "endpoint",
+      "IDs",
+      "status",
+      "normal",
+      "selected_primes",
+      "tail",
+      "known_empty"
+    ]
+  },
+  "forged_gcd_master": {
+    "returncode": 1,
+    "status": "FAIL"
+  }
+}

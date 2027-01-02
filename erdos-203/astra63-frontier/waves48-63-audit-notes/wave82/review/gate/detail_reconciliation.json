@@ -1,0 +1,62 @@
+{
+  "T01": {
+    "exception_8": 8,
+    "explicit_witnesses": 6,
+    "specialization_78": 78
+  },
+  "T02": {
+    "D_multiplicities": {
+      "-1": 5,
+      "-3": 3,
+      "1": 5,
+      "3": 3
+    },
+    "pair_counts": {
+      "both": 12,
+      "diff_only": 16,
+      "sum_only": 60,
+      "total": 88,
+      "uncovered": 0
+    }
+  },
+  "T03": {
+    "s17_ge100": {
+      "coprime": {
+        "full": "19950929/2514330",
+        "known": "2493353/2514330",
+        "matched_pairs": 3
+      },
+      "crt": {
+        "full": "11605715809/1470883050",
+        "known": "1393033849/1470883050",
+        "matched_pairs": 8
+      }
+    },
+    "s18_ge100": {
+      "coprime": {
+        "full": "79570259/10515600",
+        "known": "10391243/10515600",
+        "matched_pairs": 3
+      },
+      "crt": {
+        "full": "28482838777/3785616000",
+        "known": "3578393017/3785616000",
+        "matched_pairs": 7
+      }
+    },
+    "s19_ge100": {
+      "coprime": {
+        "full": "274295/30368",
+        "known": "909313/911040",
+        "matched_pairs": 1
+      },
+      "crt": {
+        "full": "220915247/24598080",
+        "known": "5821937/6149520",
+        "matched_pairs": 7
+      }
+    }
+  },
+  "scope": "report consistency, not proof completeness",
+  "status": "PASS"
+}

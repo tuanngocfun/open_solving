@@ -1,0 +1,97 @@
+{
+  "schema_version": "w73_delta_ledger_v1",
+  "wave": 73,
+  "generated_utc": "2026-12-28",
+  "repository": {
+    "url": "https://github.com/tuanngocfun/open_solving",
+    "default_branch": "erdos-203-binomial-hybrids",
+    "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+    "pr_number": 2,
+    "pr_branch": "review/waves48-63-audit-notes-20261227",
+    "pr_head": "327c643a78b4ab858b620848adef8b23682fc62a",
+    "pr_commits": 142,
+    "pr_status": "HOLD"
+  },
+  "guardrails": {
+    "erdos_203_status": "OPEN",
+    "issue_3_status": "OPEN",
+    "issue_4_status": "OPEN",
+    "no_private_queue_published": true,
+    "ast_policy": "0_floats_0_assert_0_ast_div",
+    "bytecode_policy": "0_pycache_0_pyc",
+    "subagent_count_honest": "10_parallel_subagents_plus_self_due_to_runtime_10_per_turn_cap"
+  },
+  "wave73_deltas": {
+    "track_01_issue4_h3_full48": {
+      "rows_verified": 48,
+      "factor_inputs_verified": 366,
+      "incidences_total": 523,
+      "root_bearing_incidences": 269,
+      "zero_admissible_root_incidences": 254,
+      "remaining_unenumerated_incidences": 0,
+      "admissible_roots_matched_cache": 511,
+      "identically_zero_polynomials": 0,
+      "excluded_slope_roots": 449,
+      "excluded_slope_incidences": 318,
+      "distinct_prime_moduli": 170,
+      "mr64_verified_lt_2p64": 152,
+      "certified_ge_2p64": 18,
+      "uncertified_primes": 0,
+      "pinned_generator_sha256": "69e502a9421bd3ee49f93fc7ab90af40e154787abad5921e55d15cc5145569cd"
+    },
+    "track_02_cofactor_peeling_50m": {
+      "cutoff_P": 50000000,
+      "initial_g12_hits": 75249,
+      "pool_a_exact_eliminated_q": [13, 17, 19],
+      "pool_a_exact_survivors": {
+        "5": 7202,
+        "7": 1774,
+        "11": 142,
+        "13": 0,
+        "17": 0,
+        "19": 0
+      },
+      "pool_b_g12_survivors": {
+        "5": 16394,
+        "7": 6246,
+        "11": 1844,
+        "13": 1105,
+        "17": 546,
+        "19": 395
+      },
+      "pool_c_g12_survivors": {
+        "5": 21582,
+        "7": 8714,
+        "11": 2613,
+        "13": 1619,
+        "17": 834,
+        "19": 597
+      },
+      "jamison_diagnostic_extra_groups": {
+        "5": 13,
+        "7": 9,
+        "11": 2
+      }
+    },
+    "track_03_low_order_192_and_fiber_dual": {
+      "low_order_cert_count": 192,
+      "verify_low_order_sha256": "60f05e7bdf9d3ed19b7870453bb8180c228456557b3f2eff2d3baeea1f26884e",
+      "low_order_cert_json_sha256": "175f0087d175b63138d2f715924dc36c6583a7f51f0a91804493e09bcd7106eb",
+      "q13_kmin_dual_gain": "679->680_via_p15887_k47_case_split",
+      "q11_any_d2_crt_uncovered_lower_bound": "2/33"
+    },
+    "track_04_upstream_scoped_pins": {
+      "primality_pins": "7/7",
+      "d1_pins": "5/5_250_rows",
+      "s18_union": "187/187_rows_1683_fields_0_crlf"
+    },
+    "track_05_wave72_audit_remediations": {
+      "q5_odd_floor_fixed": "91828776_floor_91828777_ceil",
+      "k1_vs_kinf_dual_and_cutoffs_separated": true,
+      "abstract_square_coords_U_W": true,
+      "manifest_uniqueness_regular_file_and_crlf_rebuilt_test": true,
+      "negative_tamper_tests_specific_codes": 13,
+      "honest_gate_mode_separation": true
+    }
+  }
+}

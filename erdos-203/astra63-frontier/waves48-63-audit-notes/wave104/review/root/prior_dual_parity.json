@@ -1,0 +1,29 @@
+{
+  "unchanged_functions": [
+    "GateError",
+    "bind_row_metadata",
+    "build_residue_fibres",
+    "compute_fan_bound_exact_python",
+    "is_prime_trial_division",
+    "require_exact_bool",
+    "require_exact_dict",
+    "require_exact_int",
+    "require_exact_list",
+    "verify_dual_parity",
+    "verify_fan_cpp",
+    "verify_fan_python",
+    "verify_gcd_batch_gmp",
+    "verify_pocklington_proof",
+    "verify_summary_binding"
+  ],
+  "changed_functions": [
+    "grid_points",
+    "main",
+    "parse_and_typecheck",
+    "verify_file"
+  ],
+  "cpp_byte_identity": {
+    "w103_exact_gcd_verifier.cpp": true,
+    "w103_fast_fan_engine.cpp": true
+  }
+}

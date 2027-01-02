@@ -1,0 +1,46 @@
+{
+  "55440": {
+    "all_fields_match_oracle": true,
+    "gcd_bit_length": 489,
+    "max_prime": 332641,
+    "max_valuation": 2,
+    "metadata_consistency": {
+      "gcd_bit_length": {
+        "accepted_inconsistent_metadata": true
+      },
+      "primes": {
+        "accepted_inconsistent_metadata": true
+      },
+      "table_sha256": {
+        "accepted_inconsistent_metadata": true
+      }
+    },
+    "prime_count": 55,
+    "scope": "receipt_only",
+    "sum_inv_lcm": "21493/18480",
+    "sum_inv_pm1": "281857/266112",
+    "table_sha256": "609ed2b61fcc4a6298cc12381645b13a5c20861666e1960aa0bce2d9606ee1bb"
+  },
+  "65520": {
+    "all_fields_match_oracle": true,
+    "gcd_bit_length": 506,
+    "max_prime": 131041,
+    "max_valuation": 2,
+    "metadata_consistency": {
+      "gcd_bit_length": {
+        "accepted_inconsistent_metadata": true
+      },
+      "primes": {
+        "accepted_inconsistent_metadata": true
+      },
+      "table_sha256": {
+        "accepted_inconsistent_metadata": true
+      }
+    },
+    "prime_count": 56,
+    "scope": "receipt_only",
+    "sum_inv_lcm": "4519/4095",
+    "sum_inv_pm1": "230569/224640",
+    "table_sha256": "09e4d23ec20a1724bfee7b98659b83fc062eda589ddde4d2a54664df9c27140e"
+  }
+}

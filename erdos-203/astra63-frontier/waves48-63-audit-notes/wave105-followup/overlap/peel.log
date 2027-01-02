@@ -1,0 +1,11 @@
+119: 36 -> 10; sum=617/864 strict=True period=864
+120: 37 -> 17; sum=19889/21600 strict=True period=21600
+126: 38 -> 17; sum=19889/21600 strict=True period=21600
+140: 42 -> 17; sum=19889/21600 strict=True period=21600
+160: 49 -> 19; sum=20183/21600 strict=True period=21600
+180: 56 -> 21; sum=61309/64800 strict=True period=64800
+200: 59 -> 21; sum=61309/64800 strict=True period=64800
+209: 60 -> 21; sum=61309/64800 strict=True period=64800
+210: 61 -> 29; sum=3387631/3175200 strict=False period=3175200
+240: 70 -> 30; sum=3402331/3175200 strict=False period=3175200
+300: 82 -> 35; sum=138444757/127008000 strict=False period=127008000

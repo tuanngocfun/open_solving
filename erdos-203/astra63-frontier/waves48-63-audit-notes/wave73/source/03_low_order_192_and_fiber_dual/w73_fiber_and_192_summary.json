@@ -1,0 +1,85 @@
+{
+  "wave": 73,
+  "repo_head": "327c643a78b4ab858b620848adef8b23682fc62a",
+  "cutoff_p": 50000000,
+  "total_primes_gt3": 3001132,
+  "total_odd_order": 388513,
+  "total_g12_hits": 75249,
+  "no_private_queue_published": true,
+  "rounding_remediation": "Fixed q=5 odd_floor_1e9 from 91828777 (ceil) to 91828776 (true floor); added both floor & ceil fields and both K=1 and K=inf Farkas dual gaps.",
+  "escape_set_coords": "E = {(q*u, q*v) : u != 0, u+v != 0 (mod q)} in abstract square coords (U, W) = (u, u+v).",
+  "primes_q": {
+    "5": {
+      "q2": 25, "tilts": 10, "g12_hits": 48510, "g12_odd_hits": 6253, "g12_even_hits": 42257,
+      "k1_exact_num": "686097739", "k1_exact_den": "3529857240",
+      "k1_ceil_1e9": 194369827,
+      "kinf_floor_1e9": 686850216, "kinf_ceil_1e9": 686850217,
+      "odd_floor_1e9": 91828776, "odd_ceil_1e9": 91828777,
+      "k1_farkas_gap_floor_1e9": 951407543,
+      "kinf_farkas_gap_lower_floor_1e9": 828287445,
+      "k1_order_cutoff_x": 311, "kinf_order_cutoff_x": 799,
+      "cert192_g12_bound_num": 10, "cert192_g12_bound_den": 13,
+      "cert192_kmin_dual": 52, "cert192_kmin_dual_peeled": 52
+    },
+    "7": {
+      "q2": 49, "tilts": 14, "g12_hits": 17536, "g12_odd_hits": 2289, "g12_even_hits": 15247,
+      "k1_exact_num": "10724086619336267", "k1_exact_den": "48904814521944432",
+      "k1_ceil_1e9": 219284885,
+      "kinf_floor_1e9": 509151697, "kinf_ceil_1e9": 509151698,
+      "odd_floor_1e9": 49005845, "odd_ceil_1e9": 49005846,
+      "k1_farkas_gap_floor_1e9": 963452519,
+      "kinf_farkas_gap_lower_floor_1e9": 915141383,
+      "k1_order_cutoff_x": 879, "kinf_order_cutoff_x": 1398,
+      "cert192_g12_bound_num": 7, "cert192_g12_bound_den": 9,
+      "cert192_kmin_dual": 108, "cert192_kmin_dual_peeled": 108
+    },
+    "11": {
+      "q2": 121, "tilts": 22, "g12_hits": 4407, "g12_odd_hits": 535, "g12_even_hits": 3872,
+      "k1_exact_num": "1874202227995832866660492869235056017", "k1_exact_den": "21016993213065962340656446040056188000",
+      "k1_ceil_1e9": 89175565,
+      "kinf_floor_1e9": 216952985, "kinf_ceil_1e9": 216952986,
+      "odd_floor_1e9": 49101967, "odd_ceil_1e9": 49101968,
+      "k1_farkas_gap_floor_1e9": 991082443,
+      "kinf_farkas_gap_lower_floor_1e9": 978304701,
+      "k1_order_cutoff_x": 2923, "kinf_order_cutoff_x": 3400,
+      "cert192_g12_bound_num": 22, "cert192_g12_bound_den": 25,
+      "cert192_kmin_dual": 250, "cert192_kmin_dual_peeled": 250
+    },
+    "13": {
+      "q2": 169, "tilts": 26, "g12_hits": 2682, "g12_odd_hits": 386, "g12_even_hits": 2296,
+      "k1_exact_num": "2130957631451169534367932627671070447772615", "k1_exact_den": "3821468965443691742618458574781259982328192",
+      "k1_ceil_1e9": 557627879,
+      "kinf_floor_1e9": 691874488, "kinf_ceil_1e9": 691874489,
+      "odd_floor_1e9": 46437743, "odd_ceil_1e9": 46437744,
+      "k1_farkas_gap_floor_1e9": 953531010,
+      "kinf_farkas_gap_lower_floor_1e9": 942343792,
+      "k1_order_cutoff_x": 9933, "kinf_order_cutoff_x": 14261,
+      "cert192_g12_bound_num": 54443, "cert192_g12_bound_den": 58233,
+      "cert192_kmin_dual": 679, "cert192_kmin_dual_peeled": 680
+    },
+    "17": {
+      "q2": 289, "tilts": 34, "g12_hits": 1263, "g12_odd_hits": 162, "g12_even_hits": 1101,
+      "k1_exact_num": "828994326540888931165422814170229145637569791", "k1_exact_den": "4532403916227224306330965116395331440599166040",
+      "k1_ceil_1e9": 182903895,
+      "kinf_floor_1e9": 244140090, "kinf_ceil_1e9": 244140091,
+      "odd_floor_1e9": 105530972, "odd_ceil_1e9": 105530973,
+      "k1_farkas_gap_floor_1e9": 988568506,
+      "kinf_farkas_gap_lower_floor_1e9": 984741244,
+      "k1_order_cutoff_x": 12026, "kinf_order_cutoff_x": 13000,
+      "cert192_g12_bound_num": 551, "cert192_g12_bound_den": 616,
+      "cert192_kmin_dual": 669, "cert192_kmin_dual_peeled": 669
+    },
+    "19": {
+      "q2": 361, "tilts": 38, "g12_hits": 851, "g12_odd_hits": 108, "g12_even_hits": 743,
+      "k1_exact_num": "1451592288044390809589050698967975267323737295225052517", "k1_exact_den": "20358908867655591165224173981237101945488972256321129600",
+      "k1_ceil_1e9": 71300103,
+      "kinf_floor_1e9": 127401031, "kinf_ceil_1e9": 127401032,
+      "odd_floor_1e9": 14401943, "odd_ceil_1e9": 14401944,
+      "k1_farkas_gap_floor_1e9": 996038883,
+      "kinf_farkas_gap_lower_floor_1e9": 992922164,
+      "k1_order_cutoff_x": 14772, "kinf_order_cutoff_x": 15721,
+      "cert192_g12_bound_num": 38, "cert192_g12_bound_den": 41,
+      "cert192_kmin_dual": 738, "cert192_kmin_dual_peeled": 738
+    }
+  }
+}

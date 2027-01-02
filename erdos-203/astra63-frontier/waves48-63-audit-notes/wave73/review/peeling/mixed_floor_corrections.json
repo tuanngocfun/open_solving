@@ -1,0 +1,206 @@
+{
+  "scale": 1000000000,
+  "source": "independent 50M C++ census & exact maximal valuation/projective normal peeling; integer brackets at 1e18",
+  "primes_q": {
+    "5": {
+      "pool_b": {
+        "surviving_by_depth": [
+          0,
+          118066,
+          16394
+        ],
+        "charge_floor_1e9_by_depth": [
+          0,
+          2373646588,
+          559153855
+        ]
+      },
+      "pool_c": {
+        "surviving_by_depth": [
+          474634,
+          172931,
+          21582
+        ],
+        "charge_floor_1e9_by_depth": [
+          2096990833,
+          2484186189,
+          597819245
+        ]
+      }
+    },
+    "7": {
+      "pool_b": {
+        "surviving_by_depth": [
+          0,
+          86383,
+          6246
+        ],
+        "charge_floor_1e9_by_depth": [
+          0,
+          2058928109,
+          432400046
+        ]
+      },
+      "pool_c": {
+        "surviving_by_depth": [
+          541260,
+          138618,
+          8714
+        ],
+        "charge_floor_1e9_by_depth": [
+          2348800166,
+          2197479849,
+          457708636
+        ]
+      }
+    },
+    "11": {
+      "pool_b": {
+        "surviving_by_depth": [
+          0,
+          56555,
+          1844
+        ],
+        "charge_floor_1e9_by_depth": [
+          0,
+          2575318021,
+          173784749
+        ]
+      },
+      "pool_c": {
+        "surviving_by_depth": [
+          602422,
+          100344,
+          2613
+        ],
+        "charge_floor_1e9_by_depth": [
+          2436423152,
+          2740916906,
+          196013132
+        ]
+      }
+    },
+    "13": {
+      "pool_b": {
+        "surviving_by_depth": [
+          0,
+          47580,
+          1105
+        ],
+        "charge_floor_1e9_by_depth": [
+          0,
+          2003828282,
+          659686887
+        ]
+      },
+      "pool_c": {
+        "surviving_by_depth": [
+          619966,
+          88419,
+          1619
+        ],
+        "charge_floor_1e9_by_depth": [
+          2523705363,
+          2189453578,
+          675290484
+        ]
+      }
+    },
+    "17": {
+      "pool_b": {
+        "surviving_by_depth": [
+          0,
+          36908,
+          546
+        ],
+        "charge_floor_1e9_by_depth": [
+          0,
+          1938282110,
+          222039302
+        ]
+      },
+      "pool_c": {
+        "surviving_by_depth": [
+          640876,
+          71900,
+          834
+        ],
+        "charge_floor_1e9_by_depth": [
+          2573682247,
+          2133470305,
+          233568169
+        ]
+      }
+    },
+    "19": {
+      "pool_b": {
+        "surviving_by_depth": [
+          0,
+          33249,
+          395
+        ],
+        "charge_floor_1e9_by_depth": [
+          0,
+          1585327255,
+          109480723
+        ]
+      },
+      "pool_c": {
+        "surviving_by_depth": [
+          648149,
+          65925,
+          597
+        ],
+        "charge_floor_1e9_by_depth": [
+          2607809523,
+          1779591907,
+          120054928
+        ]
+      }
+    }
+  },
+  "source_floor_label_discrepancies": [
+    [
+      "5",
+      "b",
+      559154000,
+      559153855
+    ],
+    [
+      "5",
+      "c",
+      597819000,
+      597819245
+    ],
+    [
+      "7",
+      "b",
+      432400000,
+      432400046
+    ],
+    [
+      "7",
+      "c",
+      457709000,
+      457708636
+    ],
+    [
+      "11",
+      "b",
+      173785000,
+      173784749
+    ],
+    [
+      "11",
+      "c",
+      196013000,
+      196013132
+    ],
+    [
+      "19",
+      "b",
+      109480722,
+      109480723
+    ]
+  ]
+}

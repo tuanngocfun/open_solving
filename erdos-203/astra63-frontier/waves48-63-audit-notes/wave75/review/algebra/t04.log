@@ -1,0 +1,11 @@
+OK AST_0_0_0: 0 float literals, 0 assert, 0 ast.Div
+OK CANONICAL_SHAPES: 61 shapes
+OK DIV_PRIMES: [2, 3, 5, 7, 11, 13, 17]
+OK BOUNDARY_Q_GE_MAX: total=51 pairs, by_var={'a': 2, 'b': 33, 'c': 16, 'd': 0} (c=q trivial full-diag, a=q or b=q Cauchy-Davenport excluded)
+OK BOUNDARY_PROOFS: c=q trivial=16, Cauchy-Davenport excluded=35
+OK M1_CONTENT_ALL61: primes=[2, 5, 7, 11, 13, 17], primes_gt_max=[]
+OK M1_K0_GCD_Z_ALL61: common_Z_factors=[]
+OK NONLEDGER_13_AND_RES_LE_140BITS: nonledger_checked=13, large_res_gt_140bits=8, extra_bad_q_gt_max_roots=[]
+OK LEDGER_511_M1_AUDIT: total=511, det_M1_zero=172, q>max=121, q>max_and_K0=0=0, q<=max_and_K0=0=40
+NOTE LARGE_RES_GT_140BITS: [((8, 11, 10, 7), 172), ((9, 11, 10, 8), 211), ((9, 11, 9, 9), 153), ((10, 11, 11, 8), 147), ((10, 11, 10, 9), 249), ((11, 11, 12, 8), 150), ((11, 11, 11, 9), 193), ((11, 11, 10, 10), 284)]
+PASS: W75_T04_CENTERING_NECESSITY_VERIFIED

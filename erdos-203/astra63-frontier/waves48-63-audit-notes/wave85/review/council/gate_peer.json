@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "prior25_batch10_disjoint": true,
+  "new_rows_exact_join": 10,
+  "source_screen_rows_exact_join": 101,
+  "extended_screen_count": 102,
+  "new_screen_only": [
+    10137600
+  ],
+  "screen_vs_proven_overlap": 0
+}

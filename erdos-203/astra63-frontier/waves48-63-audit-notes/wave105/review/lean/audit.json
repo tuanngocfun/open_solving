@@ -1,0 +1,20 @@
+{
+  "stock_sha256": "36175d9af7fed8d2046181adbff91a57d1e80ca41179c62b843203cb1b1cc5cc",
+  "prior_prefix_matches": true,
+  "prior_bytes": 38309,
+  "stock_bytes": 42450,
+  "repaired_sha256": "90376482d80265a8122a2782244df236a567b333fbd2f28663d4ca87b188ab1b",
+  "statement_headers_equal": true,
+  "stock_rc": 1,
+  "repaired_rc": 0,
+  "axiom_compile_rc": 0,
+  "theorems": 63,
+  "base_theorems": 56,
+  "new_theorems": 7,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_rows": 63
+}

@@ -1,0 +1,222 @@
+{
+  "schema": "w105_provenance_manifest_v9",
+  "valid": true,
+  "manifest_filename": "MANIFEST_SHA256.json",
+  "manifest_entry_count": 42,
+  "disk_file_count_excluding_manifest": 42,
+  "authenticated_match_count": 42,
+  "missing_on_disk_count": 0,
+  "unmanifested_on_disk_count": 0,
+  "exact_bijection": true,
+  "portable_paths_only": true,
+  "symlinks_found_count": 0,
+  "py_file_count": 10,
+  "syntax_warning_or_error_count": 0,
+  "syntax_warning_clean": true,
+  "lineage_checkpoint_count": 10,
+  "lineage_verified": true,
+  "lineage_checkpoints": [
+    {
+      "index": 1,
+      "id": "BASE",
+      "label": "Default branch head (erdos-203-binomial-hybrids)",
+      "commit": "b4437020f3761252f5f7538008176fa3496f2009"
+    },
+    {
+      "index": 2,
+      "id": "W96",
+      "label": "Wave 96 checkpoint",
+      "commit": "817a414600f7f38b698587624d8a4b8406aea408"
+    },
+    {
+      "index": 3,
+      "id": "W97",
+      "label": "Wave 97 checkpoint",
+      "commit": "ea435c8bc3c35a492f63a6b3de8ae385d71ad8a0"
+    },
+    {
+      "index": 4,
+      "id": "W98",
+      "label": "Wave 98 checkpoint",
+      "commit": "38021833ceb0e06531bf9191089b47d2d1738814"
+    },
+    {
+      "index": 5,
+      "id": "W99",
+      "label": "Wave 99 checkpoint",
+      "commit": "98634971af2f17aea98ada06fa72a9f8959e0e5e"
+    },
+    {
+      "index": 6,
+      "id": "W100",
+      "label": "Wave 100 checkpoint",
+      "commit": "4f705c30287525af7f9e0d200df6646a1fb057f1"
+    },
+    {
+      "index": 7,
+      "id": "W101",
+      "label": "Wave 101 checkpoint (GE100 canonical 557)",
+      "commit": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+      "canonical_ge100": 557,
+      "prior_inherited": 160,
+      "independently_ratified": 397,
+      "w92_join_sha256": "4a648b0ce8b3f5245295536da4e63318488b7a981caab9a285b158ea86f9f582"
+    },
+    {
+      "index": 8,
+      "id": "W102",
+      "label": "Wave 102 checkpoint (Beyond-GE100 separate register 32)",
+      "commit": "a40eaa48269bd25670b9a9439299322da7969bfb",
+      "beyond_ge100_separate_register": 32
+    },
+    {
+      "index": 9,
+      "id": "W103",
+      "label": "Wave 103 checkpoint (PR #2 review head prior to W104)",
+      "commit": "9e7f61aebfb04cf51a8e518e4de1b9ccf01c3bf8",
+      "commits_from_w102": 6,
+      "changed_paths_from_w102": 130
+    },
+    {
+      "index": 10,
+      "id": "W104",
+      "label": "Wave 104 Codex Audit",
+      "commit": "41bc2c7ea236f38e52e2500b0f0f88014c3edd4e",
+      "subagents_total": 21,
+      "subagents_specialists": 10,
+      "subagents_council": 11,
+      "commits": 7,
+      "files": 169,
+      "codex_drive_zip_id": "1B-WI5-29_dCKNJv4bZDC3f5whXncldHq",
+      "gemini_input_zip_id": "17P3hrhXtybBDAkbN9JirdhEYacu7tGMt",
+      "gemini_input_zip_sha256": "ea99b90b162a345daf77afbced4d11d7b48cdc2876ada99d3f7de462e0477cc1",
+      "gemini_input_zip_bytes": 178025,
+      "cutoff_free_conditional_K_max": [
+        46,
+        74,
+        62,
+        74
+      ],
+      "cutoff_free_cases": [
+        {
+          "L": 10004400,
+          "q_min": 1000,
+          "K_max": 46,
+          "B_Kmax": 1996,
+          "B_Kmax_plus_1": 2001
+        },
+        {
+          "L": 10208880,
+          "q_min": 1000,
+          "K_max": 74,
+          "B_Kmax": 1999,
+          "B_Kmax_plus_1": 2003
+        },
+        {
+          "L": 10462320,
+          "q_min": 500,
+          "K_max": 62,
+          "B_Kmax": 1998,
+          "B_Kmax_plus_1": 2003
+        },
+        {
+          "L": 10462320,
+          "q_min": 1000,
+          "K_max": 74,
+          "B_Kmax": 1996,
+          "B_Kmax_plus_1": 2000
+        }
+      ],
+      "heavy_primes": 5170,
+      "primality_nodes": 5488,
+      "primality_nodes_mr64": 5235,
+      "primality_nodes_recursive_lucas": 253,
+      "w102_dual_pass": "32/32",
+      "h3_match": "48/48",
+      "lean_4_19_stock": "FAIL_8_DIAGNOSTICS",
+      "lean_4_19_repaired": "PASS_TWICE",
+      "lean_4_19_repaired_sha256": "ebec61f211c9860243c404dc3e248fd47a5656264525a34315fe31c04fd54280",
+      "PR_2": "DRAFT/HOLD"
+    }
+  ],
+  "lineage_edges": [
+    {
+      "edge": "BASE->W96",
+      "from": "b4437020f3761252f5f7538008176fa3496f2009",
+      "to": "817a414600f7f38b698587624d8a4b8406aea408",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W96->W97",
+      "from": "817a414600f7f38b698587624d8a4b8406aea408",
+      "to": "ea435c8bc3c35a492f63a6b3de8ae385d71ad8a0",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W97->W98",
+      "from": "ea435c8bc3c35a492f63a6b3de8ae385d71ad8a0",
+      "to": "38021833ceb0e06531bf9191089b47d2d1738814",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W98->W99",
+      "from": "38021833ceb0e06531bf9191089b47d2d1738814",
+      "to": "98634971af2f17aea98ada06fa72a9f8959e0e5e",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W99->W100",
+      "from": "98634971af2f17aea98ada06fa72a9f8959e0e5e",
+      "to": "4f705c30287525af7f9e0d200df6646a1fb057f1",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W100->W101",
+      "from": "4f705c30287525af7f9e0d200df6646a1fb057f1",
+      "to": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W101->W102",
+      "from": "c66d7a22aaa848c04c52fe5e94de87047c4474e9",
+      "to": "a40eaa48269bd25670b9a9439299322da7969bfb",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W102->W103",
+      "from": "a40eaa48269bd25670b9a9439299322da7969bfb",
+      "to": "9e7f61aebfb04cf51a8e518e4de1b9ccf01c3bf8",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    },
+    {
+      "edge": "W103->W104",
+      "from": "9e7f61aebfb04cf51a8e518e4de1b9ccf01c3bf8",
+      "to": "41bc2c7ea236f38e52e2500b0f0f88014c3edd4e",
+      "verified_in_git": "EXTERNAL_AUDIT_PINNED"
+    }
+  ],
+  "historical_scope_ledger": {
+    "S17": "UNKNOWN_UNSUBTRACTED",
+    "S18": "UNKNOWN_UNSUBTRACTED",
+    "S19": "UNKNOWN_UNSUBTRACTED",
+    "historical_748": "UNKNOWN_UNSUBTRACTED",
+    "Batch_1B": "NOT_EXECUTED",
+    "fabricated_recovery": false,
+    "status_note": "S17, S18, S19, and historical_748 remain UNKNOWN_UNSUBTRACTED and original Batch_1B protocol remains NOT_EXECUTED pending authenticated primary archive recovery."
+  },
+  "governance_invariants": {
+    "Erdos_203": "OPEN",
+    "PR_2": "DRAFT/HOLD",
+    "Issue_3": "OPEN",
+    "Issue_4": "OPEN",
+    "default_branch": "erdos-203-binomial-hybrids",
+    "default_branch_head": "b4437020f3761252f5f7538008176fa3496f2009",
+    "ratified_ge100": 557,
+    "ratified_beyond_ge100_separate_register": 32,
+    "new_unconditional_period_ids": 0,
+    "wave105_status": "CANDIDATE_WAVE105_PENDING_CODEX_AUDIT"
+  },
+  "governance_state_verified": true,
+  "error_count": 0,
+  "errors": []
+}
