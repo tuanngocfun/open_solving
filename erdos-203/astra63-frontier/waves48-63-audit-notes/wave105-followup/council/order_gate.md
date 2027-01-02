@@ -1,0 +1,13 @@
+# Council exact-order reference gate: scoped RELEASE
+
+The implementation enumerates each prime p≥5 in [5,Q], checks both 2^L and 3^L equal 1 modulo p, factors p−1 and strips all reducible prime factors from exponents. The order-minimality criterion is sufficient: any smaller qualifying divisor would divide at least one of the tested proper prime-factor quotients. Therefore the complete finite pool reconstruction and exact joint orders are sound for the declared scope (Q≤5M, L positive and ≤256 bits).
+
+Independent `order_gate_check.py`: 954 direct modular-cycling cases across 106 periods and nine cutoffs, including Q=2,3,4 (zero eligible candidates). Thirteen independently malformed/mutated reference cases reject: absent header, CRLF, Unicode numerals, NUL, blank extra line, leading zero, whitespace, nonnumeric, inflated order, omission, duplicate, composite, out-of-scope prime. Duplicate JSON keys, NaN and Infinity reject; truthy integer 1 in boolean report flag rejects. Both -B/-BO byte-identical outputs.
+
+## Contract boundary / remaining defect
+The optional density report check accepts equal floating-point fields M=60.0, groups=308.0, center_states=5005.0, worst_U_size=1700.0 because equality rather than strict integer type is used. This is a minor schema inconsistency (not a false mathematical reference), and the resulting receipt correctly marks the downstream report computation as not independently verified. Require `type(value) is int` for strict schema fields; bind actual report/producer bytes to the arithmetic receipt if upgrading to production. The reference parser tolerates no terminal newline; raw/canonical hashes are separately retained, which is accurate. The checker can establish exact rows and reciprocal sum, not the quotient projection or global theorem by accepting prefilled report flags.
+
+No extrapolation above Q, no arbitrary-period theorem, no proof of the missing historical archive or unrestricted external-prime ceiling. PR2 and Issues3/4 remain HOLD for other unresolved obligations. Fresh scripts/evidence are in this council directory, no source modifications or Git operations.
+
+## Full 5M independent replay
+Fresh `order_gate_full.py` uses an odd-only prime sieve and directly tests the sorted divisors of gcd(L,p−1), rather than prime-factor exponent stripping. At W105's L=1057002999212160000 and Q=5,000,000, exact input TSV row bytes match: 348,511 distinct primes ≥5 tested, 2,190 eligible rows, SHA256 4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e; exact sum 164469527436180007/105700299921216000. This is independently regenerated completeness within the stated population; sum >1 does not certify a cover. Output `order_gate_full.json`.
