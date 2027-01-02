@@ -1,0 +1,9 @@
+{
+  "det_M_w": "-e*w**2*(e - 1)*(w + 1)/2",
+  "diff_zero": true,
+  "full_exclusions_count": 25,
+  "independent_of_c": true,
+  "mixed_branch_exclusions_count": 34,
+  "remaining_single_pure_branch_survivors": 9,
+  "total_balanced_roots": 34
+}

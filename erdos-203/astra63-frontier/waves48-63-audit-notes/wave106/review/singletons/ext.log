@@ -1,0 +1,15 @@
+q=137 norm=1239300 orbits=106352 def=6 slopes=[70:3,92:3] secs=0.554108
+q=139 norm=1295061 orbits=111090 def=6 slopes=[47:3,71:3] secs=1.61148
+q=149 norm=1599066 orbits=136900 def=6 slopes=[76:3,100:3] secs=1.74817
+q=151 norm=1665075 orbits=142500 def=6 slopes=[51:3,77:3] secs=1.61918
+q=157 norm=1873950 orbits=160212 def=6 slopes=[53:3,80:3] secs=1.95093
+q=163 norm=2099601 orbits=179334 def=6 slopes=[55:3,83:3] secs=1.25272
+q=167 norm=2259675 orbits=192892 def=6 slopes=[85:3,112:3] secs=2.04493
+q=173 norm=2514726 orbits=214484 def=6 slopes=[88:3,116:3] secs=1.73251
+q=179 norm=2788281 orbits=237630 def=6 slopes=[91:3,120:3] secs=1.50717
+q=181 norm=2883690 orbits=245700 def=6 slopes=[61:3,92:3] secs=1.97061
+q=191 norm=3393495 orbits=288800 def=6 slopes=[97:3,128:3] secs=2.49261
+q=193 norm=3502176 orbits=297984 def=6 slopes=[65:3,98:3] secs=2.56028
+q=197 norm=3726450 orbits=316932 def=6 slopes=[100:3,132:3] secs=2.1268
+q=199 norm=3842091 orbits=326700 def=6 slopes=[67:3,101:3] secs=2.83452
+RANGE 137..199: primes=14 norm=34682637 orbits=2957510 def=84 total_secs=26.0115

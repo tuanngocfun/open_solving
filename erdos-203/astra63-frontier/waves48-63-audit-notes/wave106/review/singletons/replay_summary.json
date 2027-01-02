@@ -1,0 +1,7 @@
+{
+  "primes": 44,
+  "normalized_graphs": 41839449,
+  "orbits": 3579222,
+  "deficits": 261,
+  "all_deficit_counts_match_explicit_AP_oracle": true
+}
