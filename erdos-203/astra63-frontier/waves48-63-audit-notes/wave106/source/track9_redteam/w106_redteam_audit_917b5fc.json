@@ -1,0 +1,32 @@
+{
+  "audited_commit": "917b5fc3f89fa7e310a70389b9968a7c980f1ccf",
+  "audited_zip": "erdos203_w105_independent_deep_swarm.zip",
+  "file_count": 194,
+  "findings": [
+    {
+      "fix": "Require type(r.get(k)) is int for all four metadata keys",
+      "issue": "M, groups, center_states, worst_U_size checked with != without type(v) is int, accepting 60.0 == 60",
+      "location": "order_gate/exact_order_gate.py:167-168",
+      "severity": "MINOR"
+    },
+    {
+      "fix": "Emit reduced fractions.Fraction strings universally",
+      "issue": "Cosmetic unreduced vs reduced 5-center fraction (common factor 3240)",
+      "location": "VERDICT.md:18 vs council/FINAL.md:13",
+      "severity": "MINOR"
+    },
+    {
+      "issue": "Erdos #203 OPEN, PR #2 HOLD, Issues #3/#4 OPEN, cap 1350 properly scoped vs 35000 baseline",
+      "location": "Governance & Scope",
+      "severity": "PASS"
+    }
+  ],
+  "manifest_bijection": "193/193 PASS (0 mismatches)",
+  "static_hygiene": {
+    "assert_stmts": 0,
+    "b_vs_bo_byte_identical": true,
+    "bare_except": 0
+  },
+  "zip_bytes": 409331,
+  "zip_sha256": "2d765a170ea0e0a129399be9878d431e5dfbe5a7d7672003233fdee7dab4e0c9"
+}

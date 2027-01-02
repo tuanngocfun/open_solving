@@ -1,0 +1,47 @@
+{
+  "balanced_quadratic_roots_probe_q_le_499": {
+    "balanced_hits": 0,
+    "canonical_orbit_graphs": 587272,
+    "hit_details": [
+      "q=17, m=10 (3/2 mod 17), singleton (1,15)",
+      "q=17, m=12 (2/3 mod 17), singleton (15,1)"
+    ],
+    "hits": 2
+  },
+  "baseline_917b5fc_q_le_67_graphs": 573345,
+  "deficit_graphs_outside_3_2_and_2_3": 0,
+  "exhaustive_primes": "All 44 primes 5 <= q <= 199",
+  "interior_covers_found": 0,
+  "invariants_Gq_3_2_for_q_ge_7": {
+    "biadjacency_rank_verified_5_to_41": "q - 2",
+    "connected_components": 1,
+    "girth_verified_5_to_41": 4,
+    "implication_closure_7_to_199": "yes=1, no=q-2, free=0",
+    "left_degrees": "6 of deg 2, (q-6) of deg 3",
+    "right_degrees": "2 of deg 1, 2 of deg 2, (q-4) of deg 3"
+  },
+  "scope": "Exhaustive normalized H3 local-cover graphs for a=3, b=q-2",
+  "symmetry_reduction": "12x (3x A-translation x 2x reflection fixing B x 2x slope inversion m -> m^-1)",
+  "targeted_rational_slope_probe_q_le_499": {
+    "canonical_orbit_graphs": 8207040,
+    "hits": 0,
+    "slopes_tested": [
+      "4/3",
+      "5/3",
+      "5/2",
+      "5/4",
+      "7/3",
+      "7/2",
+      "7/4",
+      "7/5",
+      "8/3",
+      "8/5",
+      "2",
+      "3",
+      "4",
+      "-1"
+    ]
+  },
+  "total_canonical_orbits": 3579222,
+  "total_normalized_graphs": 41839449
+}
