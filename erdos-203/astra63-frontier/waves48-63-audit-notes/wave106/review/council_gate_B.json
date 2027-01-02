@@ -1,0 +1,44 @@
+[
+  {
+    "code": null,
+    "exit": 0,
+    "name": "hand-constructed metadata only",
+    "status": "PASS"
+  },
+  {
+    "code": null,
+    "exit": 0,
+    "name": "exponent-form float stock_order_gate.py",
+    "status": "PASS"
+  },
+  {
+    "code": "ORDER_GATE_REPORT",
+    "exit": 1,
+    "name": "exponent-form float exact_order_gate.py",
+    "status": "FAIL"
+  },
+  {
+    "code": "ORDER_GATE_REPORT",
+    "exit": 1,
+    "name": "duplicate key",
+    "status": "FAIL"
+  },
+  {
+    "code": "ORDER_GATE_REPORT",
+    "exit": 1,
+    "name": "NaN",
+    "status": "FAIL"
+  },
+  {
+    "code": "ORDER_GATE_INPUT",
+    "exit": 1,
+    "name": "wrong nested type",
+    "status": "FAIL"
+  },
+  {
+    "code": "ORDER_GATE_REPORT",
+    "exit": 1,
+    "name": "equivalent noncanonical rational",
+    "status": "FAIL"
+  }
+]
