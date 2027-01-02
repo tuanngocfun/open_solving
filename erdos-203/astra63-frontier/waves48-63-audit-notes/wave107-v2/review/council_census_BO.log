@@ -1,0 +1,20 @@
+distinct 14856 prime/order/valuation pass; max prime 2839915919
+35000 5713 40627777 83634 88068
+50000 7871 49398961 122178 128525
+60000 9299 76565833 148247 155875
+80000 12083 110354689 201004 211198
+100000 14856 2839915919 254441 267194
+exact period 1 gcd bits 1 pre-new residual bits 1
+exact period 106 gcd bits 7 pre-new residual bits 7
+exact period 3036 gcd bits 109 pre-new residual bits 55
+exact period 32760 gcd bits 410 pre-new residual bits 17
+exact period 45360 gcd bits 429 pre-new residual bits 1
+exact period 55440 gcd bits 489 pre-new residual bits 19
+exact period 73452 gcd bits 70 pre-new residual bits 61
+exact period 75600 gcd bits 562 pre-new residual bits 36
+71-bit explicit product 1860411020004029131741 [(88741, 1), (177481, 1), (266221, 1), (443701, 1)]
+exact period 88740 gcd bits 347 pre-new residual bits 71
+exact period 98280 gcd bits 605 pre-new residual bits 18
+exact period 100000 gcd bits 63 pre-new residual bits 1
+exact 60k set matched 9299 track6_mod36_cap60000/order60000_pool.txt
+exact 60k set matched 9299 track7_cardinality1506/data/order60000_pool.txt

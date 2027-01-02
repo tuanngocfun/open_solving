@@ -1,0 +1,3 @@
+pure 9/9 reverse-order exact envelopes, 10000/10000 support probes PASS 50995/1244180736
+hybrid 9/9 reverse-order exact envelopes, 10000/10000 support probes PASS 50995/1244180736
+All 28 oracle/stock fractions identical; all strict.

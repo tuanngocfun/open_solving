@@ -1,0 +1,11 @@
+DONE. big_cofactors_gt64=0
+exit=0
+d	p	multiplicity
+CHECKPOINT M=10 primes=3 max_p=11 valuations=4 pp_hits=4 unfactored=0 ord_fail=0 post_fail=0 max_raw_bits=4@10 max_pre_new_bits=4@10 max_post_strip_bits=0@0 elapsed_s=0.000125995
+DONE. big_cofactors_gt64=0
+exit=0
+d	p	multiplicity
+4	5	1
+6	7	1
+10	11	1
+	factors

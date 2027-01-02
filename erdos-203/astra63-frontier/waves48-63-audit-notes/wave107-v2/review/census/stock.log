@@ -1,0 +1,6 @@
+CHECKPOINT M=35000 primes=5713 max_p=40627777 valuations=83634 pp_hits=88068 unfactored=0 ord_fail=0 post_fail=0 max_raw_bits=410@32760 max_pre_new_bits=55@3036 max_post_strip_bits=0@0 elapsed_s=20.103
+CHECKPOINT M=50000 primes=7871 max_p=49398961 valuations=122178 pp_hits=128525 unfactored=0 ord_fail=0 post_fail=0 max_raw_bits=429@45360 max_pre_new_bits=55@3036 max_post_strip_bits=0@0 elapsed_s=48.4695
+CHECKPOINT M=60000 primes=9299 max_p=76565833 valuations=148247 pp_hits=155875 unfactored=0 ord_fail=0 post_fail=0 max_raw_bits=489@55440 max_pre_new_bits=55@3036 max_post_strip_bits=0@0 elapsed_s=89.7662
+CHECKPOINT M=80000 primes=12083 max_p=110354689 valuations=201004 pp_hits=211198 unfactored=0 ord_fail=0 post_fail=0 max_raw_bits=562@75600 max_pre_new_bits=61@73452 max_post_strip_bits=0@0 elapsed_s=173.331
+CHECKPOINT M=100000 primes=14856 max_p=2839915919 valuations=254441 pp_hits=267194 unfactored=0 ord_fail=0 post_fail=0 max_raw_bits=605@98280 max_pre_new_bits=71@88740 max_post_strip_bits=0@0 elapsed_s=288.879
+DONE. big_cofactors_gt64=1
