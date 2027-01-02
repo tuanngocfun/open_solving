@@ -1,0 +1,288 @@
+{
+  "cli_cases": 24,
+  "independent_small_census_comparisons": 900,
+  "status": "PASS",
+  "tests": {
+    "bad_header": {
+      "exit": 1,
+      "expected": "FORMAT",
+      "result": {
+        "code": "ORDER_GATE_FORMAT",
+        "detail": "missing exact header",
+        "status": "FAIL"
+      }
+    },
+    "blank_row": {
+      "exit": 1,
+      "expected": "FORMAT",
+      "result": {
+        "code": "ORDER_GATE_FORMAT",
+        "detail": "line 2: expected four positive canonical decimal integers",
+        "status": "FAIL"
+      }
+    },
+    "composite": {
+      "exit": 1,
+      "expected": "INELIGIBLE",
+      "result": {
+        "code": "ORDER_GATE_INELIGIBLE",
+        "detail": "p=9 is composite or not in the exact period pool",
+        "status": "FAIL"
+      }
+    },
+    "density_false_reference_flag": {
+      "exit": 1,
+      "expected": "REPORT",
+      "result": {
+        "code": "ORDER_GATE_REPORT",
+        "detail": "density reproduction mismatched",
+        "status": "FAIL"
+      }
+    },
+    "drop_one": {
+      "exit": 1,
+      "expected": "INCOMPLETE",
+      "result": {
+        "code": "ORDER_GATE_INCOMPLETE",
+        "detail": "1 missing primes; first=61",
+        "status": "FAIL"
+      }
+    },
+    "duplicate": {
+      "exit": 1,
+      "expected": "DUPLICATE",
+      "result": {
+        "code": "ORDER_GATE_DUPLICATE",
+        "detail": "p=5",
+        "status": "FAIL"
+      }
+    },
+    "empty_false": {
+      "exit": 1,
+      "expected": "INCOMPLETE",
+      "result": {
+        "code": "ORDER_GATE_INCOMPLETE",
+        "detail": "6 missing primes; first=5",
+        "status": "FAIL"
+      }
+    },
+    "empty_true": {
+      "exit": 0,
+      "expected": "PASS",
+      "result": {
+        "receipt": {
+          "canonical_rows_sha256": "4b275fba5b35e9b9189ffcb6aa7501b88ee1f7ba95cefdd77e612a369856b726",
+          "complete_finite_scope": true,
+          "eligible_count": 0,
+          "exact_sum_inv_e": "0",
+          "p_limit": 100,
+          "period": 1,
+          "reference_sha256": "4b275fba5b35e9b9189ffcb6aa7501b88ee1f7ba95cefdd77e612a369856b726",
+          "reference_verified": true,
+          "scope": "ALL_PRIMES_P_LE_LIMIT_WITH_EXACT_JOINT_ORDER_DIVIDING_L",
+          "tested_primes_ge5": 23,
+          "unrestricted_scope": false
+        },
+        "status": "PASS"
+      }
+    },
+    "exact_small": {
+      "exit": 0,
+      "expected": "PASS",
+      "result": {
+        "receipt": {
+          "canonical_rows_sha256": "0e63861ea013eea00fcd43a4637563f14e6c616a6cb7ccde1afdf8980d8ab829",
+          "complete_finite_scope": true,
+          "eligible_count": 6,
+          "exact_sum_inv_e": "13/20",
+          "p_limit": 100,
+          "period": 60,
+          "reference_sha256": "0e63861ea013eea00fcd43a4637563f14e6c616a6cb7ccde1afdf8980d8ab829",
+          "reference_verified": true,
+          "scope": "ALL_PRIMES_P_LE_LIMIT_WITH_EXACT_JOINT_ORDER_DIVIDING_L",
+          "tested_primes_ge5": 23,
+          "unrestricted_scope": false
+        },
+        "status": "PASS"
+      }
+    },
+    "joint_consistency_only": {
+      "exit": 0,
+      "expected": "PASS",
+      "result": {
+        "receipt": {
+          "canonical_rows_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+          "complete_finite_scope": true,
+          "eligible_count": 2190,
+          "exact_sum_inv_e": "164469527436180007/105700299921216000",
+          "p_limit": 5000000,
+          "period": 1057002999212160000,
+          "reference_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+          "reference_verified": true,
+          "report_contract": {
+            "claimed_report_fields_consistent": true,
+            "mode": "joint",
+            "report_computation_independently_verified_by_this_gate": false
+          },
+          "scope": "ALL_PRIMES_P_LE_LIMIT_WITH_EXACT_JOINT_ORDER_DIVIDING_L",
+          "tested_primes_ge5": 348511,
+          "unrestricted_scope": false
+        },
+        "status": "PASS"
+      }
+    },
+    "joint_false_reference_flag": {
+      "exit": 1,
+      "expected": "REPORT",
+      "result": {
+        "code": "ORDER_GATE_REPORT",
+        "detail": "joint reference unchecked or mismatched",
+        "status": "FAIL"
+      }
+    },
+    "missing_reference": {
+      "exit": 1,
+      "expected": "MISSING",
+      "result": {
+        "code": "ORDER_GATE_MISSING",
+        "detail": "required reference file does not exist",
+        "status": "FAIL"
+      }
+    },
+    "missing_report": {
+      "exit": 1,
+      "expected": "MISSING",
+      "result": {
+        "code": "ORDER_GATE_MISSING",
+        "detail": "required report file missing",
+        "status": "FAIL"
+      }
+    },
+    "noncanonical_int": {
+      "exit": 1,
+      "expected": "FORMAT",
+      "result": {
+        "code": "ORDER_GATE_FORMAT",
+        "detail": "line 2: expected four positive canonical decimal integers",
+        "status": "FAIL"
+      }
+    },
+    "out_of_scope": {
+      "exit": 1,
+      "expected": "SCOPE",
+      "result": {
+        "code": "ORDER_GATE_SCOPE",
+        "detail": "line 2: p=101 outside [5,100]",
+        "status": "FAIL"
+      }
+    },
+    "period_mismatch": {
+      "exit": 1,
+      "expected": "INELIGIBLE",
+      "result": {
+        "code": "ORDER_GATE_INELIGIBLE",
+        "detail": "p=5 is composite or not in the exact period pool",
+        "status": "FAIL"
+      }
+    },
+    "real_w105_5m": {
+      "exit": 0,
+      "expected": "PASS",
+      "result": {
+        "receipt": {
+          "canonical_rows_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+          "complete_finite_scope": true,
+          "eligible_count": 2190,
+          "exact_sum_inv_e": "164469527436180007/105700299921216000",
+          "p_limit": 5000000,
+          "period": 1057002999212160000,
+          "reference_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+          "reference_verified": true,
+          "scope": "ALL_PRIMES_P_LE_LIMIT_WITH_EXACT_JOINT_ORDER_DIVIDING_L",
+          "tested_primes_ge5": 348511,
+          "unrestricted_scope": false
+        },
+        "status": "PASS"
+      }
+    },
+    "stock_density_report_contract": {
+      "exit": 0,
+      "expected": "PASS",
+      "result": {
+        "receipt": {
+          "canonical_rows_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+          "complete_finite_scope": true,
+          "eligible_count": 2190,
+          "exact_sum_inv_e": "164469527436180007/105700299921216000",
+          "p_limit": 5000000,
+          "period": 1057002999212160000,
+          "reference_sha256": "4a6902beac0d0be61ff21e86cc04ddca8273fe6a464c4c6c641b7fe98d43cc9e",
+          "reference_verified": true,
+          "report_contract": {
+            "claimed_report_fields_consistent": true,
+            "mode": "density",
+            "report_computation_independently_verified_by_this_gate": false
+          },
+          "scope": "ALL_PRIMES_P_LE_LIMIT_WITH_EXACT_JOINT_ORDER_DIVIDING_L",
+          "tested_primes_ge5": 348511,
+          "unrestricted_scope": false
+        },
+        "status": "PASS"
+      }
+    },
+    "stock_joint_unchecked": {
+      "exit": 1,
+      "expected": "REPORT",
+      "result": {
+        "code": "ORDER_GATE_REPORT",
+        "detail": "joint reference unchecked or mismatched",
+        "status": "FAIL"
+      }
+    },
+    "too_large": {
+      "exit": 1,
+      "expected": "SCOPE",
+      "result": {
+        "code": "ORDER_GATE_SCOPE",
+        "detail": "p_limit must be integer in [2,5000000]",
+        "status": "FAIL"
+      }
+    },
+    "w105_inflated_28": {
+      "exit": 1,
+      "expected": "ORDER",
+      "result": {
+        "code": "ORDER_GATE_ORDER",
+        "detail": "p=5, got (28, 28, 28), exact (4, 4, 4)",
+        "status": "FAIL"
+      }
+    },
+    "wrong_joint": {
+      "exit": 1,
+      "expected": "ORDER",
+      "result": {
+        "code": "ORDER_GATE_ORDER",
+        "detail": "p=5, got (4, 4, 8), exact (4, 4, 4)",
+        "status": "FAIL"
+      }
+    },
+    "wrong_order": {
+      "exit": 1,
+      "expected": "ORDER",
+      "result": {
+        "code": "ORDER_GATE_ORDER",
+        "detail": "p=5, got (20, 20, 20), exact (4, 4, 4)",
+        "status": "FAIL"
+      }
+    },
+    "zero_order": {
+      "exit": 1,
+      "expected": "FORMAT",
+      "result": {
+        "code": "ORDER_GATE_FORMAT",
+        "detail": "line 2: expected four positive canonical decimal integers",
+        "status": "FAIL"
+      }
+    }
+  }
+}

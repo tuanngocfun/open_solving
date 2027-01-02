@@ -1,0 +1,6 @@
+'CRTPrimaryPeel.count_or_le' depends on axioms: [propext, Quot.sound]
+'CRTPrimaryPeel.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CRTPrimaryPeel.hitCount_lt_exists_miss' depends on axioms: [propext, Quot.sound]
+'CRTPrimaryPeel.strict_sum_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CRTPrimaryPeel.no_hit_of_any_false' depends on axioms: [propext, Quot.sound]
+'CRTPrimaryPeel.primary_peel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
