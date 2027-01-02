@@ -1,0 +1,123 @@
+{
+  "wave": "107",
+  "status": "CANDIDATE_WAVE107_PENDING_CODEX_AUDIT",
+  "base_commit_8fe3586": "8fe3586c3dde19ea56c2dbac2525bb12e5bdc358",
+  "preflight_commit_86c9cfd": "86c9cfd00251509ea422f7da2655eb4b1c2336b9",
+  "default_branch_untouched": "b4437020f3761252f5f7538008176fa3496f2009",
+  "governance_invariants": {
+    "erdos_203": "OPEN",
+    "pr_2": "DRAFT_HOLD",
+    "issue_3": "OPEN",
+    "issue_4": "OPEN",
+    "ge100": "557/557 (c66d7a2)",
+    "beyond_ge100": "32/32 (a40eaa4)",
+    "historical_748_s17_s19": "UNKNOWN_UNSUBTRACTED",
+    "batch_1b": "NOT_EXECUTED"
+  },
+  "claims": {
+    "pure_order_mod36_cap_60000": {
+      "cap": 60000,
+      "pool_primes": 9299,
+      "residual_core": 2538,
+      "peel_levels": [
+        1650,
+        4
+      ],
+      "anchors": 286,
+      "anchor_coords": 21,
+      "worst_orbit": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exact_fraction": "10610118112622342996804142400530445577053/10629799706854491443971891200000000000000",
+      "float_bound": 0.998148451074,
+      "escape_margin_ge": 0.001851548926,
+      "cert_file": "track6_mod36_cap60000/opt_cap60000_freshlp_mod36.json",
+      "beats_preflight_51000": true
+    },
+    "unrestricted_cardinality_1506": {
+      "lower_bound_primes": 1506,
+      "budget_checked": 1505,
+      "pool_cap": 60000,
+      "schedule": {
+        "small_pct": 26,
+        "large_count": 25
+      },
+      "odd_coords": 1650,
+      "odd_anchors": 5800,
+      "pure_worst_fraction": "499956314298419642955067/500000000000000000000000",
+      "hybrid_noncube_worst_fraction": "499956575415919642955067/500000000000000000000000",
+      "hybrid_cube_worst_fraction": "23878014841562440988807/25000000000000000000000",
+      "recomputed_tail_envelope": true,
+      "note": "Also verified strict PASS for |P| >= 1,292 on M=35,000 with freshly recomputed schedule-specific tail_by_g"
+    },
+    "census_100000_deterministic": {
+      "cap_35000_primes": 5713,
+      "cap_50000_primes": 7871,
+      "cap_60000_primes": 9299,
+      "cap_80000_primes": 12083,
+      "cap_100000_primes": 14856,
+      "valuations_100000": 267194,
+      "max_p_100000": 2839915919,
+      "max_raw_gcd_bits_100000": 605,
+      "max_raw_gcd_witness_d": 98280,
+      "max_pre_new_residual_bits_100000": 71,
+      "max_pre_new_residual_witness_d": 88740,
+      "max_post_strip_residual_bits_100000": 0,
+      "unfactored_cofactors": 0,
+      "prob_prime_calls": 0
+    },
+    "hall_obstruction_x4_and_interior_353": {
+      "hall_x_le_4_all_primes_ge_7": "PROVEN_NONE_OUTSIDE_23_32",
+      "interior_sweep_range": "211..353",
+      "primes_swept": 25,
+      "slope_orbits": 3469,
+      "passing_slopes": 1728,
+      "normalized_graphs": 12129032,
+      "hits_outside_23_32": 0,
+      "asan_ubsan_clean": true
+    },
+    "all48_local_grid_classifier": {
+      "sha256_all48": "e6016e5f724cd3ed447c5386182fb8dc9942ed7a5bdf701c7155c54bde9bb8fb",
+      "positive_controls": [
+        "Row 4 q=13 m=2",
+        "Row 13 q=17 m=9",
+        "Row 24 q=17 m=9",
+        "Row 26 q=19 m=10",
+        "Row 39 q=19 m=10"
+      ],
+      "negative_controls_and_new_obstructions": [
+        "Row 48 q=13 m=3",
+        "Row 48 q=13 m=9",
+        "Row 12 q=11 m=3",
+        "Row 18 q=11 m=4,6",
+        "Row 23 q=13 m=3,11",
+        "Row 30 q=13 m=11",
+        "Row 34 q=17 m=9",
+        "Row 42 q=17 m=4,13"
+      ],
+      "remaining_unclassified": 131
+    },
+    "unbalanced_41_census_and_1hole_theorem": {
+      "ordered_pairs": 1560,
+      "multi_hole_roots": 1373,
+      "one_hole_roots": 14,
+      "one_hole_iff": "9c = 7 (mod p) for p >= 5, p != 7"
+    },
+    "lean_4_19_extension": {
+      "file": "track9_lean4/W107Extensions.lean",
+      "prefix_sha256": "04040be87c3b1036766d033c63f8dff09fbfa0e7560458b5a7cfa9ae39d29b7d",
+      "full_sha256": "f9e225e879e0396933d82b3d20e63d7346deba82bddd6c16ffb8ee24d2b93dcc",
+      "local_lean_binary": false,
+      "requires_ci_compile": true
+    },
+    "fail_closed_gate_v2": {
+      "gate_script": "track10_gate_v2/run_w107_failclosed_gate.py",
+      "mutants_script": "track10_gate_v2/test_w107_gate_mutants.py",
+      "clean_fixture_dual_mode": "PASS (-B == -BO byte-identical)",
+      "live_mutants_killed": "18/18 (exit codes 11..24)"
+    }
+  }
+}

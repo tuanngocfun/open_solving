@@ -1,0 +1,251 @@
+{
+  "track": "Wave 107 Track 8",
+  "date": "2027-01-02",
+  "compiler": "g++ -O3 -std=c++17 -Wall -Wextra -Werror -lgmpxx -lgmp",
+  "max_M": 100000,
+  "checkpoints": {
+    "35000": {
+      "primes": 5713,
+      "max_p": 40627777,
+      "distinct_dp_pairs": 83634,
+      "valuations_pp_hits": 88068,
+      "unfactored": 0,
+      "max_raw_gcd_bits": {
+        "bits": 410,
+        "d": 32760
+      },
+      "max_pre_new_residual_bits": {
+        "bits": 55,
+        "d": 3036
+      },
+      "max_post_strip_residual_bits": {
+        "bits": 0,
+        "all_unit_1": true
+      },
+      "elapsed_s": 11.846
+    },
+    "50000": {
+      "primes": 7871,
+      "max_p": 49398961,
+      "distinct_dp_pairs": 122178,
+      "valuations_pp_hits": 128525,
+      "unfactored": 0,
+      "max_raw_gcd_bits": {
+        "bits": 429,
+        "d": 45360
+      },
+      "max_pre_new_residual_bits": {
+        "bits": 55,
+        "d": 3036
+      },
+      "max_post_strip_residual_bits": {
+        "bits": 0,
+        "all_unit_1": true
+      },
+      "elapsed_s": 33.8886
+    },
+    "60000": {
+      "primes": 9299,
+      "max_p": 76565833,
+      "distinct_dp_pairs": 148247,
+      "valuations_pp_hits": 155875,
+      "unfactored": 0,
+      "max_raw_gcd_bits": {
+        "bits": 489,
+        "d": 55440
+      },
+      "max_pre_new_residual_bits": {
+        "bits": 55,
+        "d": 3036
+      },
+      "max_post_strip_residual_bits": {
+        "bits": 0,
+        "all_unit_1": true
+      },
+      "elapsed_s": 50.0536
+    },
+    "80000": {
+      "primes": 12083,
+      "max_p": 110354689,
+      "distinct_dp_pairs": 201004,
+      "valuations_pp_hits": 211198,
+      "unfactored": 0,
+      "max_raw_gcd_bits": {
+        "bits": 562,
+        "d": 75600
+      },
+      "max_pre_new_residual_bits": {
+        "bits": 61,
+        "d": 73452
+      },
+      "max_post_strip_residual_bits": {
+        "bits": 0,
+        "all_unit_1": true
+      },
+      "elapsed_s": 96.0863
+    },
+    "100000": {
+      "primes": 14856,
+      "max_p": 2839915919,
+      "distinct_dp_pairs": 254441,
+      "valuations_pp_hits": 267194,
+      "unfactored": 0,
+      "max_raw_gcd_bits": {
+        "bits": 605,
+        "d": 98280
+      },
+      "max_pre_new_residual_bits": {
+        "bits": 71,
+        "d": 88740
+      },
+      "max_post_strip_residual_bits": {
+        "bits": 0,
+        "all_unit_1": true
+      },
+      "elapsed_s": 179.555
+    }
+  },
+  "gt64_cofactors": [
+    {
+      "d": 88740,
+      "bits": 71,
+      "value": "1860411020004029131741",
+      "method": "mpz_class Brent Pollard rho",
+      "primality_cert": "deterministic 12-base Miller-Rabin (all < 3.317e24)",
+      "factors": [
+        88741,
+        177481,
+        443701,
+        266221
+      ],
+      "unfactored": false
+    }
+  ],
+  "d36_tail_profile": {
+    "0..35k": {
+      "lo": 0,
+      "hi": 35000,
+      "count": 5713,
+      "heavy_count": 1300,
+      "heavy_count_breakdown": {
+        "12": 448,
+        "18": 396,
+        "36": 456
+      },
+      "unweighted_heavy_pct": 22.755119902,
+      "inv_d_heavy_pct": 20.606452793,
+      "inv_p_heavy_pct": 20.736164661,
+      "inv_pm1_heavy_pct": 20.146429581
+    },
+    "35k..50k": {
+      "lo": 35000,
+      "hi": 50000,
+      "count": 2158,
+      "heavy_count": 537,
+      "heavy_count_breakdown": {
+        "12": 199,
+        "18": 157,
+        "36": 181
+      },
+      "unweighted_heavy_pct": 24.884151993,
+      "inv_d_heavy_pct": 24.88212894,
+      "inv_p_heavy_pct": 23.607253421,
+      "inv_pm1_heavy_pct": 23.607233819
+    },
+    "50k..60k": {
+      "lo": 50000,
+      "hi": 60000,
+      "count": 1428,
+      "heavy_count": 326,
+      "heavy_count_breakdown": {
+        "12": 114,
+        "18": 88,
+        "36": 124
+      },
+      "unweighted_heavy_pct": 22.829131653,
+      "inv_d_heavy_pct": 22.800227128,
+      "inv_p_heavy_pct": 22.353508552,
+      "inv_pm1_heavy_pct": 22.353497067
+    },
+    "0..60k": {
+      "lo": 0,
+      "hi": 60000,
+      "count": 9299,
+      "heavy_count": 2163,
+      "heavy_count_breakdown": {
+        "12": 761,
+        "18": 641,
+        "36": 761
+      },
+      "unweighted_heavy_pct": 23.260565652,
+      "inv_d_heavy_pct": 20.715551734,
+      "inv_p_heavy_pct": 20.800909137,
+      "inv_pm1_heavy_pct": 20.2223772
+    },
+    "60k..80k": {
+      "lo": 60000,
+      "hi": 80000,
+      "count": 2784,
+      "heavy_count": 647,
+      "heavy_count_breakdown": {
+        "12": 229,
+        "18": 177,
+        "36": 241
+      },
+      "unweighted_heavy_pct": 23.239942529,
+      "inv_d_heavy_pct": 23.161368583,
+      "inv_p_heavy_pct": 22.04264719,
+      "inv_pm1_heavy_pct": 22.042637764
+    },
+    "80k..100k": {
+      "lo": 80000,
+      "hi": 100000,
+      "count": 2773,
+      "heavy_count": 609,
+      "heavy_count_breakdown": {
+        "12": 207,
+        "18": 183,
+        "36": 219
+      },
+      "unweighted_heavy_pct": 21.961774252,
+      "inv_d_heavy_pct": 21.973465661,
+      "inv_p_heavy_pct": 21.940420148,
+      "inv_pm1_heavy_pct": 21.940415703
+    },
+    "0..80k": {
+      "lo": 0,
+      "hi": 80000,
+      "count": 12083,
+      "heavy_count": 2810,
+      "heavy_count_breakdown": {
+        "12": 990,
+        "18": 818,
+        "36": 1002
+      },
+      "unweighted_heavy_pct": 23.255813953,
+      "inv_d_heavy_pct": 20.753543341,
+      "inv_p_heavy_pct": 20.81738671,
+      "inv_pm1_heavy_pct": 20.245234698
+    },
+    "0..100k": {
+      "lo": 0,
+      "hi": 100000,
+      "count": 14856,
+      "heavy_count": 3419,
+      "heavy_count_breakdown": {
+        "12": 1197,
+        "18": 1001,
+        "36": 1221
+      },
+      "unweighted_heavy_pct": 23.014270328,
+      "inv_d_heavy_pct": 20.768018968,
+      "inv_p_heavy_pct": 20.828881846,
+      "inv_pm1_heavy_pct": 20.261663539
+    }
+  },
+  "sha256": {
+    "track8_census.cpp": "b3a65095aec533619f8b1ef28341e2443fea5a34a90fcb7214200b47ebb34fbc",
+    "track8_census_100k.tsv": "42f530381431f0e79984d7d065979b2852808371cb60c043eeabf732bdac8a3d",
+    "track8_big_cofactors_100k.tsv": "9d8d4cba1dbd40b727d9424d97c6085a61d31871f20f2d3931bdc93cd83c3e19"
+  }
+}
