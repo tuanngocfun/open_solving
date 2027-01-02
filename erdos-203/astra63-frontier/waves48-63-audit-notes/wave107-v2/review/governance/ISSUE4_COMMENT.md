@@ -1,0 +1,7 @@
+## Wave 107 v2 — release local checks, HOLD arithmetic H3
+
+Pinned 48-row ledger has 511 roots and 218 live branches. Reconciled local classification: 59 impossible sizes + 12 full-diagonal cases + 5 positive witnesses + 11 independently verified local exclusions + 131 unresolved. A local cover witness is not a global arithmetic counterexample. Track 4 independently reproduces 1,373 multi-hole and 14 one-hole roots; coefficient orientation swaps c,d relative to the W106 convention (9d=7 mod p in that convention). Nonzero determinants and pure low-weight checks (265 roots exclude both tested pure branches) do not settle mixed branches; Track 3 characteristic-zero recurrence builders are explicit stubs.
+
+Stock Hall sweep 211..353 gives 12,129,032 normalized graphs and zero novel hits, but omits m=-1. Independent completion tests 91,932 omitted graphs, again zero novel hits (12,220,964 combined). The all-prime minimal Hall size-four proof is not supplied. Original Lean failed, proof-only repair passes 4.19.0 and is abstract, not a finite-field or arithmetic transfer proof.
+
+Keep issue OPEN: finish branch-specific disjoint support and rank exceptions, projective-root orientation and actual convolution in both original H3 paths, genuine all-k Step 2 from original matrices including r=1, replay the original 48 rows, resolve outstanding branch classifications, and establish arithmetic-to-local transfer. Require independent mixed and singular checks before closing. The new local exclusions and finite sweeps are scoped releases only.
