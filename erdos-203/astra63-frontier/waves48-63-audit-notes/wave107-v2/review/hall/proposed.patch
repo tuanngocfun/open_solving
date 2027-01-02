@@ -1,0 +1,21 @@
+--- a/w107_interior_sweep.cpp
++++ b/w107_interior_sweep.cpp
+@@ -277,7 +277,7 @@
+         int hits_q_23_32 = 0;
+         int hits_q_other = 0;
+ 
+-        for (int m = 2; m <= q - 2; ++m) {
++        for (int m = 2; m <= q - 1; ++m) {
+             int u = mod_inv(m, q);
+             if (m > u) continue; // balanced slope orbit {m, m^-1}
+             ++slope_orbits_q;
+@@ -329,5 +329,9 @@
+               << " hits_23_32=" << hits_23_32
+               << " hits_other=" << hits_other
+               << " elapsed_s=" << elapsed << "\n";
++    if (!total_primes) {
++        std::cerr << "Empty prime range\n";
++        return 2;
++    }
+     return hits_other == 0 ? 0 : 1;
+ }

@@ -1,0 +1,7 @@
+coefficient orientation (1+z)^c(1+ez)^d 1373 14
+one-hole actual C,D: [(2, 3, 5, 2), (3, 14, 17, 9), (4, 39, 43, 35), (5, 8, 13, 5), (9, 2, 11, 3), (12, 11, 23, 15), (13, 18, 31, 23), (14, 5, 19, 11), (22, 19, 41, 33), (25, 4, 29, 21), (28, 9, 37, 29), (29, 38, 67, 59), (32, 27, 59, 51), (41, 6, 47, 39)]
+T3 subset 292
+actual orientation 9d=7 verified 14
+actual vs swapped same ordered roots 0
+direct determinants 19618
+weight1 singular 0 []

@@ -1,0 +1,10 @@
+q=5 orbits=2 slope_orbits=1 passing=0 graphs=0 hits_23_32=0 hits_other=0
+q=7 orbits=4 slope_orbits=2 passing=0 graphs=0 hits_23_32=0 hits_other=0
+q=11 orbits=10 slope_orbits=4 passing=2 graphs=20 hits_23_32=1 hits_other=0
+q=13 orbits=14 slope_orbits=5 passing=2 graphs=28 hits_23_32=1 hits_other=0
+q=17 orbits=24 slope_orbits=7 passing=3 graphs=72 hits_23_32=1 hits_other=0
+q=19 orbits=30 slope_orbits=8 passing=4 graphs=120 hits_23_32=1 hits_other=0
+q=23 orbits=44 slope_orbits=10 passing=5 graphs=220 hits_23_32=1 hits_other=0
+q=29 orbits=70 slope_orbits=13 passing=6 graphs=420 hits_23_32=1 hits_other=0
+q=31 orbits=80 slope_orbits=14 passing=7 graphs=560 hits_23_32=1 hits_other=0
+SUMMARY primes=9 range=5..31 slope_orbits=64 passing_slopes=29 graphs=1440 hits_23_32=7 hits_other=0 elapsed_s=0.03

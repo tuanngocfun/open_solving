@@ -1,0 +1,26 @@
+q=211 orbits=3710 slope_orbits=104 passing=52 graphs=192920 hits_23_32=1 hits_other=0
+q=223 orbits=4144 slope_orbits=110 passing=55 graphs=227920 hits_23_32=1 hits_other=0
+q=227 orbits=4294 slope_orbits=112 passing=56 graphs=240464 hits_23_32=1 hits_other=0
+q=229 orbits=4370 slope_orbits=113 passing=56 graphs=244720 hits_23_32=1 hits_other=0
+q=233 orbits=4524 slope_orbits=115 passing=57 graphs=257868 hits_23_32=1 hits_other=0
+q=239 orbits=4760 slope_orbits=118 passing=59 graphs=280840 hits_23_32=1 hits_other=0
+q=241 orbits=4840 slope_orbits=119 passing=59 graphs=285560 hits_23_32=1 hits_other=0
+q=251 orbits=5250 slope_orbits=124 passing=62 graphs=325500 hits_23_32=1 hits_other=0
+q=257 orbits=5504 slope_orbits=127 passing=63 graphs=346752 hits_23_32=1 hits_other=0
+q=263 orbits=5764 slope_orbits=130 passing=65 graphs=374660 hits_23_32=1 hits_other=0
+q=269 orbits=6030 slope_orbits=133 passing=66 graphs=397980 hits_23_32=1 hits_other=0
+q=271 orbits=6120 slope_orbits=134 passing=67 graphs=410040 hits_23_32=1 hits_other=0
+q=277 orbits=6394 slope_orbits=137 passing=68 graphs=434792 hits_23_32=1 hits_other=0
+q=281 orbits=6580 slope_orbits=139 passing=69 graphs=454020 hits_23_32=1 hits_other=0
+q=283 orbits=6674 slope_orbits=140 passing=70 graphs=467180 hits_23_32=1 hits_other=0
+q=293 orbits=7154 slope_orbits=145 passing=72 graphs=515088 hits_23_32=1 hits_other=0
+q=307 orbits=7854 slope_orbits=152 passing=76 graphs=596904 hits_23_32=1 hits_other=0
+q=311 orbits=8060 slope_orbits=154 passing=77 graphs=620620 hits_23_32=1 hits_other=0
+q=313 orbits=8164 slope_orbits=155 passing=77 graphs=628628 hits_23_32=1 hits_other=0
+q=317 orbits=8374 slope_orbits=157 passing=78 graphs=653172 hits_23_32=1 hits_other=0
+q=331 orbits=9130 slope_orbits=164 passing=82 graphs=748660 hits_23_32=1 hits_other=0
+q=337 orbits=9464 slope_orbits=167 passing=83 graphs=785512 hits_23_32=1 hits_other=0
+q=347 orbits=10034 slope_orbits=172 passing=86 graphs=862924 hits_23_32=1 hits_other=0
+q=349 orbits=10150 slope_orbits=173 passing=86 graphs=872900 hits_23_32=1 hits_other=0
+q=353 orbits=10384 slope_orbits=175 passing=87 graphs=903408 hits_23_32=1 hits_other=0
+SUMMARY primes=25 range=211..353 slope_orbits=3469 passing_slopes=1728 graphs=12129032 hits_23_32=25 hits_other=0 elapsed_s=159.67
