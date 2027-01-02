@@ -1,0 +1,3 @@
+1200 {'m': 60, 'base_centers': [5, 7, 11, 13], 'extra': 31, 'groups': 70, 'parent_states': 5005, 'pruned_parents': 4285, 'expanded_states': 22320, 'bound': '2053233915833/2077749273600', 'strict': True}
+1250 {'m': 60, 'base_centers': [5, 7, 11, 13], 'extra': 31, 'groups': 71, 'parent_states': 5005, 'pruned_parents': 4285, 'expanded_states': 22320, 'bound': '2054450229113/2077749273600', 'strict': True}
+1300 {'m': 60, 'base_centers': [5, 7, 11, 13], 'extra': 31, 'groups': 73, 'parent_states': 5005, 'pruned_parents': 4285, 'expanded_states': 22320, 'bound': '2056792665209/2077749273600', 'strict': True}

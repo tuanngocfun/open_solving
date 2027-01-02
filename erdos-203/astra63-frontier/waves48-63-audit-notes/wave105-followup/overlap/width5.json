@@ -1,0 +1,86 @@
+[
+  {
+    "n": 2000,
+    "cols": 45,
+    "M": 119,
+    "population": 36,
+    "base_centers": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "base_B": 1998,
+    "base_states": 5005,
+    "extra": [
+      17
+    ],
+    "B": 1941,
+    "expanded": 42874,
+    "terminal_improvements": 7,
+    "pruned": 42867
+  },
+  {
+    "n": 2000,
+    "cols": 50,
+    "M": 119,
+    "population": 36,
+    "base_centers": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "base_B": 1991,
+    "base_states": 5005,
+    "extra": [
+      17
+    ],
+    "B": 1937,
+    "expanded": 44336,
+    "terminal_improvements": 4,
+    "pruned": 44332
+  },
+  {
+    "n": 2000,
+    "cols": 45,
+    "M": 120,
+    "population": 37,
+    "base_centers": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "base_B": 2015,
+    "base_states": 5005,
+    "extra": [
+      17
+    ],
+    "B": 1957,
+    "expanded": 43979,
+    "terminal_improvements": 8,
+    "pruned": 43971
+  },
+  {
+    "n": 2000,
+    "cols": 50,
+    "M": 120,
+    "population": 37,
+    "base_centers": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "base_B": 2009,
+    "base_states": 5005,
+    "extra": [
+      17
+    ],
+    "B": 1955,
+    "expanded": 44540,
+    "terminal_improvements": 4,
+    "pruned": 44536
+  }
+]

@@ -1,0 +1,15 @@
+119: 36 -> 10; sum=617/864 strict=True period=864
+120: 37 -> 17; sum=19889/21600 strict=True period=21600
+126: 38 -> 17; sum=19889/21600 strict=True period=21600
+140: 42 -> 17; sum=19889/21600 strict=True period=21600
+160: 49 -> 19; sum=20183/21600 strict=True period=21600
+180: 56 -> 21; sum=61309/64800 strict=True period=64800
+200: 59 -> 21; sum=61309/64800 strict=True period=64800
+240: 70 -> 30; sum=3402331/3175200 strict=False period=3175200
+300: 82 -> 35; sum=138444757/127008000 strict=False period=127008000
+{'n': 2000, 'cols': 45, 'M': 210, 'population': 29, 'base_centers': (5, 7, 11, 13), 'base_B': 1685, 'base_states': 5005, 'strict': True}
+{'n': 2000, 'cols': 50, 'M': 210, 'population': 29, 'base_centers': (5, 7, 11, 13), 'base_B': 1677, 'base_states': 5005, 'strict': True}
+{'n': 2000, 'cols': 45, 'M': 240, 'population': 30, 'base_centers': (5, 7, 11, 13), 'base_B': 1694, 'base_states': 5005, 'strict': True}
+{'n': 2000, 'cols': 50, 'M': 240, 'population': 30, 'base_centers': (5, 7, 11, 13), 'base_B': 1685, 'base_states': 5005, 'strict': True}
+{'n': 2000, 'cols': 45, 'M': 300, 'population': 35, 'base_centers': (5, 7, 11, 13), 'base_B': 1733, 'base_states': 5005, 'strict': True}
+{'n': 2000, 'cols': 50, 'M': 300, 'population': 35, 'base_centers': (5, 7, 11, 13), 'base_B': 1723, 'base_states': 5005, 'strict': True}

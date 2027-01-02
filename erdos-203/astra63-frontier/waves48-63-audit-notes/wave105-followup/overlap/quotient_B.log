@@ -1,0 +1,7 @@
+1100 98 {'quotient': 60, 'all_states': 5005, 'groups': 66, 'bound': '576621879109/577152576000', 'strict': True}
+1000 93 {'quotient': 60, 'all_states': 5005, 'groups': 61, 'bound': '5171035481093/5194373184000', 'strict': True}
+900 89 {'quotient': 60, 'all_states': 5005, 'groups': 59, 'bound': '5155105166693/5194373184000', 'strict': True}
+800 84 {'quotient': 60, 'all_states': 5005, 'groups': 57, 'bound': '15394661865599/15583119552000', 'strict': True}
+700 65 {'quotient': 60, 'all_states': 5005, 'groups': 47, 'bound': '3424524527/3688312320', 'strict': True}
+600 47 {'quotient': 60, 'all_states': 5005, 'groups': 36, 'bound': '127646417/152409600', 'strict': True}
+parity=0
